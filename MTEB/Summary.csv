@@ -1,0 +1,220 @@
+,Rank (Borda),Model,Zero-shot,Memory Usage (MB),Number of Parameters (B),Embedding Dimensions,Max Tokens,Mean (Task),Mean (TaskType),Bitext Mining,Classification,Clustering,Pair Classification,Retrieval,STS
+0,1,[llama-embed-nemotron-8b](https://huggingface.co/nvidia/llama-embed-nemotron-8b),92%,28629.0,7.505,4096.0,32768.0,81.12,71.32,93.56,81.18,63.87,61.66,77.59,50.08
+1,2,[Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B),92%,14433.0,7.567,4096.0,32768.0,80.81,70.75,93.76,80.07,59.59,66.11,77.9,47.1
+2,3,[Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B),92%,7671.0,4.022,2560.0,32768.0,79.65,69.33,92.98,79.14,56.12,65.34,75.96,46.46
+3,4,[KaLM-Embedding-Gemma3-12B-2511](https://kalm-embedding.github.io/),71%,44884.0,11.76,3840.0,32768.0,79.37,68.86,93.73,77.74,56.52,66.59,73.94,44.65
+4,5,[Octen-Embedding-8B](https://huggingface.co/bflhc/Octen-Embedding-8B),92%,14433.0,7.567,4096.0,32768.0,79.21,69.46,93.46,75.33,62.26,64.24,74.29,47.2
+5,6,[Seed1.6-embedding-1215](https://console.volcengine.com/ark/region:ark+cn-beijing/model/detail?Id=doubao-embedding-vision),92%,,,2048.0,32768.0,78.63,68.47,92.88,76.87,54.02,67.22,71.87,47.96
+6,7,[gemini-embedding-001](https://ai.google.dev/gemini-api/docs/embeddings),92%,,,3072.0,2048.0,78.14,66.03,92.03,81.17,46.77,60.69,75.25,40.29
+7,8,[BOOM_4B_v1](https://huggingface.co/ICT-TIME-and-Querit/BOOM_4B_v1),92%,7671.0,4.022,2560.0,32768.0,76.16,67.6,87.58,74.22,56.03,57.64,74.34,55.77
+8,9,[multilingual-e5-large-instruct](https://huggingface.co/intfloat/multilingual-e5-large-instruct),92%,1068.0,0.56,1024.0,514.0,76.95,66.4,93.56,70.59,59.19,56.17,69.95,48.94
+9,10,[Linq-Embed-Mistral](https://huggingface.co/Linq-AI-Research/Linq-Embed-Mistral),92%,13563.0,7.111,4096.0,32768.0,75.7,66.78,88.38,74.15,59.92,55.33,68.97,53.96
+10,10,[GritLM-7B](https://huggingface.co/GritLM/GritLM-7B),92%,13813.0,7.24,4096.0,32768.0,75.31,66.24,88.41,73.3,56.64,55.52,68.23,55.31
+11,12,[Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B),92%,1136.0,0.596,1024.0,32768.0,75.99,65.87,89.41,74.94,51.96,58.99,71.77,48.13
+12,13,[gte-Qwen2-7B-instruct](https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct),⚠️ NA,29040.0,7.069,3584.0,32768.0,76.89,66.77,91.03,75.8,50.16,66.83,69.11,47.72
+13,14,[e5-mistral-7b-instruct](https://huggingface.co/intfloat/e5-mistral-7b-instruct),92%,13563.0,7.111,4096.0,32768.0,75.68,67.03,88.8,71.88,60.62,57.99,69.64,53.21
+14,15,[SFR-Embedding-Mistral](https://huggingface.co/Salesforce/SFR-Embedding-Mistral),92%,13563.0,7.111,4096.0,32768.0,75.18,66.16,88.56,71.28,58.85,56.18,70.19,51.92
+15,16,[Solon-embeddings-large-0.1](https://huggingface.co/OrdalieTech/Solon-embeddings-large-0.1),⚠️ NA,2136.0,0.56,1024.0,514.0,73.92,61.68,91.36,68.99,34.89,52.18,70.1,52.55
+16,17,[gte-Qwen2-1.5B-instruct](https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct),⚠️ NA,6776.0,1.543,8960.0,32768.0,73.97,66.35,83.88,73.15,55.72,59.52,71.84,53.97
+17,18,[GritLM-8x7B](https://huggingface.co/GritLM/GritLM-8x7B),92%,89079.0,57.92,32768.0,32768.0,73.73,65.14,86.73,70.82,55.87,55.1,66.05,56.27
+18,19,[text-embedding-3-large](https://openai.com/index/new-embedding-models-and-api-updates/),⚠️ NA,,,3072.0,8191.0,72.72,63.52,85.09,69.7,49.84,53.36,72.18,50.93
+19,20,[text-multilingual-embedding-002](https://cloud.google.com/vertex-ai/generative-ai/docs/embeddings/get-text-embeddings),92%,,,768.0,2048.0,74.21,64.04,88.43,71.47,45.43,56.77,69.63,52.53
+20,21,[SFR-Embedding-2_R](https://huggingface.co/Salesforce/SFR-Embedding-2_R),92%,13563.0,7.111,4096.0,32768.0,74.02,64.54,88.08,71.98,55.97,52.54,64.72,53.93
+21,22,[bge-m3-custom-fr](https://huggingface.co/manu/bge-m3-custom-fr),92%,2166.0,0.568,1024.0,8194.0,73.22,61.32,89.8,68.74,37.23,52.33,70.75,49.06
+22,23,[jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small),⚠️ NA,1137.0,0.596,1024.0,32768.0,75.27,66.14,85.74,77.37,57.0,59.97,73.54,43.21
+23,24,[gte-Qwen1.5-7B-instruct](https://huggingface.co/Alibaba-NLP/gte-Qwen1.5-7B-instruct),⚠️ NA,29449.0,7.099,4096.0,32768.0,72.68,65.58,82.96,72.17,57.76,63.88,64.89,51.8
+24,25,[embeddinggemma-300m](https://ai.google.dev/gemma/docs/embeddinggemma/model_card),92%,1155.0,0.308,768.0,2048.0,73.02,62.88,84.1,75.67,45.5,60.95,73.19,37.88
+25,26,[bge-m3](https://huggingface.co/BAAI/bge-m3),92%,2167.0,0.568,1024.0,8194.0,,63.1,89.71,70.79,35.47,56.0,74.43,52.23
+26,27,[bilingual-embedding-large](https://huggingface.co/Lajavaness/bilingual-embedding-large),100%,2136.0,0.56,1024.0,514.0,72.68,60.73,89.96,68.11,45.14,54.51,67.17,39.5
+27,28,[jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3),100%,1092.0,0.572,1024.0,8194.0,71.66,61.82,84.2,70.41,45.74,54.39,70.46,45.71
+28,29,[jina-embeddings-v5-text-nano](https://huggingface.co/jinaai/jina-embeddings-v5-text-nano),⚠️ NA,404.0,0.212,768.0,8192.0,74.18,65.23,84.73,75.21,57.35,59.56,73.07,41.47
+29,30,[Arabic-labse-Matryoshka](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-labse-Matryoshka),⚠️ NA,1796.0,0.471,768.0,512.0,69.02,57.65,87.92,66.39,37.84,59.19,48.01,46.58
+30,31,[LaBSE](https://huggingface.co/sentence-transformers/LaBSE),100%,1796.0,0.471,768.0,512.0,67.74,53.83,90.93,64.84,23.5,49.86,41.08,52.75
+31,32,[Cohere-embed-multilingual-light-v3.0](https://cohere.com/blog/introducing-embed-v3),⚠️ NA,,,384.0,512.0,68.96,57.77,83.81,64.93,25.07,51.06,69.89,51.87
+32,33,[Cohere-embed-multilingual-v3.0](https://cohere.com/blog/introducing-embed-v3),⚠️ NA,,,512.0,,69.62,57.45,83.88,68.67,22.81,51.59,73.26,44.48
+33,34,[bilingual-embedding-base](https://huggingface.co/Lajavaness/bilingual-embedding-base),100%,1061.0,0.278,768.0,514.0,71.78,60.02,88.74,66.43,43.99,50.71,68.24,41.99
+34,35,[stella_en_1.5B_v5](https://huggingface.co/NovaSearch/stella_en_1.5B_v5),92%,5887.0,1.54,8960.0,131072.0,67.99,58.98,81.04,68.79,46.03,55.88,55.2,46.93
+35,36,[snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0),92%,2166.0,0.568,1024.0,8192.0,70.1,59.56,83.24,68.09,40.86,50.74,71.65,42.75
+36,37,[NV-Embed-v2](https://huggingface.co/nvidia/NV-Embed-v2),92%,14975.0,7.85,4096.0,32768.0,63.67,55.2,71.39,65.23,16.31,50.48,72.75,55.04
+37,38,[voyage-3.5](https://blog.voyageai.com/2025/05/20/voyage-3-5/),100%,,,1024.0,32000.0,68.78,60.01,79.82,67.04,46.42,50.93,69.64,46.22
+38,39,[KaLM-embedding-multilingual-mini-v1](https://huggingface.co/HIT-TMG/KaLM-embedding-multilingual-mini-v1),85%,1885.0,0.494,896.0,512.0,68.84,57.79,84.31,63.39,32.52,52.22,68.69,45.63
+39,40,[bilingual-embedding-small](https://huggingface.co/Lajavaness/bilingual-embedding-small),100%,449.0,0.118,384.0,512.0,70.33,59.37,87.13,64.52,44.66,51.99,63.66,44.28
+40,41,[voyage-3-lite](https://blog.voyageai.com/2024/09/18/voyage-3/),100%,,,512.0,32000.0,67.69,58.81,79.5,66.9,43.29,49.38,63.54,50.27
+41,42,[multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small),92%,449.0,0.118,384.0,512.0,,,86.08,64.46,,51.86,69.07,49.6
+42,43,[KaLM-embedding-multilingual-mini-instruct-v1](https://huggingface.co/HIT-TMG/KaLM-embedding-multilingual-mini-instruct-v1),85%,1885.0,0.494,896.0,512.0,66.55,55.04,83.95,63.24,32.55,52.34,55.24,42.95
+43,44,[voyage-3](https://blog.voyageai.com/2024/09/18/voyage-3/),100%,,,1024.0,32000.0,67.2,58.11,78.15,65.46,39.88,51.25,70.44,43.49
+44,45,[Arabic-all-nli-triplet-Matryoshka](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-all-nli-triplet-Matryoshka),100%,1061.0,0.278,768.0,514.0,66.48,57.63,78.78,67.2,41.63,58.96,56.68,42.51
+45,46,[NV-Embed-v1](https://huggingface.co/nvidia/NV-Embed-v1),92%,14975.0,7.85,4096.0,32768.0,62.39,55.16,67.97,66.12,27.67,49.1,70.36,49.76
+46,47,[paraphrase-multilingual-mpnet-base-v2](https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2),100%,1061.0,0.278,768.0,512.0,65.6,57.0,76.27,68.44,43.66,57.97,58.14,37.52
+47,48,[arabic-english-sts-matryoshka](https://huggingface.co/omarelshehy/arabic-english-sts-matryoshka),⚠️ NA,2136.0,0.56,1024.0,514.0,65.69,56.55,81.4,66.77,37.4,66.46,39.84,47.44
+48,49,[text-embedding-3-small](https://openai.com/index/new-embedding-models-and-api-updates/),⚠️ NA,,,1536.0,8191.0,,63.54,78.42,64.62,44.58,50.71,89.41,53.52
+49,50,[multilingual-e5-base](https://huggingface.co/intfloat/multilingual-e5-base),92%,1061.0,0.278,768.0,514.0,64.34,52.6,77.3,63.7,12.48,50.97,71.33,39.8
+50,51,[Arabic-MiniLM-L12-v2-all-nli-triplet](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-MiniLM-L12-v2-all-nli-triplet),100%,449.0,0.118,384.0,512.0,62.95,55.03,74.7,63.67,36.7,57.42,50.33,47.4
+51,52,[snowflake-arctic-embed-m-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0),92%,1165.0,0.305,768.0,8192.0,57.45,51.99,61.59,59.75,31.71,48.44,64.86,45.58
+52,53,[voyage-multilingual-2](https://blog.voyageai.com/2024/06/10/voyage-multilingual-2-multilingual-embedding-model/),100%,,,1024.0,32000.0,,,83.87,68.84,41.36,50.92,,50.26
+53,54,[multilingual-e5-large](https://huggingface.co/intfloat/multilingual-e5-large),92%,2136.0,0.56,1024.0,514.0,,,88.53,66.55,,51.74,94.21,41.61
+54,55,[jasper_en_vision_language_v1](https://huggingface.co/infgrad/jasper_en_vision_language_v1),92%,3802.0,1.565,8960.0,131072.0,,,81.96,71.78,,55.79,59.33,48.26
+55,56,[paraphrase-multilingual-MiniLM-L12-v2](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2),100%,449.0,0.118,384.0,512.0,62.15,55.18,71.63,63.29,44.35,55.79,54.36,41.67
+56,57,[granite-embedding-278m-multilingual](https://huggingface.co/ibm-granite/granite-embedding-278m-multilingual),92%,530.0,0.278,768.0,512.0,61.27,54.05,70.5,57.78,43.82,49.54,65.44,37.23
+57,58,[granite-embedding-107m-multilingual](https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual),92%,204.0,0.107,384.0,512.0,57.4,51.93,63.37,56.01,40.86,48.67,63.1,39.59
+58,59,[Cohere-embed-english-v3.0](https://cohere.com/blog/introducing-embed-v3),⚠️ NA,,,1024.0,512.0,39.51,40.98,31.7,52.83,20.49,48.04,43.03,49.77
+59,60,[static-similarity-mrl-multilingual-v1](https://huggingface.co/sentence-transformers/static-similarity-mrl-multilingual-v1),100%,413.0,0.108,1024.0,,55.09,45.48,69.69,54.23,10.33,51.12,41.44,46.09
+60,60,[e5-large-v2](https://huggingface.co/intfloat/e5-large-v2),100%,1278.0,0.335,1024.0,514.0,39.83,39.87,34.8,53.21,15.07,47.8,38.0,50.35
+61,62,[e5-base](https://huggingface.co/intfloat/e5-base),100%,418.0,0.109,768.0,512.0,38.13,39.21,31.77,52.15,16.57,48.22,35.44,51.15
+62,63,[gte-multilingual-base](https://huggingface.co/Alibaba-NLP/gte-multilingual-base),92%,582.0,0.305,768.0,8192.0,,,89.59,68.32,,55.31,50.47,36.98
+63,64,[potion-multilingual-128M](https://huggingface.co/minishlab/potion-multilingual-128M),92%,489.0,0.128,256.0,,51.86,46.71,57.48,58.18,29.67,49.41,42.0,43.54
+64,64,[text2vec-base-multilingual](https://huggingface.co/shibing624/text2vec-base-chinese-paraphrase),100%,449.0,0.118,384.0,256.0,55.23,46.42,67.47,61.16,24.33,54.41,35.06,36.06
+65,66,[e5-base-v2](https://huggingface.co/intfloat/e5-base-v2),100%,418.0,0.109,768.0,512.0,38.45,39.36,32.48,52.29,16.24,48.04,35.12,51.99
+66,67,[e5-large](https://huggingface.co/intfloat/e5-large),100%,1278.0,0.335,1024.0,512.0,38.04,39.13,31.41,51.48,16.96,48.03,37.78,49.15
+67,68,[USER-bge-m3](https://huggingface.co/deepvk/USER-base),85%,1370.0,0.359,1024.0,8194.0,,,89.7,66.57,,58.13,49.23,51.91
+68,69,[e5-base-4k](https://huggingface.co/dwzhu/e5-base-4k),100%,,0.112,,4096.0,36.19,37.85,29.07,53.16,14.9,49.9,27.93,52.13
+69,70,[nomic-embed-text-v1-ablated](https://huggingface.co/nomic-ai/nomic-embed-text-v1-ablated),100%,,0.137,768.0,8192.0,36.68,38.63,29.13,50.89,18.31,47.87,34.36,51.25
+70,71,[voyage-large-2-instruct](https://blog.voyageai.com/2024/05/05/voyage-large-2-instruct-instruction-tuned-and-rank-1-on-mteb/),100%,,,1024.0,16000.0,,,65.96,66.25,46.32,50.91,,38.73
+71,72,[embedder-100p](https://huggingface.co/deepfile/embedder-100p),⚠️ NA,1061.0,0.278,768.0,514.0,43.07,42.1,41.19,52.39,28.63,50.96,39.6,39.83
+72,73,[sentence_croissant_alpha_v0.3](https://huggingface.co/manu/sentence_croissant_alpha_v0.3),100%,2441.0,1.28,2048.0,2048.0,35.85,38.68,24.22,55.49,20.93,50.69,37.78,42.96
+73,74,[stella_en_400M_v5](https://huggingface.co/NovaSearch/stella_en_400M_v5),92%,1660.0,0.435,4096.0,8192.0,40.08,38.22,40.04,47.77,18.79,48.62,36.11,38.02
+74,75,[speed-embedding-7b-instruct](https://huggingface.co/Haon-Chen/speed-embedding-7b-instruct),⚠️ NA,13563.0,7.111,,32768.0,,44.41,26.35,64.22,41.83,50.35,37.7,46.01
+75,76,[e5-small](https://huggingface.co/intfloat/e5-small),100%,127.0,0.033,384.0,512.0,35.2,36.52,28.19,51.24,11.54,47.86,30.3,50.0
+76,77,[Cohere-embed-english-light-v3.0](https://cohere.com/blog/introducing-embed-v3),⚠️ NA,,,384.0,512.0,36.16,37.78,27.77,52.2,15.56,47.9,36.38,46.86
+77,78,[nomic-embed-text-v1](https://huggingface.co/nomic-ai/nomic-embed-text-v1),100%,522.0,0.137,768.0,8192.0,35.81,37.52,28.74,50.48,16.74,47.78,31.51,49.89
+78,79,[UAE-Large-V1](https://huggingface.co/WhereIsAI/UAE-Large-V1),100%,1278.0,0.335,1024.0,512.0,35.75,37.59,26.72,52.51,21.24,48.74,36.29,40.07
+79,80,[bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5),100%,1242.0,0.335,1024.0,512.0,35.62,37.69,26.89,50.77,20.08,47.95,36.63,43.79
+80,80,[bge-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5),100%,390.0,0.109,768.0,512.0,35.06,37.73,25.21,50.8,18.24,48.33,36.81,46.99
+81,82,[nomic-embed-text-v1-unsupervised](https://huggingface.co/nomic-ai/nomic-embed-text-v1-unsupervised),100%,,0.137,768.0,8192.0,35.96,37.53,28.03,51.03,16.11,48.29,36.03,45.7
+82,83,[sgpt-bloom-7b1-msmarco](https://huggingface.co/bigscience/sgpt-bloom-7b1-msmarco),⚠️ NA,,7.068,4096.0,,44.32,38.67,49.12,60.0,4.52,50.84,22.94,44.6
+83,84,[mmlw-e5-large](https://huggingface.co/sdadas/mmlw-e5-large),92%,2136.0,0.56,1024.0,514.0,35.35,36.92,28.43,52.72,26.73,50.52,25.73,37.41
+84,85,[e5-small-v2](https://huggingface.co/intfloat/e5-small-v2),100%,127.0,0.033,384.0,512.0,35.98,36.81,29.48,51.03,14.76,47.56,33.43,44.61
+85,86,[sentence_croissant_alpha_v0.2](https://huggingface.co/manu/sentence_croissant_alpha_v0.2),100%,2441.0,1.28,2048.0,2048.0,34.39,37.4,22.97,54.67,19.57,50.41,32.92,43.89
+86,87,[stella-base-en-v2](https://huggingface.co/infgrad/stella-base-en-v2),⚠️ NA,,0.109,,512.0,34.19,36.43,25.74,51.15,18.78,49.2,29.04,44.69
+87,88,[mmlw-roberta-large](https://huggingface.co/sdadas/mmlw-roberta-large),100%,1659.0,0.435,1024.0,514.0,33.17,35.85,24.1,53.89,15.23,50.46,21.05,50.36
+88,88,[mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1),100%,639.0,0.335,1024.0,512.0,35.29,37.49,25.71,52.42,23.0,48.76,35.72,39.3
+89,90,[sentence_croissant_alpha_v0.4](https://huggingface.co/manu/sentence_croissant_alpha_v0.4),100%,2441.0,1.28,2048.0,2048.0,34.71,37.54,23.14,54.31,20.33,50.19,36.34,40.95
+90,91,[udever-bloom-7b1](https://huggingface.co/izhx/udever-bloom-7b1),100%,,,,,,39.07,35.07,63.69,15.81,51.92,20.84,47.1
+91,92,[snowflake-arctic-embed-m](https://huggingface.co/Snowflake/snowflake-arctic-embed-m),100%,415.0,0.109,768.0,512.0,34.61,37.24,24.37,49.73,12.78,48.75,39.87,47.93
+92,93,[gte-large](https://huggingface.co/thenlper/gte-large),⚠️ NA,639.0,0.335,1024.0,512.0,35.77,37.83,27.39,49.11,22.46,47.92,38.67,41.45
+93,94,[snowflake-arctic-embed-l](https://huggingface.co/Snowflake/snowflake-arctic-embed-l),100%,1274.0,0.335,1024.0,512.0,34.93,37.07,25.19,50.24,12.47,48.49,40.19,45.85
+94,95,[gte-base](https://huggingface.co/thenlper/gte-base),⚠️ NA,209.0,0.109,768.0,512.0,35.01,37.18,26.65,49.41,18.86,47.99,34.93,45.2
+95,96,[granite-embedding-125m-english](https://huggingface.co/ibm-granite/granite-embedding-125m-english),92%,238.0,0.125,768.0,512.0,34.75,36.16,26.73,48.9,18.53,47.26,38.16,37.38
+96,97,[snowflake-arctic-embed-m-v1.5](https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v1.5),100%,415.0,0.109,768.0,512.0,33.16,36.4,21.78,49.98,10.42,48.93,37.01,50.28
+97,98,[GIST-large-Embedding-v0](https://huggingface.co/avsolatorio/GIST-large-Embedding-v0),92%,1278.0,0.335,1024.0,512.0,34.56,36.56,26.38,49.22,21.81,48.05,34.16,39.72
+98,99,[GIST-Embedding-v0](https://huggingface.co/avsolatorio/GIST-Embedding-v0),92%,418.0,0.109,768.0,512.0,34.1,36.33,25.63,49.5,18.39,48.35,32.3,43.84
+99,100,[mmlw-e5-base](https://huggingface.co/sdadas/mmlw-e5-base),92%,1061.0,0.278,768.0,514.0,33.03,34.65,25.32,51.82,17.03,48.8,24.29,40.66
+100,101,[mmlw-roberta-base](https://huggingface.co/sdadas/mmlw-roberta-base),100%,475.0,0.124,768.0,514.0,32.11,35.1,22.22,53.35,16.09,48.48,21.18,49.27
+101,102,[nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5),100%,522.0,0.137,768.0,8192.0,33.87,36.01,26.37,49.43,18.0,47.85,27.39,47.0
+102,103,[snowflake-arctic-embed-s](https://huggingface.co/Snowflake/snowflake-arctic-embed-s),100%,127.0,0.033,384.0,512.0,34.13,36.1,24.24,50.97,11.36,48.21,38.13,43.69
+103,104,[bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5),100%,127.0,0.033,512.0,512.0,33.42,35.88,23.91,50.42,15.33,47.89,32.21,45.53
+104,105,[udever-bloom-1b1](https://huggingface.co/izhx/udever-bloom-1b1),100%,,1.065,,,,38.55,38.7,63.93,14.53,52.34,15.66,46.16
+105,106,[snowflake-arctic-embed-m-long](https://huggingface.co/Snowflake/snowflake-arctic-embed-m-long),100%,522.0,0.137,768.0,2048.0,33.61,35.88,25.13,49.12,15.24,48.9,31.36,45.5
+106,107,[mmlw-e5-small](https://huggingface.co/sdadas/mmlw-e5-small),92%,449.0,0.118,384.0,512.0,31.17,33.35,22.01,52.0,16.89,49.52,22.22,37.48
+107,108,[NoInstruct-small-Embedding-v0](https://huggingface.co/avsolatorio/NoInstruct-small-Embedding-v0),⚠️ NA,127.0,0.033,384.0,512.0,33.18,35.63,23.66,51.78,16.39,48.23,28.82,44.92
+108,109,[MedEmbed-small-v0.1](https://huggingface.co/abhinand/MedEmbed-small-v0.1),100%,127.0,0.033,384.0,512.0,32.7,35.48,23.08,49.89,16.13,48.06,29.7,46.02
+109,110,[gte-small](https://huggingface.co/thenlper/gte-small),⚠️ NA,64.0,0.033,384.0,512.0,33.77,36.13,24.9,49.11,15.93,47.78,33.23,45.81
+110,111,[udever-bloom-3b](https://huggingface.co/izhx/udever-bloom-3b),100%,,3.003,,,,33.41,21.34,61.41,7.09,51.51,12.6,46.48
+111,112,[granite-embedding-30m-english](https://huggingface.co/ibm-granite/granite-embedding-30m-english),92%,58.0,0.03,384.0,512.0,32.95,34.07,25.97,47.96,12.76,47.98,31.04,38.71
+112,113,[GIST-small-Embedding-v0](https://huggingface.co/avsolatorio/GIST-small-Embedding-v0),92%,127.0,0.033,384.0,512.0,32.21,34.66,23.61,49.4,16.11,48.06,26.17,44.62
+113,114,[ru-en-RoSBERTa](https://huggingface.co/ai-forever/ru-en-RoSBERTa),92%,1540.0,0.404,1024.0,512.0,30.65,33.01,22.41,46.72,9.91,48.66,25.62,44.72
+114,115,[Ivysaur](https://huggingface.co/Mihaiii/Ivysaur),⚠️ NA,87.0,0.023,384.0,512.0,30.87,33.22,20.78,51.68,5.82,48.49,25.53,47.04
+115,116,[snowflake-arctic-embed-xs](https://huggingface.co/Snowflake/snowflake-arctic-embed-xs),100%,86.0,0.023,384.0,512.0,30.77,33.56,20.28,49.07,7.57,48.21,29.87,46.37
+116,117,[GIST-all-MiniLM-L6-v2](https://huggingface.co/avsolatorio/GIST-all-MiniLM-L6-v2),92%,87.0,0.023,384.0,512.0,30.03,32.13,21.62,49.24,7.97,48.64,21.09,44.25
+117,118,[Bulbasaur](https://huggingface.co/Mihaiii/Bulbasaur),⚠️ NA,66.0,0.017,384.0,512.0,28.41,31.4,16.98,52.42,3.72,48.28,19.56,47.46
+118,119,[gte-micro-v4](https://huggingface.co/Mihaiii/gte-micro-v4),⚠️ NA,73.0,0.019,384.0,512.0,28.77,31.65,17.77,51.95,4.41,48.42,20.19,47.16
+119,120,[Wartortle](https://huggingface.co/Mihaiii/Wartortle),100%,66.0,0.017,384.0,512.0,27.14,30.61,15.63,51.13,4.25,47.93,15.86,48.84
+120,121,[gemma-2b-embeddings](https://huggingface.co/Jaume/gemma-2b-embeddings),100%,9560.0,2.506,2048.0,8192.0,22.32,30.04,2.01,58.91,16.55,51.7,4.44,46.67
+121,122,[Euler-Legal-Embedding-V1](https://huggingface.co/Mira190/Euler-Legal-Embedding-V1),92%,15618.0,7.567,4096.0,1536.0,,,91.61,75.69,39.47,,99.2,49.12
+122,123,[slx-v0.1](https://huggingface.co/brahmairesearch/slx-v0.1),⚠️ NA,87.0,0.023,384.0,512.0,29.28,32.13,19.25,49.27,12.62,48.64,22.34,40.66
+123,123,[all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),100%,87.0,0.023,384.0,256.0,29.28,32.13,19.25,49.27,12.62,48.64,22.34,40.66
+124,125,[LLM2Vec-Mistral-7B-Instruct-v2-mntp-supervised](https://huggingface.co/McGill-NLP/LLM2Vec-Mistral-7B-Instruct-v2-mntp-supervised),92%,27126.0,7.153,4096.0,32768.0,,,,65.78,40.15,52.42,43.53,46.63
+125,126,[all-MiniLM-L12-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2),100%,127.0,0.033,384.0,256.0,,,21.76,50.03,,48.43,26.35,39.02
+126,127,[Venusaur](https://huggingface.co/Mihaiii/Venusaur),⚠️ NA,60.0,0.016,384.0,512.0,26.79,30.08,15.3,51.13,3.43,48.7,15.83,46.09
+127,128,[LaBSE-ru-turbo](https://huggingface.co/sergeyzh/LaBSE-ru-turbo),100%,490.0,0.129,768.0,512.0,,,44.79,49.49,,47.82,24.4,45.56
+128,129,[Squirtle](https://huggingface.co/Mihaiii/Squirtle),100%,60.0,0.016,384.0,512.0,25.57,29.55,13.35,49.99,3.88,47.84,13.88,48.4
+129,130,[LaBSE-en-ru](https://huggingface.co/cointegrated/LaBSE-en-ru),100%,492.0,0.129,768.0,512.0,,,61.21,48.42,,47.73,22.37,37.94
+130,131,[rubert-tiny](https://huggingface.co/cointegrated/rubert-tiny),92%,45.0,0.012,312.0,512.0,23.18,27.98,11.24,48.78,4.83,50.86,2.91,49.29
+131,132,[M2V_base_glove_subword](https://huggingface.co/minishlab/M2V_base_glove_subword),100%,391.0,0.103,256.0,,23.53,28.7,9.77,48.72,3.49,51.94,10.89,47.41
+132,133,[silma-embeddding-matryoshka-v0.1](https://huggingface.co/silma-ai/silma-embeddding-matryoshka-v0.1),⚠️ NA,516.0,0.135,768.0,512.0,26.8,27.42,22.05,46.38,5.31,48.93,7.66,34.2
+133,134,[gte-micro](https://huggingface.co/Mihaiii/gte-micro),⚠️ NA,66.0,0.017,384.0,512.0,25.86,29.26,15.15,48.97,3.76,47.89,12.75,47.03
+134,135,[German_Semantic_STS_V2](https://huggingface.co/aari1995/German_Semantic_STS_V2),⚠️ NA,1281.0,0.336,1024.0,512.0,27.08,29.09,18.67,49.44,10.8,48.43,12.28,34.91
+135,136,[M2V_base_output](https://huggingface.co/minishlab/M2V_base_output),100%,29.0,0.008,256.0,,23.11,28.15,10.08,47.43,2.67,51.11,9.44,48.17
+136,137,[all-mpnet-base-v2](https://huggingface.co/sentence-transformers/all-mpnet-base-v2),100%,418.0,0.109,768.0,384.0,,,20.29,47.92,,48.54,23.54,41.91
+137,138,[potion-base-8M](https://huggingface.co/minishlab/potion-base-8M),100%,29.0,0.008,256.0,,24.24,28.69,11.75,47.42,3.18,48.54,13.61,47.63
+138,139,[rubert-tiny2](https://huggingface.co/cointegrated/rubert-tiny2),92%,112.0,0.029,312.0,2048.0,24.07,26.98,15.89,45.7,4.66,48.55,4.31,42.75
+139,140,[udever-bloom-560m](https://huggingface.co/izhx/udever-bloom-560m),100%,,0.559,,,,28.88,16.0,58.74,3.8,51.68,2.24,40.82
+140,141,[Arabert-all-nli-triplet-Matryoshka](https://huggingface.co/Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka),100%,516.0,0.135,768.0,512.0,24.51,26.31,17.33,47.12,4.18,50.18,4.41,34.66
+141,142,[Marbert-all-nli-triplet-Matryoshka](https://huggingface.co/Omartificial-Intelligence-Space/Marbert-all-nli-triplet-Matryoshka),100%,621.0,0.163,768.0,512.0,22.34,26.69,11.15,47.45,3.04,49.61,1.93,46.94
+142,143,[potion-base-4M](https://huggingface.co/minishlab/potion-base-4M),100%,14.0,0.004,128.0,,22.76,27.64,9.93,46.07,2.85,48.44,10.99,47.58
+143,144,[M2V_base_glove](https://huggingface.co/minishlab/M2V_base_glove),100%,391.0,0.102,256.0,,22.46,26.41,11.33,42.52,2.61,52.6,14.28,35.13
+144,145,[jina-embedding-b-en-v1](https://huggingface.co/jinaai/jina-embedding-b-en-v1),100%,420.0,0.11,768.0,512.0,,,19.14,52.79,,51.16,12.71,41.86
+145,146,[jina-embeddings-v2-small-en](https://huggingface.co/jinaai/jina-embeddings-v2-small-en),100%,62.0,0.033,512.0,8192.0,21.04,26.18,8.56,46.54,2.31,49.39,1.49,48.82
+146,147,[ternary-weight-embedding](https://huggingface.co/malenia1/ternary-weight-embedding),⚠️ NA,158.0,0.099,1024.0,512.0,20.43,25.95,7.27,46.36,2.05,50.59,1.23,48.18
+147,148,[Arabic-mpnet-base-all-nli-triplet](https://huggingface.co/Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet),100%,418.0,0.109,768.0,514.0,22.26,26.49,11.06,46.54,2.41,48.25,4.26,46.41
+148,149,[cai-lunaris-text-embeddings](https://huggingface.co/consciousAI/cai-lunaris-text-embeddings),⚠️ NA,,0.335,1024.0,512.0,22.9,27.12,11.4,44.95,4.46,48.19,11.0,42.74
+149,150,[sbert_large_mt_nlu_ru](https://huggingface.co/ai-forever/sbert_large_mt_nlu_ru),100%,1629.0,0.427,1024.0,512.0,20.53,24.96,10.08,42.65,2.95,48.23,1.91,43.95
+150,151,[USER-base](https://huggingface.co/deepvk/USER-base),92%,473.0,0.427,768.0,512.0,,,34.55,48.57,,48.02,3.53,46.77
+151,152,[rubert-tiny-turbo](https://huggingface.co/sergeyzh/rubert-tiny-turbo),92%,111.0,0.029,312.0,2048.0,,30.21,26.01,47.12,3.95,48.25,12.29,43.62
+152,152,[potion-base-2M](https://huggingface.co/minishlab/potion-base-2M),100%,7.0,0.002,64.0,,20.52,25.92,7.38,43.91,2.47,48.73,7.08,45.93
+153,154,[deberta-v1-base](https://huggingface.co/deepvk/deberta-v1-base),100%,473.0,0.124,768.0,512.0,,27.55,10.3,48.44,3.18,51.31,1.11,50.93
+154,155,[jina-embedding-s-en-v1](https://huggingface.co/jinaai/jina-embedding-s-en-v1),100%,134.0,0.035,512.0,512.0,,,17.73,50.54,,51.03,13.15,43.42
+155,156,[LLM2Vec-Mistral-7B-Instruct-v2-mntp-unsup-simcse](https://huggingface.co/McGill-NLP/LLM2Vec-Mistral-7B-Instruct-v2-mntp-unsup-simcse),100%,27126.0,7.153,4096.0,32768.0,,,,62.37,23.79,48.95,16.62,44.14
+156,157,[sbert_large_nlu_ru](https://huggingface.co/ai-forever/sbert_large_nlu_ru),100%,1629.0,0.427,1024.0,512.0,20.21,24.49,10.71,40.47,4.09,47.95,1.51,42.2
+157,158,[STS-multilingual-mpnet-base-v2](https://huggingface.co/Gameselo/STS-multilingual-mpnet-base-v2),92%,1061.0,0.278,768.0,514.0,15.61,22.47,2.37,35.44,3.7,52.44,1.03,39.85
+158,159,[distilrubert-small-cased-conversational](https://huggingface.co/DeepPavlov/distilrubert-small-cased-conversational),100%,408.0,0.107,768.0,512.0,,25.98,10.65,48.46,2.32,49.73,2.22,42.51
+159,160,[rubert-base-cased-sentence](https://huggingface.co/DeepPavlov/rubert-base-cased-sentence),100%,408.0,0.107,768.0,512.0,,26.53,11.9,44.96,7.09,48.88,5.45,40.87
+160,161,[jina-embeddings-v2-base-en](https://huggingface.co/jinaai/jina-embeddings-v2-base-en),100%,262.0,0.137,768.0,8192.0,12.23,17.33,0.25,32.73,1.39,50.16,0.56,18.88
+161,162,[rubert-base-cased](https://huggingface.co/DeepPavlov/rubert-base-cased),100%,4883.0,1.28,768.0,512.0,,,12.59,46.74,,50.88,0.03,45.28
+162,163,[lodestone-base-4096-v1](https://huggingface.co/Hum-Works/lodestone-base-4096-v1),100%,,0.137,768.0,,,,3.62,36.08,1.57,49.68,,30.75
+163,164,[jina-embeddings-v4](https://huggingface.co/jinaai/jina-embeddings-v4),100%,7500.0,3.935,2048.0,32768.0,,,,,,,71.51,42.29
+164,165,[SearchMap_Preview](https://huggingface.co/VPLabs/SearchMap_Preview),⚠️ NA,1660.0,0.435,4096.0,8192.0,,,36.8,,,,65.81,
+165,166,[inf-retriever-v1](https://huggingface.co/infly/inf-retriever-v1),100%,13483.0,7.069,3584.0,32768.0,,,,,,,72.67,
+166,167,[voyage-3-large](https://blog.voyageai.com/2025/01/07/voyage-3-large/),100%,,,1024.0,32000.0,,,,,,,72.49,
+167,168,[inf-retriever-v1-1.5b](https://huggingface.co/infly/inf-retriever-v1-1.5b),100%,2944.0,1.543,1536.0,32768.0,,,,,,,71.26,
+168,169,[SONAR](https://ai.meta.com/research/publications/sonar-sentence-level-multimodal-and-language-agnostic-representations/),100%,,,1024.0,512.0,,,94.5,63.29,,,,
+169,170,[bangla-sentence-transformer-ft-matryoshka-paraphrase-multilingual-mpnet-base-v2](https://huggingface.co/Kowshik24/bangla-sentence-transformer-ft-matryoshka-paraphrase-multilingual-mpnet-base-v2),100%,1061.0,0.278,768.0,128.0,,,82.23,,,,,
+170,171,[voyage-3.5 (output_dtype=int8)](https://blog.voyageai.com/2025/05/20/voyage-3-5/),100%,,,1024.0,32000.0,,,,68.19,,,45.51,
+171,172,[voyage-3.5 (output_dtype=binary)](https://blog.voyageai.com/2025/05/20/voyage-3-5/),100%,,,1024.0,32000.0,,,,65.66,,,39.46,
+172,173,[Titan-text-embeddings-v2](https://huggingface.co/amazon/Titan-text-embeddings-v2),⚠️ NA,,,,,,,54.64,55.0,,,,
+173,174,[gtr-t5-xl](https://huggingface.co/sentence-transformers/gtr-t5-xl),100%,2367.0,1.242,768.0,512.0,,,30.95,46.54,,,,
+174,175,[sentence-t5-xl](https://huggingface.co/sentence-transformers/sentence-t5-xl),100%,2367.0,1.242,768.0,512.0,,,37.26,41.53,,,,
+175,176,[xlm-roberta-ua-distilled](https://github.com/panalexeu/xlm-roberta-ua-distilled/tree/main),100%,1061.0,0.278,768.0,512.0,,,97.15,,,,,
+176,177,[Cohere-embed-v4.0 (output_dtype=int8)](https://docs.cohere.com/docs/embeddings),⚠️ NA,,,1536.0,128000.0,,,,,,,53.74,
+177,178,[Cohere-embed-v4.0](https://docs.cohere.com/docs/cohere-embed),⚠️ NA,,,1536.0,128000.0,,,,,,,53.52,
+178,179,[MoD-Embedding](https://huggingface.co/bflhc/MoD-Embedding),92%,7671.0,4.022,2560.0,32768.0,,,,,,,53.4,
+179,180,[Cohere-embed-v4.0 (output_dtype=binary)](https://docs.cohere.com/docs/embeddings),⚠️ NA,,,1536.0,128000.0,,,,,,,50.73,
+180,181,[voyage-code-3](https://blog.voyageai.com/2024/12/04/voyage-code-3/),100%,,,1024.0,32000.0,,,,68.57,,,,
+181,182,[Octen-Embedding-4B](https://huggingface.co/bflhc/Octen-Embedding-4B),92%,7671.0,4.022,2560.0,32768.0,,,,,,,50.15,
+182,183,[QZhou-Embedding](https://huggingface.co/Kingsoft-LLM/QZhou-Embedding),85%,14436.0,7.071,3584.0,8192.0,,,,67.9,,,,
+183,184,[Octen-Embedding-0.6B](https://huggingface.co/bflhc/Octen-Embedding-0.6B),92%,1136.0,0.596,1024.0,32768.0,,,,,,,50.01,
+184,185,[PIXIE-Rune-v1.0](https://huggingface.co/telepix/PIXIE-Rune-v1.0),92%,2166.0,0.568,1024.0,6144.0,,,,,,,49.48,
+185,186,[multi-qa-MiniLM-L6-cos-v1](https://huggingface.co/sentence-transformers/multi-qa-MiniLM-L6-cos-v1),100%,87.0,0.023,384.0,512.0,,,,39.1,,,14.46,
+186,187,[voyage-4-large (embed_dim=2048)](https://blog.voyageai.com/2026/01/15/voyage-4/),100%,,,2048.0,32000.0,,,,,,,48.71,
+187,188,[text-embedding-3-large (embed_dim=512)](https://openai.com/index/new-embedding-models-and-api-updates/),⚠️ NA,,,512.0,8191.0,,,,66.33,,,,
+188,189,[voyage-4-large](https://blog.voyageai.com/2026/01/15/voyage-4/),100%,,,1024.0,32000.0,,,,,,,48.32,
+189,190,[voyage-finance-2](https://blog.voyageai.com/2024/06/03/domain-specific-embeddings-finance-edition-voyage-finance-2/),100%,,,1024.0,32000.0,,,,65.54,,,,
+190,191,[voyage-multimodal-3](https://huggingface.co/voyageai/voyage-multimodal-3),100%,,,1024.0,32768.0,,,,65.45,,,,
+191,192,[voyage-4](https://blog.voyageai.com/2026/01/15/voyage-4/),100%,,,1024.0,32000.0,,,,,,,47.86,
+192,193,[voyage-4-lite](https://blog.voyageai.com/2026/01/15/voyage-4/),100%,,,1024.0,32000.0,,,,,,,46.02,
+193,194,[text-embedding-ada-002](https://openai.com/index/new-and-improved-embedding-model/),⚠️ NA,,,1536.0,8191.0,,,,62.02,,,,
+194,195,[voyage-law-2](https://blog.voyageai.com/2024/04/15/domain-specific-embeddings-and-retrieval-legal-edition-voyage-law-2/),100%,,,1024.0,16000.0,,,,61.96,,,,
+195,196,[bge-m3-unsupervised](https://huggingface.co/BAAI/bge-m3-unsupervised),92%,2167.0,0.568,1024.0,8192.0,,,,,,,39.06,
+196,197,[text-embedding-3-small (embed_dim=512)](https://openai.com/index/new-embedding-models-and-api-updates/),⚠️ NA,,,512.0,8191.0,,,,59.82,,,,
+197,198,[voyage-code-2](https://blog.voyageai.com/2024/01/23/voyage-code-2-elevate-your-code-retrieval/),100%,,,1536.0,16000.0,,,,59.32,,,,
+198,199,[sentence-t5-large](https://huggingface.co/sentence-transformers/sentence-t5-large),100%,639.0,0.336,768.0,512.0,,,13.02,,,,,
+199,200,[bge-base-en](https://huggingface.co/BAAI/bge-base-en),100%,390.0,0.109,768.0,512.0,,,,,,,22.89,
+200,201,[bge-large-en](https://huggingface.co/BAAI/bge-large-en),100%,1242.0,0.335,1024.0,512.0,,,,,,,22.67,
+201,201,[XLMRoberta-en-da-sv-nb](https://huggingface.co/KFST/XLMRoberta-en-da-sv-nb),⚠️ NA,1061.0,0.278,768.0,512.0,,,,52.8,,,,
+202,203,[granite-embedding-small-english-r2](https://huggingface.co/ibm-granite/granite-embedding-small-english-r2),92%,91.0,0.048,384.0,8192.0,,,,,,,22.07,
+203,204,[granite-embedding-english-r2](https://huggingface.co/ibm-granite/granite-embedding-english-r2),92%,284.0,0.149,768.0,8192.0,,,,,,,21.98,
+204,205,[xlm-roberta-large](https://huggingface.co/FacebookAI/xlm-roberta-large),100%,2141.0,0.56,1024.0,512.0,,,,51.61,,,,
+205,206,[voyage-large-2](https://blog.voyageai.com/2023/10/29/voyage-embeddings/),100%,,,1536.0,16000.0,,,,45.19,,,,
+206,206,[voyage-2](https://blog.voyageai.com/2023/10/29/voyage-embeddings/),100%,,,1024.0,4000.0,,,,45.19,,,,
+207,208,[xlm-roberta-base](https://huggingface.co/FacebookAI/xlm-roberta-base),100%,1064.0,0.278,768.0,512.0,,,,44.65,,,,
+208,209,[gte-base-en-v1.5](https://huggingface.co/Alibaba-NLP/gte-base-en-v1.5),⚠️ NA,,0.137,768.0,8192.0,,,,,,,14.21,
+209,210,[static-retrieval-mrl-en-v1](https://huggingface.co/sentence-transformers/static-retrieval-mrl-en-v1),92%,119.0,0.031,1024.0,,,,,,,,12.88,
+210,211,[M2V_multilingual_output](https://huggingface.co/minishlab/M2V_multilingual_output),⚠️ NA,489.0,0.128,256.0,,,,,,,,12.75,
+211,212,[dfm-sentence-encoder-large](https://huggingface.co/KennethEnevoldsen/dfm-sentence-encoder-large),100%,1554.0,0.355,1024.0,512.0,,,,40.77,,,,
+212,213,[bge-base-zh-v1.5](https://huggingface.co/BAAI/bge-base-zh-v1.5),100%,416.0,0.109,768.0,512.0,,,,,,,7.56,
+213,214,[dfm-sentence-encoder-medium](https://huggingface.co/KennethEnevoldsen/dfm-sentence-encoder-medium),100%,475.0,0.124,768.0,512.0,,,,37.84,,,,
+214,215,[bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5),100%,1278.0,0.335,1024.0,512.0,,,,,,,4.52,
+215,216,[bge-small-zh-v1.5](https://huggingface.co/BAAI/bge-small-zh-v1.5),100%,91.0,0.033,512.0,512.0,,,,,,,4.33,
+216,217,[text2vec-base-chinese](https://huggingface.co/shibing624/text2vec-base-chinese),100%,390.0,0.102,768.0,512.0,,,,,,,1.36,
+217,218,[model2vecdk-stem](https://huggingface.co/andersborges/model2vecdk-stem),100%,185.0,0.049,256.0,,,,,33.43,,,,
+218,219,[model2vecdk](https://huggingface.co/andersborges/model2vecdk),100%,183.0,0.048,256.0,,,,,31.92,,,,
