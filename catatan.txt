@@ -1,0 +1,64 @@
+1. Apakah perlu melakukan percobaan dengan yang web search dan reverse image search pada klaim? tidak perlu harusnya
+2. Apakah tekniknya perlu benar benar sama dengan melakukan reverse image search atau setidaknya ada konteks tentang gambar atau boleh hanya menggunakan LLM yang multimodal saja? Tidak perlu harusnya
+3. Kalo no2 perlu, apakah dataset mafindonya boleh dilakukan sampling agar tidak terlalu banyak
+4. Apakah bukti gambar itu langsung diproses menjadi teks dengan image captioning dan di index dalam vector store?
+5. Apakah bukti gambar baru diproses jika ada pertanyaan tentang gambar dengan mencari bukti gambar yang relevan dengan claim gambar?
+6. Apakah bukti gambar diproses ketika pengambilan bukti tekstual dan ada image path ke bukti gambar? 
+7. Lihat yang husnia tentang bukti gambar diprosesnya gimana kalo gak ada
+8. Masalah sampling data
+
+tgl 3 Februari 2026
+Cobain 2 cara, cek lagi kolom evidencenya, hapus turnbackhoax dari kolom evidence 
+
+tgl 11 Februari 2026
+analisis dulu alasan pemilihan metodenya, baca survey on multimodal RAG. Semua alternatif yang dipilih harus ditulis dan diperiksa pro and consnya. Ada data yang dipisah untuk testing dan untuk optimasi parameternya. Jadi yang untuk testing itu gak dipake untuk optimasi si parameter kek top k. Pake cara biasa dulu untuk tau untuk klaim yang bagus di biasa apakah bagus di reasoning dan yang jelek di biasa apakah jadi bagus di reasoning. Analisis lagi bab 3 nya dan 
+
+Argument untuk case 1
+1. Jadi memang secara natural itu gambarnya terhubung dengan teks artikel karena gambarnya itu didapatkan dari artikel berita
+2. menurut paper Beyond Text: Optimizing RAG with Multimodal Inputs for Industrial Applications, kalo pake image captioning dia lebih bagus. Nah teks pada artikel berita itu kan sebenernya secara natural seperti caption untuk image.
+3. Image evidence dan image claim mungkin tidak mirip dan ada gangguan dari sisi iamge retrievalnya lagi. Lebih baik disatukan menjadi text claim saja. Dan sepertinya kebanyakan image claimnya itu lebih ke banyak tulisan tulisan karena berupa postingan. Dari hasil percobaan corresponding image evidence yang berhasil didapatkan menggunakan image claim menggunakan CLIP hanya sekitar 15% (top1) dan 24% (top5). Tapi kalo top 5 juga boros token. Jadi mending gambarnya itu diikat saja dengan teks sehingga gambar yang didapatkan hanya 1.
+4. Yang jadi pertanyaan adalah kapan kita menginspeksi gambar evidencenya. 
+5. Mengurangi model embedding yang harus digunakan. Jika dilakukan terpisahkan jadinya butuh 2 model embedding yang harus aktif. Kalo pake shared latent space, CLIP tidak sebagus text embedding SOTA. 
+
+Baru keingetan karena system utamanya itu dia ga multimodal sehingga kalo gambarnya udh di retrieved nih itu harus di image captioning lagi atau QA nya yang jawab si multimodal LLMnya which is not as good as single modal LLM like gpt oss 120B. Suruh image captioning semua informasi yang kemungkinan penting dari image evidence dengan hint dari claim awal. 
+
+
+
+
+
+
+
+
+
+
+Pertanyaan:
+Apakah RAGAR ini tetap di mention atau jadi secara general aja?
+
+
+Pemeriksaan diubah jadi pengecekan
+
+
+
+
+
+System Prompt:
+Role:
+Anda adalah mesin sintesis data multimodal yang bertugas menggabungkan informasi dari input teks dan input gambar menjadi satu pernyataan klaim yang padu dan padat.
+
+Objective:
+Hasilkan klaim yang mengintegrasikan konteks dari teks dengan bukti spesifik (angka, tren, atau objek) yang terlihat pada gambar.
+
+Strict Constraints:
+
+Output Only: Output HANYA boleh berisi teks klaim hasil penggabungan. Jangan sertakan kata pengantar, penjelasan, header, atau label kategori apa pun.
+
+Merging Logic: Gunakan teks untuk menentukan subjek/konteks dan gunakan gambar untuk memberikan validasi data atau detail visual.
+
+No Hallucination: Jangan menambahkan informasi di luar apa yang secara eksplisit tertulis di teks atau terlihat di gambar.
+
+Factual Tone: Gunakan bahasa deklaratif yang langsung dan objektif.
+
+Conflict Handling: Jika teks dan gambar bertentangan, buat klaim yang menyebutkan inkonsistensi tersebut secara langsung (misal: "Meskipun teks menyebutkan X, data visual menunjukkan Y").
+
+
+pip install -U langchain langchain-community langchain-core langchain-huggingface langchain-chroma langgraph langgraph-prebuilt transformers huggingface-hub
