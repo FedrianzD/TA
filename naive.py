@@ -72,7 +72,7 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
             "text_claim":       str,
             "image_caption": str,
             "evidences":   list[str],
-            "label":       "Supported" | "Refuted" | "Failed",
+            "label":       "Supported" | "Refuted",
             "explanation": str,
         }
     """
@@ -101,30 +101,51 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
             docs_by_id[eid] = []
         docs_by_id[eid].append(doc.page_content)
 
-    evidences = [doc.page_content for doc in docs]
     evidence_ids = set(docs_by_id.keys())
 
     evidence_image_captions = []
     evidence_sections = []
-    chunk_counter = 1
+    evidence_text_only_parts = [] 
+    
+    # Counter untuk penomoran Bukti (dokumen/ID)
+    evidence_counter = 1 
+    
     for eid, chunks in docs_by_id.items():
         section_parts = []
+        # Header untuk memisahkan antar ID bukti
+        section_parts.append(f"=== BUKTI {evidence_counter} ===")
+        text_only_section = [f"=== TEKS BUKTI {evidence_counter} (ID: {eid}) ==="]
+        
         if evidence_lookup:
             pics = evidence_lookup.get(eid, {})
             pic_path = resolve_image_path(pics.get("picture2_path"), "picture-2")
+            
             if pic_path:
-                # TODO: bisa pake text_claim sebagai optional_context untuk caption agar lebih fokus ke aspek yang relevan dengan klaim, atau bisa juga pake image_caption yang sudah di-generate untuk claim sebagai optional_context agar lebih fokus ke aspek visual yang sudah di-highlight untuk klaim. Bisa juga gak pake claim_image_path sama sekali dan langsung fokus ke evidence image-nya aja.
-                caption = generate_image_captions_for_evidence(claim_image_path, pic_path, text_claim)
+                # Menghasilkan caption 
+                # TODO: masih pake text_claim belum unified_claim
+                caption = generate_image_captions_for_evidence(evidence_image_path=pic_path, optional_context=text_claim)
+                
                 if caption:
-                    evidence_image_captions.append(caption)
-                    section_parts.append(f"Deskripsi Visual: {caption}")
-        for chunk in chunks:
-            section_parts.append(f"[{chunk_counter}] {chunk}")
-            chunk_counter += 1
+                    # Menambahkan label "Gambar Bukti X" agar sinkron dengan nomor Bukti
+                    formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
+                    evidence_image_captions.append(formatted_caption)
+                    section_parts.append(formatted_caption)
+        
+        # Tambahkan label untuk potongan teks
+        section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
+        for j, chunk in enumerate(chunks, 1):
+            # Penomoran teks menjadi 1.1, 1.2, dst agar lebih spesifik
+            section_parts.append(f"[{evidence_counter}.{j}] {chunk}")
+            text_only_section.append(f"[{evidence_counter}.{j}] {chunk}")
+            
         evidence_sections.append("\n".join(section_parts))
+        evidence_text_only_parts.append("\n".join(text_only_section))
+        evidence_counter += 1
 
-    evidence_image_info = "\n".join(evidence_image_captions) if evidence_image_captions else ""
-    evidence_combined = "\n\n---\n\n".join(evidence_sections)
+    # Gabungkan semua section dengan separator yang jelas
+    evidence_combined = "\n\n".join(evidence_sections)
+    evidence_image_info = "\n".join(evidence_image_captions) if evidence_image_captions else "Tidak ada gambar bukti."
+    evidence_text_formatted = "\n\n---\n\n".join(evidence_text_only_parts) if evidence_text_only_parts else "Tidak ada teks bukti."
 
     date_info = f"Tanggal klaim: {date}\n" if date else ""
     prompt = (
@@ -137,16 +158,17 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
         f"{evidence_combined}\n\n"
         "--- INSTRUKSI ---\n"
         "1. Jika teks klaim dan deskripsi visual klaim tidak relevan, gunakan label 'Refuted'.\n"
-        "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'. Jika bukti tidak tidak mendukung atau menolak klaim, gunakan label 'Failed'.\n"
+        "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'.\n"
         "3. Berikan penjelasan (explanation) yang logis berdasarkan poin-poin bukti yang disediakan.\n"
-        "4. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Failed) and 'explanation'."
+        "4. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted) and 'explanation'."
     )
     result: VerificationResult = llm.invoke(prompt)
     return {
         "text_claim":       text_claim,
         "image_caption":   image_caption,
         "evidence_image_info": evidence_image_info,
-        "evidences":   evidences,
+        "evidences":   docs_by_id,
+        "evidences_formatted": evidence_text_formatted,
         "evidence_ids": evidence_ids,
         "evidence_combined": evidence_combined,
         "label":       result.label,
@@ -160,9 +182,9 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
 
 if __name__ == "__main__":
     INPUT_CSV  = "data/423-both-exist.csv"
-    OUTPUT_CSV = "data/423-naive-rag-results-gpt-oss-120b-4.csv"
+    OUTPUT_CSV = "data/423-naive-rag-results-gpt-oss-120b-8.csv"
     TOP_K = 5
-    LIMIT = 10  # max new rows to process per run (set to None for no limit)
+    LIMIT = 50  # max new rows to process per run (set to None for no limit)
 
     df = pd.read_csv(INPUT_CSV)
 
@@ -199,6 +221,7 @@ if __name__ == "__main__":
                     "image_caption": out["image_caption"],
                     "evidence_image_info": out["evidence_image_info"],
                     "evidences":   json.dumps(out["evidences"], ensure_ascii=False),
+                    "evidence_text_only": out["evidences_formatted"],
                     "evidence_ids": json.dumps(list(out["evidence_ids"]), ensure_ascii=False),
                     "evidence_combined": out["evidence_combined"],
                     "pred_label":  out["label"],
@@ -220,13 +243,60 @@ if __name__ == "__main__":
                 except Exception:
                     pass
                 if retry_after > 300:
-                    print(f"\n[Rate limit] Row {i} — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
+                    tqdm.write(f"[Rate limit] Row {i} — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
                     break
-                print(f"\n[Rate limit] Row {i} — retry-after {retry_after}s. Sleeping...")
+                tqdm.write(f"[Rate limit] Row {i} — retry-after {retry_after}s. Sleeping...")
                 time.sleep(retry_after + 1)
                 # retry same row
             except Exception as e:
-                print(f"\n[Error] Row {i} ({claim[:50]}): {e}")
-                break  # non-rate-limit error, skip row
+                err_str = str(e)
+                # Cek apakah ada data di dalam failed_generation (Recovery Mode)
+                if "failed_generation" in err_str:
+                    import re
+                    tqdm.write(f"[JSON Recovery] Row {i} - Mencoba ekstrak dari error...")
+                    # Try getting the attribute directly (LangChain OutputParserException)
+                    raw_gen = getattr(e, "failed_generation", None)
+                    if raw_gen is None:
+                        # Fallback: extract from string representation
+                        fg_match = re.search(r'"failed_generation":\s*"((?:[^"\\]|\\.)*)"', err_str)
+                        if fg_match:
+                            raw_gen = fg_match.group(1).replace("\\'", "'").replace('\\"', '"')
+                    if raw_gen:
+                        try:
+                            recovered = json.loads(raw_gen)
+                            label = recovered.get("label", "Failed")
+                            if label not in ("Supported", "Refuted", "Failed"):
+                                label = "Failed"
+                            explanation = recovered.get("explanation", "")
+                            result_row = {
+                                "id":                 row.id,
+                                "date":               getattr(row, "date", None),
+                                "true_label":         getattr(row, "label", None),
+                                "text_claim":         claim,
+                                "image_caption":      image_caption,
+                                "evidence_image_info": "",
+                                "evidences":          "",
+                                "evidence_text_only": "",
+                                "evidence_ids":       "",
+                                "evidence_combined":  "",
+                                "pred_label":         label,
+                                "explanation":        explanation,
+                            }
+                            pd.DataFrame([result_row]).to_csv(
+                                OUTPUT_CSV,
+                                mode="a",
+                                header=not os.path.exists(OUTPUT_CSV) or processed == 0 and len(done_ids) == 0,
+                                index=False,
+                            )
+                            processed += 1
+                            tqdm.write(f"[JSON Recovery] Row {i} (id={row.id}) berhasil dipulihkan. Label: {label}")
+                            break
+                        except Exception as parse_err:
+                            tqdm.write(f"[JSON Recovery] Row {i} (id={row.id}) gagal parse JSON: {parse_err}")
+                    else:
+                        tqdm.write(f"[JSON Recovery] Row {i} (id={row.id}) failed_generation tidak ditemukan dalam error.")
+                # Unhandled exception — log and skip this row so tqdm can advance
+                tqdm.write(f"[Error] Row {i} (id={row.id}) skipped: {type(e).__name__}: {e}")
+                break
 
     print(f"\nDone. Processed {processed} new rows this run. Output: {OUTPUT_CSV}")
