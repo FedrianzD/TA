@@ -73,7 +73,7 @@ def get_evidences_from_row(row):
 
     return evidence_list
 
-def generate_image_captions_for_evidence(claim_image_path, evidence_image_path, optional_context=""):
+def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
     _llm = ChatGroq(
         # model="meta-llama/llama-4-maverick-17b-128e-instruct",
         model="meta-llama/llama-4-scout-17b-16e-instruct",
@@ -90,18 +90,6 @@ def generate_image_captions_for_evidence(claim_image_path, evidence_image_path, 
 
     evidence_ext = os.path.splitext(evidence_image_path)[-1].lower()
     evidence_mime_type = mime_map.get(evidence_ext, "image/jpeg")
-
-    # Load claim image as base64 (if provided)
-    # claim_image_content = []
-    # if claim_image_path and os.path.exists(claim_image_path):
-    #     with open(claim_image_path, "rb") as f:
-    #         claim_image_data = base64.b64encode(f.read()).decode("utf-8")
-    #     claim_ext = os.path.splitext(claim_image_path)[-1].lower()
-    #     claim_mime_type = mime_map.get(claim_ext, "image/jpeg")
-    #     claim_image_content = [
-    #         {"type": "text", "text": "Gambar Klaim:"},
-    #         {"type": "image_url", "image_url": {"url": f"data:{claim_mime_type};base64,{claim_image_data}"}},
-    #     ]
 
     # Pastikan context_instr sudah berisi klaim atau pertanyaan yang ingin diverifikasi
     context_instr = (
@@ -120,7 +108,7 @@ def generate_image_captions_for_evidence(claim_image_path, evidence_image_path, 
         "dengan klaim yang diberikan.\n\n"
 
         "Tuliskan deskripsi singkat dalam 1–2 kalimat yang berfokus pada objek, orang, aktivitas, atau situasi yang terlihat "
-        "dan bagaimana elemen tersebut berkaitan secara visual dengan konteks klaim.\n\n"
+        "dan bagaimana elemen tersebut berkaitan secara visual dengan konteks klaim. Perhatikan jika ada tulisan hoax\n\n"
 
         "Instruksi ketat:\n"
         "- Langsung pada inti visual yang relevan.\n"
@@ -132,7 +120,6 @@ def generate_image_captions_for_evidence(claim_image_path, evidence_image_path, 
         {
             "role": "user",
             "content": [
-                # *claim_image_content,
                 {"type": "text", "text": "Gambar Bukti:"},
                 {
                     "type": "image_url",
