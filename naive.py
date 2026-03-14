@@ -1,6 +1,7 @@
 import os
 import json
 import time
+import hashlib
 import pandas as pd
 import torch
 import groq as groq_sdk
@@ -16,7 +17,6 @@ from util import generate_image_captions_for_evidence, generate_image_captions_f
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
 
-
 def resolve_image_path(path_val, pic_dir):
     """Parse a stringified list picture path and resolve to the actual file."""
     parsed = safe_parse(path_val)
@@ -30,9 +30,89 @@ def resolve_image_path(path_val, pic_dir):
             return full
     return None
 
+# --- Configuration Matrix based on User Screenshot ---
+def get_scenario_config(scenario: int) -> dict:
+    """Returns the config for Claim Cap, Retrieval, and Evidence Cap Context."""
+    config = {
+        "use_claim_cap": False,
+        "retrieval_mode": "text_only",  # 'text_only' or 'multimodal'
+        "ev_cap_context": "off"         # 'off', 'text_only', or 'rich'
+    }
+    
+    if scenario == 8:
+        pass # Pure text baseline (Defaults apply)
+    elif scenario == 5:
+        config["use_claim_cap"] = True
+    elif scenario == 6:
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 1:
+        config["use_claim_cap"] = True
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 3:
+        config["use_claim_cap"] = True
+        config["ev_cap_context"] = "rich"
+    elif scenario == 9:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "multimodal"
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 11:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "multimodal"
+        config["ev_cap_context"] = "rich"
+    else:
+        raise ValueError(f"Scenario {scenario} is not defined in the matrix.")
+        
+    return config
+
+# ---------------------------------------------------------------------------
+# Caching System
+# ---------------------------------------------------------------------------
+CLAIM_CACHE_FILE = "data/claim_caption_cache.json"
+EVIDENCE_CACHE_FILE = "data/evidence_caption_cache.json"
+
+def load_cache(filepath):
+    if os.path.exists(filepath):
+        with open(filepath, 'r') as f:
+            return json.load(f)
+    return {}
+
+def save_cache(filepath, cache_dict):
+    with open(filepath, 'w') as f:
+        json.dump(cache_dict, f, indent=4)
+
+claim_cache = load_cache(CLAIM_CACHE_FILE)
+evidence_cache = load_cache(EVIDENCE_CACHE_FILE)
+
+def get_cached_claim_caption(image_path, claim_text):
+    cache_key = str(image_path)
+    if cache_key in claim_cache:
+        return claim_cache[cache_key]
+    
+    print(f"[API CALL] Generating Claim Caption for {image_path}...")
+    caption = generate_image_captions_for_claim(image_path, claim_text)
+    
+    claim_cache[cache_key] = caption
+    save_cache(CLAIM_CACHE_FILE, claim_cache)
+    return caption
+
+def get_cached_evidence_caption(image_path, optional_context):
+    context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
+    cache_key = f"{image_path}_{context_hash}"
+    
+    if cache_key in evidence_cache:
+        return evidence_cache[cache_key]
+        
+    print(f"[API CALL] Generating Evidence Caption for {image_path}...")
+    caption = generate_image_captions_for_evidence(evidence_image_path=image_path, optional_context=optional_context)
+    
+    evidence_cache[cache_key] = caption
+    save_cache(EVIDENCE_CACHE_FILE, evidence_cache)
+    return caption
+
+
 # --- Structured output schema ---
 class VerificationResult(BaseModel):
-    label: Literal["Supported", "Refuted", "Failed"]
+    label: Literal["Supported", "Refuted", "Not Enough Information"]
     explanation: str
 
 # --- LLM ---
@@ -62,38 +142,25 @@ vector_store = Chroma(
 # Naive RAG
 # ---------------------------------------------------------------------------
 
-def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: str = None, evidence_lookup: dict = None, top_k: int = 5) -> dict:
-    """
-    Retrieve top-k evidence chunks for the claim, then ask the LLM to
-    verify the claim. Returns structured label + explanation.
+def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
+    
+    config = get_scenario_config(scenario)
 
-    Returns:
-        {
-            "text_claim":       str,
-            "image_caption": str,
-            "evidences":   list[str],
-            "label":       "Supported" | "Refuted",
-            "explanation": str,
-        }
-    """
-    unified_claim = f"""
-    Claim text:
-    {text_claim}
+    # 1. RETRIEVAL STRATEGY
+    if config["retrieval_mode"] == "multimodal":
+        search_target = f"{text_claim}\nImage Captioning: {claim_image_caption}".strip()
+    else:
+        search_target = text_claim
 
-    Claim image:
-    {image_caption}
-    """.strip()
-
-    # TODO: bisa pake text_claim doang sebagai query, atau gabungan text_claim + image_caption, atau bahkan bisa buat query terpisah untuk text dan image lalu gabung hasilnya
     query = f"""
     Instruct: Retrieve evidence helpful to verify the claim.
 
     Query:
-    {text_claim}
+    {search_target}
     """
     docs = vector_store.similarity_search(query, k=top_k)
 
-    # Group docs by original_id to pair text chunks with image captions
+    # Group docs by original_id
     docs_by_id = {}
     for doc in docs:
         eid = doc.metadata.get("original_id")
@@ -102,39 +169,39 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
         docs_by_id[eid].append(doc.page_content)
 
     evidence_ids = set(docs_by_id.keys())
-
-    evidence_image_captions = []
+    evidence_claim_image_captions = []
     evidence_sections = []
     evidence_text_only_parts = [] 
     
-    # Counter untuk penomoran Bukti (dokumen/ID)
     evidence_counter = 1 
     
     for eid, chunks in docs_by_id.items():
         section_parts = []
-        # Header untuk memisahkan antar ID bukti
         section_parts.append(f"=== BUKTI {evidence_counter} ===")
         text_only_section = [f"=== TEKS BUKTI {evidence_counter} (ID: {eid}) ==="]
         
-        if evidence_lookup:
+        # 2. EVIDENCE CAPTIONING STRATEGY
+        if evidence_lookup and config["ev_cap_context"] != "off":
             pics = evidence_lookup.get(eid, {})
             pic_path = resolve_image_path(pics.get("picture2_path"), "picture-2")
             
             if pic_path:
-                # Menghasilkan caption 
-                # TODO: masih pake text_claim belum unified_claim
-                caption = generate_image_captions_for_evidence(evidence_image_path=pic_path, optional_context=text_claim)
+                if config["ev_cap_context"] == "rich":
+                    ev_context = f"{text_claim}\n{claim_image_caption}".strip()
+                else:
+                    ev_context = text_claim
+                    
+                # --> FIX: NOW USING THE CACHED FUNCTION <--
+                caption = get_cached_evidence_caption(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
-                    # Menambahkan label "Gambar Bukti X" agar sinkron dengan nomor Bukti
                     formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
-                    evidence_image_captions.append(formatted_caption)
+                    evidence_claim_image_captions.append(formatted_caption)
                     section_parts.append(formatted_caption)
         
-        # Tambahkan label untuk potongan teks
+        # Add text chunks
         section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
         for j, chunk in enumerate(chunks, 1):
-            # Penomoran teks menjadi 1.1, 1.2, dst agar lebih spesifik
             section_parts.append(f"[{evidence_counter}.{j}] {chunk}")
             text_only_section.append(f"[{evidence_counter}.{j}] {chunk}")
             
@@ -142,37 +209,38 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
         evidence_text_only_parts.append("\n".join(text_only_section))
         evidence_counter += 1
 
-    # Gabungkan semua section dengan separator yang jelas
     evidence_combined = "\n\n".join(evidence_sections)
-    evidence_image_info = "\n".join(evidence_image_captions) if evidence_image_captions else "Tidak ada gambar bukti."
+    evidence_image_info = "\n".join(evidence_claim_image_captions) if evidence_claim_image_captions else "Tidak ada gambar bukti."
     evidence_text_formatted = "\n\n---\n\n".join(evidence_text_only_parts) if evidence_text_only_parts else "Tidak ada teks bukti."
 
-    date_info = f"Tanggal klaim: {date}\n" if date else ""
+    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
+    
     prompt = (
         f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim dengan membandingkan input klaim terhadap bukti yang tersedia.\n\n"
         f"{date_info}"
         f"--- DATA KLAIM ---\n"
         f"Teks Klaim: {text_claim}\n"
-        f"Deskripsi Visual Klaim: {image_caption}\n\n"
+        f"{claim_image_caption}\n\n"
         f"--- DATA BUKTI ---\n"
         f"{evidence_combined}\n\n"
         "--- INSTRUKSI ---\n"
         "1. Jika teks klaim dan deskripsi visual klaim tidak relevan, gunakan label 'Refuted'.\n"
         "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'.\n"
-        "3. Berikan penjelasan (explanation) yang logis berdasarkan poin-poin bukti yang disediakan.\n"
-        "4. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted) and 'explanation'."
+        "3. Jika tidak cukup informasi untuk memverifikasi klaim, gunakan label 'Not Enough Information'.\n"
+        "4. Berikan penjelasan (explanation) yang logis berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada informasi yang tersedia.\n"
+        "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
     )
     result: VerificationResult = llm.invoke(prompt)
     return {
-        "text_claim":       text_claim,
-        "image_caption":   image_caption,
+        "text_claim":          text_claim,
+        "claim_image_caption":       claim_image_caption,
         "evidence_image_info": evidence_image_info,
-        "evidences":   docs_by_id,
+        "evidences":           docs_by_id,
         "evidences_formatted": evidence_text_formatted,
-        "evidence_ids": evidence_ids,
-        "evidence_combined": evidence_combined,
-        "label":       result.label,
-        "explanation": result.explanation,
+        "evidence_ids":        evidence_ids,
+        "evidence_combined":   evidence_combined,
+        "label":               result.label,
+        "explanation":         result.explanation,
     }
 
 
@@ -181,53 +249,65 @@ def naive_rag(text_claim: str, image_caption: str, date: str, claim_image_path: 
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    INPUT_CSV  = "data/423-both-exist.csv"
-    OUTPUT_CSV = "data/423-naive-rag-results-gpt-oss-120b-8.csv"
+    # --- CHANGE THIS TO TEST DIFFERENT SCENARIOS (1, 3, 5, 6, 8, 9, 11) ---
+    SCENARIO = 5
+    
+    config = get_scenario_config(SCENARIO)
+    
+    INPUT_CSV  = "data/dev_set.csv"
+    OUTPUT_CSV = f"data/scenario/dev_scenario_{SCENARIO}.csv"
     TOP_K = 5
-    LIMIT = 50  # max new rows to process per run (set to None for no limit)
+    LIMIT = 50  
 
     df = pd.read_csv(INPUT_CSV)
-
-    # Build lookup: id → {picture1_path, picture2_path}
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
-    # --- Resume: load already-processed IDs ---
     if os.path.exists(OUTPUT_CSV):
         done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
-        print(f"[Resume] Found {len(done_ids)} already-processed rows. Skipping them.")
+        print(f"[Resume] Found {len(done_ids)} already-processed rows for Scenario {SCENARIO}. Skipping them.")
     else:
         done_ids = set()
 
     pending = df[~df["id"].isin(done_ids)]
     if LIMIT is not None:
         pending = pending.head(LIMIT)
-    print(f"[Info] Processing {len(pending)} rows this run.")
+    print(f"[Info] Processing {len(pending)} rows this run for Scenario {SCENARIO}.")
 
     processed = 0
-    for i, row in enumerate(tqdm(pending.itertuples(), total=len(pending), desc="Naive RAG")):
+    stop_processing = False
+
+    for i, row in enumerate(tqdm(pending.itertuples(), total=len(pending), desc=f"Naive RAG (Scen {SCENARIO})")):
         claim = str(row.title) + str(row.content)
         date = str(row.date)
-        image_caption_path = resolve_image_path(row.picture1_path, "picture-1")
-        image_caption = generate_image_captions_for_claim(image_caption_path, claim) if image_caption_path else ""
+        claim_image_caption_path = resolve_image_path(row.picture1_path, "picture-1")
+        
+        # 3. CLAIM CAPTIONING STRATEGY (Determined before RAG execution)
+        if config["use_claim_cap"] and claim_image_caption_path:
+            # --> FIX: NOW USING THE CACHED FUNCTION <--
+            claim_image_caption = get_cached_claim_caption(claim_image_caption_path, claim)
+            claim_visual_section = f"Deskripsi Visual Klaim: {claim_image_caption}\n"
+        else:
+            claim_visual_section = ""
 
         while True:
             try:
-                out = naive_rag(claim, image_caption, date, claim_image_path=image_caption_path, evidence_lookup=evidence_lookup, top_k=TOP_K)
+                out = naive_rag(claim, claim_visual_section, date, scenario=SCENARIO, evidence_lookup=evidence_lookup, top_k=TOP_K)
                 result_row = {
-                    "id":          row.id,
-                    "date":        getattr(row, "date", None),
-                    "true_label":  getattr(row, "label", None),
-                    "text_claim":  out["text_claim"],
-                    "image_caption": out["image_caption"],
+                    "id":                  row.id,
+                    "date":                getattr(row, "date", None),
+                    "true_label":          getattr(row, "label", None),
+                    "binary_label":        getattr(row, "binary_label", None),
+                    "text_claim":          out["text_claim"],
+                    "claim_image_caption": out["claim_image_caption"],
                     "evidence_image_info": out["evidence_image_info"],
-                    "evidences":   json.dumps(out["evidences"], ensure_ascii=False),
-                    "evidence_text_only": out["evidences_formatted"],
-                    "evidence_ids": json.dumps(list(out["evidence_ids"]), ensure_ascii=False),
-                    "evidence_combined": out["evidence_combined"],
-                    "pred_label":  out["label"],
-                    "explanation": out["explanation"],
+                    "evidences":           json.dumps(out["evidences"], ensure_ascii=False),
+                    "evidence_text_only":  out["evidences_formatted"],
+                    "evidence_ids":        json.dumps(list(out["evidence_ids"]), ensure_ascii=False),
+                    "evidence_combined":   out["evidence_combined"],
+                    "pred_label":          out["label"],
+                    "explanation":         out["explanation"],
                 }
-                # Append single row to CSV (create with header only on first write)
+                
                 pd.DataFrame([result_row]).to_csv(
                     OUTPUT_CSV,
                     mode="a",
@@ -235,7 +315,8 @@ if __name__ == "__main__":
                     index=False,
                 )
                 processed += 1
-                break  # success, move to next row
+                break
+                
             except groq_sdk.RateLimitError as e:
                 retry_after = 60
                 try:
@@ -244,20 +325,18 @@ if __name__ == "__main__":
                     pass
                 if retry_after > 300:
                     tqdm.write(f"[Rate limit] Row {i} — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
+                    stop_processing = True
                     break
                 tqdm.write(f"[Rate limit] Row {i} — retry-after {retry_after}s. Sleeping...")
                 time.sleep(retry_after + 1)
-                # retry same row
+                
             except Exception as e:
                 err_str = str(e)
-                # Cek apakah ada data di dalam failed_generation (Recovery Mode)
                 if "failed_generation" in err_str:
                     import re
                     tqdm.write(f"[JSON Recovery] Row {i} - Mencoba ekstrak dari error...")
-                    # Try getting the attribute directly (LangChain OutputParserException)
                     raw_gen = getattr(e, "failed_generation", None)
                     if raw_gen is None:
-                        # Fallback: extract from string representation
                         fg_match = re.search(r'"failed_generation":\s*"((?:[^"\\]|\\.)*)"', err_str)
                         if fg_match:
                             raw_gen = fg_match.group(1).replace("\\'", "'").replace('\\"', '"')
@@ -269,18 +348,18 @@ if __name__ == "__main__":
                                 label = "Failed"
                             explanation = recovered.get("explanation", "")
                             result_row = {
-                                "id":                 row.id,
-                                "date":               getattr(row, "date", None),
-                                "true_label":         getattr(row, "label", None),
-                                "text_claim":         claim,
-                                "image_caption":      image_caption,
+                                "id":                  row.id,
+                                "date":                getattr(row, "date", None),
+                                "true_label":          getattr(row, "label", None),
+                                "text_claim":          claim,
+                                "claim_image_caption": claim_visual_section,
                                 "evidence_image_info": "",
-                                "evidences":          "",
-                                "evidence_text_only": "",
-                                "evidence_ids":       "",
-                                "evidence_combined":  "",
-                                "pred_label":         label,
-                                "explanation":        explanation,
+                                "evidences":           "",
+                                "evidence_text_only":  "",
+                                "evidence_ids":        "",
+                                "evidence_combined":   "",
+                                "pred_label":          label,
+                                "explanation":         explanation,
                             }
                             pd.DataFrame([result_row]).to_csv(
                                 OUTPUT_CSV,
@@ -295,8 +374,8 @@ if __name__ == "__main__":
                             tqdm.write(f"[JSON Recovery] Row {i} (id={row.id}) gagal parse JSON: {parse_err}")
                     else:
                         tqdm.write(f"[JSON Recovery] Row {i} (id={row.id}) failed_generation tidak ditemukan dalam error.")
-                # Unhandled exception — log and skip this row so tqdm can advance
                 tqdm.write(f"[Error] Row {i} (id={row.id}) skipped: {type(e).__name__}: {e}")
                 break
-
+        if stop_processing:
+            break  # This breaks the OUTER for loop, safely stopping the script
     print(f"\nDone. Processed {processed} new rows this run. Output: {OUTPUT_CSV}")
