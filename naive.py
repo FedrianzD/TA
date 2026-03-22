@@ -59,6 +59,14 @@ def get_scenario_config(scenario: int) -> dict:
         config["use_claim_cap"] = True
         config["retrieval_mode"] = "multimodal"
         config["ev_cap_context"] = "rich"
+    elif scenario == 14:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "parallel"
+        config["ev_cap_context"] = "rich"
+    elif scenario == 15:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "parallel"
+        config["ev_cap_context"] = "text_only"
     else:
         raise ValueError(f"Scenario {scenario} is not defined in the matrix.")
         
@@ -147,18 +155,38 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
     config = get_scenario_config(scenario)
 
     # 1. RETRIEVAL STRATEGY
-    if config["retrieval_mode"] == "multimodal":
+    if config["retrieval_mode"] == "parallel":
+        query_text = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{text_claim}"
+        query_img = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{claim_image_caption}"
+        
+        # Fetch the FULL budget for both to account for potential duplicates
+        docs_text = vector_store.similarity_search(query_text, k=top_k)
+        docs_img = vector_store.similarity_search(query_img, k=top_k)
+        
+        docs = []
+        seen_content = set()
+        
+        # Interleave them: 1 Text, 1 Image, 1 Text... until we hit top_k
+        # Using zip ensures we pull from the highest ranked docs first
+        for doc_t, doc_i in zip(docs_text, docs_img):
+            if len(docs) >= top_k: break
+            if doc_t.page_content not in seen_content:
+                docs.append(doc_t)
+                seen_content.add(doc_t.page_content)
+                
+            if len(docs) >= top_k: break
+            if doc_i.page_content not in seen_content:
+                docs.append(doc_i)
+                seen_content.add(doc_i.page_content)
+
+    elif config["retrieval_mode"] == "multimodal":
         search_target = f"{text_claim}\nImage Captioning: {claim_image_caption}".strip()
-    else:
-        search_target = text_claim
-
-    query = f"""
-    Instruct: Retrieve evidence helpful to verify the claim.
-
-    Query:
-    {search_target}
-    """
-    docs = vector_store.similarity_search(query, k=top_k)
+        query = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{search_target}"
+        docs = vector_store.similarity_search(query, k=top_k)
+        
+    else: # text_only
+        query = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{text_claim}"
+        docs = vector_store.similarity_search(query, k=top_k)
 
     # Group docs by original_id
     docs_by_id = {}
@@ -250,13 +278,13 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
 
 if __name__ == "__main__":
     # --- CHANGE THIS TO TEST DIFFERENT SCENARIOS (1, 3, 5, 6, 8, 9, 11) ---
-    SCENARIO = 5
+    SCENARIO = 1
     
     config = get_scenario_config(SCENARIO)
     
     INPUT_CSV  = "data/dev_set.csv"
-    OUTPUT_CSV = f"data/scenario/dev_scenario_{SCENARIO}.csv"
-    TOP_K = 5
+    TOP_K = 1
+    OUTPUT_CSV = f"data/scenario/dev_scenario_{SCENARIO}_top_{TOP_K}.csv"
     LIMIT = 50  
 
     df = pd.read_csv(INPUT_CSV)
