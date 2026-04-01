@@ -46,3 +46,20 @@ The followup question should not be seeking to answer a previously asked questio
 You are not allowed to use the word "claim" or "statement". Instead if you want to refer the claim/statement, you should point out the exact issue in the claim/statement that you are phrasing your question around.
 
 Reply only with the followup question and nothing else."""
+
+def get_veracity_prompt(claim, evidence_pairs):
+    return f"""Veracity Prediction and Explanation
+
+You are a well-informed and expert fact-checker.
+You are provided with question-answer pairs regarding the following claim: {claim}
+
+These are the provided questions and relevant answers to the question to verify the claim:
+<{evidence_pairs}>
+
+Based strictly on the main claim and the question-answers provided, You have to provide:
+
+- label: the label for claim should be "supported" if and only if the Question Answer Pairs specifically support the claim, "refuted" if and only if the Question Answer Pairs specifically refute the claim or "failed": if there is not enough information to answer the claim appropriately.
+
+- explanation: and the detailed and elaborate fact-check paragraph.
+
+please output your response in the demanded json format"""
