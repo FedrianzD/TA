@@ -1,10 +1,14 @@
 import ast
 import os
-import time
 import base64
-import groq as groq_sdk
-from langchain_groq import ChatGroq
 import pandas as pd
+from robust_llm_handler import RobustVisionHandler
+
+# Initialize the vision handler ONCE for the entire utility file
+vision_handler = RobustVisionHandler(
+    model_name="meta-llama/llama-4-scout-17b-16e-instruct",
+    temperature=0.1
+)
 
 def safe_parse(val):
     try:
@@ -24,25 +28,20 @@ def get_evidences_from_dataframe(df):
     evidence_list = []
 
     for raw_data in df['evidence']:
-        # Lewati jika data kosong/NaN
         if pd.isna(raw_data):
             continue
 
-        # 3. Parsing data
         evidences = safe_parse(raw_data)
 
-        # 4. Pastikan hasil parsing adalah list (iterable)
         if not isinstance(evidences, list):
             continue
 
-        # 5. Ekstraksi dengan pengecekan instance per elemen
         for ev in evidences:
             if (isinstance(ev, dict) and
                 'content' in ev and
                 ev['content'] is not None and
                 isinstance(ev['content'], str)):
 
-                # Pastikan string tidak kosong setelah di-strip
                 content = ev['content'].strip()
                 if content:
                     evidence_list.append(content)
@@ -73,14 +72,8 @@ def get_evidences_from_row(row):
 
     return evidence_list
 
-def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
-    _llm = ChatGroq(
-        # model="meta-llama/llama-4-maverick-17b-128e-instruct",
-        model="meta-llama/llama-4-scout-17b-16e-instruct",
-        api_key=os.getenv("GROQ_API"),
-        temperature=0.1,
-    )
 
+def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
     # Load evidence image as base64
     with open(evidence_image_path, "rb") as f:
         evidence_image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -91,7 +84,6 @@ def generate_image_captions_for_evidence(evidence_image_path, optional_context="
     evidence_ext = os.path.splitext(evidence_image_path)[-1].lower()
     evidence_mime_type = mime_map.get(evidence_ext, "image/jpeg")
 
-    # Pastikan context_instr sudah berisi klaim atau pertanyaan yang ingin diverifikasi
     context_instr = (
     f"Klaim teks: {optional_context}."
     if optional_context else
@@ -101,15 +93,11 @@ def generate_image_captions_for_evidence(evidence_image_path, optional_context="
     prompt_text = (
         "Tindak sebagai asisten pemeriksa fakta multimodal. "
         "Kamu akan melihat sebuah GAMBAR BUKTI (evidence image) dan diberikan konteks berupa teks klaim.\n\n"
-
         f"Konteks klaim: {context_instr}\n\n"
-
         "Tugasmu adalah mendeskripsikan isi visual dari gambar bukti secara objektif dan menyoroti elemen yang paling relevan "
         "dengan klaim yang diberikan.\n\n"
-
         "Tuliskan deskripsi singkat dalam 1–2 kalimat yang berfokus pada objek, orang, aktivitas, atau situasi yang terlihat "
         "dan bagaimana elemen tersebut berkaitan secara visual dengan konteks klaim. Perhatikan jika ada tulisan hoax\n\n"
-
         "Instruksi ketat:\n"
         "- Langsung pada inti visual yang relevan.\n"
         "- Jangan memberikan penilaian benar atau salah.\n"
@@ -133,30 +121,11 @@ def generate_image_captions_for_evidence(evidence_image_path, optional_context="
         }
     ]
 
-    while True:
-        try:
-            response = _llm.invoke(messages)
-            return response.content.strip()
-        except groq_sdk.RateLimitError as e:
-            retry_after = 60
-            try:
-                retry_after = int(float(e.response.headers.get("retry-after", 60)))
-            except Exception:
-                pass
-            if retry_after > 300:
-                print(f"[Rate limit] generate_image_captions_for_evidence — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
-                return ""
-            print(f"[Rate limit] generate_image_captions_for_evidence — retry-after {retry_after}s. Sleeping...")
-            time.sleep(retry_after + 1)
+    # Cleanly invoke the vision handler
+    return vision_handler.invoke(messages)
+
 
 def generate_image_captions_for_claim(image_path, optional_context=""):
-    _llm = ChatGroq(
-        # model="meta-llama/llama-4-maverick-17b-128e-instruct",
-        model="meta-llama/llama-4-scout-17b-16e-instruct",
-        api_key=os.getenv("GROQ_API"),
-        temperature=0.1,
-    )
-
     # Load image as base64
     with open(image_path, "rb") as f:
         image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -190,18 +159,61 @@ def generate_image_captions_for_claim(image_path, optional_context=""):
         }
     ]
 
-    while True:
-        try:
-            response = _llm.invoke(messages)
-            return response.content.strip()
-        except groq_sdk.RateLimitError as e:
-            retry_after = 60
-            try:
-                retry_after = int(float(e.response.headers.get("retry-after", 60)))
-            except Exception:
-                pass
-            if retry_after > 300:
-                print(f"[Rate limit] generate_image_captions_for_claim — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
-                return ""
-            print(f"[Rate limit] generate_image_captions_for_claim — retry-after {retry_after}s. Sleeping...")
-            time.sleep(retry_after + 1)
+    # Cleanly invoke the vision handler
+    return vision_handler.invoke(messages)
+
+
+def resolve_image_path(path_val, pic_dir):
+    """Parse a stringified list picture path and resolve to the actual file."""
+    parsed = safe_parse(path_val)
+    filenames = parsed if isinstance(parsed, list) else ([str(path_val)] if path_val else [])
+    for fname in filenames:
+        fname = str(fname).strip()
+        if not fname:
+            continue
+        full = os.path.join("images", pic_dir, fname)
+        if os.path.exists(full):
+            return full
+    return None
+
+# --- Configuration Matrix based on User Screenshot ---
+def get_scenario_config(scenario: int) -> dict:
+    """Returns the config for Claim Cap, Retrieval, and Evidence Cap Context."""
+    config = {
+        "use_claim_cap": False,
+        "retrieval_mode": "text_only",  # 'text_only' or 'multimodal'
+        "ev_cap_context": "off"         # 'off', 'text_only', or 'rich'
+    }
+    
+    if scenario == 8:
+        pass # Pure text baseline (Defaults apply)
+    elif scenario == 5:
+        config["use_claim_cap"] = True
+    elif scenario == 6:
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 1:
+        config["use_claim_cap"] = True
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 3:
+        config["use_claim_cap"] = True
+        config["ev_cap_context"] = "rich"
+    elif scenario == 9:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "multimodal"
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 11:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "multimodal"
+        config["ev_cap_context"] = "rich"
+    elif scenario == 14:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "parallel"
+        config["ev_cap_context"] = "rich"
+    elif scenario == 15:
+        config["use_claim_cap"] = True
+        config["retrieval_mode"] = "parallel"
+        config["ev_cap_context"] = "text_only"
+    else:
+        raise ValueError(f"Scenario {scenario} is not defined in the matrix.")
+        
+    return config
