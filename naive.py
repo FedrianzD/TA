@@ -140,13 +140,13 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
 # ---------------------------------------------------------------------------
 if __name__ == "__main__":
     # --- CHANGE THIS TO TEST DIFFERENT SCENARIOS (1, 3, 5, 6, 8, 9, 11) ---
-    SCENARIO = 11
+    SCENARIO = 5
     
     config = get_scenario_config(SCENARIO)
     
     INPUT_CSV  = "data/dev_set.csv"
     TOP_K = 5
-    OUTPUT_CSV = f"data/scenario/500/dev_scenario_{SCENARIO}_top_{TOP_K}_500.csv"
+    OUTPUT_CSV = f"data/scenario/dev_scenario_{SCENARIO}_top_{TOP_K}.csv"
     LIMIT = 50  
 
     df = pd.read_csv(INPUT_CSV)
