@@ -1,13 +1,19 @@
 import time
 import os
 from dotenv import load_dotenv
-import groq as groq_sdk
-from langchain_groq import ChatGroq
 from pydantic import BaseModel
 from typing import Literal
 
+import openai
+from langchain_openai import ChatOpenAI
+
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
+
+# VISION_MODEL = "Qwen/Qwen2.5-VL-3B-Instruct-AWQ"
+# TEXT_MODEL = "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int4"
+VISION_MODEL = "Qwen/Qwen3.5-35B-A3B-GPTQ-Int4"
+TEXT_MODEL = "Qwen/Qwen3.5-35B-A3B-GPTQ-Int4"
 
 # Define a custom exception to signal the main loop to stop entirely
 class FatalRateLimitError(Exception):
@@ -17,111 +23,166 @@ class VerificationResult(BaseModel):
     label: Literal["Supported", "Refuted", "Not Enough Information"]
     explanation: str
 
+# --- HANDLER 1: VERACITY (STRUCTURED JSON) ---
 class VeracityLLMHandler:
-    def __init__(self, model_name, temperature=0.1):
-        """Initializes the Groq LLM with structured output."""
-        raw_llm = ChatGroq(
+    def __init__(self, model_name=TEXT_MODEL, temperature=0.8, port=8000):
+        self.llm = ChatOpenAI(
             model=model_name,
-            api_key=os.getenv("GROQ_API"),
+            openai_api_base=f"http://localhost:{port}/v1",
+            openai_api_key="vllm-itb",
             temperature=temperature,
-        )
-        self.llm = raw_llm.with_structured_output(VerificationResult, method="json_schema")
+            max_tokens=4096,
+            extra_body={
+                "top_k": 20,
+                "chat_template_kwargs": {"enable_thinking": False},
+                "repetition_penalty": 1.1,
+            },
+        ).with_structured_output(VerificationResult, method="json_schema")
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> VerificationResult:
-        """Invokes the LLM and handles rate limits and JSON parsing failures."""
         while True:
             try:
-                # 1. Standard Attempt
-                result: VerificationResult = self.llm.invoke(prompt)
-                return result
-
-            except groq_sdk.RateLimitError as e:
-                # 2. Rate Limit Handling
-                retry_after = 60
-                try:
-                    retry_after = int(float(e.response.headers.get("retry-after", 60)))
-                except Exception:
-                    pass
-                
-                if retry_after > 300:
-                    print(f"[Rate limit] Row {row_id} — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
-                    raise FatalRateLimitError(f"Rate limit retry too long: {retry_after}s")
-                
-                print(f"[Rate limit] Row {row_id} — retry-after {retry_after}s. Sleeping...")
-                time.sleep(retry_after + 1)
-
+                return self.llm.invoke(prompt)
+            except openai.RateLimitError:
+                time.sleep(5) # Pake time.sleep buat sync
             except Exception as e:
-                # If it's not a rate limit, and we couldn't recover the JSON, raise the error to skip the row
-                print(f"[LLM Error] Row {row_id} - {type(e).__name__}: {e}")
+                print(f"[Veracity Sync Error] Row {row_id} - {e}")
                 raise e
-            
+
+    async def ainvoke(self, prompt: str, row_id: str = "Unknown") -> VerificationResult:
+        while True:
+            try:
+                return await self.llm.ainvoke(prompt)
+            except openai.RateLimitError:
+                await asyncio.sleep(5) # Pake asyncio.sleep buat async
+            except Exception as e:
+                print(f"[Veracity Async Error] Row {row_id} - {e}")
+                raise e
+
+# --- HANDLER 2: ROBUST TEXT (PLAIN TEXT) ---
 class RobustLLMHandler:
-    def __init__(self, model_name="openai/gpt-oss-120b", temperature=0.1):
-        """Initializes the Groq LLM for standard, unstructured text output."""
-        self.llm = ChatGroq(
+    def __init__(self, model_name=TEXT_MODEL, temperature=0.8, port=8000):
+        self.llm = ChatOpenAI(
             model=model_name,
-            api_key=os.getenv("GROQ_API"),
+            openai_api_base=f"http://localhost:{port}/v1",
+            openai_api_key="vllm-itb",
             temperature=temperature,
+            max_tokens=4096,
+            extra_body={
+                "top_k": 20,
+                "chat_template_kwargs": {"enable_thinking": False},
+                "repetition_penalty": 1.1,
+            },
         )
 
-    def invoke(self, prompt, row_id: str = "Unknown") -> str:
-        """Invokes the LLM and handles rate limits safely, returning a string."""
+    def invoke(self, prompt: str, row_id: str = "Unknown") -> str:
         while True:
             try:
                 result = self.llm.invoke(prompt)
                 return result.content.strip()
-
-            except groq_sdk.RateLimitError as e:
-                retry_after = 60
-                try:
-                    retry_after = int(float(e.response.headers.get("retry-after", 60)))
-                except Exception:
-                    pass
-                
-                if retry_after > 300:
-                    print(f"[Rate limit] Normal LLM — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
-                    raise FatalRateLimitError(f"Rate limit retry too long: {retry_after}s")
-                
-                print(f"[Rate limit] Normal LLM — retry-after {retry_after}s. Sleeping...")
-                time.sleep(retry_after + 1)
-                
+            except openai.RateLimitError:
+                time.sleep(5)
             except Exception as e:
-                print(f"[Text LLM Error] Row {row_id} - {type(e).__name__}: {e}")
+                print(f"[Text Sync Error] Row {row_id} - {e}")
                 raise e
 
+    async def ainvoke(self, prompt: str, row_id: str = "Unknown") -> str:
+        while True:
+            try:
+                result = await self.llm.ainvoke(prompt)
+                return result.content.strip()
+            except openai.RateLimitError:
+                await asyncio.sleep(5)
+            except Exception as e:
+                print(f"[Text Async Error] Row {row_id} - {e}") # Sudah di-fix labelnya
+                raise e
+                
+# --- HANDLER 3: ROBUST VISION ---
 class RobustVisionHandler:
-    def __init__(self, model_name="meta-llama/llama-4-scout-17b-16e-instruct", temperature=0.1):
-        """Initializes the Groq LLM for standard text/vision generation."""
-        self.llm = ChatGroq(
+    def __init__(self, model_name=VISION_MODEL, temperature=0.8, port=8000):
+        self.llm = ChatOpenAI(
             model=model_name,
-            api_key=os.getenv("GROQ_API"),
+            openai_api_base=f"http://localhost:{port}/v1",
+            openai_api_key="vllm-itb",
             temperature=temperature,
+            max_tokens=300,
+            extra_body={
+                "top_k": 20,
+                "chat_template_kwargs": {"enable_thinking": False},
+                "repetition_penalty": 1.1,
+            },
         )
 
     def invoke(self, messages: list) -> str:
-        """Invokes the vision LLM and handles rate limits."""
         while True:
             try:
-                # Standard invoke for plain text
                 result = self.llm.invoke(messages)
                 return result.content.strip()
-
-            except groq_sdk.RateLimitError as e:
-                # Rate Limit Handling
-                retry_after = 60
-                try:
-                    retry_after = int(float(e.response.headers.get("retry-after", 60)))
-                except Exception:
-                    pass
-                
-                if retry_after > 300:
-                    print(f"[Rate limit] Vision generation — retry-after {retry_after}s exceeds 5 minutes. Stopping.")
-                    raise FatalRateLimitError(f"Rate limit retry too long: {retry_after}s")
-                
-                print(f"[Rate limit] Vision generation — retry-after {retry_after}s. Sleeping...")
-                time.sleep(retry_after + 1)
-                
+            except openai.RateLimitError:
+                time.sleep(5) # FIX: Tidak boleh pake await di sini
             except Exception as e:
-                # For vision, if it's not a rate limit, just print and return empty string to skip safely
-                print(f"[Vision LLM Error] {type(e).__name__}: {e}")
-                return ""
+                print(f"[Vision Sync Error] {e}")
+                raise e
+
+    async def ainvoke(self, messages: list) -> str:
+        while True:
+            try:
+                result = await self.llm.ainvoke(messages)
+                return result.content.strip()
+            except openai.RateLimitError:
+                await asyncio.sleep(5)
+            except Exception as e:
+                print(f"[Vision Async Error] {e}")
+                raise e
+
+
+import base64
+
+def encode_image_to_base64(image_path):
+    with open(image_path, "rb") as image_file:
+        return base64.b64encode(image_file.read()).decode('utf-8')
+
+if __name__ == "__main__":
+# --- CONFIGURATION (Ganti sesuai nama model di server Abang) ---
+    TEXT_MODEL = "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int4"
+    VISION_MODEL = "Qwen/Qwen2.5-VL-7B-Instruct-AWQ"
+    SAMPLE_IMAGE = "/home/fdharma/TA/data/images/picture-1/1_picture1.png" # Ganti ke path gambar asli
+
+    print("🚀 Memulai Integrasi Test MAD-RAGAR pada DGX...")
+
+    # 1. Test RobustLLMHandler (Teks Biasa)
+    print("\n--- [1] Testing RobustLLMHandler (Port 8000) ---")
+    text_handler = RobustLLMHandler(model_name=TEXT_MODEL)
+    resp_text = text_handler.invoke("Jelaskan apa itu framework RAGAR dalam 1 kalimat.", row_id="TEST-01")
+    print(f"Result: {resp_text}")
+
+    # 2. Test VeracityLLMHandler (Structured Output/JSON)
+    print("\n--- [2] Testing VeracityLLMHandler (Port 8000) ---")
+    veracity_handler = VeracityLLMHandler(model_name=TEXT_MODEL)
+    prompt_veracity = "Klaim: Bumi itu datar. Bukti: Foto satelit menunjukkan bumi bulat. Verifikasi klaim ini!"
+    resp_json = veracity_handler.invoke(prompt_veracity, row_id="TEST-02")
+    print(f"Label: {resp_json.label}")
+    print(f"Explanation: {resp_json.explanation}")
+
+    # 3. Test RobustVisionHandler (Vision - Port 8001)
+    print("\n--- [3] Testing RobustVisionHandler (Port 8001) ---")
+    if os.path.exists(SAMPLE_IMAGE):
+        vision_handler = RobustVisionHandler(model_name=VISION_MODEL)
+        base64_img = encode_image_to_base64(SAMPLE_IMAGE)
+        
+        messages = [
+            {
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": "Apakah ada indikasi manipulasi atau teks yang mencurigakan di gambar ini?"},
+                    {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{base64_img}"}}
+                ]
+            }
+        ]
+        
+        resp_vision = vision_handler.invoke(messages)
+        print(f"Vision Analysis: {resp_vision}")
+    else:
+        print(f"⚠️ Gambar tidak ditemukan di {SAMPLE_IMAGE}. Skip vision test.")
+
+    print("\n✅ Semua komponen Handler terverifikasi!")
