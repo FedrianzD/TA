@@ -9,7 +9,7 @@ from cache_manager import get_cached_claim_caption, get_cached_evidence_caption
 
 
 def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
-    llm = VeracityLLMHandler(model_name="openai/gpt-oss-120b", temperature=0.1)
+    llm = VeracityLLMHandler()
     config = get_scenario_config(scenario)
 
     # 1. RETRIEVAL STRATEGY
@@ -118,7 +118,7 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
         "1. Jika teks klaim dan deskripsi visual klaim tidak relevan, gunakan label 'Refuted'.\n"
         "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'.\n"
         "3. Jika tidak cukup informasi untuk memverifikasi klaim, gunakan label 'Not Enough Information'.\n"
-        "4. Berikan penjelasan (explanation) yang logis berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada informasi yang tersedia.\n"
+        "4. Berikan explanation singkat berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada bukti yang diberikan.\n"
         "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
     )
     result: VerificationResult = llm.invoke(prompt)
@@ -140,14 +140,14 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
 # ---------------------------------------------------------------------------
 if __name__ == "__main__":
     # --- CHANGE THIS TO TEST DIFFERENT SCENARIOS (1, 3, 5, 6, 8, 9, 11) ---
-    SCENARIO = 5
+    SCENARIO = 8
     
     config = get_scenario_config(SCENARIO)
     
     INPUT_CSV  = "data/dev_set.csv"
     TOP_K = 5
     OUTPUT_CSV = f"data/scenario/dev_scenario_{SCENARIO}_top_{TOP_K}.csv"
-    LIMIT = 50  
+    LIMIT = 100  
 
     df = pd.read_csv(INPUT_CSV)
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
@@ -170,16 +170,15 @@ if __name__ == "__main__":
         claim = str(row.title) + str(row.content)
         date = str(row.date)
         claim_image_caption_path = resolve_image_path(row.picture1_path, "picture-1")
-        
-        # 3. CLAIM CAPTIONING STRATEGY (Determined before RAG execution)
-        if config["use_claim_cap"] and claim_image_caption_path:
-            # --> FIX: NOW USING THE CACHED FUNCTION <--
-            claim_image_caption = get_cached_claim_caption(claim_image_caption_path, claim)
-            claim_visual_section = f"Deskripsi Visual Klaim: {claim_image_caption}\n"
-        else:
-            claim_visual_section = ""
 
         try:
+            # 3. CLAIM CAPTIONING STRATEGY (Determined before RAG execution)
+            if config["use_claim_cap"] and claim_image_caption_path:
+                # --> FIX: NOW USING THE CACHED FUNCTION <--
+                claim_image_caption = get_cached_claim_caption(claim_image_caption_path, claim)
+                claim_visual_section = f"Deskripsi Visual Klaim: {claim_image_caption}\n"
+            else:
+                claim_visual_section = ""
             out = naive_rag(claim, claim_visual_section, date, scenario=SCENARIO, evidence_lookup=evidence_lookup, top_k=TOP_K)
             result_row = {
                 "id":                  row.id,

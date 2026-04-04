@@ -4,11 +4,9 @@ import base64
 import pandas as pd
 from robust_llm_handler import RobustVisionHandler
 
-# Initialize the vision handler ONCE for the entire utility file
-vision_handler = RobustVisionHandler(
-    model_name="meta-llama/llama-4-scout-17b-16e-instruct",
-    temperature=0.1
-)
+
+
+vision_handler = RobustVisionHandler()
 
 def safe_parse(val):
     try:
@@ -73,7 +71,7 @@ def get_evidences_from_row(row):
     return evidence_list
 
 
-def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
+async def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
     # Load evidence image as base64
     with open(evidence_image_path, "rb") as f:
         evidence_image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -122,10 +120,10 @@ def generate_image_captions_for_evidence(evidence_image_path, optional_context="
     ]
 
     # Cleanly invoke the vision handler
-    return vision_handler.invoke(messages)
+    return await vision_handler.ainvoke(messages)
 
 
-def generate_image_captions_for_claim(image_path, optional_context=""):
+async def generate_image_captions_for_claim(image_path, optional_context=""):
     # Load image as base64
     with open(image_path, "rb") as f:
         image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -160,20 +158,33 @@ def generate_image_captions_for_claim(image_path, optional_context=""):
     ]
 
     # Cleanly invoke the vision handler
-    return vision_handler.invoke(messages)
+    return await vision_handler.ainvoke(messages)
 
 
 def resolve_image_path(path_val, pic_dir):
     """Parse a stringified list picture path and resolve to the actual file."""
+    # Definisikan Base Path Absolut sesuai struktur folder Abang
+    BASE_IMAGE_DIR = "/home/fdharma/TA/data/images"
+    
     parsed = safe_parse(path_val)
     filenames = parsed if isinstance(parsed, list) else ([str(path_val)] if path_val else [])
+    
     for fname in filenames:
         fname = str(fname).strip()
         if not fname:
             continue
-        full = os.path.join("images", pic_dir, fname)
+            
+        # Susun path lengkap: /home/fdharma/TA/data/images/picture-1/filename.jpg
+        full = os.path.join(BASE_IMAGE_DIR, pic_dir, fname)
+        
         if os.path.exists(full):
+            # Debug: Lepas komen di bawah ini kalau mau liat path yang berhasil
+            # print(f"✅ Found: {full}")
             return full
+        else:
+            # Debug: Supaya Abang tau persis path mana yang bikin gagal
+            print(f"⚠️ File NOT Found at: {full}")
+            
     return None
 
 # --- Configuration Matrix based on User Screenshot ---
