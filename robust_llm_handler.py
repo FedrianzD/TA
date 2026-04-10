@@ -26,17 +26,19 @@ class VerificationResult(BaseModel):
 
 # --- HANDLER 1: VERACITY (STRUCTURED JSON) ---
 class VeracityLLMHandler:
-    def __init__(self, model_name=TEXT_MODEL, temperature=0.8, port=8000):
+    def __init__(self, model_name=TEXT_MODEL, temperature=0.1, port=8000):
         self.llm = ChatOpenAI(
             model=model_name,
             openai_api_base=f"http://localhost:{port}/v1",
             openai_api_key="vllm-itb",
             temperature=temperature,
-            max_tokens=4096,
+            max_tokens=512,
+            top_p=0.85,
             extra_body={
-                "top_k": 20,
+                "top_k": 30,
+                "min_p": 0.05,
+                "repetition_penalty": 1.05,  # Handles repetition instead
                 "chat_template_kwargs": {"enable_thinking": False},
-                "repetition_penalty": 1.1,
             },
         ).with_structured_output(VerificationResult, method="json_schema")
 
@@ -62,18 +64,20 @@ class VeracityLLMHandler:
 
 # --- HANDLER 2: ROBUST TEXT (PLAIN TEXT) ---
 class RobustLLMHandler:
-    def __init__(self, model_name=TEXT_MODEL, temperature=0.8, port=8000):
+    def __init__(self, model_name=TEXT_MODEL, temperature=0.3, port=8000):
         self.llm = ChatOpenAI(
             model=model_name,
             openai_api_base=f"http://localhost:{port}/v1",
             openai_api_key="vllm-itb",
             temperature=temperature,
-            max_tokens=4096,
+            max_tokens=512,
+            top_p=0.85,
             extra_body={
-                "top_k": 20,
+                "top_k": 30,
+                "min_p": 0.05,
+                "repetition_penalty": 1.05,  # Handles repetition instead
                 "chat_template_kwargs": {"enable_thinking": False},
-                "repetition_penalty": 1.1,
-            },
+            }
         )
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> str:
@@ -100,17 +104,19 @@ class RobustLLMHandler:
                 
 # --- HANDLER 3: ROBUST VISION ---
 class RobustVisionHandler:
-    def __init__(self, model_name=VISION_MODEL, temperature=0.8, port=8000):
+    def __init__(self, model_name=VISION_MODEL, temperature=0.5, port=8000):
         self.llm = ChatOpenAI(
             model=model_name,
             openai_api_base=f"http://localhost:{port}/v1",
             openai_api_key="vllm-itb",
             temperature=temperature,
             max_tokens=300,
+            top_p=0.85,
             extra_body={
-                "top_k": 20,
+                "top_k": 30,
+                "min_p": 0.05,
+                "repetition_penalty": 1.05,  # Handles repetition instead
                 "chat_template_kwargs": {"enable_thinking": False},
-                "repetition_penalty": 1.1,
             },
         )
 
