@@ -3,7 +3,7 @@ import json
 import hashlib
 import asyncio
 # Import your image captioning functions from your util file
-from util import generate_image_captions_for_evidence, generate_image_captions_for_claim
+from util import generate_image_captions_for_evidence_async, generate_image_captions_for_claim_async
 
 # ---------------------------------------------------------------------------
 # Caching System Configuration
@@ -67,7 +67,7 @@ async def get_cached_evidence_caption_async(image_path: str, optional_context: s
             return evidence_cache[cache_key]
         
     print(f"[API CALL] Generating Evidence Caption for {image_path}...")
-    caption = await generate_image_captions_for_evidence(
+    caption = await generate_image_captions_for_evidence_async(
         evidence_image_path=image_path, 
         optional_context=optional_context
     )
