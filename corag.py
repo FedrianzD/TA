@@ -17,8 +17,8 @@ from prompt_template import (
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
 
-llm = RobustLLMHandler(model_name="openai/gpt-oss-120b", temperature=0.1)
-veracity_llm = VeracityLLMHandler(model_name="openai/gpt-oss-120b", temperature=0.1)
+llm = RobustLLMHandler()
+veracity_llm = VeracityLLMHandler()
 
 
 # ---------------------------------------------------------------------------
@@ -99,9 +99,9 @@ def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
     return answer, evidence_sections  # Return list of evidence sections
 
 
-def FollowupCheck(question: str, answer: str, claim: str, qa_pairs: list) -> bool:
+def FollowupCheck(claim: str, qa_pairs: list) -> bool:
     """Returns True if a follow-up question is still needed."""
-    prompt = get_followup_check_prompt(claim, qa_pairs + [(question, answer)])
+    prompt = get_followup_check_prompt(claim, qa_pairs)
     response = llm.invoke(prompt)
     return response.strip().lower() == "true"
 
@@ -110,36 +110,6 @@ def FollowupQuestion(claim: str, qa_pairs: list) -> str:
     """Generate the next follow-up question based on QA history."""
     prompt = get_followup_query_prompt(claim, qa_pairs)
     return llm.invoke(prompt)
-
-def predict_veracity(
-    claim: str, 
-    corag_history: str, 
-    claim_visual_context: str = "", 
-    date_info: str = "", 
-    row_id: str = "Unknown"
-):
-    """Evaluates the final CoRAG history to output a structured JSON label and explanation."""
-    date_str = f"Klaim dibuat pada: {date_info}\n" if date_info else ""
-    visual_str = f"{claim_visual_context}\n" if claim_visual_context else ""
-    
-    prompt = (
-        f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim "
-        f"berdasarkan hasil investigasi (Chain of RAG) berikut.\n\n"
-        f"{date_str}"
-        f"--- KLAIM ---\n"
-        f"Teks: {claim}\n"
-        f"{visual_str}\n"
-        f"--- HASIL INVESTIGASI (CoRAG) ---\n"
-        f"{corag_history}\n\n"
-        f"--- INSTRUKSI ---\n"
-        f"1. Jika investigasi mendukung klaim secara meyakinkan, gunakan label 'Supported'.\n"
-        f"2. Jika investigasi membantah klaim atau membuktikan klaim salah, gunakan label 'Refuted'.\n"
-        f"3. Jika tidak cukup informasi pasti, gunakan label 'Not Enough Information'.\n"
-        f"4. Berikan penjelasan logis berdasarkan bukti pada hasil investigasi.\n"
-    )
-    
-    # veracity_llm is assumed to be initialized to output structured JSON
-    return veracity_llm.invoke(prompt, row_id=row_id)
 
 
 def corag(
@@ -175,7 +145,7 @@ def corag(
         QAPairs.append((Question, Answer))
         steps.append({"question": Question, "evidences": evidences, "answer": Answer})
 
-        followUpNeeded = FollowupCheck(Question, Answer, claim, QAPairs)
+        followUpNeeded = FollowupCheck(claim, QAPairs)
 
         if followUpNeeded:
             Question = FollowupQuestion(claim, QAPairs)
@@ -206,9 +176,9 @@ def predict_veracity(claim_text: str, corag_steps: list, row_id: str = "Unknown"
 # ---------------------------------------------------------------------------
 if __name__ == "__main__":
     INPUT_CSV  = "data/dev_set.csv"
-    OUTPUT_CSV = "data/corag_results.csv"
+    OUTPUT_CSV = "data/corag_results_top_5_steps_3.csv"
     
-    TOP_K = 1
+    TOP_K = 5
     NO_OF_STEPS = 3
     LIMIT = 50  
 
@@ -257,7 +227,6 @@ if __name__ == "__main__":
             # 2. RUN CoRAG PIPELINE
             steps = corag(
                 claim=full_claim_context, 
-                image_captions=claim_visual_section,
                 top_k=TOP_K,
                 year=year_val, 
                 no_of_steps=NO_OF_STEPS,
@@ -276,6 +245,7 @@ if __name__ == "__main__":
                 "id":                  row.id,
                 "date":                getattr(row, "date", None),
                 "true_label":          getattr(row, "label", None),
+                "binary_label":        getattr(row, "binary_label", None),
                 "text_claim":          text_claim,
                 "claim_image_caption": claim_visual_section.strip(),
                 "corag_steps":         json.dumps(steps, ensure_ascii=False), # Save all Q/A history for debugging
@@ -286,7 +256,7 @@ if __name__ == "__main__":
             pd.DataFrame([result_row]).to_csv(
                 OUTPUT_CSV,
                 mode="a",
-                header=not os.path.exists(OUTPUT_CSV) or processed == 0 and len(done_ids) == 0,
+                header=not os.path.exists(OUTPUT_CSV) or (processed == 0 and len(done_ids) == 0),
                 index=False,
             )
             processed += 1
