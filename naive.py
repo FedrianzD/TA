@@ -122,7 +122,7 @@ async def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenar
         "4. Berikan explanation singkat berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada bukti yang diberikan.\n"
         "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
     )
-    result: VerificationResult = llm.invoke(prompt)
+    result: VerificationResult = await llm.ainvoke(prompt)
     return {
         "text_claim":          text_claim,
         "claim_image_caption":       claim_image_caption,
