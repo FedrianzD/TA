@@ -63,3 +63,18 @@ Based strictly on the main claim and the question-answers provided, You have to 
 - explanation: and the detailed and elaborate fact-check paragraph.
 
 please output your response in the demanded json format"""
+
+def get_veracity_prompt_robust(claim, evidence_pairs, date_info=""):
+    prompt = (
+        f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim dengan membandingkan input klaim terhadap bukti yang tersedia.\n\n"
+        f"{date_info}"
+        f"Berikut adalah pasangan pertanyaan dan jawaban yang relevan untuk memverifikasi klaim berikut: {claim}\n"
+        f"{evidence_pairs}\n\n"
+        "--- INSTRUKSI ---\n"
+        "1. Jika teks klaim dan deskripsi visual klaim tidak relevan, gunakan label 'Refuted'.\n"
+        "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'.\n"
+        "3. Jika tidak cukup informasi untuk memverifikasi klaim, gunakan label 'Not Enough Information'.\n"
+        "4. Berikan explanation singkat berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada bukti yang diberikan.\n"
+        "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
+    )
+    return prompt
