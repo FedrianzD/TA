@@ -1,10 +1,10 @@
+import asyncio
 import json
 import os
 import pandas as pd
 from tqdm.auto import tqdm
 from dotenv import load_dotenv
-from cache_manager import get_cached_claim_caption, get_cached_evidence_caption
-from prompt_template import get_veracity_prompt 
+from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
 from vector_store import vector_store
 from robust_llm_handler import FatalRateLimitError, VeracityLLMHandler, RobustLLMHandler
 from util import resolve_image_path
@@ -12,6 +12,7 @@ from prompt_template import (
     get_initial_prompt,
     get_followup_check_prompt,
     get_followup_query_prompt,
+    get_veracity_prompt_robust 
 )
 
 load_dotenv()
@@ -25,12 +26,12 @@ veracity_llm = VeracityLLMHandler()
 # Helper functions
 # ---------------------------------------------------------------------------
 
-def GenerateFirstQuestion(claim: str, year: str) -> str:
+async def GenerateFirstQuestion(claim: str, year: str) -> str:
     prompt = get_initial_prompt(claim, year)
-    response = llm.invoke(prompt)
+    response = await llm.ainvoke(prompt)
     return response
 
-def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
+async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
     """Retrieve relevant evidence from the vector store and answer the question.
     
     Returns:
@@ -67,7 +68,7 @@ def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
                 # TODO: ev_context can be the original claim and/or claim caption
                 ev_context = question
 
-                caption = get_cached_evidence_caption(image_path=pic_path, optional_context=ev_context)
+                caption = await get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
                     formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
@@ -95,26 +96,26 @@ def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
         f"Bukti:\n{evidence_combined}\n\n"
         f"Jawaban:"
     )
-    answer = llm.invoke(prompt)
-    return answer, evidence_sections  # Return list of evidence sections
+    answer = await llm.ainvoke(prompt)
+    evidence_ids = list(evidence_ids)  # Convert set to list for easier handling
+    return answer, evidence_sections, evidence_ids  # Return list of evidence sections
 
 
-def FollowupCheck(claim: str, qa_pairs: list) -> bool:
+async def FollowupCheck(claim: str, qa_pairs: list) -> bool:
     """Returns True if a follow-up question is still needed."""
     prompt = get_followup_check_prompt(claim, qa_pairs)
-    response = llm.invoke(prompt)
+    response = await llm.ainvoke(prompt)
     return response.strip().lower() == "true"
 
 
-def FollowupQuestion(claim: str, qa_pairs: list) -> str:
+async def FollowupQuestion(claim: str, qa_pairs: list) -> str:
     """Generate the next follow-up question based on QA history."""
     prompt = get_followup_query_prompt(claim, qa_pairs)
-    return llm.invoke(prompt)
+    return await llm.ainvoke(prompt)
 
 
-def corag(
+async def corag(
     claim: str,
-    image_captions: str = "",
     top_k: int = 5,
     year: str = "2024",
     no_of_steps: int = 3,
@@ -133,29 +134,29 @@ def corag(
     Returns:
         QAPairs: list of (question, answer) tuples.
     """
-    Question = GenerateFirstQuestion(claim, year)
+    Question = await GenerateFirstQuestion(claim, year)
     QAPairs = []   # list of (question, answer) — used for prompt context
     steps = []     # full detail: {question, evidences, answer}
     counter = 0
     followUpNeeded = True
 
     while counter < no_of_steps and followUpNeeded:
-        Answer, evidences = VectorQA(Question, top_k=top_k, evidence_lookup=evidence_lookup)
+        Answer, evidences, evidence_ids = await VectorQA(Question, top_k=top_k, evidence_lookup=evidence_lookup)
 
         QAPairs.append((Question, Answer))
-        steps.append({"question": Question, "evidences": evidences, "answer": Answer})
+        steps.append({"question": Question, "evidences": evidences, "answer": Answer, "evidence_ids": evidence_ids})
 
-        followUpNeeded = FollowupCheck(claim, QAPairs)
+        followUpNeeded = await FollowupCheck(claim, QAPairs)
 
         if followUpNeeded:
-            Question = FollowupQuestion(claim, QAPairs)
+            Question = await FollowupQuestion(claim, QAPairs)
 
         counter += 1
 
-    return steps
+    return steps, QAPairs
 
 
-def predict_veracity(claim_text: str, corag_steps: list, row_id: str = "Unknown"):
+async def predict_veracity(claim: str, corag_steps: list, row_id: str = "Unknown"):
     """
     Formats the CoRAG Question-Answer history and calls the Veracity LLM.
     """
@@ -166,21 +167,21 @@ def predict_veracity(claim_text: str, corag_steps: list, row_id: str = "Unknown"
         evidence_pairs += f"Answer {idx}: {step['answer']}\n\n"
         
     # Generate the prompt using your external function
-    prompt = get_veracity_prompt(claim=claim_text, evidence_pairs=evidence_pairs.strip())
+    prompt = get_veracity_prompt_robust(claim=claim, evidence_pairs=evidence_pairs.strip())
     
     # Let the Veracity LLM handle the JSON enforcement
-    return veracity_llm.invoke(prompt, row_id=row_id)
+    return await veracity_llm.ainvoke(prompt, row_id=row_id)
 
 # ---------------------------------------------------------------------------
 # Quick test
 # ---------------------------------------------------------------------------
-if __name__ == "__main__":
-    INPUT_CSV  = "data/dev_set.csv"
-    OUTPUT_CSV = "data/corag_results_top_5_steps_3.csv"
-    
+async def main():
     TOP_K = 5
-    NO_OF_STEPS = 3
-    LIMIT = 50  
+    NO_OF_STEPS = 6
+    INPUT_CSV  = "data/dev_set.csv"
+    OUTPUT_CSV = f"data/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
+    
+    LIMIT = 100  
 
     df = pd.read_csv(INPUT_CSV)
     # Create the dictionary to quickly find image paths for the evidence documents
@@ -205,7 +206,7 @@ if __name__ == "__main__":
 
     for i, row in enumerate(tqdm(pending.itertuples(), total=len(pending), desc="CoRAG Processing")):
         # Get raw text claim
-        text_claim = str(row.title) + " " + str(row.content)
+        text_claim = f"Klaim Teks: {row.title} {row.content}"
         
         # Safely extract the 4-digit year for the CoRAG prompt
         date_val = str(getattr(row, "date", ""))
@@ -216,16 +217,16 @@ if __name__ == "__main__":
         claim_visual_section = ""
         
         if claim_image_path:
-            caption = get_cached_claim_caption(claim_image_path, text_claim)
+            caption = await get_cached_claim_caption_async(claim_image_path, text_claim)
             if caption:
-                claim_visual_section = f"\nDeskripsi Visual Gambar: {caption}"
+                claim_visual_section = f"\nKlaim Gambar: {caption}"
         
         # Combine the text and visual description so the LLM has full context
         full_claim_context = text_claim + claim_visual_section
 
         try:
             # 2. RUN CoRAG PIPELINE
-            steps = corag(
+            steps, QAPairs = await corag(
                 claim=full_claim_context, 
                 top_k=TOP_K,
                 year=year_val, 
@@ -234,8 +235,8 @@ if __name__ == "__main__":
             )
             
             # 3. PREDICT VERACITY
-            final_result = predict_veracity(
-                claim_text=full_claim_context,
+            final_result = await predict_veracity(
+                claim=full_claim_context,
                 corag_steps=steps,
                 row_id=str(row.id)
             )
@@ -246,10 +247,13 @@ if __name__ == "__main__":
                 "date":                getattr(row, "date", None),
                 "true_label":          getattr(row, "label", None),
                 "binary_label":        getattr(row, "binary_label", None),
+                "pred_label":          final_result.label,
                 "text_claim":          text_claim,
                 "claim_image_caption": claim_visual_section.strip(),
+                "QA_pairs":          json.dumps(QAPairs, ensure_ascii=False), # Save the Q/A pairs for debugging
                 "corag_steps":         json.dumps(steps, ensure_ascii=False), # Save all Q/A history for debugging
-                "pred_label":          final_result.label,
+                "step_count":         len(steps),
+                "evidence_ids":       json.dumps([step.get("evidence_ids", []) for step in steps]), # Save retrieved evidence IDs   
                 "explanation":         final_result.explanation,
             }
             
@@ -270,3 +274,6 @@ if __name__ == "__main__":
             continue
 
     print(f"\nDone. Processed {processed} rows. Output: {OUTPUT_CSV}")
+
+if __name__ == "__main__":
+    asyncio.run(main())
