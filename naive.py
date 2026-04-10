@@ -1,15 +1,16 @@
 import os
 import json
+import asyncio
 import pandas as pd
 from tqdm.auto import tqdm
 from vector_store import vector_store
 from robust_llm_handler import FatalRateLimitError, VeracityLLMHandler, VerificationResult
 from util import resolve_image_path, get_scenario_config
-from cache_manager import get_cached_claim_caption, get_cached_evidence_caption
+from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
 
 
-def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
-    llm = VeracityLLMHandler()
+llm = VeracityLLMHandler()
+async def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
     config = get_scenario_config(scenario)
 
     # 1. RETRIEVAL STRATEGY
@@ -78,7 +79,7 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
                     ev_context = text_claim
                     
                 # --> FIX: NOW USING THE CACHED FUNCTION <--
-                caption = get_cached_evidence_caption(image_path=pic_path, optional_context=ev_context)
+                caption = await get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
                     formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
@@ -138,7 +139,7 @@ def naive_rag(text_claim: str, claim_image_caption: str, date: str, scenario: in
 # ---------------------------------------------------------------------------
 # Run over dataset
 # ---------------------------------------------------------------------------
-if __name__ == "__main__":
+async def main():
     # --- CHANGE THIS TO TEST DIFFERENT SCENARIOS (1, 3, 5, 6, 8, 9, 11) ---
     SCENARIO = 8
     
@@ -175,11 +176,11 @@ if __name__ == "__main__":
             # 3. CLAIM CAPTIONING STRATEGY (Determined before RAG execution)
             if config["use_claim_cap"] and claim_image_caption_path:
                 # --> FIX: NOW USING THE CACHED FUNCTION <--
-                claim_image_caption = get_cached_claim_caption(claim_image_caption_path, claim)
+                claim_image_caption = await get_cached_claim_caption_async(claim_image_caption_path, claim)
                 claim_visual_section = f"Deskripsi Visual Klaim: {claim_image_caption}\n"
             else:
                 claim_visual_section = ""
-            out = naive_rag(claim, claim_visual_section, date, scenario=SCENARIO, evidence_lookup=evidence_lookup, top_k=TOP_K)
+            out = await naive_rag(claim, claim_visual_section, date, scenario=SCENARIO, evidence_lookup=evidence_lookup, top_k=TOP_K)
             result_row = {
                 "id":                  row.id,
                 "date":                getattr(row, "date", None),
@@ -199,7 +200,7 @@ if __name__ == "__main__":
             pd.DataFrame([result_row]).to_csv(
                 OUTPUT_CSV,
                 mode="a",
-                header=not os.path.exists(OUTPUT_CSV) or processed == 0 and len(done_ids) == 0,
+                header=not os.path.exists(OUTPUT_CSV) or (processed == 0 and len(done_ids) == 0),
                 index=False,
             )
             processed += 1
@@ -213,3 +214,6 @@ if __name__ == "__main__":
             tqdm.write(f"[Skipping Row] Row {row.id} skipped due to unrecoverable error.")
             continue
     print(f"\nDone. Processed {processed} new rows this run. Output: {OUTPUT_CSV}")
+
+if __name__ == "__main__":
+    asyncio.run(main())

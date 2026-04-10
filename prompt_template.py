@@ -58,7 +58,7 @@ These are the provided questions and relevant answers to the question to verify 
 
 Based strictly on the main claim and the question-answers provided, You have to provide:
 
-- label: the label for claim should be "supported" if and only if the Question Answer Pairs specifically support the claim, "refuted" if and only if the Question Answer Pairs specifically refute the claim or "failed": if there is not enough information to answer the claim appropriately.
+- label: the label for claim should be "Supported" if and only if the Question Answer Pairs specifically support the claim, "Refuted" if and only if the Question Answer Pairs specifically refute the claim or "Not Enough Information": if there is not enough information to answer the claim appropriately.
 
 - explanation: and the detailed and elaborate fact-check paragraph.
 

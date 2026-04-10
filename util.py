@@ -71,7 +71,7 @@ def get_evidences_from_row(row):
     return evidence_list
 
 
-async def generate_image_captions_for_evidence(evidence_image_path, optional_context=""):
+async def generate_image_captions_for_evidence_async(evidence_image_path, optional_context=""):
     # Load evidence image as base64
     with open(evidence_image_path, "rb") as f:
         evidence_image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -123,7 +123,7 @@ async def generate_image_captions_for_evidence(evidence_image_path, optional_con
     return await vision_handler.ainvoke(messages)
 
 
-async def generate_image_captions_for_claim(image_path, optional_context=""):
+async def generate_image_captions_for_claim_async(image_path, optional_context=""):
     # Load image as base64
     with open(image_path, "rb") as f:
         image_data = base64.b64encode(f.read()).decode("utf-8")
