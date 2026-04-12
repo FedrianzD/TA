@@ -1,4 +1,5 @@
 import ast
+import json
 import os
 import base64
 import pandas as pd
@@ -13,6 +14,11 @@ def safe_parse(val):
         return ast.literal_eval(str(val)) if val else []
     except:
         return []
+
+def save_row_artifacts(output_dir: str, row_id: str, result_row: dict):
+    os.makedirs(output_dir, exist_ok=True)
+    with open(os.path.join(output_dir, f"{row_id}.json"), "w", encoding="utf-8") as f:
+        json.dump(result_row, f, ensure_ascii=False, indent=4)
 
 def get_evidences_from_dataframe(df):
     """
@@ -83,23 +89,21 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
     evidence_mime_type = mime_map.get(evidence_ext, "image/jpeg")
 
     context_instr = (
-    f"Klaim teks: {optional_context}."
-    if optional_context else
-    "Klaim teks tidak diberikan, fokus hanya pada deskripsi visual bukti."
-    )
+    f"Berikut adalah konteks dari tahap sebelumnya:\n{optional_context}\n\n"
+    "Gunakan konteks ini untuk menentukan detail apa dari screenshot ini yang paling relevan."
+    ) if optional_context else ""
 
     prompt_text = (
-        "Tindak sebagai asisten pemeriksa fakta multimodal. "
-        "Kamu akan melihat sebuah GAMBAR BUKTI (evidence image) dan diberikan konteks berupa teks klaim.\n\n"
-        f"Konteks klaim: {context_instr}\n\n"
-        "Tugasmu adalah mendeskripsikan isi visual dari gambar bukti secara objektif dan menyoroti elemen yang paling relevan "
-        "dengan klaim yang diberikan.\n\n"
-        "Tuliskan deskripsi singkat dalam 1–2 kalimat yang berfokus pada objek, orang, aktivitas, atau situasi yang terlihat "
-        "dan bagaimana elemen tersebut berkaitan secara visual dengan konteks klaim. Perhatikan jika ada tulisan hoax\n\n"
-        "Instruksi ketat:\n"
-        "- Langsung pada inti visual yang relevan.\n"
-        "- Jangan memberikan penilaian benar atau salah.\n"
-        "- Jangan membuat asumsi di luar yang terlihat pada gambar.\n"
+        "Kamu adalah sistem deskripsi gambar untuk pipeline fact-checking otomatis. "
+        "Gambar ini adalah sebuah screenshot yang diambil dari dokumen referensi hasil retrieval "
+        "dan akan digunakan sebagai bukti oleh sistem lain yang tidak dapat melihat gambar.\n\n"
+        f"{context_instr}\n"
+        "Buat deskripsi dalam 2-3 kalimat dalam Bahasa Indonesia yang mencakup:\n"
+        "1. Sumber atau platform screenshot (artikel berita, media sosial, website, dokumen, dll) jika teridentifikasi\n"
+        "2. Informasi, pernyataan, atau data utama yang ditampilkan\n"
+        "3. Teks penting yang terlihat (judul, kutipan, angka, tanggal — kutip secara verbatim)\n\n"
+        "Gunakan bahasa netral dan faktual. "
+        "Jangan menyimpulkan kebenaran atau kepalsuan konten."
     )
 
     messages = [
@@ -134,13 +138,23 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
                 ".gif": "image/gif", ".webp": "image/webp"}
     mime_type = mime_map.get(ext, "image/jpeg")
 
-    optional_instr = f"Berikut adalah klaim yang diberikan bersamaan dengan gambar: '{optional_context}'." if optional_context else ""
-    prompt_text = (
-        "Analisis gambar ini sebagai sebuah KLAIM yang perlu diverifikasi. "
-        f"{optional_instr} \nDeskripsikan secara singkat (1-2 kalimat) apa yang gambar ini klaimkan atau representasikan. Jika ada sebuah judul, perhatikan judul saat membuat deskripsi. Tidak perlu mengulang judul\n\n"
-        "Instruksi: Jangan memberikan penilaian benar/salah sekarang."
-    )
+    optional_instr = (
+    f"Konteks yang diberikan pengguna bersama gambar ini: \"{optional_context}\"\n"
+    "Gunakan konteks ini untuk menentukan detail apa yang paling relevan untuk dideskripsikan."
+    ) if optional_context else ""
 
+    prompt_text = (
+        "Kamu adalah sistem deskripsi gambar untuk pipeline fact-checking otomatis. "
+        "Tugasmu adalah mendeskripsikan gambar ini secara objektif dan faktual "
+        "sehingga sistem lain yang tidak dapat melihat gambar tetap dapat memahami isinya.\n\n"
+        "Buat deskripsi dalam 2-3 kalimat dalam Bahasa Indonesia yang mencakup:\n"
+        "1. Siapa atau apa yang ada dalam gambar (orang, objek, lokasi, kondisi)\n"
+        "2. Apa yang sedang terjadi atau ditampilkan\n"
+        "3. Teks, judul, caption, atau tulisan yang terlihat dalam gambar (jika ada, kutip secara verbatim)\n\n"
+        f"{optional_instr}\n\n"
+        "Gunakan bahasa netral dan deskriptif. "
+        "Jangan menyimpulkan kebenaran atau kepalsuan konten."
+    )
     messages = [
         {
             "role": "user",
