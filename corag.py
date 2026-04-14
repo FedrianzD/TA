@@ -123,7 +123,7 @@ async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: l
     """Returns True if more follow-up questions are needed, False if there is enough information."""
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
-    has_enough_info = response["parsed"].follow_up.strip() == "True"
+    has_enough_info = response["parsed"].follow_up == True
     return not has_enough_info
 
 
@@ -318,8 +318,13 @@ async def main():
     BATCH_SIZE = 10
     INPUT_CSV  = "data/dev_set.csv"
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    FOLDER = f"data/corag"
-    os.makedirs(FOLDER, exist_ok=True)
+    is_content = os.getenv("USE_CONTENT").lower() == "true"
+    if is_content:
+        FOLDER = f"data/corag/content"
+        os.makedirs(FOLDER, exist_ok=True)
+    else:
+        FOLDER = f"data/corag/no_content"
+        os.makedirs(FOLDER, exist_ok=True)
     OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}_{timestamp}.csv"
     ARTIFACTS_DIR = f"{FOLDER}/json_artifacts_top_{TOP_K}_steps_{NO_OF_STEPS}_{timestamp}"
 

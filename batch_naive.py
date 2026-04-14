@@ -1,5 +1,7 @@
+from datetime import datetime
 import os
 import json
+from dotenv import load_dotenv
 import pandas as pd
 import asyncio
 from tqdm.auto import tqdm
@@ -8,6 +10,11 @@ from robust_llm_handler import VeracityLLMHandler, VerificationResult
 from prompt_template import get_veracity_prompt_robust
 from util import resolve_image_path, get_scenario_config, save_row_artifacts
 from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
+
+
+load_dotenv()
+os.environ.pop('SSL_CERT_FILE', None)
+is_content = os.getenv("USE_CONTENT").lower() == "true"
 
 # --- 1. UBAH NAIVE_RAG JADI ASYNC ---
 llm = VeracityLLMHandler() 
@@ -105,6 +112,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         text_claim=text_claim,
         claim_image_caption=claim_image_caption,
         evidences=evidence_combined,
+        raw_evidences=None,
         date_info=date_info,
     )
     # PAKAI AWAIT UNTUK FINAL PREDICTION
@@ -126,7 +134,10 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
 # --- 2. WRAPPER PER ROW ---
 async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR):
     config = get_scenario_config(scenario_num)
-    claim = str(row.title)
+    if is_content:
+        claim = f"{row.title} {row.content}"
+    else:
+        claim = str(row.title)
     date = str(row.date)
     claim_image_path = resolve_image_path(row.picture1_path, "picture-1")
 
@@ -181,14 +192,21 @@ async def main():
     TOP_K = 5
     LIMIT = 100 
     BATCH_SIZE = 8 # (A100 Sweet Spot)
-    
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+
+    if is_content:
+        FOLDER = f"data/naive/content"
+        os.makedirs(FOLDER, exist_ok=True)
+    else:
+        FOLDER = f"data/naive/no_content"
+        os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
     for scenario_num in SCENARIOS:
-        os.makedirs("data/scenario", exist_ok=True)
-        OUTPUT_CSV = f"data/scenario/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
+        os.makedirs(f"{FOLDER}/scenario_{timestamp}", exist_ok=True)
+        OUTPUT_CSV = f"{FOLDER}/scenario_{timestamp}/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
         csv_name = os.path.splitext(os.path.basename(OUTPUT_CSV))[0]
         ARTIFACTS_DIR = os.path.join(os.path.dirname(OUTPUT_CSV), csv_name)
         os.makedirs(ARTIFACTS_DIR, exist_ok=True)
