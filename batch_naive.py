@@ -5,6 +5,7 @@ import asyncio
 from tqdm.auto import tqdm
 from vector_store import vector_store
 from robust_llm_handler import VeracityLLMHandler, VerificationResult
+from prompt_template import get_veracity_prompt_robust
 from util import resolve_image_path, get_scenario_config, save_row_artifacts
 from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
 
@@ -46,7 +47,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         if eid not in docs_by_id: docs_by_id[eid] = []
         docs_by_id[eid].append(doc.page_content)
 
-    evidence_ids = set(docs_by_id.keys())
+    original_ids = set(docs_by_id.keys())
     evidence_claim_image_captions = []
     evidence_sections = []
     evidence_text_only_parts = [] 
@@ -100,34 +101,11 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     #     "4. Berikan explanation singkat berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada bukti yang diberikan.\n"
     #     "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
     # )
-    prompt = (
-        "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n"
-        f"{date_info}"
-        f"--- DATA KLAIM ---\n"
-        f"Teks Klaim: {text_claim}\n"
-        f"{claim_image_caption}\n\n"
-        f"--- DATA BUKTI ---\n"
-        f"{evidence_combined}\n\n"
-        "--- INSTRUCTIONS ---\n"
-        "Think step by step:\n"
-        "1. Carefully interpret the TEXT CLAIM. Ask: what is the actual assertion being made?\n"
-        "   - If the claim is NEGATIVE ('X is not Y'): verify whether the negation holds, not whether X is Y.\n"
-        "   - If the claim is about an EVENT: verify whether the event occurred.\n"
-        "   - If the claim is about a STATEMENT or CLARIFICATION: verify whether that statement/clarification was made.\n"
-        "   - If the claim is a SHORT PHRASE or TITLE: interpret it as a reference to the topic it describes.\n"
-        "2. For NEGATIVE claims: if evidence confirms someone/something else holds the attribute, "
-        "   this SUPPORTS the negative claim about the original subject.\n"
-        "3. Cross-reference the interpreted assertion against each piece of evidence.\n"
-        "4. Consider whether the evidence directly supports, refutes, or is insufficient to verify the claim.\n"
-        "5. Watch for cases where content may be real but used in a misleading or out-of-context manner — this should be labeled 'Refuted'.\n"
-        "6. Do NOT introduce external knowledge. Base your verdict solely on the provided evidence.\n"
-        "7. Conclude with a verdict:\n"
-        "   - 'Supported': Evidence clearly supports the interpreted claim.\n"
-        "   - 'Refuted': Evidence contradicts the claim, or the claim uses real content in a false/misleading context.\n"
-        "   - 'Not Enough Information': Evidence is insufficient to verify the claim.\n\n"
-        "Output a JSON object with exactly two keys:\n"
-        "- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n"
-        "- 'explanation': one concise sentence stating why, referencing the interpreted claim\n"
+    prompt = get_veracity_prompt_robust(
+        text_claim=text_claim,
+        claim_image_caption=claim_image_caption,
+        evidences=evidence_combined,
+        date_info=date_info,
     )
     # PAKAI AWAIT UNTUK FINAL PREDICTION
     result: VerificationResult = await llm.ainvoke(prompt)
@@ -138,16 +116,17 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         "evidence_image_info": evidence_image_info,
         "evidences": docs_by_id,
         "evidences_formatted": evidence_text_formatted,
-        "evidence_ids": evidence_ids,
+        "original_ids": original_ids,
         "evidence_combined": evidence_combined,
         "label": result['parsed'].label,
         "explanation": result['parsed'].explanation,
+        "prompt_used": prompt,
     }
 
 # --- 2. WRAPPER PER ROW ---
 async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR):
     config = get_scenario_config(scenario_num)
-    claim = str(row.title) + str(row.content)
+    claim = str(row.title)
     date = str(row.date)
     claim_image_path = resolve_image_path(row.picture1_path, "picture-1")
 
@@ -169,10 +148,11 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
         "evidence_image_caption": out["evidence_image_info"],
         "evidences":           json.dumps(out["evidences"], ensure_ascii=False),
         "evidence_text_only":  out["evidences_formatted"],
-        "evidence_ids":        json.dumps(list(out["evidence_ids"]), ensure_ascii=False),
+        "original_ids":        json.dumps(list(out["original_ids"]), ensure_ascii=False),
         "evidence_combined":   out["evidence_combined"],
         "pred_label":          out["label"],
         "explanation":         out["explanation"],
+        "prompt_used":         out["prompt_used"],
     }
 
     artifact = {
@@ -184,16 +164,19 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
         "text_claim":          result_row["text_claim"],
         "claim_image_caption": result_row["claim_image_caption"],
         "explanation":         result_row["explanation"],
-        "evidence_ids":        list(out["evidence_ids"]),
+        "original_ids":        list(out["original_ids"]),
         "evidences":           out["evidences"],
         "gold_evidence":       gold_evidence,
+        "prompt_used":         result_row["prompt_used"],
     }
 
     save_row_artifacts(output_dir=ARTIFACTS_DIR, row_id=row.id, result_row=artifact)
+    return result_row
 
 # --- 3. MAIN LOOP DENGAN BATCHING ---
 async def main():
-    SCENARIOS = [1, 3, 5, 6, 8, 9, 11, 14, 15]
+    # SCENARIOS = [1, 3, 5, 6, 8, 9, 11, 14, 15]
+    SCENARIOS = [1, 8, 11]
     INPUT_CSV = "data/dev_set.csv"
     TOP_K = 5
     LIMIT = 100 
@@ -204,6 +187,7 @@ async def main():
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
     for scenario_num in SCENARIOS:
+        os.makedirs("data/scenario", exist_ok=True)
         OUTPUT_CSV = f"data/scenario/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
         csv_name = os.path.splitext(os.path.basename(OUTPUT_CSV))[0]
         ARTIFACTS_DIR = os.path.join(os.path.dirname(OUTPUT_CSV), csv_name)
