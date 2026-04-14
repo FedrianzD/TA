@@ -19,7 +19,7 @@ class VerificationResult(BaseModel):
     )
 
 class FollowUpResult(BaseModel):
-    follow_up: Literal["True", "False"] = Field(
+    follow_up: Literal[True, False] = Field(
         description="Whether a follow-up question is needed based on the current evidence."
     )
 
