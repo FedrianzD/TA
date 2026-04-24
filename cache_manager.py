@@ -2,79 +2,74 @@ import os
 import json
 import hashlib
 import asyncio
-# Import your image captioning functions from your util file
 from util import generate_image_captions_for_evidence_async, generate_image_captions_for_claim_async
 
-# ---------------------------------------------------------------------------
-# Caching System Configuration
-# ---------------------------------------------------------------------------
-claim_lock = asyncio.Lock()
-evidence_lock = asyncio.Lock()
-CLAIM_CACHE_FILE = f"data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json"
-EVIDENCE_CACHE_FILE = f"data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json"
-
-def load_cache(filepath: str) -> dict:
-    """Loads a JSON cache file from disk if it exists."""
-    if os.path.exists(filepath):
-        with open(filepath, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    # print(f"[Cache Manager] No cache found at {filepath}. Starting with an empty cache.")
-    return {}
-
-def save_cache(filepath: str, cache_dict: dict):
-    temp_file = filepath + ".tmp"
-    with open(temp_file, 'w', encoding='utf-8') as f:
-        json.dump(cache_dict, f, indent=4, ensure_ascii=False)
-    os.replace(temp_file, filepath)
-
-# Initialize the caches in memory when this module is imported
-# print("[Cache Manager] Loading caches...")
-# print(f" - Claim Cache: {CLAIM_CACHE_FILE}")
-# print(f" - Evidence Cache: {EVIDENCE_CACHE_FILE}")
-claim_cache = load_cache(CLAIM_CACHE_FILE)
-evidence_cache = load_cache(EVIDENCE_CACHE_FILE)
-
-# ---------------------------------------------------------------------------
-# Main Cache Access Functions
-# ---------------------------------------------------------------------------
-async def get_cached_claim_caption_async(image_path: str, claim_text: str) -> str:
-    """
-    Checks the cache for a claim image caption. 
-    If not found, calls the API and saves the result to the cache.
-    """
-    cache_key = str(image_path)
-    async with claim_lock: # Antre buat ngecek/nulis file
-        if cache_key in claim_cache:
-            return claim_cache[cache_key]
-            
-    caption = await generate_image_captions_for_claim_async(image_path, claim_text)
-    
-    async with claim_lock: # Antre lagi buat simpan
-        claim_cache[cache_key] = caption
-        save_cache(CLAIM_CACHE_FILE, claim_cache)
-    return caption
-
-async def get_cached_evidence_caption_async(image_path: str, optional_context: str) -> str:
-    """
-    Checks the cache for an evidence image caption using a hashed context. 
-    If not found, calls the API and saves the result to the cache.
-    """
-    context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
-    cache_key = f"{image_path}_{context_hash}"
-    
-    async with evidence_lock:
-        if cache_key in evidence_cache:
-            return evidence_cache[cache_key]
+class ImageCacheManager:
+    def __init__(self, claim_cache_file: str, evidence_cache_file: str):
+        """Initialize the cache manager with specific file paths."""
+        self.CLAIM_CACHE_FILE = claim_cache_file
+        self.EVIDENCE_CACHE_FILE = evidence_cache_file
         
-    print(f"[API CALL] Generating Evidence Caption for {image_path}...")
-    caption = await generate_image_captions_for_evidence_async(
-        evidence_image_path=image_path, 
-        optional_context=optional_context
-    )
+        # Each instance gets its own async locks
+        self.claim_lock = asyncio.Lock()
+        self.evidence_lock = asyncio.Lock()
+        
+        # Load caches into memory upon instantiation
+        self.claim_cache = self._load_cache(self.CLAIM_CACHE_FILE)
+        self.evidence_cache = self._load_cache(self.EVIDENCE_CACHE_FILE)
 
-    async with evidence_lock:
-        if cache_key not in evidence_cache:
-            evidence_cache[cache_key] = caption
-            save_cache(EVIDENCE_CACHE_FILE, evidence_cache)
-    
-    return caption
+        self.use_cache = True
+
+    def _load_cache(self, filepath: str) -> dict:
+        """Loads a JSON cache file from disk if it exists."""
+        if os.path.exists(filepath):
+            with open(filepath, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        return {}
+
+    def _save_cache(self, filepath: str, cache_dict: dict):
+        """Safely saves the JSON cache file."""
+        temp_file = filepath + ".tmp"
+        with open(temp_file, 'w', encoding='utf-8') as f:
+            json.dump(cache_dict, f, indent=4, ensure_ascii=False)
+        os.replace(temp_file, filepath)
+
+    async def get_cached_claim_caption_async(self, image_path: str, claim_text: str) -> str:
+        cache_key = str(image_path)
+        
+        if self.use_cache:
+            async with self.claim_lock: 
+                if cache_key in self.claim_cache:
+                    return self.claim_cache[cache_key]
+                
+        caption = await generate_image_captions_for_claim_async(image_path, claim_text)
+        
+        if self.use_cache:
+            async with self.claim_lock: 
+                self.claim_cache[cache_key] = caption
+                self._save_cache(self.CLAIM_CACHE_FILE, self.claim_cache)
+            
+        return caption
+
+    async def get_cached_evidence_caption_async(self, image_path: str, optional_context: str) -> str:
+        context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
+        cache_key = f"{image_path}_{context_hash}"
+        
+        if self.use_cache:
+            async with self.evidence_lock:
+                if cache_key in self.evidence_cache:
+                    return self.evidence_cache[cache_key]
+            
+        print(f"[API CALL] Generating Evidence Caption for {image_path}...")
+        caption = await generate_image_captions_for_evidence_async(
+            evidence_image_path=image_path, 
+            optional_context=optional_context
+        )
+
+        if self.use_cache:
+            async with self.evidence_lock:
+                if cache_key not in self.evidence_cache:
+                    self.evidence_cache[cache_key] = caption
+                    self._save_cache(self.EVIDENCE_CACHE_FILE, self.evidence_cache)
+        
+        return caption
