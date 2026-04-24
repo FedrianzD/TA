@@ -5,9 +5,9 @@ import os
 import pandas as pd
 from tqdm.auto import tqdm
 from dotenv import load_dotenv
-from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
 from vector_store import vector_store
-from robust_llm_handler import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
+# from robust_llm_handler import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
+from llm_factory import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
 from util import resolve_image_path, save_row_artifacts
 from prompt_template import (
     get_initial_prompt,
@@ -15,13 +15,26 @@ from prompt_template import (
     get_followup_query_prompt,
     get_veracity_prompt_robust 
 )
-
+import argparse
+from cache_manager import ImageCacheManager
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
 
 llm = RobustLLMHandler()
 follow_llm = FollowUpLLMHandler()
 veracity_llm = VeracityLLMHandler()
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json",
+#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json"
+# )
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
+#     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
+# )
+cache_manager = ImageCacheManager(
+    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
+    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+)
 
 
 # ---------------------------------------------------------------------------
@@ -31,7 +44,7 @@ veracity_llm = VeracityLLMHandler()
 async def GenerateFirstQuestion(text_claim: str, claim_image_caption: str, date_info: str) -> str:
     prompt = get_initial_prompt(text_claim, claim_image_caption, date_info)
     response = await llm.ainvoke(prompt)
-    return response
+    return response, prompt
 
 async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
     """Retrieve relevant evidence from the vector store and answer the question.
@@ -80,7 +93,7 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
             pic_path = resolve_image_path(pics.get("picture2_path"), "picture-2")
  
             if pic_path:
-                caption = await get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
+                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
  
                 if caption:
                     section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
@@ -101,36 +114,49 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
  
     evidence_combined = "\n\n".join(evidence_sections_formatted)
  
+    # prompt = (
+    #     f"Kamu adalah sistem pengambil informasi untuk pipeline fact-checking otomatis. "
+    #     f"Tugasmu adalah menjawab pertanyaan secara faktual berdasarkan bukti yang diberikan.\n\n"
+    #     f"Pertanyaan: {question}\n\n"
+    #     f"Bukti:\n{evidence_combined}\n\n"
+    #     f"Instruksi:\n"
+    #     f"1. Jawab hanya berdasarkan bukti yang diberikan\n"
+    #     f"2. Jika pertanyaan mengandung nama atau entitas spesifik, sebutkan secara eksplisit dalam jawaban apakah entitas tersebut relevan atau tidak.\n"
+    #     f"3. Jika bukti menyebutkan entitas LAIN yang menjawab pertanyaan, sebutkan juga implikasinya terhadap entitas yang ditanyakan.\n"
+    #     f"4. Jika bukti tidak cukup untuk menjawab, nyatakan 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
+    #     f"5. Jawab dalam 2-3 kalimat. Jangan terlalu singkat.\n\n"
+    #     f"Jawaban:"
+    # )
     prompt = (
-        f"Kamu adalah sistem pengambil informasi untuk pipeline fact-checking otomatis. "
-        f"Tugasmu adalah menjawab pertanyaan secara faktual berdasarkan bukti yang diberikan.\n\n"
-        f"Pertanyaan: {question}\n\n"
-        f"Bukti:\n{evidence_combined}\n\n"
-        f"Instruksi:\n"
-        f"1. Jawab hanya berdasarkan bukti yang diberikan\n"
-        f"2. Jika pertanyaan mengandung nama atau entitas spesifik, sebutkan secara eksplisit dalam jawaban apakah entitas tersebut relevan atau tidak.\n"
-        f"3. Jika bukti menyebutkan entitas LAIN yang menjawab pertanyaan, sebutkan juga implikasinya terhadap entitas yang ditanyakan.\n"
-        f"4. Jika bukti tidak cukup untuk menjawab, nyatakan 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
-        f"5. Jawab dalam 2-3 kalimat. Jangan terlalu singkat.\n\n"
-        f"Jawaban:"
+        f"You are an information retrieval system for an automated fact-checking pipeline. "
+        f"Your task is to answer the question factually based solely on the provided evidence.\n\n"
+        f"Question: {question}\n\n"
+        f"Evidence:\n{evidence_combined}\n\n"
+        f"Instructions:\n"
+        f"1. Answer ONLY using evidence that is directly relevant to the question. Ignore irrelevant evidence entirely.\n"
+        f"2. Do NOT mention or describe evidence that does not answer the question.\n"
+        f"3. If no evidence is relevant to the question, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
+        f"4. Answer in Indonesian in 2-3 sentences. Be direct and concise.\n\n"
+        f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
  
-    return answer, evidence_sections_json, list(original_ids)
+    return answer, evidence_sections_json, list(original_ids), prompt
 
 
 async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: list) -> bool:
     """Returns True if more follow-up questions are needed, False if there is enough information."""
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
-    has_enough_info = response["parsed"].follow_up == True
-    return not has_enough_info
+    has_enough_info = response["parsed"].follow_up is True
+    return not has_enough_info, prompt
 
 
 async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: list) -> str:
     """Generate the next follow-up question based on QA history."""
     prompt = get_followup_query_prompt(text_claim, claim_image_caption, qa_pairs)
-    return await llm.ainvoke(prompt)
+    response = await llm.ainvoke(prompt)
+    return response, prompt
 
 
 async def corag(
@@ -157,7 +183,7 @@ async def corag(
         - steps: list of {question, answer, original_ids, evidences} per iteration
         - all_evidences: deduplicated evidence chunks across all steps
     """
-    Question = await GenerateFirstQuestion(text_claim, claim_image_caption, date_info)
+    Question, first_question_prompt = await GenerateFirstQuestion(text_claim, claim_image_caption, date_info)
     QAPairs = []   # list of (question, answer) — used for prompt context
     steps = []     # full detail: {question, evidences, answer}
     counter = 0
@@ -165,10 +191,24 @@ async def corag(
     followUpNeededList = []
     seen_chunk_keys = set()   # (original_id, evidence_id, chunk_id)
     all_evidences = []  
+    llm_logs = [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": first_question_prompt,
+            "response": Question
+        }
+    ]
 
     while counter < no_of_steps and followUpNeeded:
-        Answer, evidences, original_ids = await VectorQA(Question, top_k=top_k, evidence_lookup=evidence_lookup)
-
+        Answer, evidences, original_ids, vectorqa_prompt = await VectorQA(Question, top_k=top_k, evidence_lookup=evidence_lookup)
+        llm_logs.append({
+            "step": counter + 1,
+            "type": "VectorQA",
+            "question": Question,
+            "prompt": vectorqa_prompt,
+            "response": Answer
+        })
 
         # Deduplicate evidence chunks across steps
         for ev in evidences:
@@ -201,15 +241,28 @@ async def corag(
             "evidences": evidences
         })
  
-        followUpNeeded = await followup_needed(text_claim, claim_image_caption, QAPairs)
+        followUpNeeded, followup_check_prompt = await followup_needed(text_claim, claim_image_caption, QAPairs)
         followUpNeededList.append(followUpNeeded)
+        llm_logs.append({
+            "step": counter + 1,
+            "type": "followup_needed",
+            "prompt": followup_check_prompt,
+            "response": str(followUpNeeded)
+        })
+
  
         if followUpNeeded:
-            Question = await FollowupQuestion(text_claim, claim_image_caption, QAPairs)
+            Question, followup_question_prompt = await FollowupQuestion(text_claim, claim_image_caption, QAPairs)
+            llm_logs.append({
+                "step": counter + 1,
+                "type": "FollowupQuestion",
+                "prompt": followup_question_prompt,
+                "response": Question
+            })
  
         counter += 1
  
-    return steps, all_evidences, followUpNeededList
+    return steps, all_evidences, followUpNeededList, llm_logs
 
 async def predict_veracity(text_claim: str, claim_image_caption: str, corag_steps: list, all_evidences: list, date_info: str = "", row_id: str = "Unknown"):
     """
@@ -236,17 +289,21 @@ async def predict_veracity(text_claim: str, claim_image_caption: str, corag_step
         date_info=date_info
     )
  
-    return await veracity_llm.ainvoke(prompt, row_id=row_id)
+    return await veracity_llm.ainvoke(prompt, row_id=row_id), prompt
 
-async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR):
-    text_claim = f"Klaim Teks: {row.title}"
-    date_val = str(getattr(row, "date", ""))
+async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, is_content=False):
+    if is_content:
+        text_claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
+    else:
+        text_claim = f"Klaim Teks: {row.title}"
+    date = str(row.date)
+    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
 
     claim_image_path = resolve_image_path(getattr(row, "picture1_path", None), "picture-1")
     claim_visual_section = ""
     
     if claim_image_path:
-        caption = await get_cached_claim_caption_async(claim_image_path, text_claim)
+        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
         if caption:
             claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
     
@@ -255,23 +312,33 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR):
         where={"original_id": int(row.id)}
     )
 
-    steps, all_evidences, followUpNeededList = await corag(
+    steps, all_evidences, followUpNeededList, llm_logs = await corag(
         text_claim=full_claim_context,
         claim_image_caption=claim_visual_section.strip(),
         top_k=TOP_K,
-        date_info=date_val,
+        date_info=date_info,
         no_of_steps=NO_OF_STEPS,
         evidence_lookup=evidence_lookup
     )
 
-    final_result = await predict_veracity(
+    final_result, veracity_prompt = await predict_veracity(
         text_claim=full_claim_context,
         claim_image_caption=claim_visual_section.strip(),
         corag_steps=steps,
         all_evidences=all_evidences,
-        date_info=date_val,
+        date_info=date_info,
         row_id=str(row.id)
     )
+
+    llm_logs.append({
+        "step": "final",
+        "type": "predict_veracity",
+        "prompt": veracity_prompt,
+        "response": {
+            "label": final_result['parsed'].label,
+            "explanation": final_result['parsed'].explanation
+        }
+    })
 
     result_row = {
         "id":                  row.id,
@@ -303,6 +370,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR):
         "QA_pairs":            [{"question": step["question"], "answer": step["answer"]} for step in steps],
         "original_ids":        [step.get("original_ids", []) for step in steps],
         "evidences":           [step.get("evidences", []) for step in steps],
+        "llm_logs":            llm_logs,
         "gold_evidence":       gold_evidence,
         "reasoning":           result_row["reasoning"],
     }
@@ -313,20 +381,27 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR):
 
 
 async def main():
+    parser = argparse.ArgumentParser(description="Run CoRAG pipeline.")
+    parser.add_argument("--run_id", type=int, default=1, help="Trial run number")
+    parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
+    parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
+    parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
+    args = parser.parse_args()
+
     TOP_K = 5
     NO_OF_STEPS = 6
-    BATCH_SIZE = 10
+    BATCH_SIZE = 4
     INPUT_CSV  = "data/dev_set.csv"
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    is_content = os.getenv("USE_CONTENT").lower() == "true"
-    if is_content:
-        FOLDER = f"data/corag/content"
-        os.makedirs(FOLDER, exist_ok=True)
-    else:
-        FOLDER = f"data/corag/no_content"
-        os.makedirs(FOLDER, exist_ok=True)
-    OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}_{timestamp}.csv"
-    ARTIFACTS_DIR = f"{FOLDER}/json_artifacts_top_{TOP_K}_steps_{NO_OF_STEPS}_{timestamp}"
+    MAX_RETRIES = 3
+    is_content = args.is_content.lower() == "true"
+    dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
+    safe_model_name = args.model_name.replace("/", "-")
+    base_folder = "content" if is_content else "no_content"
+    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/{base_folder}/{args.batch_timestamp}/run-{args.run_id}"
+    os.makedirs(FOLDER, exist_ok=True)
+    
+    OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
+    ARTIFACTS_DIR = f"{FOLDER}/json_artifacts_top_{TOP_K}_steps_{NO_OF_STEPS}"
 
     LIMIT = 100
 
@@ -347,28 +422,47 @@ async def main():
     rows = list(pending.itertuples())
     processed = 0
 
+    write_header = not (os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0)
+
     for batch_start in tqdm(range(0, len(rows), BATCH_SIZE), desc="Batches"):
-        batch = rows[batch_start : batch_start + BATCH_SIZE]
+        current_batch = rows[batch_start : batch_start + BATCH_SIZE]
+        valid_results = []
+        attempts = 0
 
-        tasks = [
-            process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR)
-            for row in batch
-        ]
+        while current_batch and attempts < MAX_RETRIES:
+            tasks = [
+                process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, is_content)
+                for row in current_batch
+            ]
+            results = await asyncio.gather(*tasks, return_exceptions=True)
 
-        results = await asyncio.gather(*tasks, return_exceptions=True)
+            failed_rows = []
+            for row, result in zip(current_batch, results):
+                if isinstance(result, Exception):
+                    tqdm.write(f"Error on row {row.id} (Attempt {attempts + 1}): {type(result).__name__}: {result}")
+                    failed_rows.append(row)
+                else:
+                    valid_results.append(result)
 
-        for row, result in zip(batch, results):
-            if isinstance(result, Exception):
-                tqdm.write(f"[Error] Row {row.id} skipped: {type(result).__name__}: {result}")
-                continue
-            else:
-                pd.DataFrame([result]).to_csv(
-                    OUTPUT_CSV,
-                    mode="a",
-                    header=not os.path.exists(OUTPUT_CSV) or (processed == 0 and len(done_ids) == 0),
-                    index=False,
-                )
-                processed += 1
+            current_batch = failed_rows
+            attempts += 1
+
+            if current_batch and attempts < MAX_RETRIES:
+                tqdm.write(f"Retrying {len(current_batch)} failed rows... (Attempt {attempts + 1} of {MAX_RETRIES})")
+                await asyncio.sleep(10)
+
+        if current_batch:
+            tqdm.write(f"WARNING: {len(current_batch)} rows failed permanently after {MAX_RETRIES} attempts.")
+
+        if valid_results:
+            pd.DataFrame(valid_results).to_csv(
+                OUTPUT_CSV,
+                mode="a",
+                header=write_header,
+                index=False,
+            )
+            write_header = False
+            processed += len(valid_results)
 
         tqdm.write(f"[Batch] Done {min(batch_start + BATCH_SIZE, len(rows))}/{len(rows)} rows.")
 

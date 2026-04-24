@@ -6,18 +6,29 @@ import pandas as pd
 import asyncio
 from tqdm.auto import tqdm
 from vector_store import vector_store
-from robust_llm_handler import VeracityLLMHandler, VerificationResult
+# from robust_llm_handler import VeracityLLMHandler, VerificationResult
+from llm_factory import VeracityLLMHandler, VerificationResult
 from prompt_template import get_veracity_prompt_robust
 from util import resolve_image_path, get_scenario_config, save_row_artifacts
-from cache_manager import get_cached_claim_caption_async, get_cached_evidence_caption_async
+import argparse
+from cache_manager import ImageCacheManager
 
 
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
-is_content = os.getenv("USE_CONTENT").lower() == "true"
-
-# --- 1. UBAH NAIVE_RAG JADI ASYNC ---
 llm = VeracityLLMHandler() 
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json",
+#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json"
+# )
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_gemma4_e4b.json",
+#     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b.json"
+# )
+cache_manager = ImageCacheManager(
+    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama.json",
+    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama.json"
+)
 
 async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
     config = get_scenario_config(scenario)
@@ -72,7 +83,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
             if pic_path:
                 ev_context = f"{text_claim}\n{claim_image_caption}".strip() if config["ev_cap_context"] == "rich" else text_claim
                 # PAKAI AWAIT DI SINI
-                caption = await get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
+                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
                     formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
@@ -132,19 +143,19 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     }
 
 # --- 2. WRAPPER PER ROW ---
-async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR):
+async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=False):
     config = get_scenario_config(scenario_num)
     if is_content:
-        claim = f"{row.title} {row.content}"
+        claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
     else:
-        claim = str(row.title)
+        claim = f"Klaim Teks: {row.title}"
     date = str(row.date)
     claim_image_path = resolve_image_path(row.picture1_path, "picture-1")
 
     claim_visual_section = ""
     if config["use_claim_cap"] and claim_image_path:
         # AWAIT CACHE
-        caption = await get_cached_claim_caption_async(claim_image_path, claim)
+        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, claim)
         claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
 
     out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, evidence_lookup, TOP_K)
@@ -186,29 +197,38 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
 
 # --- 3. MAIN LOOP DENGAN BATCHING ---
 async def main():
+    # 1. Parse Arguments
+    parser = argparse.ArgumentParser(description="Run Naive RAG pipeline.")
+    parser.add_argument("--run_id", type=int, default=1, help="Trial run number")
+    parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
+    parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
+    parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
+    args = parser.parse_args()
+
     # SCENARIOS = [1, 3, 5, 6, 8, 9, 11, 14, 15]
     SCENARIOS = [1, 8, 11]
     INPUT_CSV = "data/dev_set.csv"
     TOP_K = 5
     LIMIT = 100 
-    BATCH_SIZE = 8 # (A100 Sweet Spot)
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    BATCH_SIZE = 4 # (A100 Sweet Spot)
+    MAX_RETRIES = 3
 
-    if is_content:
-        FOLDER = f"data/naive/content"
-        os.makedirs(FOLDER, exist_ok=True)
-    else:
-        FOLDER = f"data/naive/no_content"
-        os.makedirs(FOLDER, exist_ok=True)
+    # 2. Update Folder Structure
+    is_content = args.is_content.lower() == "true"
+    dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
+    safe_model_name = args.model_name.replace("/", "-")
+    base_folder = "content" if is_content else "no_content"
+    FOLDER = f"data/naive/{safe_model_name}/{dataset_name}/{base_folder}/{args.batch_timestamp}/run-{args.run_id}"
+    os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
     for scenario_num in SCENARIOS:
-        os.makedirs(f"{FOLDER}/scenario_{timestamp}", exist_ok=True)
-        OUTPUT_CSV = f"{FOLDER}/scenario_{timestamp}/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
+        # 3. Streamlined output paths (No need for timestamp in filename anymore)
+        OUTPUT_CSV = f"{FOLDER}/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
         csv_name = os.path.splitext(os.path.basename(OUTPUT_CSV))[0]
-        ARTIFACTS_DIR = os.path.join(os.path.dirname(OUTPUT_CSV), csv_name)
+        ARTIFACTS_DIR = os.path.join(FOLDER, f"json_artifacts_{csv_name}")
         os.makedirs(ARTIFACTS_DIR, exist_ok=True)
         
         # Resume Logic (Handle Empty File Error)
@@ -216,8 +236,10 @@ async def main():
             try:
                 done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
                 print(f"[Resume] Scen {scenario_num}: Skipping {len(done_ids)} rows.")
-            except Exception: done_ids = set()
-        else: done_ids = set()
+            except Exception: 
+                done_ids = set()
+        else: 
+            done_ids = set()
 
         pending = df[~df["id"].isin(done_ids)]
         if LIMIT is not None: pending = pending.head(LIMIT)
@@ -227,24 +249,45 @@ async def main():
 
         # Progres per Batch
         for i in range(0, len(pending_list), BATCH_SIZE):
-            batch = pending_list[i : i + BATCH_SIZE]
-            
-            # GATHER: Kirim 8 baris sekaligus ke vLLM!
-            tasks = [process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR) for row in batch]
-            results = await asyncio.gather(*tasks, return_exceptions=True)
-
+            current_batch = pending_list[i : i + BATCH_SIZE]
             valid_results = []
-            for res in results:
-                if isinstance(res, Exception):
-                    print(f"❌ Error: {res}"); continue
-                valid_results.append(res)
+            attempts = 0
 
+            # NEW LOGIC: Retry loop for the current batch
+            while current_batch and attempts < MAX_RETRIES:
+                tasks = [process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR, is_content) for row in current_batch]
+                results = await asyncio.gather(*tasks, return_exceptions=True)
+
+                failed_rows = []
+                
+                # Pair the original row with its result to see which ones failed
+                for row, res in zip(current_batch, results):
+                    if isinstance(res, Exception):
+                        print(f"❌ Error on row {row.id} (Attempt {attempts + 1}): {res}")
+                        failed_rows.append(row) # Add back to queue
+                    else:
+                        valid_results.append(res) # Success!
+
+                # Update the batch to ONLY contain the rows that failed
+                current_batch = failed_rows
+                attempts += 1
+
+                if current_batch and attempts < MAX_RETRIES:
+                    print(f"🔄 Retrying {len(current_batch)} failed rows... (Attempt {attempts + 1} of {MAX_RETRIES})")
+                    await asyncio.sleep(10) # Give the API/network a brief rest before retrying
+
+            # Final check if any rows failed permanently
+            if current_batch:
+                print(f"⚠️ WARNING: {len(current_batch)} rows failed permanently after {MAX_RETRIES} attempts.")
+
+            # Save whatever valid results we managed to get
             if valid_results:
                 pd.DataFrame(valid_results).to_csv(
                     OUTPUT_CSV, mode="a", 
                     header=not (os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0), 
                     index=False
                 )
+            
             print(f"Scenario {scenario_num}: Finished batch {i//BATCH_SIZE + 1}")
 
 if __name__ == "__main__":
