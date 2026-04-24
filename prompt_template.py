@@ -48,8 +48,8 @@ def get_followup_check_prompt(text_claim, claim_image_caption, answers_list):
     Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?
 
     Respond in JSON with a single field:
-    {{"follow_up": True}} if you have enough information
-    {{"follow_up": False}} if you need more information"""
+    {{"follow_up": true}} if you have enough information
+    {{"follow_up": false}} if you need more information"""
 
 def get_followup_query_prompt(text_claim, claim_image_caption, answers_list):
 #     return f"""You are given an unverified statement and question-answer pairs regarding the claim that needs to be explored. You follow these steps:
