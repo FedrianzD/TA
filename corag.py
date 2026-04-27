@@ -1,12 +1,10 @@
 import asyncio
-from datetime import datetime
 import json
 import os
 import pandas as pd
 from tqdm.auto import tqdm
 from dotenv import load_dotenv
 from vector_store import vector_store
-# from robust_llm_handler import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
 from llm_factory import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
 from util import resolve_image_path, save_row_artifacts
 from prompt_template import (
@@ -114,29 +112,19 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
  
     evidence_combined = "\n\n".join(evidence_sections_formatted)
  
-    # prompt = (
-    #     f"Kamu adalah sistem pengambil informasi untuk pipeline fact-checking otomatis. "
-    #     f"Tugasmu adalah menjawab pertanyaan secara faktual berdasarkan bukti yang diberikan.\n\n"
-    #     f"Pertanyaan: {question}\n\n"
-    #     f"Bukti:\n{evidence_combined}\n\n"
-    #     f"Instruksi:\n"
-    #     f"1. Jawab hanya berdasarkan bukti yang diberikan\n"
-    #     f"2. Jika pertanyaan mengandung nama atau entitas spesifik, sebutkan secara eksplisit dalam jawaban apakah entitas tersebut relevan atau tidak.\n"
-    #     f"3. Jika bukti menyebutkan entitas LAIN yang menjawab pertanyaan, sebutkan juga implikasinya terhadap entitas yang ditanyakan.\n"
-    #     f"4. Jika bukti tidak cukup untuk menjawab, nyatakan 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
-    #     f"5. Jawab dalam 2-3 kalimat. Jangan terlalu singkat.\n\n"
-    #     f"Jawaban:"
-    # )
     prompt = (
         f"You are an information retrieval system for an automated fact-checking pipeline. "
         f"Your task is to answer the question factually based solely on the provided evidence.\n\n"
         f"Question: {question}\n\n"
         f"Evidence:\n{evidence_combined}\n\n"
         f"Instructions:\n"
-        f"1. Answer ONLY using evidence that is directly relevant to the question. Ignore irrelevant evidence entirely.\n"
-        f"2. Do NOT mention or describe evidence that does not answer the question.\n"
-        f"3. If no evidence is relevant to the question, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
-        f"4. Answer in Indonesian in 2-3 sentences. Be direct and concise.\n\n"
+        f"1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n"
+        f"2. Answer the question directly using relevant evidence.\n"
+        f"3. Expose more information from the evidence that is relevant to the question.\n"
+        f"4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
+        f"5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
+        f"6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
+        f"7. Answer in Indonesian. Be informative.\n\n"
         f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
@@ -148,8 +136,11 @@ async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: l
     """Returns True if more follow-up questions are needed, False if there is enough information."""
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
-    has_enough_info = response["parsed"].follow_up is True
-    return not has_enough_info, prompt
+    
+    # Clean, direct boolean assignment
+    needs_more_info = response["parsed"].needs_more_info
+    
+    return needs_more_info, prompt
 
 
 async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: list) -> str:
@@ -307,13 +298,12 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
         if caption:
             claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
     
-    full_claim_context = text_claim + claim_visual_section
     gold_evidence = vector_store.get(
         where={"original_id": int(row.id)}
     )
 
     steps, all_evidences, followUpNeededList, llm_logs = await corag(
-        text_claim=full_claim_context,
+        text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
         top_k=TOP_K,
         date_info=date_info,
@@ -322,7 +312,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
     )
 
     final_result, veracity_prompt = await predict_veracity(
-        text_claim=full_claim_context,
+        text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
         corag_steps=steps,
         all_evidences=all_evidences,
@@ -351,7 +341,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
         "QA_pairs":            json.dumps([{"question": step["question"], "answer": step["answer"]} for step in steps], ensure_ascii=False),
         "step_count":          len(steps),
         "evidences":           json.dumps([step.get("evidences", []) for step in steps], ensure_ascii=False),
-        "original_ids":        json.dumps([step.get("original_ids", []) for step in steps], ensure_ascii=False),
+        "retrieved_original_ids":        json.dumps([step.get("original_ids", []) for step in steps], ensure_ascii=False),
         "reasoning":           final_result['reasoning'],
         "explanation":         final_result['parsed'].explanation,
     }
@@ -368,7 +358,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
         "followUpNeededList":  followUpNeededList,
         "explanation":         result_row["explanation"],
         "QA_pairs":            [{"question": step["question"], "answer": step["answer"]} for step in steps],
-        "original_ids":        [step.get("original_ids", []) for step in steps],
+        "retrieved_original_ids":        [step.get("original_ids", []) for step in steps],
         "evidences":           [step.get("evidences", []) for step in steps],
         "llm_logs":            llm_logs,
         "gold_evidence":       gold_evidence,
@@ -386,12 +376,13 @@ async def main():
     parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
     parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
     parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
+    parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
     args = parser.parse_args()
 
     TOP_K = 5
     NO_OF_STEPS = 6
     BATCH_SIZE = 4
-    INPUT_CSV  = "data/dev_set.csv"
+    INPUT_CSV  = args.data
     MAX_RETRIES = 3
     is_content = args.is_content.lower() == "true"
     dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
@@ -402,11 +393,11 @@ async def main():
     
     OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
     ARTIFACTS_DIR = f"{FOLDER}/json_artifacts_top_{TOP_K}_steps_{NO_OF_STEPS}"
-
-    LIMIT = 100
+    LIMIT = None
 
     df = pd.read_csv(INPUT_CSV)
     evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
+    # df = df[df["id"].isin([545, 1727, 88, 751])]
 
     if os.path.exists(OUTPUT_CSV):
         done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())

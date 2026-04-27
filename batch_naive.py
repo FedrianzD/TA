@@ -159,7 +159,7 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
         claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
 
     out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, evidence_lookup, TOP_K)
-    gold_evidence = vector_store.get(where={"original_id": str(row.id)})
+    gold_evidence = vector_store.get(where={"original_id": row.id})
     result_row =  {
         "id":                  row.id,
         "date":                getattr(row, "date", None),
@@ -170,7 +170,7 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
         "evidence_image_caption": out["evidence_image_info"],
         "evidences":           json.dumps(out["evidences"], ensure_ascii=False),
         "evidence_text_only":  out["evidences_formatted"],
-        "original_ids":        json.dumps(list(out["original_ids"]), ensure_ascii=False),
+        "retrieved_original_ids":        json.dumps(list(out["original_ids"]), ensure_ascii=False),
         "evidence_combined":   out["evidence_combined"],
         "pred_label":          out["label"],
         "explanation":         out["explanation"],
@@ -186,7 +186,7 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
         "text_claim":          result_row["text_claim"],
         "claim_image_caption": result_row["claim_image_caption"],
         "explanation":         result_row["explanation"],
-        "original_ids":        list(out["original_ids"]),
+        "retrieved_original_ids":        list(out["original_ids"]),
         "evidences":           out["evidences"],
         "gold_evidence":       gold_evidence,
         "prompt_used":         result_row["prompt_used"],
@@ -203,13 +203,14 @@ async def main():
     parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
     parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
     parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
+    parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
     args = parser.parse_args()
 
     # SCENARIOS = [1, 3, 5, 6, 8, 9, 11, 14, 15]
     SCENARIOS = [1, 8, 11]
-    INPUT_CSV = "data/dev_set.csv"
+    INPUT_CSV = args.data
     TOP_K = 5
-    LIMIT = 100 
+    LIMIT = None 
     BATCH_SIZE = 4 # (A100 Sweet Spot)
     MAX_RETRIES = 3
 
@@ -226,7 +227,7 @@ async def main():
 
     for scenario_num in SCENARIOS:
         # 3. Streamlined output paths (No need for timestamp in filename anymore)
-        OUTPUT_CSV = f"{FOLDER}/dev_scenario_{scenario_num}_top_{TOP_K}.csv"
+        OUTPUT_CSV = f"{FOLDER}/{dataset_name.split('_')[0]}_scenario_{scenario_num}_top_{TOP_K}.csv"
         csv_name = os.path.splitext(os.path.basename(OUTPUT_CSV))[0]
         ARTIFACTS_DIR = os.path.join(FOLDER, f"json_artifacts_{csv_name}")
         os.makedirs(ARTIFACTS_DIR, exist_ok=True)
