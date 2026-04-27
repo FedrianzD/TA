@@ -12,6 +12,6 @@ embeddings = HuggingFaceEmbeddings(
     cache_folder="hf_cache",
 )
 vector_store = Chroma(
-    persist_directory="./vector_store_chroma",
+    persist_directory="./vector_store_chroma_1000",
     embedding_function=embeddings,
 )

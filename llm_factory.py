@@ -35,9 +35,9 @@ class VerificationResult(BaseModel):
         validation_alias=AliasChoices('explanation', 'description')
     )
 
-class FollowUpResult(BaseModel):
-    follow_up: bool = Field(
-        description="Whether a follow-up question is needed based on the current evidence."
+class InformationCheckResult(BaseModel):
+    needs_more_info: bool = Field(
+        description="True if more follow-up questions are needed to verify the claim. False if there is already enough information to make a verdict."
     )
 
 
@@ -113,13 +113,13 @@ class VLLMFollowUpHandler(BaseStructuredHandler):
             temperature=temperature, max_tokens=1536, seed=42, top_p=0.95,
             response_format={
                 "type": "json_schema",
-                "json_schema": {"name": "FollowUpResult", "schema": FollowUpResult.model_json_schema()}
+                "json_schema": {"name": "InformationCheckResult", "schema": InformationCheckResult.model_json_schema()}
             },
             extra_body={"top_k": 20, "min_p": 0.05, "repetition_penalty": 1.05, "presence_penalty": 1.5, "thinking_token_budget": 1024, "chat_template_kwargs": {"enable_thinking": False}}
         )
 
     def _parse(self, response) -> dict:
-        parsed = FollowUpResult.model_validate_json(response.choices[0].message.content)
+        parsed = InformationCheckResult.model_validate_json(response.choices[0].message.content)
         return {"parsed": parsed, "reasoning": response.choices[0].message.reasoning}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
@@ -235,9 +235,9 @@ class OllamaVeracityHandler(BaseStructuredHandler):
 
 class OllamaFollowUpHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
-        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=256).with_structured_output(FollowUpResult)
+        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=256).with_structured_output(InformationCheckResult)
 
-    def _parse(self, result: FollowUpResult) -> dict:
+    def _parse(self, result: InformationCheckResult) -> dict:
         return {"parsed": result, "reasoning": None}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
@@ -256,7 +256,7 @@ class OllamaFollowUpHandler(BaseStructuredHandler):
 
 class OllamaRobustLLMHandler(BaseTextHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
-        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=1536)
+        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=2048)
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> str:
         while True:
@@ -313,19 +313,57 @@ class OllamaRobustVisionHandler(BaseVisionHandler):
         return lc_messages
 
     def invoke(self, messages: list) -> str:
-        while True:
-            try: return self.llm.invoke(self._build_message(messages)).content.strip()
+        max_retries = 3
+        attempts = 0
+        
+        while attempts < max_retries:
+            try: 
+                result = self.llm.invoke(self._build_message(messages)).content.strip()
+                
+                # Catch the silent failure
+                if not result:
+                    print(f"[Vision Sync Warning] Model returned empty string. Retrying {attempts + 1}/{max_retries}...")
+                    attempts += 1
+                    time.sleep(2)
+                    continue
+                    
+                return result
+                
             except Exception as e:
-                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): time.sleep(5)
-                else: print(f"[Vision Sync Error] {e}"); raise e
+                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): 
+                    time.sleep(5)
+                else: 
+                    print(f"[Vision Sync Error] {e}")
+                    raise e
+                    
+        return "ERROR: Vision model failed to generate a caption after multiple attempts."
 
     async def ainvoke(self, messages: list) -> str:
-        while True:
-            try: return (await self.llm.ainvoke(self._build_message(messages))).content.strip()
+        max_retries = 3
+        attempts = 0
+        
+        while attempts < max_retries:
+            try: 
+                response = await self.llm.ainvoke(self._build_message(messages))
+                result = response.content.strip()
+                
+                # Catch the silent failure
+                if not result:
+                    print(f"[Vision Async Warning] Model returned empty string. Retrying {attempts + 1}/{max_retries}...")
+                    attempts += 1
+                    await asyncio.sleep(2)
+                    continue
+                    
+                return result
+                
             except Exception as e:
-                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): await asyncio.sleep(5)
-                else: print(f"[Vision Async Error] {e}"); raise e
-
+                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): 
+                    await asyncio.sleep(5)
+                else: 
+                    print(f"[Vision Async Error] {e}")
+                    raise e
+                    
+        return "ERROR: Vision model failed to generate a caption after multiple attempts."
 
 # ============================================================================
 # 4. EXPORTED WRAPPER CLASSES (The ones you actually import and use)
