@@ -1,0 +1,2 @@
+ps aux | grep ollama
+pkill -u $USER -9 ollama

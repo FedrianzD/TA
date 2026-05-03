@@ -1,0 +1,44 @@
+export HF_DATASETS_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export HF_HUB_OFFLINE=1
+
+python -m vllm.entrypoints.openai.api_server \
+    --model Qwen/Qwen2.5-14B-Instruct-GPTQ-Int4 \
+    --quantization gptq \
+    --gpu-memory-utilization 0.55 \
+    --max-model-len 16384 \
+    --enforce-eager \
+    --port 8000 &
+
+python -m vllm.entrypoints.openai.api_server \
+    --model Qwen/Qwen2.5-VL-3B-Instruct-AWQ \
+    --quantization awq_marlin \
+    --gpu-memory-utilization 0.30 \
+    --max-model-len 8192 \
+    --enforce-eager \
+    --port 8001 &
+
+source ~/TA2/bin/activate
+
+export VLLM_TEST_FORCE_BITBLAS=0
+export VLLM_USE_TRITON_FLASH_ATTN=0
+python -m vllm.entrypoints.openai.api_server \
+    --model Qwen/Qwen3.5-35B-A3B-GPTQ-Int4 \
+    --quantization gptq_marlin \
+    --trust-remote-code \
+    --dtype bfloat16 \
+    --max-model-len 8192 \
+    --gpu-memory-utilization 0.93 \
+    --port 8000
+
+VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1 python -m vllm.entrypoints.openai.api_server \
+    --model Qwen/Qwen3.5-35B-A3B-GPTQ-Int4 \
+    --quantization gptq_marlin \
+    --trust-remote-code \
+    --reasoning-parser qwen3 \
+    --reasoning-config '{"reasoning_start_str": "<think>", "reasoning_end_str": "I have to give the solution based on the reasoning directly now.</think>"}' \
+    --generation-config vllm \
+    --dtype bfloat16 \
+    --max-model-len 8192 \
+    --gpu-memory-utilization 0.93 \
+    --port 8000
