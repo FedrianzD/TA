@@ -6,7 +6,7 @@ from tqdm.auto import tqdm
 from dotenv import load_dotenv
 from vector_store import vector_store
 from llm_factory import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
-from util import resolve_image_path, save_row_artifacts
+from util import EVIDENCE_LOOKUP, resolve_image_path, save_row_artifacts
 from prompt_template import (
     get_initial_prompt,
     get_followup_check_prompt,
@@ -124,7 +124,7 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
         f"4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
         f"5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
         f"6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
-        f"7. Answer in Indonesian. Be informative.\n\n"
+        f"7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\n"
         f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
@@ -396,8 +396,8 @@ async def main():
     LIMIT = None
 
     df = pd.read_csv(INPUT_CSV)
-    evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
-    # df = df[df["id"].isin([545, 1727, 88, 751])]
+    evidence_lookup = EVIDENCE_LOOKUP
+    # df = df[df["id"].isin([240, 324, 14])]
 
     if os.path.exists(OUTPUT_CSV):
         done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
