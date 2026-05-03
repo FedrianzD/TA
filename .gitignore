@@ -1,6 +1,9 @@
 .env
 *.out
 script
+data/naive
+data/corag
+data/dataset (deprecated)
 data/deprecated
 data/scenario
 data/v6
