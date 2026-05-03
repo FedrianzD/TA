@@ -1,0 +1,55 @@
+================================================================================
+DAFTAR PERINTAH PENTING SLURM (HPC CHEAT SHEET)
+================================================================================
+
+1. MANAJEMEN JOB (SUBMISSION)
+--------------------------------------------------------------------------------
+sbatch <file.sh>      : Mengirim script ke antrean (background).
+srun --pty /bin/bash  : Menjalankan terminal interaktif di node (untuk debug).
+srun <perintah>       : Menjalankan perintah tunggal secara langsung di node.
+salloc                : Memesan resource tanpa langsung menjalankan perintah.
+
+
+Contoh srun untuk GPU:
+srun --partition=short --nodelist=a1 --gres=gpu:1 --pty /bin/bash
+srun --jobid=23663 --pty /bin/bash
+srun --jobid=23872 --overlap --pty /bin/bash
+squeue --start -u fdharma
+pkill -9 -f vllm
+
+source ~/TA2/bin/activate
+
+2. MEMANTAU STATUS (MONITORING)
+--------------------------------------------------------------------------------
+squeue                : Melihat semua job yang sedang mengantre/berjalan.
+squeue -u $USER       : Melihat hanya job milik sendiri.
+squeue -p <partisi>   : Melihat job pada partisi tertentu (misal: short, long).
+sacct                 : Melihat riwayat job yang sudah selesai atau gagal.
+sacct -j <jobid>      : Detail teknis kenapa job berhenti/gagal.
+scontrol show job <id>: Informasi sangat detail tentang job yang sedang berjalan.
+
+3. INFORMASI SISTEM & NODE
+--------------------------------------------------------------------------------
+sinfo                 : Melihat status node (idle, alloc, down, drain).
+sinfo -N -l           : Informasi detail tiap node (CPU, RAM, Fitur).
+scontrol show node <n>: Spesifikasi teknis node tertentu (Model GPU, Memori).
+
+4. PEMBATALAN & MODIFIKASI
+--------------------------------------------------------------------------------
+scancel <jobid>       : Menghentikan job tertentu.
+scancel -u $USER      : Menghentikan SEMUA job milik Anda.
+scancel -t PENDING    : Membatalkan hanya job yang masih mengantre.
+scontrol update jobid=<id> <parameter> : Mengubah parameter job yang mengantre.
+
+5. PENGECEKAN RESOURCE (DI DALAM NODE)
+--------------------------------------------------------------------------------
+nvidia-smi            : Cek penggunaan VRAM dan suhu GPU (jika di node GPU).
+htop                  : Cek penggunaan CPU dan RAM secara real-time.
+df -h                 : Cek sisa kuota penyimpanan (disk usage).
+
+--------------------------------------------------------------------------------
+TIPS:
+- Selalu gunakan 'srun' atau 'sbatch' untuk proses berat (Python/LLM).
+- Jangan menjalankan proses berat di Login Node (mahoni01).
+- Pastikan 'conda activate <env>' sudah dijalankan sebelum eksekusi kode.
+================================================================================
