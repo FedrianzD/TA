@@ -1,7 +1,6 @@
 .env
 *.out
 script
-data
 data/deprecated
 data/scenario
 data/v6
@@ -10,7 +9,7 @@ data/v9
 archive
 hf_cache
 images
-vector_store_chroma
+vector_store_chroma_1000
 vector_store_chroma_new
 vector_store_chroma_500
 __pycache__

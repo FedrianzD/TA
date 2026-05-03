@@ -8,6 +8,10 @@ from llm_factory import RobustVisionHandler
 
 
 vision_handler = RobustVisionHandler()
+df_dev = pd.read_csv('data/dev_set.csv')
+df_test = pd.read_csv('data/test_set.csv')
+df_combined = pd.concat([df_dev, df_test], ignore_index=True)
+EVIDENCE_LOOKUP = df_combined.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
 def safe_parse(val):
     try:
@@ -196,7 +200,6 @@ def resolve_image_path(path_val, pic_dir):
             # print(f"✅ Found: {full}")
             return full
         else:
-            # Debug: Supaya Abang tau persis path mana yang bikin gagal
             print(f"⚠️ File NOT Found at: {full}")
             
     return None

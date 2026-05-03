@@ -214,7 +214,7 @@ class OllamaVeracityHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
             model_name, temperature, port, num_predict=1536
-        ).with_structured_output(VerificationResult)
+        ).with_structured_output(VerificationResult, method="json_mode")
 
     def _parse(self, result: VerificationResult) -> dict:
         return {"parsed": result, "reasoning": None}

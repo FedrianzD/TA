@@ -9,7 +9,7 @@ from vector_store import vector_store
 # from robust_llm_handler import VeracityLLMHandler, VerificationResult
 from llm_factory import VeracityLLMHandler, VerificationResult
 from prompt_template import get_veracity_prompt_robust
-from util import resolve_image_path, get_scenario_config, save_row_artifacts
+from util import resolve_image_path, get_scenario_config, save_row_artifacts, EVIDENCE_LOOKUP
 import argparse
 from cache_manager import ImageCacheManager
 
@@ -223,7 +223,8 @@ async def main():
     os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
-    evidence_lookup = df.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
+    evidence_lookup = EVIDENCE_LOOKUP
+    # df = df[df["id"].isin([36, 813, 197, 78, 392, 191, 179, 127, 874, 13, 868, 188, 5, 4162, 3719, 132, 154, 99, 28, 1598, 3727, 131, 31, 32, 423, 34, 4067, 829, 427, 58, 10, 3896, 44, 830, 820, 2012, 111, 838, 1, 146, 89, 273, 697, 124, 72])]
 
     for scenario_num in SCENARIOS:
         # 3. Streamlined output paths (No need for timestamp in filename anymore)
