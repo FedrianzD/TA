@@ -11,7 +11,6 @@ vision_handler = RobustVisionHandler()
 df_dev = pd.read_csv('data/dev_set.csv')
 df_test = pd.read_csv('data/test_set.csv')
 df_combined = pd.concat([df_dev, df_test], ignore_index=True)
-EVIDENCE_LOOKUP = df_combined.set_index("id")[["picture1_path", "picture2_path"]].to_dict("index")
 
 def safe_parse(val):
     try:
@@ -93,21 +92,24 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
     evidence_mime_type = mime_map.get(evidence_ext, "image/jpeg")
 
     context_instr = (
-    f"Berikut adalah konteks dari tahap sebelumnya:\n{optional_context}\n\n"
-    "Gunakan konteks ini untuk menentukan detail apa dari screenshot ini yang paling relevan."
+        f"Investigation Context: \"{optional_context}\"\n"
+        "Use this context to identify which parts of this image are most relevant to the claim being verified."
     ) if optional_context else ""
 
     prompt_text = (
-        "Kamu adalah sistem deskripsi gambar untuk pipeline fact-checking otomatis. "
-        "Gambar ini adalah sebuah screenshot yang diambil dari dokumen referensi hasil retrieval "
-        "dan akan digunakan sebagai bukti oleh sistem lain yang tidak dapat melihat gambar.\n\n"
+        "You are an image captioning system for an automated fact-checking pipeline. "
+        "Your task is to describe this 'Evidence Image' to provide factual grounding for a downstream system.\n\n"
         f"{context_instr}\n"
-        "Buat deskripsi dalam 2-3 kalimat dalam Bahasa Indonesia yang mencakup:\n"
-        "1. Sumber atau platform screenshot (artikel berita, media sosial, website, dokumen, dll) jika teridentifikasi\n"
-        "2. Informasi, pernyataan, atau data utama yang ditampilkan\n"
-        "3. Teks penting yang terlihat (judul, kutipan, angka, tanggal — kutip secara verbatim)\n\n"
-        "Gunakan bahasa netral dan faktual. "
-        "Jangan menyimpulkan kebenaran atau kepalsuan konten."
+        "Create a concise 2-3 sentence description in Bahasa Indonesia covering:\n"
+        "1. Identify the medium e.g., news article, official document, social media post and the specific source/platform.\n"
+        "2. Highlight specific dates, names, locations, or numrical data points that serve as evidence.\n"
+        "3. Important visible text (titles, quotes, numbers, dates — quote them verbatim).\n\n"
+        "**Strict Guidelines:**\n"
+        "- Write the description in Bahasa Indonesia.\n"
+        "- Use neutral and factual language.\n"
+        "- Do not conclude whether the content is true or false.\n"
+        "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
+        "- Do not translate the text found within the image; quote it verbatim."
     )
 
     messages = [
@@ -142,22 +144,25 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
                 ".gif": "image/gif", ".webp": "image/webp"}
     mime_type = mime_map.get(ext, "image/jpeg")
 
-    optional_instr = (
-    f"Konteks yang diberikan pengguna bersama gambar ini: \"{optional_context}\"\n"
-    "Gunakan konteks ini untuk menentukan detail apa yang paling relevan untuk dideskripsikan."
+    context_instr = (
+        f"Investigation Context: \"{optional_context}\"\n"
+        "Use this context to focus on the elements that represent the core claim."
     ) if optional_context else ""
 
     prompt_text = (
-        "Kamu adalah sistem deskripsi gambar untuk pipeline fact-checking otomatis. "
-        "Tugasmu adalah mendeskripsikan gambar ini secara objektif dan faktual "
-        "sehingga sistem lain yang tidak dapat melihat gambar tetap dapat memahami isinya.\n\n"
-        "Buat deskripsi dalam 2-3 kalimat dalam Bahasa Indonesia yang mencakup:\n"
-        "1. Siapa atau apa yang ada dalam gambar (orang, objek, lokasi, kondisi)\n"
-        "2. Apa yang sedang terjadi atau ditampilkan\n"
-        "3. Teks, judul, caption, atau tulisan yang terlihat dalam gambar (jika ada, kutip secara verbatim)\n\n"
-        f"{optional_instr}\n\n"
-        "Gunakan bahasa netral dan deskriptif. "
-        "Jangan menyimpulkan kebenaran atau kepalsuan konten."
+        "You are an image captioning system for an automated fact-checking pipeline. "
+        "Your task is to describe this 'Claim Image' (the image making an assertion) "
+        "so a downstream system can understand the message being presented.\n\n"
+        f"{context_instr}\n"
+        "Create a concise 2-3 sentence description in Bahasa Indonesia covering:\n"
+        "1. Who or what is the main focus, and what narrative or claim is being presented?\n"
+        "2. Describe any provocative text overlays or emotional framing.\n"
+        "3. Quote the main headline, caption, or relevant text in the image exactly as written.\n\n"
+        "**Strict Guidelines:**\n"
+        "- Write the description in Bahasa Indonesia.\n"
+        "- Remain objective. Describe the claim being made without judging its validity.\n"
+        "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
+        "- Do not translate the text found within the image; quote it verbatim."
     )
     messages = [
         {

@@ -6,7 +6,7 @@ from tqdm.auto import tqdm
 from dotenv import load_dotenv
 from vector_store import vector_store
 from llm_factory import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler
-from util import EVIDENCE_LOOKUP, resolve_image_path, save_row_artifacts
+from util import resolve_image_path, save_row_artifacts
 from prompt_template import (
     get_initial_prompt,
     get_followup_check_prompt,
@@ -39,12 +39,12 @@ cache_manager = ImageCacheManager(
 # Helper functions
 # ---------------------------------------------------------------------------
 
-async def GenerateFirstQuestion(text_claim: str, claim_image_caption: str, date_info: str) -> str:
+async def GenerateFirstQuestion(text_claim: str, claim_image_caption: str, date_info: str) -> tuple:
     prompt = get_initial_prompt(text_claim, claim_image_caption, date_info)
     response = await llm.ainvoke(prompt)
     return response, prompt
 
-async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple:
+async def VectorQA(question: str, top_k: int = 5) -> tuple:
     """Retrieve relevant evidence from the vector store and answer the question.
  
     Returns:
@@ -58,11 +58,16 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
         original_id = doc.metadata.get("original_id")
         evidence_id = doc.metadata.get("evidence_id")
         chunk_id = doc.metadata.get("chunk_id")
+        pic_paths = doc.metadata.get("picture2_path", [])
  
         key = (original_id, evidence_id)
         if key not in docs_by_key:
-            docs_by_key[key] = []
-        docs_by_key[key].append({
+            docs_by_key[key] = {
+                "chunks": [],
+                "picture2_path": pic_paths
+            }
+        
+        docs_by_key[key]["chunks"].append({
             "chunk_id": chunk_id,
             "text": doc.page_content
         })
@@ -72,40 +77,47 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
     evidence_sections_json = []
     evidence_counter = 1
  
-    for (original_id, evidence_id), chunks in docs_by_key.items():
-        # --- Formatted version (for LLM) ---
-        section_parts = [f"=== BUKTI {evidence_counter} ==="]
- 
-        # --- JSON version (for debugging) ---
+    for (original_id, evidence_id), data in docs_by_key.items():
+        chunks = data["chunks"]
+        pic_paths = data["picture2_path"]
+
+        # Inisialisasi Log JSON untuk debugging
         evidence_json = {
             "evidence_index": evidence_counter,
             "original_id": original_id,
             "evidence_id": evidence_id,
+            "resolved_image_path": None,
             "image_caption": None,
             "chunks": []
         }
  
+        section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
         # Evidence image captioning
-        if evidence_lookup:
-            pics = evidence_lookup.get(original_id, {})
-            pic_path = resolve_image_path(pics.get("picture2_path"), "picture-2")
+        if pic_paths:
+            pic_path = resolve_image_path(pic_paths, "picture-2")
+            evidence_json["resolved_image_path"] = pic_path
  
             if pic_path:
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
  
                 if caption:
-                    section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
+                    section_parts.append(f"  <visual_description>{caption}</visual_description>")
                     evidence_json["image_caption"] = caption
  
         # Text chunks
-        section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
+        section_parts.append("  <text_chunks>")
         for chunk in chunks:
-            section_parts.append(f"[{evidence_counter}.{chunk['chunk_id']}] {chunk['text']}")
+            display_id = f"{evidence_counter}.{chunk['chunk_id']}"
+            section_parts.append(f"    <chunk id='{display_id}'>{chunk['text']}</chunk>")
+            
             evidence_json["chunks"].append({
-                "chunk_id": chunk["chunk_id"],
-                "text": chunk["text"]
+                "chunk_id": display_id,
+                "text": chunk['text']
             })
  
+        section_parts.append("  </text_chunks>")
+        section_parts.append("</evidence>")
+        
         evidence_sections_formatted.append("\n".join(section_parts))
         evidence_sections_json.append(evidence_json)
         evidence_counter += 1
@@ -118,13 +130,12 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
         f"Question: {question}\n\n"
         f"Evidence:\n{evidence_combined}\n\n"
         f"Instructions:\n"
-        f"1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n"
-        f"2. Answer the question directly using relevant evidence.\n"
-        f"3. Expose more information from the evidence that is relevant to the question.\n"
-        f"4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
-        f"5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
-        f"6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
-        f"7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\n"
+        f"1. Answer the question directly using relevant evidence.\n"
+        f"2. Do not talk about what is available as evidence. Only answer what is asked.\n"
+        # f"3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
+        f"3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
+        # f"5. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
+        f"4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\n"
         f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
@@ -132,8 +143,8 @@ async def VectorQA(question: str, top_k: int = 5, evidence_lookup=None) -> tuple
     return answer, evidence_sections_json, list(original_ids), prompt
 
 
-async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: list) -> bool:
-    """Returns True if more follow-up questions are needed, False if there is enough information."""
+async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: list) -> tuple:
+    """Returns True if more follow-up questions are needed, False if there is enough information. Also returns the prompt used for logging."""
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
     
@@ -143,8 +154,8 @@ async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: l
     return needs_more_info, prompt
 
 
-async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: list) -> str:
-    """Generate the next follow-up question based on QA history."""
+async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: list) -> tuple:
+    """Generate the next follow-up question based on QA history. Also returns the prompt used for logging."""
     prompt = get_followup_query_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await llm.ainvoke(prompt)
     return response, prompt
@@ -156,7 +167,6 @@ async def corag(
     top_k: int = 5,
     date_info: str = "",
     no_of_steps: int = 3,
-    evidence_lookup: dict = None,
 ) -> list:
     """
     Chain of RAG (CoRAG) – Algorithm 1.
@@ -167,12 +177,13 @@ async def corag(
         top_k:           Number of evidence chunks to retrieve per step.
         date_info:       Date information used to frame questions.
         no_of_steps:     Maximum number of QA iterations.
-        evidence_lookup: A dictionary mapping original_ids to their image details.
  
     Returns:
         (steps, all_evidences)
         - steps: list of {question, answer, original_ids, evidences} per iteration
         - all_evidences: deduplicated evidence chunks across all steps
+        - followUpNeededList: list of booleans indicating if more follow-up was needed after each step
+        - llm_logs: list of {step, type, prompt, response} for all
     """
     Question, first_question_prompt = await GenerateFirstQuestion(text_claim, claim_image_caption, date_info)
     QAPairs = []   # list of (question, answer) — used for prompt context
@@ -192,7 +203,7 @@ async def corag(
     ]
 
     while counter < no_of_steps and followUpNeeded:
-        Answer, evidences, original_ids, vectorqa_prompt = await VectorQA(Question, top_k=top_k, evidence_lookup=evidence_lookup)
+        Answer, evidences, original_ids, vectorqa_prompt = await VectorQA(Question, top_k=top_k)
         llm_logs.append({
             "step": counter + 1,
             "type": "VectorQA",
@@ -258,7 +269,9 @@ async def corag(
 async def predict_veracity(text_claim: str, claim_image_caption: str, corag_steps: list, all_evidences: list, date_info: str = "", row_id: str = "Unknown"):
     """
     Formats the CoRAG QA history and raw deduplicated evidence, then calls the Veracity LLM.
-    Returns dict with 'parsed' (VerificationResult) and 'reasoning'.
+    Returns 
+    - dict with 'parsed' (VerificationResult) and 'reasoning'.
+    - the final prompt used for veracity prediction (for logging/artifact purposes).
     """
     # QA pairs as reasoning trail
     evidence_pairs = ""
@@ -282,13 +295,13 @@ async def predict_veracity(text_claim: str, claim_image_caption: str, corag_step
  
     return await veracity_llm.ainvoke(prompt, row_id=row_id), prompt
 
-async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, is_content=False):
+async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
     if is_content:
         text_claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
     else:
         text_claim = f"Klaim Teks: {row.title}"
     date = str(row.date)
-    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
+    date_info = f"{date}\n" if date else ""
 
     claim_image_path = resolve_image_path(getattr(row, "picture1_path", None), "picture-1")
     claim_visual_section = ""
@@ -296,7 +309,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
     if claim_image_path:
         caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
         if caption:
-            claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
+            claim_visual_section = f"{caption}"
     
     gold_evidence = vector_store.get(
         where={"original_id": int(row.id)}
@@ -308,7 +321,6 @@ async def process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, i
         top_k=TOP_K,
         date_info=date_info,
         no_of_steps=NO_OF_STEPS,
-        evidence_lookup=evidence_lookup
     )
 
     final_result, veracity_prompt = await predict_veracity(
@@ -396,7 +408,6 @@ async def main():
     LIMIT = None
 
     df = pd.read_csv(INPUT_CSV)
-    evidence_lookup = EVIDENCE_LOOKUP
     # df = df[df["id"].isin([240, 324, 14])]
 
     if os.path.exists(OUTPUT_CSV):
@@ -422,7 +433,7 @@ async def main():
 
         while current_batch and attempts < MAX_RETRIES:
             tasks = [
-                process_row(row, TOP_K, NO_OF_STEPS, evidence_lookup, ARTIFACTS_DIR, is_content)
+                process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content)
                 for row in current_batch
             ]
             results = await asyncio.gather(*tasks, return_exceptions=True)
