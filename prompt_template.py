@@ -10,7 +10,7 @@ def get_initial_prompt(text_claim, claim_image_caption, date_info=""):
     </visual_context>
 
     <date_info>
-    {date_info}
+    Claim was made before {date_info}
     </date_info>
 
     Instructions:
@@ -117,7 +117,7 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_e
     # )
     prompt = (
         "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n"
-        f"{date_info}\n\n"
+        f"Claim was made before {date_info}\n\n"
         
         "<claim>\n"
         f"{text_claim}\n"
@@ -127,9 +127,9 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_e
         f"{claim_image_caption}\n"
         "</visual_context>\n\n"
         
-        "<evidence>\n"
+        "<evidences>\n"
         f"{evidences}\n"
-        "</evidence>\n\n"
+        "</evidences>\n\n"
         
         "--- INSTRUCTIONS ---\n"
         "Think step by step using strict logical evaluation:\n"

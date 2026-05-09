@@ -9,7 +9,7 @@ from vector_store import vector_store
 # from robust_llm_handler import VeracityLLMHandler, VerificationResult
 from llm_factory import VeracityLLMHandler, VerificationResult
 from prompt_template import get_veracity_prompt_robust
-from util import resolve_image_path, get_scenario_config, save_row_artifacts, EVIDENCE_LOOKUP
+from util import resolve_image_path, get_scenario_config, save_row_artifacts
 import argparse
 from cache_manager import ImageCacheManager
 
@@ -30,7 +30,7 @@ cache_manager = ImageCacheManager(
     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama.json"
 )
 
-async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, scenario: int, evidence_lookup: dict = None, top_k: int = 5) -> dict:
+async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, scenario: int, top_k: int = 5) -> dict:
     config = get_scenario_config(scenario)
 
     # --- RETRIEVAL STRATEGY (Tetap Sync karena vector_store biasanya cepat) ---
@@ -59,50 +59,83 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         query = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{text_claim}"
         docs = vector_store.similarity_search(query, k=top_k)
 
-    docs_by_id = {}
+    docs_by_key = {}
     for doc in docs:
-        eid = doc.metadata.get("original_id")
-        if eid not in docs_by_id: docs_by_id[eid] = []
-        docs_by_id[eid].append(doc.page_content)
+        original_id = doc.metadata.get("original_id")
+        evidence_id = doc.metadata.get("evidence_id")
+        # Ensure we get the picture list we embedded during ingestion
+        pic_paths = doc.metadata.get("picture2_path", []) 
 
-    original_ids = set(docs_by_id.keys())
-    evidence_claim_image_captions = []
+        # The Composite Key: Group only if both match
+        key = (original_id, evidence_id)
+        
+        if key not in docs_by_key:
+            docs_by_key[key] = {
+                "chunks": [],
+                "picture2_paths": pic_paths
+            }
+        
+        # Store both the text and its original chunk_id from metadata
+        docs_by_key[key]["chunks"].append({
+            "chunk_id": doc.metadata.get("chunk_id"),
+            "text": doc.page_content
+        })
+
     evidence_sections = []
-    evidence_text_only_parts = [] 
+    evidence_sections_json = []
     evidence_counter = 1 
     
-    # --- EVIDENCE CAPTIONING ---
-    for eid, chunks in docs_by_id.items():
-        section_parts = [f"=== BUKTI {evidence_counter} ==="]
-        text_only_section = [f"=== TEKS BUKTI {evidence_counter} (ID: {eid}) ==="]
+    # --- EVIDENCE PROCESSING & XML FORMATTING ---
+    for (original_id, evidence_id), data in docs_by_key.items():
+        chunks_data = data["chunks"]
+        pic_paths = data["picture2_paths"]
         
-        if evidence_lookup and config["ev_cap_context"] != "off":
-            pics = evidence_lookup.get(eid, {})
-            pic_path = resolve_image_path(pics.get("picture2_path"), "picture-2")
+        # Initialize JSON log for this specific evidence unit
+        evidence_json = {
+            "evidence_index": evidence_counter,
+            "original_id": original_id,
+            "evidence_id": evidence_id, # Added to log
+            "resolved_image_path": None,
+            "image_caption": None,
+            "chunks": []
+        }
+
+        # Start XML Tag
+        section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
+        
+        # Image Captioning
+        if config.get("ev_cap_context") != "off" and pic_paths:
+            pic_path = resolve_image_path(pic_paths, "picture-2") # Handles list or str
+            evidence_json["resolved_image_path"] = pic_path
             
             if pic_path:
                 ev_context = f"{text_claim}\n{claim_image_caption}".strip() if config["ev_cap_context"] == "rich" else text_claim
-                # PAKAI AWAIT DI SINI
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
-                    formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
-                    evidence_claim_image_captions.append(formatted_caption)
-                    section_parts.append(formatted_caption)
+                    section_parts.append(f"  <evidence_visual_description>{caption}</evidence_visual_description>")
+                    evidence_json["image_caption"] = caption
+
+        # Text Chunks
+        section_parts.append("  <text_chunks>")
+        for chunk_item in chunks_data:
+            # We use the internal chunk_id for the sub-index
+            display_id = f"{evidence_counter}.{chunk_item['chunk_id']}"
+            section_parts.append(f"    <chunk id='{display_id}'>{chunk_item['text']}</chunk>")
+            
+            evidence_json["chunks"].append({
+                "chunk_id": display_id,
+                "text_content": chunk_item['text']
+            })
         
-        section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
-        for j, chunk in enumerate(chunks, 1):
-            section_parts.append(f"[{evidence_counter}.{j}] {chunk}")
-            text_only_section.append(f"[{evidence_counter}.{j}] {chunk}")
+        section_parts.append("  </text_chunks>")
+        section_parts.append("</evidence>")
             
         evidence_sections.append("\n".join(section_parts))
-        evidence_text_only_parts.append("\n".join(text_only_section))
+        evidence_sections_json.append(evidence_json) 
         evidence_counter += 1
 
-    evidence_combined = "\n\n".join(evidence_sections) 
-    evidence_image_info = "\n".join(evidence_claim_image_captions) if evidence_claim_image_captions else "Tidak ada gambar bukti."
-    evidence_text_formatted = "\n\n---\n\n".join(evidence_text_only_parts) if evidence_text_only_parts else "Tidak ada teks bukti."
-    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
+    evidence_combined = "\n\n".join(evidence_sections)
     
     # prompt = (
     #     f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim dengan membandingkan input klaim terhadap bukti yang tersedia.\n\n"
@@ -124,7 +157,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         claim_image_caption=claim_image_caption,
         evidences=evidence_combined,
         raw_evidences=None,
-        date_info=date_info,
+        date_info=date,
     )
     # PAKAI AWAIT UNTUK FINAL PREDICTION
     result: VerificationResult = await llm.ainvoke(prompt)
@@ -132,10 +165,8 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     return {
         "text_claim": text_claim,
         "claim_image_caption": claim_image_caption,
-        "evidence_image_info": evidence_image_info,
-        "evidences": docs_by_id,
-        "evidences_formatted": evidence_text_formatted,
-        "original_ids": original_ids,
+        "original_ids": list(set(k[0] for k in docs_by_key.keys())),
+        "evidences": evidence_sections_json,
         "evidence_combined": evidence_combined,
         "label": result['parsed'].label,
         "explanation": result['parsed'].explanation,
@@ -143,7 +174,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     }
 
 # --- 2. WRAPPER PER ROW ---
-async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=False):
+async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=False):
     config = get_scenario_config(scenario_num)
     if is_content:
         claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
@@ -154,25 +185,22 @@ async def process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS
 
     claim_visual_section = ""
     if config["use_claim_cap"] and claim_image_path:
-        # AWAIT CACHE
         caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, claim)
-        claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
+        claim_visual_section = f"{caption}"
 
-    out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, evidence_lookup, TOP_K)
+    out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, TOP_K)
     gold_evidence = vector_store.get(where={"original_id": row.id})
     result_row =  {
         "id":                  row.id,
         "date":                getattr(row, "date", None),
         "true_label":          getattr(row, "label", None),
         "binary_label":        getattr(row, "binary_label", None),
+        "pred_label":          out["label"],
         "text_claim":          out["text_claim"],
         "claim_image_caption": out["claim_image_caption"],
-        "evidence_image_caption": out["evidence_image_info"],
         "evidences":           json.dumps(out["evidences"], ensure_ascii=False),
-        "evidence_text_only":  out["evidences_formatted"],
         "retrieved_original_ids":        json.dumps(list(out["original_ids"]), ensure_ascii=False),
         "evidence_combined":   out["evidence_combined"],
-        "pred_label":          out["label"],
         "explanation":         out["explanation"],
         "prompt_used":         out["prompt_used"],
     }
@@ -223,7 +251,7 @@ async def main():
     os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
-    evidence_lookup = EVIDENCE_LOOKUP
+    # df = df[df["id"].isin([36])]
     # df = df[df["id"].isin([36, 813, 197, 78, 392, 191, 179, 127, 874, 13, 868, 188, 5, 4162, 3719, 132, 154, 99, 28, 1598, 3727, 131, 31, 32, 423, 34, 4067, 829, 427, 58, 10, 3896, 44, 830, 820, 2012, 111, 838, 1, 146, 89, 273, 697, 124, 72])]
 
     for scenario_num in SCENARIOS:
@@ -257,7 +285,7 @@ async def main():
 
             # NEW LOGIC: Retry loop for the current batch
             while current_batch and attempts < MAX_RETRIES:
-                tasks = [process_row_async(row, evidence_lookup, scenario_num, TOP_K, ARTIFACTS_DIR, is_content) for row in current_batch]
+                tasks = [process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content) for row in current_batch]
                 results = await asyncio.gather(*tasks, return_exceptions=True)
 
                 failed_rows = []
