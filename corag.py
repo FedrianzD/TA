@@ -91,7 +91,8 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
             "chunks": []
         }
  
-        section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
+        # section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
+        section_parts = [f"=== BUKTI {evidence_counter} ==="]
         # Evidence image captioning
         if pic_paths:
             pic_path = resolve_image_path(pic_paths, "picture-2")
@@ -101,22 +102,25 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
  
                 if caption:
-                    section_parts.append(f"  <visual_description>{caption}</visual_description>")
+                    # section_parts.append(f"  <visual_description>{caption}</visual_description>")
+                    section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
                     evidence_json["image_caption"] = caption
  
         # Text chunks
-        section_parts.append("  <text_chunks>")
+        # section_parts.append("  <text_chunks>")
+        section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
         for chunk in chunks:
             display_id = f"{evidence_counter}.{chunk['chunk_id']}"
-            section_parts.append(f"    <chunk id='{display_id}'>{chunk['text']}</chunk>")
+            # section_parts.append(f"    <chunk id='{display_id}'>{chunk['text']}</chunk>")
+            section_parts.append(f"[{display_id}] {chunk['text']}")
             
             evidence_json["chunks"].append({
                 "chunk_id": display_id,
                 "text": chunk['text']
             })
  
-        section_parts.append("  </text_chunks>")
-        section_parts.append("</evidence>")
+        # section_parts.append("  </text_chunks>")
+        # section_parts.append("</evidence>")
         
         evidence_sections_formatted.append("\n".join(section_parts))
         evidence_sections_json.append(evidence_json)
@@ -131,11 +135,12 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
         f"Evidence:\n{evidence_combined}\n\n"
         f"Instructions:\n"
         f"1. Answer the question directly using relevant evidence.\n"
-        f"2. Do not talk about what is available as evidence. Only answer what is asked.\n"
-        # f"3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
-        f"3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
-        # f"5. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
-        f"4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\n"
+        f"2. Only answer what is asked.\n"
+        f"3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n"
+        f"4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n"
+        f"5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
+        f"6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
+        f"7. Answer in Indonesian, concise, maximum 3 sentences.\n\n"
         f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
@@ -301,7 +306,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
     else:
         text_claim = f"Klaim Teks: {row.title}"
     date = str(row.date)
-    date_info = f"{date}\n" if date else ""
+    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
 
     claim_image_path = resolve_image_path(getattr(row, "picture1_path", None), "picture-1")
     claim_visual_section = ""
@@ -309,7 +314,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
     if claim_image_path:
         caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
         if caption:
-            claim_visual_section = f"{caption}"
+            claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
     
     gold_evidence = vector_store.get(
         where={"original_id": int(row.id)}

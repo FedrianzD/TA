@@ -85,7 +85,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     evidence_sections_json = []
     evidence_counter = 1 
     
-    # --- EVIDENCE PROCESSING & XML FORMATTING ---
+    # --- EVIDENCE PROCESSING ---
     for (original_id, evidence_id), data in docs_by_key.items():
         chunks_data = data["chunks"]
         pic_paths = data["picture2_paths"]
@@ -101,8 +101,9 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         }
 
         # Start XML Tag
-        section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
-        
+        # section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
+        section_parts = [f"=== BUKTI {evidence_counter} ==="]
+
         # Image Captioning
         if config.get("ev_cap_context") != "off" and pic_paths:
             pic_path = resolve_image_path(pic_paths, "picture-2") # Handles list or str
@@ -113,30 +114,33 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
-                    section_parts.append(f"  <evidence_visual_description>{caption}</evidence_visual_description>")
+                    formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
+                    section_parts.append(formatted_caption)
                     evidence_json["image_caption"] = caption
 
         # Text Chunks
-        section_parts.append("  <text_chunks>")
+        # section_parts.append("  <text_chunks>")
+        section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
         for chunk_item in chunks_data:
             # We use the internal chunk_id for the sub-index
             display_id = f"{evidence_counter}.{chunk_item['chunk_id']}"
-            section_parts.append(f"    <chunk id='{display_id}'>{chunk_item['text']}</chunk>")
+            # section_parts.append(f"    <chunk id='{display_id}'>{chunk_item['text']}</chunk>")
+            section_parts.append(f"[{display_id}] {chunk_item['text']}")
             
             evidence_json["chunks"].append({
                 "chunk_id": display_id,
                 "text_content": chunk_item['text']
             })
         
-        section_parts.append("  </text_chunks>")
-        section_parts.append("</evidence>")
+        # section_parts.append("  </text_chunks>")
+        # section_parts.append("</evidence>")
             
         evidence_sections.append("\n".join(section_parts))
         evidence_sections_json.append(evidence_json) 
         evidence_counter += 1
 
     evidence_combined = "\n\n".join(evidence_sections)
-    
+    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
     # prompt = (
     #     f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim dengan membandingkan input klaim terhadap bukti yang tersedia.\n\n"
     #     f"{date_info}"
@@ -157,7 +161,7 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         claim_image_caption=claim_image_caption,
         evidences=evidence_combined,
         raw_evidences=None,
-        date_info=date,
+        date_info=date_info,
     )
     # PAKAI AWAIT UNTUK FINAL PREDICTION
     result: VerificationResult = await llm.ainvoke(prompt)
@@ -186,7 +190,7 @@ async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=
     claim_visual_section = ""
     if config["use_claim_cap"] and claim_image_path:
         caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, claim)
-        claim_visual_section = f"{caption}"
+        claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
 
     out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, TOP_K)
     gold_evidence = vector_store.get(where={"original_id": row.id})
