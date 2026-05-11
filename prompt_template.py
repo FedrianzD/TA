@@ -10,11 +10,11 @@ def get_initial_prompt(text_claim, claim_image_caption, date_info=""):
     </visual_context>
 
     <date_info>
-    Claim was made before {date_info}
+    {date_info}
     </date_info>
 
     Instructions:
-    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. 
+    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. 
 
     2. META-CLAIMS & CLARIFICATIONS: 
         - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.
@@ -72,7 +72,7 @@ def get_followup_query_prompt(text_claim, claim_image_caption, answers_list):
     1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.
     2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. 
     3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.
-    4. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted.
+    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.
     5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
     6. DO NOT include any dates, months, years, or temporal words in your question.
     7. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
@@ -117,7 +117,7 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_e
     # )
     prompt = (
         "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n"
-        f"Claim was made before {date_info}\n\n"
+        f"{date_info}\n\n"
         
         "<claim>\n"
         f"{text_claim}\n"
@@ -127,9 +127,9 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_e
         f"{claim_image_caption}\n"
         "</visual_context>\n\n"
         
-        "<evidences>\n"
+        "<evidence>\n"
         f"{evidences}\n"
-        "</evidences>\n\n"
+        "</evidence>\n\n"
         
         "--- INSTRUCTIONS ---\n"
         "Think step by step using strict logical evaluation:\n"
@@ -140,7 +140,7 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_e
         "- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n"
 
         "2. IDENTIFY THE CORE FACTUAL ASSERTION:\n"
-        "The <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context."
+        "The <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context."
 
         "2. ISOLATE THE OBJECTIVE PREMISE:\n"
         "Separate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n"
