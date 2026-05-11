@@ -1,0 +1,154 @@
+{
+    "id": 86,
+    "date": "2018-09-01",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: kak seto tidak mengisi acara di sampoerna academy.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Gatra.com yang berfokus pada pernyataan Kak Seto. Narasi utama disajikan melalui judul artikel yang menyatakan bahwa Kak Seto membantah menjadi pemateri di sebuah acara industri rokok. Teks headline yang dikutip secara verbatim dari gambar adalah \"Kak Seto Bantah Jadi Pemateri di Acara Industri Rokok\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Kak Seto tidak mengisi acara di Sampoerna Academy didukung oleh bukti yang menyatakan bahwa lembaga terkait telah membantah kabar tersebut dan menegaskan bahwa Kak Seto tidak menjadi pemateri dalam acara tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?",
+            "answer": "Tidak, Kak Seto tidak pernah mengisi acara di Sampoerna Academy. Lembaga Perlindungan Anak Indonesia (LPAI) telah membantah kabar tersebut dan menegaskan bahwa Kak Seto maupun perwakilannya tidak menjadi pemateri dalam acara tersebut. Klarifikasi ini dikeluarkan karena adanya penyebaran informasi palsu melalui pesan WhatsApp yang mengatasnamakan panitia acara."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            187,
+            1597,
+            86
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 86,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/86_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web rri.co.id (Radio Republik Indonesia) pada tanggal 31 Agustus 2018. Judul utama artikel tersebut menyatakan \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\", yang didukung oleh foto seorang pria dan teks kutipan di bagian bawah gambar yang mengulang pernyataan tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 187,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/187_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016 pukul 16:47 WIB. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di depan mikrofon. Di bawah foto terdapat kredit foto yang menyebutkan nama \"fahri hamzah\" dan \"Yudhi Mahatma\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "\"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya. meski begitu, ia memastikan bahwa presiden jokowi juga tidak mengetahui adanya kehadiran riza di acara tersebut. ia mengatakan bahwa jokowi hanya menjalankan tugas sebagai pihak yang diundang oleh nasdem dengan kapasitas sebagai presiden untuk memberikan kuliah umum di depan para kader nasdem. \"tapi yang pasti itu acara nasdem, acara orang yang mengundang presiden. tapi saya pastikan presiden tak tahu dia hadir di situ,\" pungkasnya. nama riza chalid muncul di publik dalam kasus \"papa minta saham\" yang melibatkan mantan ketua umum partai golkar setya novanto pada tahun 2015. bersama novanto, suara riza terekam meminta jatah kepada pt freeport indonesia saat bertemu dengan direktur utama pt freeport indonesia, maroef sjamsuddin. permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1597,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1597_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Facebook yang diunggah oleh akun bernama \"Julinar Sinaga\" pada 3 hari yang lalu. Konten visual menampilkan kerumunan orang yang mengenakan seragam militer di lokasi yang tampak seperti Monumen Nasional (Monas), dengan teks kutipan yang menyebutkan \"FKPPI dari Bandung sudah berkumpul di Monas\" dan peringatan terkait \"RUU HIP\". Terdapat pula stempel verifikasi berwarna kuning bertuliskan \"MASSAHOY ANTI FITNAHOY HOAX\" yang menutupi sebagian gambar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "video tersebut merupakan kejadian lama yang diunggah kembali dan dinarasikan berbeda seolah-olah kejadiannya baru terjadi. kejadian itu berlangsung sekitar dua tahun yang lalu, di mana ormas fkppi sedang melakukan kegiatan apel akbar fkppi se-indonesia yang digelar di monas pada 9 desember 2017 dan dihadiri oleh presiden joko widodo sebagai inspektur upacara."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: kak seto tidak mengisi acara di sampoerna academy.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Gatra.com yang berfokus pada pernyataan Kak Seto. Narasi utama disajikan melalui judul artikel yang menyatakan bahwa Kak Seto membantah menjadi pemateri di sebuah acara industri rokok. Teks headline yang dikutip secara verbatim dari gambar adalah \"Kak Seto Bantah Jadi Pemateri di Acara Industri Rokok\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-01\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web rri.co.id (Radio Republik Indonesia) pada tanggal 31 Agustus 2018. Judul utama artikel tersebut menyatakan \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\", yang didukung oleh foto seorang pria dan teks kutipan di bagian bawah gambar yang mengulang pernyataan tersebut.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy.\n[1.2] henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016 pukul 16:47 WIB. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di depan mikrofon. Di bawah foto terdapat kredit foto yang menyebutkan nama \"fahri hamzah\" dan \"Yudhi Mahatma\".\nPotongan Teks Bukti 2:\n[2.2] \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya. meski begitu, ia memastikan bahwa presiden jokowi juga tidak mengetahui adanya kehadiran riza di acara tersebut. ia mengatakan bahwa jokowi hanya menjalankan tugas sebagai pihak yang diundang oleh nasdem dengan kapasitas sebagai presiden untuk memberikan kuliah umum di depan para kader nasdem. \"tapi yang pasti itu acara nasdem, acara orang yang mengundang presiden. tapi saya pastikan presiden tak tahu dia hadir di situ,\" pungkasnya. nama riza chalid muncul di publik dalam kasus \"papa minta saham\" yang melibatkan mantan ketua umum partai golkar setya novanto pada tahun 2015. bersama novanto, suara riza terekam meminta jatah kepada pt freeport indonesia saat bertemu dengan direktur utama pt freeport indonesia, maroef sjamsuddin. permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua.\n[2.1] passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Facebook yang diunggah oleh akun bernama \"Julinar Sinaga\" pada 3 hari yang lalu. Konten visual menampilkan kerumunan orang yang mengenakan seragam militer di lokasi yang tampak seperti Monumen Nasional (Monas), dengan teks kutipan yang menyebutkan \"FKPPI dari Bandung sudah berkumpul di Monas\" dan peringatan terkait \"RUU HIP\". Terdapat pula stempel verifikasi berwarna kuning bertuliskan \"MASSAHOY ANTI FITNAHOY HOAX\" yang menutupi sebagian gambar.\nPotongan Teks Bukti 3:\n[3.2] video tersebut merupakan kejadian lama yang diunggah kembali dan dinarasikan berbeda seolah-olah kejadiannya baru terjadi. kejadian itu berlangsung sekitar dua tahun yang lalu, di mana ormas fkppi sedang melakukan kegiatan apel akbar fkppi se-indonesia yang digelar di monas pada 9 desember 2017 dan dihadiri oleh presiden joko widodo sebagai inspektur upacara.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, Kak Seto tidak pernah mengisi acara di Sampoerna Academy. Lembaga Perlindungan Anak Indonesia (LPAI) telah membantah kabar tersebut dan menegaskan bahwa Kak Seto maupun perwakilannya tidak menjadi pemateri dalam acara tersebut. Klarifikasi ini dikeluarkan karena adanya penyebaran informasi palsu melalui pesan WhatsApp yang mengatasnamakan panitia acara."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: kak seto tidak mengisi acara di sampoerna academy.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Gatra.com yang berfokus pada pernyataan Kak Seto. Narasi utama disajikan melalui judul artikel yang menyatakan bahwa Kak Seto membantah menjadi pemateri di sebuah acara industri rokok. Teks headline yang dikutip secara verbatim dari gambar adalah \"Kak Seto Bantah Jadi Pemateri di Acara Industri Rokok\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?', 'Tidak, Kak Seto tidak pernah mengisi acara di Sampoerna Academy. Lembaga Perlindungan Anak Indonesia (LPAI) telah membantah kabar tersebut dan menegaskan bahwa Kak Seto maupun perwakilannya tidak menjadi pemateri dalam acara tersebut. Klarifikasi ini dikeluarkan karena adanya penyebaran informasi palsu melalui pesan WhatsApp yang mengatasnamakan panitia acara.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-01\n\n\n<claim>\nKlaim Teks: kak seto tidak mengisi acara di sampoerna academy.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Gatra.com yang berfokus pada pernyataan Kak Seto. Narasi utama disajikan melalui judul artikel yang menyatakan bahwa Kak Seto membantah menjadi pemateri di sebuah acara industri rokok. Teks headline yang dikutip secara verbatim dari gambar adalah \"Kak Seto Bantah Jadi Pemateri di Acara Industri Rokok\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Kak Seto pernah mengisi acara di Sampoerna Academy?\nAnswer 1: Tidak, Kak Seto tidak pernah mengisi acara di Sampoerna Academy. Lembaga Perlindungan Anak Indonesia (LPAI) telah membantah kabar tersebut dan menegaskan bahwa Kak Seto maupun perwakilannya tidak menjadi pemateri dalam acara tersebut. Klarifikasi ini dikeluarkan karena adanya penyebaran informasi palsu melalui pesan WhatsApp yang mengatasnamakan panitia acara.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim bahwa Kak Seto tidak mengisi acara di Sampoerna Academy didukung oleh bukti yang menyatakan bahwa lembaga terkait telah membantah kabar tersebut dan menegaskan bahwa Kak Seto tidak menjadi pemateri dalam acara tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "fe6a371c-a65d-4f19-bd05-077239b44dc9",
+            "2845f355-ff9c-49a7-950b-0fc5c9fa3d1d",
+            "8828f68c-891b-42a5-a6cd-fd18c15ca48f"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy.",
+            "henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny.",
+            "lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny. atas dasar itu, henny menegaskan bahwa lpai dan kak seto tidak akan pernah menghadiri kegiatan yang dilaksanakan oleh produsen, perusahaan, yayasan, atau pun organisasi lainnya yang berkaitan dengan rokok. kak seto mulyadi bersama lpai tentu tidak akan menjual komitmennya selama puluhan tahun dengan menghadiri kegiatan yang dilaksanakan oleh produsen, perusahaan, yayasan, atau pun bentuk organisasi lainnya yang berkaitan dengan rokok. pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 86,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 86,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 86,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ],
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

@@ -1,0 +1,163 @@
+{
+    "id": 1664,
+    "date": "2020-06-01",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: metrotv mengakui anies sebagai presiden republik indonesia.\n\nKonten Klaim: berita berjudul \"metrotv akui anies adalah presiden ri\" yang dimuat di situs alumni212.com pada 29 mei 2020 menyebutkan bahwa stasiun televisi nasional metrotv mengakui bahwa anies baswedan bukanlah gubernur dki jakarta, melainkan presiden ri. hal tersebut terlihat dari teks headline berita berjudul \"presiden tinjau kesiapan kenormalan baru\" di program \"selamat pagi indonesia\", di mana terdapat gambar anies baswedan yang sedang diwawancarai.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang disusun berdampingan untuk membandingkan sebuah artikel berita online dengan rekaman video YouTube. Klaim utama yang disajikan adalah bahwa MetroTV telah mengakui Anies Baswedan sebagai Presiden RI, yang didukung oleh artikel berjudul \"MetroTV Akui Anies Adalah Presiden RI\" di situs alumni212.com. Sebagai bukti, gambar tersebut menyertakan cuplikan video dari program \"Selamat Pagi Indonesia\" yang menampilkan Anies Baswedan dengan teks overlay \"PRESIDEN TINJAU KESIAPAN KENORMALAN BARU\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa MetroTV mengakui Anies Baswedan sebagai Presiden RI ditolak oleh bukti yang menyatakan bahwa tidak ada informasi yang mendukung klaim tersebut dan MetroTV tidak pernah membuat pengakuan seperti itu.",
+    "QA_pairs": [
+        {
+            "question": "Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?",
+            "answer": "Tidak, MetroTV tidak pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia karena bukti yang tersedia tidak menyebutkan MetroTV sama sekali, dan tidak ada informasi yang mendukung klaim tersebut."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            2009,
+            826,
+            3923,
+            4174
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4174,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4174_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto utama menampilkan tiga figur publik, yaitu Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil, yang sedang berdiri di atas panggung dengan latar belakang biru.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024. narator dalam video hanya membacakan ulang artikel milik liputan 6 dengan judul \"nasdem klaim anies jadi magnet pilpres 2024 usai ganjar tolak timnas israel di piala dunia u-20.\" dalam artikel yang diunggah pada 31 maret 2023 tersebut terdapat tanggapan wakil ketua umum partai nasdem, willy aditya, terhadap sikap gubernur jawa tengah, ganjar pranowo, yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. menurut willy, sikap ganjar soal timnas israel yang menuai polemik justru membuat kehebatan calon presiden koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 826,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/826_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari platform digital yang berbeda: sebuah video YouTube dari saluran \"CTV NETWORK\" yang dipublikasikan pada 17 September 2015 dengan judul \"WNA Asal China Marah Marah Dirazia\", artikel berita dari \"detikNews\" yang diterbitkan pada Kamis, 17 September 2015 berjudul \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\", dan artikel dari \"KOMPAS.com\" yang diterbitkan pada Senin, 16 Oktober 2017 dengan judul \"Jokowi Lantik Anies-Sandi, Sah Jakarta Punya Gubernur-Wagub Baru\". Konten visual dan teks dalam gambar tersebut berfokus pada insiden razia warga negara asing di Jakarta dan pelantikan gubernur, tanpa memuat informasi mengenai pengakuan Anies Baswedan sebagai Presiden Republik Indonesia.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019. namun, di bagian bawah video tersebut tidak terdapat tulisan \"imigran asal cina yang ada di jakarta dipulangkan oleh anies baswedan ke negara asalnya.\" selain itu, di video tersebut terdapat watermark berupa logo ctv. setelah ditelusuri, ctv merupakan logo dari cahaya tv, televisi lokal banten. berbekal petunjuk ini, tempo menelusuri kanal youtube milik cahaya tv (ctv network) untuk mencari video razia imigran cina tersebut. hasilnya ditemukan video yang sama dengan durasi yang lebih panjang, yakni sekitar 15 menit. namun, video yang berjudul \"wna asal cina marah-marah dirazia\" itu dimuat pada 18 september 2015. saat itu, jabatan gubernur dki jakarta masih diduduki oleh basuki tjahaja purnama alias ahok, sementara anies menjabat sebagai menteri pendidikan dalam kabinet presiden joko widodo (jokowi) yang pertama. anies mulai menjabat sebagai gubernur dki jakarta pada 2017."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 3923,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3923_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Judul artikel tersebut berbunyi \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\", yang mengindikasikan pembahasan mengenai kemungkinan Puan Maharani menjadi calon wakil presiden dari pasangan Anies Baswedan. Foto utama menampilkan Puan Maharani berdiri di samping Anies Baswedan dalam sebuah acara publik.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: jakarta, kanal youtube lidah rakyat mengunggah video dengan klaim bahwa puan maharani menawarkan diri untuk menjadi calon wakil presiden yang akan mendampingi anies baswedan. disebutkan bahwa puan mengambil keputusan tersebut karena dirinya tidak terpilih sebagai calon presiden yang akan diusung oleh partainya, partai demokrasi indonesia perjuangan (pdip). namun, dalam video tersebut tidak ada informasi yang menyebutkan bahwa puan menawarkan diri untuk menjadi cawapres anies baswedan. narasi dalam video tersebut identik dengan artikel yang diunggah gelora dengan judul \"nama puan masuk bursa cawapres anies baswedan\". elite pdip tidak menghalangi wacana tersebut. dalam artikel tersebut, ketua dpp pdip said abdullah mengaku tidak masalah jika nama puan maharani masuk dalam radar sebagai bakal calon wakil presiden anies baswedan di pilpres 2024. said mengatakan pdip tidak akan menghalangi wacana tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 3923,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3923_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Judul artikel tersebut berbunyi \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\", yang mengindikasikan pembahasan mengenai kemungkinan Puan Maharani menjadi calon wakil presiden dari pasangan Anies Baswedan. Foto utama menampilkan Puan Maharani berdiri di samping Anies Baswedan dalam sebuah acara publik.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "video tersebut hanya membacakan kabar mengenai nama puan maharani yang masuk dalam bursa cawapres anies baswedan, yang dikomentari oleh anggota pdip. dalam kabar tersebut, anggota tim delapan koalisi perubahan untuk persatuan (kpp), dadang dirgantara, menyebutkan bahwa anak megawati tersebut masuk dalam radar cawapres anies baswedan. puan maharani pun mengaku tidak masalah jika ia masuk ke dalam bursa cawapres anies baswedan, bahkan ia beranggapan bahwa hal tersebut wajar terjadi di dunia politik. pasalnya, nama ketua umum partai demokrat, agus harimurti yudhoyono (ahy), juga masuk ke bursa cawapres ganjar pranowo. dengan demikian, kabar puan maharani mengajukan diri sebagai cawapres anies baswedan adalah tidak benar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 2009,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2009_picture2.png",
+                "image_caption": "Bukti visual ini menampilkan perbandingan antara artikel berita dari situs web \"TARBAWIA\" yang diterbitkan pada 21 Januari 2020 dan tangkapan layar postingan Facebook dari akun \"Mas Shidik\" yang diposting pada 21 Februari 2017. Artikel tersebut berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" dan memuat foto Gubernur DKI Jakarta, Anies Baswedan, sedang memberikan bantuan air kepada korban banjir. Foto yang sama digunakan dalam postingan Facebook tersebut, namun konteks waktu dan sumbernya berbeda antara kedua platform.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: 2 januari 2020, adi syafitrah. foto tersebut diambil pada 20 februari 2017, bukan 1 januari 2020. anies baswedan, yang saat itu masih menjadi calon gubernur dki jakarta, mengunjungi kawasan banjir di cipinang melayu, jakarta timur. terdapat konten yang salah beredar berupa foto anies baswedan yang tampak sedang minum, yang dimuat di situs tarbawiadotnet pada artikel berjudul \"tak diliput media, begini kondisi anies saat tangani banjir jakarta.\" artikel ini menyebutkan bahwa gubernur dki jakarta anies baswedan langsung turun tangan untuk membantu korban banjir jakarta pada rabu, 1 januari 2020. berdasarkan hasil penelusuran, foto yang dimuat di situs tarbawiadotnet itu bukanlah foto yang diambil pada 1 januari 2020, melainkan foto yang diambil pada 20 februari 2017 ketika anies baswedan mengunjungi kawasan banjir di cipinang melayu, jakarta timur."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: metrotv mengakui anies sebagai presiden republik indonesia.\n\nKonten Klaim: berita berjudul \"metrotv akui anies adalah presiden ri\" yang dimuat di situs alumni212.com pada 29 mei 2020 menyebutkan bahwa stasiun televisi nasional metrotv mengakui bahwa anies baswedan bukanlah gubernur dki jakarta, melainkan presiden ri. hal tersebut terlihat dari teks headline berita berjudul \"presiden tinjau kesiapan kenormalan baru\" di program \"selamat pagi indonesia\", di mana terdapat gambar anies baswedan yang sedang diwawancarai.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang disusun berdampingan untuk membandingkan sebuah artikel berita online dengan rekaman video YouTube. Klaim utama yang disajikan adalah bahwa MetroTV telah mengakui Anies Baswedan sebagai Presiden RI, yang didukung oleh artikel berjudul \"MetroTV Akui Anies Adalah Presiden RI\" di situs alumni212.com. Sebagai bukti, gambar tersebut menyertakan cuplikan video dari program \"Selamat Pagi Indonesia\" yang menampilkan Anies Baswedan dengan teks overlay \"PRESIDEN TINJAU KESIAPAN KENORMALAN BARU\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-06-01\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto utama menampilkan tiga figur publik, yaitu Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil, yang sedang berdiri di atas panggung dengan latar belakang biru.\n  <text_chunks>\n    <chunk id='1.2'>namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024. narator dalam video hanya membacakan ulang artikel milik liputan 6 dengan judul \"nasdem klaim anies jadi magnet pilpres 2024 usai ganjar tolak timnas israel di piala dunia u-20.\" dalam artikel yang diunggah pada 31 maret 2023 tersebut terdapat tanggapan wakil ketua umum partai nasdem, willy aditya, terhadap sikap gubernur jawa tengah, ganjar pranowo, yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. menurut willy, sikap ganjar soal timnas israel yang menuai polemik justru membuat kehebatan calon presiden koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tiga tangkapan layar dari platform digital yang berbeda: sebuah video YouTube dari saluran \"CTV NETWORK\" yang dipublikasikan pada 17 September 2015 dengan judul \"WNA Asal China Marah Marah Dirazia\", artikel berita dari \"detikNews\" yang diterbitkan pada Kamis, 17 September 2015 berjudul \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\", dan artikel dari \"KOMPAS.com\" yang diterbitkan pada Senin, 16 Oktober 2017 dengan judul \"Jokowi Lantik Anies-Sandi, Sah Jakarta Punya Gubernur-Wagub Baru\". Konten visual dan teks dalam gambar tersebut berfokus pada insiden razia warga negara asing di Jakarta dan pelantikan gubernur, tanpa memuat informasi mengenai pengakuan Anies Baswedan sebagai Presiden Republik Indonesia.\n  <text_chunks>\n    <chunk id='2.3'>hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019. namun, di bagian bawah video tersebut tidak terdapat tulisan \"imigran asal cina yang ada di jakarta dipulangkan oleh anies baswedan ke negara asalnya.\" selain itu, di video tersebut terdapat watermark berupa logo ctv. setelah ditelusuri, ctv merupakan logo dari cahaya tv, televisi lokal banten. berbekal petunjuk ini, tempo menelusuri kanal youtube milik cahaya tv (ctv network) untuk mencari video razia imigran cina tersebut. hasilnya ditemukan video yang sama dengan durasi yang lebih panjang, yakni sekitar 15 menit. namun, video yang berjudul \"wna asal cina marah-marah dirazia\" itu dimuat pada 18 september 2015. saat itu, jabatan gubernur dki jakarta masih diduduki oleh basuki tjahaja purnama alias ahok, sementara anies menjabat sebagai menteri pendidikan dalam kabinet presiden joko widodo (jokowi) yang pertama. anies mulai menjabat sebagai gubernur dki jakarta pada 2017.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Judul artikel tersebut berbunyi \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\", yang mengindikasikan pembahasan mengenai kemungkinan Puan Maharani menjadi calon wakil presiden dari pasangan Anies Baswedan. Foto utama menampilkan Puan Maharani berdiri di samping Anies Baswedan dalam sebuah acara publik.\n  <text_chunks>\n    <chunk id='3.1'>passage: jakarta, kanal youtube lidah rakyat mengunggah video dengan klaim bahwa puan maharani menawarkan diri untuk menjadi calon wakil presiden yang akan mendampingi anies baswedan. disebutkan bahwa puan mengambil keputusan tersebut karena dirinya tidak terpilih sebagai calon presiden yang akan diusung oleh partainya, partai demokrasi indonesia perjuangan (pdip). namun, dalam video tersebut tidak ada informasi yang menyebutkan bahwa puan menawarkan diri untuk menjadi cawapres anies baswedan. narasi dalam video tersebut identik dengan artikel yang diunggah gelora dengan judul \"nama puan masuk bursa cawapres anies baswedan\". elite pdip tidak menghalangi wacana tersebut. dalam artikel tersebut, ketua dpp pdip said abdullah mengaku tidak masalah jika nama puan maharani masuk dalam radar sebagai bakal calon wakil presiden anies baswedan di pilpres 2024. said mengatakan pdip tidak akan menghalangi wacana tersebut.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Judul artikel tersebut berbunyi \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\", yang mengindikasikan pembahasan mengenai kemungkinan Puan Maharani menjadi calon wakil presiden dari pasangan Anies Baswedan. Foto utama menampilkan Puan Maharani berdiri di samping Anies Baswedan dalam sebuah acara publik.\n  <text_chunks>\n    <chunk id='4.2'>video tersebut hanya membacakan kabar mengenai nama puan maharani yang masuk dalam bursa cawapres anies baswedan, yang dikomentari oleh anggota pdip. dalam kabar tersebut, anggota tim delapan koalisi perubahan untuk persatuan (kpp), dadang dirgantara, menyebutkan bahwa anak megawati tersebut masuk dalam radar cawapres anies baswedan. puan maharani pun mengaku tidak masalah jika ia masuk ke dalam bursa cawapres anies baswedan, bahkan ia beranggapan bahwa hal tersebut wajar terjadi di dunia politik. pasalnya, nama ketua umum partai demokrat, agus harimurti yudhoyono (ahy), juga masuk ke bursa cawapres ganjar pranowo. dengan demikian, kabar puan maharani mengajukan diri sebagai cawapres anies baswedan adalah tidak benar.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Bukti visual ini menampilkan perbandingan antara artikel berita dari situs web \"TARBAWIA\" yang diterbitkan pada 21 Januari 2020 dan tangkapan layar postingan Facebook dari akun \"Mas Shidik\" yang diposting pada 21 Februari 2017. Artikel tersebut berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" dan memuat foto Gubernur DKI Jakarta, Anies Baswedan, sedang memberikan bantuan air kepada korban banjir. Foto yang sama digunakan dalam postingan Facebook tersebut, namun konteks waktu dan sumbernya berbeda antara kedua platform.\n  <text_chunks>\n    <chunk id='5.1'>passage: 2 januari 2020, adi syafitrah. foto tersebut diambil pada 20 februari 2017, bukan 1 januari 2020. anies baswedan, yang saat itu masih menjadi calon gubernur dki jakarta, mengunjungi kawasan banjir di cipinang melayu, jakarta timur. terdapat konten yang salah beredar berupa foto anies baswedan yang tampak sedang minum, yang dimuat di situs tarbawiadotnet pada artikel berjudul \"tak diliput media, begini kondisi anies saat tangani banjir jakarta.\" artikel ini menyebutkan bahwa gubernur dki jakarta anies baswedan langsung turun tangan untuk membantu korban banjir jakarta pada rabu, 1 januari 2020. berdasarkan hasil penelusuran, foto yang dimuat di situs tarbawiadotnet itu bukanlah foto yang diambil pada 1 januari 2020, melainkan foto yang diambil pada 20 februari 2017 ketika anies baswedan mengunjungi kawasan banjir di cipinang melayu, jakarta timur.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, MetroTV tidak pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia karena bukti yang tersedia tidak menyebutkan MetroTV sama sekali, dan tidak ada informasi yang mendukung klaim tersebut."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: metrotv mengakui anies sebagai presiden republik indonesia.\n\nKonten Klaim: berita berjudul \"metrotv akui anies adalah presiden ri\" yang dimuat di situs alumni212.com pada 29 mei 2020 menyebutkan bahwa stasiun televisi nasional metrotv mengakui bahwa anies baswedan bukanlah gubernur dki jakarta, melainkan presiden ri. hal tersebut terlihat dari teks headline berita berjudul \"presiden tinjau kesiapan kenormalan baru\" di program \"selamat pagi indonesia\", di mana terdapat gambar anies baswedan yang sedang diwawancarai.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang disusun berdampingan untuk membandingkan sebuah artikel berita online dengan rekaman video YouTube. Klaim utama yang disajikan adalah bahwa MetroTV telah mengakui Anies Baswedan sebagai Presiden RI, yang didukung oleh artikel berjudul \"MetroTV Akui Anies Adalah Presiden RI\" di situs alumni212.com. Sebagai bukti, gambar tersebut menyertakan cuplikan video dari program \"Selamat Pagi Indonesia\" yang menampilkan Anies Baswedan dengan teks overlay \"PRESIDEN TINJAU KESIAPAN KENORMALAN BARU\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?', 'Tidak, MetroTV tidak pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia karena bukti yang tersedia tidak menyebutkan MetroTV sama sekali, dan tidak ada informasi yang mendukung klaim tersebut.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-06-01\n\n\n<claim>\nKlaim Teks: metrotv mengakui anies sebagai presiden republik indonesia.\n\nKonten Klaim: berita berjudul \"metrotv akui anies adalah presiden ri\" yang dimuat di situs alumni212.com pada 29 mei 2020 menyebutkan bahwa stasiun televisi nasional metrotv mengakui bahwa anies baswedan bukanlah gubernur dki jakarta, melainkan presiden ri. hal tersebut terlihat dari teks headline berita berjudul \"presiden tinjau kesiapan kenormalan baru\" di program \"selamat pagi indonesia\", di mana terdapat gambar anies baswedan yang sedang diwawancarai.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang disusun berdampingan untuk membandingkan sebuah artikel berita online dengan rekaman video YouTube. Klaim utama yang disajikan adalah bahwa MetroTV telah mengakui Anies Baswedan sebagai Presiden RI, yang didukung oleh artikel berjudul \"MetroTV Akui Anies Adalah Presiden RI\" di situs alumni212.com. Sebagai bukti, gambar tersebut menyertakan cuplikan video dari program \"Selamat Pagi Indonesia\" yang menampilkan Anies Baswedan dengan teks overlay \"PRESIDEN TINJAU KESIAPAN KENORMALAN BARU\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah MetroTV pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia?\nAnswer 1: Tidak, MetroTV tidak pernah mengakui Anies Baswedan sebagai Presiden Republik Indonesia karena bukti yang tersedia tidak menyebutkan MetroTV sama sekali, dan tidak ada informasi yang mendukung klaim tersebut.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa MetroTV mengakui Anies Baswedan sebagai Presiden RI ditolak oleh bukti yang menyatakan bahwa tidak ada informasi yang mendukung klaim tersebut dan MetroTV tidak pernah membuat pengakuan seperti itu."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "41ed1847-836a-47c5-bee1-b5458b83d1f1",
+            "e0e285a6-3b0d-4b78-bf3f-020782292d13"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 26 mei 2020, 09:12. presiden joko widodo meninjau kesiapan kenormalan baru di stasiun mrt bundaran hi, jakarta. presiden juga didampingi oleh gubernur jakarta anies baswedan, panglima tni marsekal hadi tjahjanto, dan kapolri jenderal idham azis.",
+            "passage: 26 mei 2020, 10:06. presiden joko widodo meninjau kesiapan kenormalan baru di stasiun mrt bundaran hi, jakarta. dalam kunjungan tersebut, presiden juga didampingi oleh gubernur jakarta anies baswedan, panglima tni marsekal hadi tjahjanto, dan kapolri jenderal idham azis. mulai selasa, 26 mei 2020, personel tni dan polri akan dikerahkan di titik-titik keramaian yang ada di empat provinsi dan 25 kabupaten/kota. masyarakat diharapkan meningkatkan kedisiplinan terhadap protokol kesehatan. kepolisian juga menegaskan akan mengutamakan upaya preventif dalam pendisiplinan ini, sementara penegakan hukum menjadi upaya terakhir."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 1664,
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1664_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1664_picture2.png"
+                ],
+                "original_id": 1664,
+                "evidence_id": 2,
+                "chunk_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

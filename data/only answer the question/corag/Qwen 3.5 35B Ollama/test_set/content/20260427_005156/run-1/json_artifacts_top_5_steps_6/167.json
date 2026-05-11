@@ -1,0 +1,163 @@
+{
+    "id": 167,
+    "date": "2018-07-27",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: cut pat kai telah lahir.\n\nKonten Klaim: bayi babi hutan sangat mirip dengan wujud manusia. apakah ini yang dinamakan \"cut pat kai\"?",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Instagram dari akun \"omg.indonesia.id\" yang memuat klaim mengenai kelahiran makhluk misterius bernama \"Cut Pat Kai\". Konten visual menampilkan dua foto yang mengindikasikan adanya bayi babi hutan yang sangat mirip dengan wujud manusia, yang disajikan sebagai bukti dari klaim tersebut. Teks utama dalam gambar mengajukan pertanyaan provokatif: \"Bayi Babi Hutan, Sangat Mirip Wujud Manusia, Apakah Ini Yang Di Namakan Cut Pat Kai?\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Cut Pat Kai adalah bayi babi hutan yang lahir telah dibantah oleh bukti yang menyatakan bahwa objek tersebut adalah patung silikon buatan seniman, bukan makhluk hidup yang lahir.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?",
+            "answer": "Tidak, Cut Pat Kai tidak lahir sebagai bayi babi hutan yang mirip manusia karena hal tersebut adalah patung silikon buatan seniman Italia Laura Maganuco yang disalahartikan sebagai makhluk nyata."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            500,
+            542,
+            167
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 542,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari halaman produk di platform e-commerce Etsy milik penjual bernama \"babycreatures\". Screenshot kiri menampilkan item yang diberi judul \"Baby Hybrid Pig\" dengan harga €270.00, sementara screenshot kanan menampilkan toko \"Laira Maganuco Art Gallery\" yang menjual \"Lizzy the Lizard (Chile Red Tegu)\" seharga USD 3,688.34.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: pelintiran daur ulang foto yang dibagikan adalah patung silikon babi hibrida karya laira maganuco, seorang seniman patung dari italia. konten ini berasal dari akun eric intermezzo di facebook yang sudah dibagikan empat kali. tangkapan layar dibuat dengan narasi yang ditemukan di kandang ternak warga di chien sy, di mana terdapat seekor babi hutan yang melahirkan tiga ekor anak yang mirip bayi manusia. konon, menurut cerita masyarakat setempat, babi hutan ini sering merusak tanaman warga. namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. beberapa tautan yang berkaitan: - instagram laira maganuco: lairamaganuco - baby hybrid pig single piece sculptures - hybrid pig - hybridomaialino sculpture artist - sculpt baby hybrid baby pig silicone molds - sculpt video - viral video - etsy baby hybrid pig item details - handmade weight: 26g - length: 9cm deskripsi karya ini diukir sepenuhnya dengan tangan dan terbuat dari silikon platinum. produk ini unik dan tidak dapat diulang, cocok untuk penggemar dan kolektor. karya ini mengandung elemen detail yang besar untuk membuatnya lebih realistis. tipe silikon sculpture dibuat di italia oleh laira maganuco, termasuk sertifikat keaslian bernomor referensi. sumber terkait lainnya dapat ditemukan di google news. alamat email anda tidak akan dipublikasikan dan kolom yang wajib ditandai."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 167,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari halaman toko online Etsy milik penjual bernama \"babycreatures\" yang menampilkan daftar barang dagangan berupa boneka bayi hewan. Di antara item yang terdaftar, terdapat foto produk bernama \"mini monkey Capuchin\" dengan harga USD 418.84 dan \"baby Nina\" seharga USD 78.68, yang keduanya memiliki tampilan visual menyerupai bayi manusia.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: teks bersih foto dan video yang menunjukkan makhluk humanoid hampir tanpa rambut dengan kaki ekor dan gigi runcing telah menjadi viral, terutama di indonesia, malaysia, dan brasil dalam sepuluh hari terakhir. orang-orang di media sosial berdiskusi intens tentang kemungkinan adanya bayi manusia serigala atau makhluk setengah manusia setengah hewan. namun, jawaban sebenarnya tidak ada hubungannya dengan hal-hal gaib. banyak pengguna media sosial indonesia membagikan foto yang termasuk dalam sebuah posting di halaman facebook \"aku cinta allah\" pada tanggal 11 oktober dengan keterangan, \"bayi ini ditemukan. ini adalah hasil hubungan seksual antara singa betina dan manusia. ini akan menjadi akhir dunia, ketik amin dan bagikan.\" foto tersebut dibagikan lebih dari 40.000 kali. fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut. keterangan video tersebut menyebutkan bahwa makhluk aneh ditemukan di hutan pahang. ketika ditemukan, makhluk itu masih hidup dan sekarang ada di laboratorium rahasia. tidak ada sumber atau bukti yang disebutkan oleh shah r, tetapi video tersebut dibagikan lebih dari 40.000 kali. otoritas merasa perlu untuk bereaksi. menurut media lokal, kepala polisi pahang mengeluarkan pernyataan bahwa departemennya tidak menerima laporan tentang penemuan makhluk seperti itu. dia mendorong orang untuk berhenti membagikan cerita tersebut, menegaskan bahwa foto-foto itu salah dan muncul dari kedalaman internet serta dikaitkan secara acak dengan pahang. setelah sedikit penelitian di internet, ternyata makhluk ini adalah patung kecil yang terbuat dari silikon yang dibuat oleh seniman asal italia, laira maganuco."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 500,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Instagram yang diunggah oleh akun bernama \"babyclon_oficial\". Postingan tersebut menampilkan tiga boneka bayi silikon berwarna biru dengan motif garis-garis dan bintik-bintik putih yang menyerupai karakter dari film \"Avatar\", serta dilengkapi dengan telinga runcing. Teks dalam postingan mencantumkan tautan ke situs web \"www.babyclonshop.com\" dan menggunakan tagar seperti \"#avatar\", \"#avatarmovie\", dan \"#siliconebaby\". Postingan ini memiliki 580.699 tayangan dan diposting pada tanggal 26 Oktober 2016.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: bayi avatar ini terlihat begitu nyata hingga tampak menakutkan. diperbarui pada 08 november 2016, pukul 07:26 wib. diterbitkan pada 08 november 2016, pukul 07:26 wib. bagi penggemar film, pasti tidak asing dengan film \"avatar\" yang mengisahkan makhluk dengan tubuh berwarna biru. film ini sempat menjadi perbincangan karena efek gambar yang sangat bagus. nah, sebuah perusahaan boneka bernama babyclon menciptakan boneka avatar dengan rupa yang cantik. saking miripnya dengan bayi sungguhan, boneka ini juga terlihat mengerikan. babyclon memang sebuah perusahaan yang mengkhususkan diri dalam membuat boneka bayi super realistis. sebagai buktinya, video iklan bayi avatar ini menjadi bahan perbincangan banyak orang. dalam sebuah video di instagram, diperlihatkan betapa realistisnya boneka bayi itu. seorang wanita tampak menyentuh salah satu telinga bayi, kemudian menggoyangkan ekor boneka yang lain. saat disentuh, boneka itu terlihat seperti bayi sungguhan yang sedang tidur."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: cut pat kai telah lahir.\n\nKonten Klaim: bayi babi hutan sangat mirip dengan wujud manusia. apakah ini yang dinamakan \"cut pat kai\"?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Instagram dari akun \"omg.indonesia.id\" yang memuat klaim mengenai kelahiran makhluk misterius bernama \"Cut Pat Kai\". Konten visual menampilkan dua foto yang mengindikasikan adanya bayi babi hutan yang sangat mirip dengan wujud manusia, yang disajikan sebagai bukti dari klaim tersebut. Teks utama dalam gambar mengajukan pertanyaan provokatif: \"Bayi Babi Hutan, Sangat Mirip Wujud Manusia, Apakah Ini Yang Di Namakan Cut Pat Kai?\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-07-27\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari halaman produk di platform e-commerce Etsy milik penjual bernama \"babycreatures\". Screenshot kiri menampilkan item yang diberi judul \"Baby Hybrid Pig\" dengan harga €270.00, sementara screenshot kanan menampilkan toko \"Laira Maganuco Art Gallery\" yang menjual \"Lizzy the Lizard (Chile Red Tegu)\" seharga USD 3,688.34.\nPotongan Teks Bukti 1:\n[1.1] passage: pelintiran daur ulang foto yang dibagikan adalah patung silikon babi hibrida karya laira maganuco, seorang seniman patung dari italia. konten ini berasal dari akun eric intermezzo di facebook yang sudah dibagikan empat kali. tangkapan layar dibuat dengan narasi yang ditemukan di kandang ternak warga di chien sy, di mana terdapat seekor babi hutan yang melahirkan tiga ekor anak yang mirip bayi manusia. konon, menurut cerita masyarakat setempat, babi hutan ini sering merusak tanaman warga. namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2.\n[1.2] namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. beberapa tautan yang berkaitan: - instagram laira maganuco: lairamaganuco - baby hybrid pig single piece sculptures - hybrid pig - hybridomaialino sculpture artist - sculpt baby hybrid baby pig silicone molds - sculpt video - viral video - etsy baby hybrid pig item details - handmade weight: 26g - length: 9cm deskripsi karya ini diukir sepenuhnya dengan tangan dan terbuat dari silikon platinum. produk ini unik dan tidak dapat diulang, cocok untuk penggemar dan kolektor. karya ini mengandung elemen detail yang besar untuk membuatnya lebih realistis. tipe silikon sculpture dibuat di italia oleh laira maganuco, termasuk sertifikat keaslian bernomor referensi. sumber terkait lainnya dapat ditemukan di google news. alamat email anda tidak akan dipublikasikan dan kolom yang wajib ditandai.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari halaman toko online Etsy milik penjual bernama \"babycreatures\" yang menampilkan daftar barang dagangan berupa boneka bayi hewan. Di antara item yang terdaftar, terdapat foto produk bernama \"mini monkey Capuchin\" dengan harga USD 418.84 dan \"baby Nina\" seharga USD 78.68, yang keduanya memiliki tampilan visual menyerupai bayi manusia.\nPotongan Teks Bukti 2:\n[2.1] passage: teks bersih foto dan video yang menunjukkan makhluk humanoid hampir tanpa rambut dengan kaki ekor dan gigi runcing telah menjadi viral, terutama di indonesia, malaysia, dan brasil dalam sepuluh hari terakhir. orang-orang di media sosial berdiskusi intens tentang kemungkinan adanya bayi manusia serigala atau makhluk setengah manusia setengah hewan. namun, jawaban sebenarnya tidak ada hubungannya dengan hal-hal gaib. banyak pengguna media sosial indonesia membagikan foto yang termasuk dalam sebuah posting di halaman facebook \"aku cinta allah\" pada tanggal 11 oktober dengan keterangan, \"bayi ini ditemukan. ini adalah hasil hubungan seksual antara singa betina dan manusia. ini akan menjadi akhir dunia, ketik amin dan bagikan.\" foto tersebut dibagikan lebih dari 40.000 kali. fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik.\n[2.3] video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut. keterangan video tersebut menyebutkan bahwa makhluk aneh ditemukan di hutan pahang. ketika ditemukan, makhluk itu masih hidup dan sekarang ada di laboratorium rahasia. tidak ada sumber atau bukti yang disebutkan oleh shah r, tetapi video tersebut dibagikan lebih dari 40.000 kali. otoritas merasa perlu untuk bereaksi. menurut media lokal, kepala polisi pahang mengeluarkan pernyataan bahwa departemennya tidak menerima laporan tentang penemuan makhluk seperti itu. dia mendorong orang untuk berhenti membagikan cerita tersebut, menegaskan bahwa foto-foto itu salah dan muncul dari kedalaman internet serta dikaitkan secara acak dengan pahang. setelah sedikit penelitian di internet, ternyata makhluk ini adalah patung kecil yang terbuat dari silikon yang dibuat oleh seniman asal italia, laira maganuco.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Instagram yang diunggah oleh akun bernama \"babyclon_oficial\". Postingan tersebut menampilkan tiga boneka bayi silikon berwarna biru dengan motif garis-garis dan bintik-bintik putih yang menyerupai karakter dari film \"Avatar\", serta dilengkapi dengan telinga runcing. Teks dalam postingan mencantumkan tautan ke situs web \"www.babyclonshop.com\" dan menggunakan tagar seperti \"#avatar\", \"#avatarmovie\", dan \"#siliconebaby\". Postingan ini memiliki 580.699 tayangan dan diposting pada tanggal 26 Oktober 2016.\nPotongan Teks Bukti 3:\n[3.1] passage: bayi avatar ini terlihat begitu nyata hingga tampak menakutkan. diperbarui pada 08 november 2016, pukul 07:26 wib. diterbitkan pada 08 november 2016, pukul 07:26 wib. bagi penggemar film, pasti tidak asing dengan film \"avatar\" yang mengisahkan makhluk dengan tubuh berwarna biru. film ini sempat menjadi perbincangan karena efek gambar yang sangat bagus. nah, sebuah perusahaan boneka bernama babyclon menciptakan boneka avatar dengan rupa yang cantik. saking miripnya dengan bayi sungguhan, boneka ini juga terlihat mengerikan. babyclon memang sebuah perusahaan yang mengkhususkan diri dalam membuat boneka bayi super realistis. sebagai buktinya, video iklan bayi avatar ini menjadi bahan perbincangan banyak orang. dalam sebuah video di instagram, diperlihatkan betapa realistisnya boneka bayi itu. seorang wanita tampak menyentuh salah satu telinga bayi, kemudian menggoyangkan ekor boneka yang lain. saat disentuh, boneka itu terlihat seperti bayi sungguhan yang sedang tidur.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, Cut Pat Kai tidak lahir sebagai bayi babi hutan yang mirip manusia karena hal tersebut adalah patung silikon buatan seniman Italia Laura Maganuco yang disalahartikan sebagai makhluk nyata."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: cut pat kai telah lahir.\n\nKonten Klaim: bayi babi hutan sangat mirip dengan wujud manusia. apakah ini yang dinamakan \"cut pat kai\"?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Instagram dari akun \"omg.indonesia.id\" yang memuat klaim mengenai kelahiran makhluk misterius bernama \"Cut Pat Kai\". Konten visual menampilkan dua foto yang mengindikasikan adanya bayi babi hutan yang sangat mirip dengan wujud manusia, yang disajikan sebagai bukti dari klaim tersebut. Teks utama dalam gambar mengajukan pertanyaan provokatif: \"Bayi Babi Hutan, Sangat Mirip Wujud Manusia, Apakah Ini Yang Di Namakan Cut Pat Kai?\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?', 'Tidak, Cut Pat Kai tidak lahir sebagai bayi babi hutan yang mirip manusia karena hal tersebut adalah patung silikon buatan seniman Italia Laura Maganuco yang disalahartikan sebagai makhluk nyata.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-27\n\n\n<claim>\nKlaim Teks: cut pat kai telah lahir.\n\nKonten Klaim: bayi babi hutan sangat mirip dengan wujud manusia. apakah ini yang dinamakan \"cut pat kai\"?\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan Instagram dari akun \"omg.indonesia.id\" yang memuat klaim mengenai kelahiran makhluk misterius bernama \"Cut Pat Kai\". Konten visual menampilkan dua foto yang mengindikasikan adanya bayi babi hutan yang sangat mirip dengan wujud manusia, yang disajikan sebagai bukti dari klaim tersebut. Teks utama dalam gambar mengajukan pertanyaan provokatif: \"Bayi Babi Hutan, Sangat Mirip Wujud Manusia, Apakah Ini Yang Di Namakan Cut Pat Kai?\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Cut Pat Kai telah lahir sebagai bayi babi hutan yang mirip manusia?\nAnswer 1: Tidak, Cut Pat Kai tidak lahir sebagai bayi babi hutan yang mirip manusia karena hal tersebut adalah patung silikon buatan seniman Italia Laura Maganuco yang disalahartikan sebagai makhluk nyata.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Cut Pat Kai adalah bayi babi hutan yang lahir telah dibantah oleh bukti yang menyatakan bahwa objek tersebut adalah patung silikon buatan seniman, bukan makhluk hidup yang lahir."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "ea212a8e-d0ad-4ce4-bd0d-0554d2879a64",
+            "83b0a7b0-b5f4-42f8-b2d8-0bfab4e0549b",
+            "b474bfa7-6fe0-493f-a3fd-3b971e5bed27",
+            "93a41220-517c-454c-ad84-66385331440f",
+            "2dd32350-02b7-4b1d-ae8b-f10c5500b1c8",
+            "5d1fab02-a0d2-4616-8caf-2e6627a6f003"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: teks bersih foto dan video yang menunjukkan makhluk humanoid hampir tanpa rambut dengan kaki ekor dan gigi runcing telah menjadi viral, terutama di indonesia, malaysia, dan brasil dalam sepuluh hari terakhir. orang-orang di media sosial berdiskusi intens tentang kemungkinan adanya bayi manusia serigala atau makhluk setengah manusia setengah hewan. namun, jawaban sebenarnya tidak ada hubungannya dengan hal-hal gaib. banyak pengguna media sosial indonesia membagikan foto yang termasuk dalam sebuah posting di halaman facebook \"aku cinta allah\" pada tanggal 11 oktober dengan keterangan, \"bayi ini ditemukan. ini adalah hasil hubungan seksual antara singa betina dan manusia. ini akan menjadi akhir dunia, ketik amin dan bagikan.\" foto tersebut dibagikan lebih dari 40.000 kali. fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik.",
+            "fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut.",
+            "video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut. keterangan video tersebut menyebutkan bahwa makhluk aneh ditemukan di hutan pahang. ketika ditemukan, makhluk itu masih hidup dan sekarang ada di laboratorium rahasia. tidak ada sumber atau bukti yang disebutkan oleh shah r, tetapi video tersebut dibagikan lebih dari 40.000 kali. otoritas merasa perlu untuk bereaksi. menurut media lokal, kepala polisi pahang mengeluarkan pernyataan bahwa departemennya tidak menerima laporan tentang penemuan makhluk seperti itu. dia mendorong orang untuk berhenti membagikan cerita tersebut, menegaskan bahwa foto-foto itu salah dan muncul dari kedalaman internet serta dikaitkan secara acak dengan pahang. setelah sedikit penelitian di internet, ternyata makhluk ini adalah patung kecil yang terbuat dari silikon yang dibuat oleh seniman asal italia, laira maganuco.",
+            "setelah sedikit penelitian di internet, ternyata makhluk ini adalah patung kecil yang terbuat dari silikon yang dibuat oleh seniman asal italia, laira maganuco. di halaman facebook-nya, dia mendeskripsikan dirinya sebagai seniman otodidak yang membuat makhluk dan subjek yang sangat realistis dari silikon lunak. dia sendiri memposting video dan foto kreasinya pada tanggal 5 oktober, mengumumkan bahwa bayi manusia serigala silikon platinum buatannya kini tersedia untuk dijual. video tersebut telah ditonton lebih dari 53 juta kali. pembeli dapat membeli patung tersebut seharga 200 dolar di situs web maganuco, yang juga menawarkan makhluk dengan pesanan kustom dan pengiriman ke seluruh dunia. maganuco memposting foto pertama patung tersebut pada tanggal 28 september saat dia masih mengerjakannya. maganuco mengatakan banyak orang di seluruh dunia mengira itu adalah makhluk hidup, yang menunjukkan bahwa itu cukup baik. \"awalnya saya sangat terganggu ketika foto patung saya menjadi viral.",
+            "maganuco mengatakan banyak orang di seluruh dunia mengira itu adalah makhluk hidup, yang menunjukkan bahwa itu cukup baik. \"awalnya saya sangat terganggu ketika foto patung saya menjadi viral. saya kesal melihat orang-orang panik tanpa alasan. namun, di sisi lain, saya merasa puas karena orang-orang dari berbagai belahan dunia menganggap itu makhluk hidup, yang menunjukkan bahwa itu cukup baik. saya sangat bangga bahwa ada begitu banyak minat terhadap makhluk saya karena saya percaya bahwa seni seharusnya mengguncang orang.\" namun, tidak semua orang di media sosial terpedaya oleh foto tersebut. di kolom komentar di bawah gambar yang beredar, banyak yang mengungkapkan keraguan dan mencatat bahwa makhluk itu memiliki ekspresi yang sama dalam setiap foto. beberapa halaman facebook membagikan gambar tetapi menyebutkan bahwa bayi manusia serigala itu hanyalah model silikon, termasuk dua pendeta evangelis yang berbasis di brasil.",
+            "passage: laira maganuco, seorang pematung autodidak asal milan yang lahir pada 16 januari 1979, telah sepenuhnya mendedikasikan dirinya pada seni patung sejak tahun 2014. meskipun ia menghabiskan beberapa tahun di sekolah seni, jiwa bebasnya membuatnya memilih untuk meninggalkan studi formal agar dapat bereksperimen dengan berbagai bahan plastik setiap hari. segala sesuatu dapat menginspirasi dirinya, terutama alam, yang membantunya menyempurnakan gaya seninya yang terletak di dunia hiperrealisme dan surealisme. ia terus meningkatkan teknik pahatan yang membawanya pada penciptaan karya unik dari silikon. berkat ketelitian dan keakuratannya, karyanya tidak pernah terlihat sepele. penemuan dan evolusi menjadi tema yang sangat menonjol dalam gaya artistik laira maganuco."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 167,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 167
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 167,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 167,
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 167,
+                "chunk_id": 5
+            },
+            {
+                "original_id": 167,
+                "chunk_id": 1,
+                "evidence_id": 2
+            }
+        ]
+    },
+    "reasoning": null
+}

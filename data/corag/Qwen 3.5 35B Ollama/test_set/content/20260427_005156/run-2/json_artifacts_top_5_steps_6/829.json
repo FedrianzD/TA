@@ -1,0 +1,183 @@
+{
+    "id": 829,
+    "date": "2019-02-02",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: polisi mulai mengintimidasi warga.\n\nKonten Klaim: bocoran survei internal tkn menunjukkan posisi jaenuddin tertinggal 4 poin dari prabowo. polisi mulai mengintimidasi warga. informasi akurat.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @jurnalis_gaek yang memuat klaim mengenai hasil survei internal TKN dan tuduhan intimidasi oleh aparat. Unggahan tersebut menyertakan teks yang menyatakan bahwa posisi Jaenuddin tertinggal 4% dari Prabowo dan mengklaim bahwa \"Polisi mulai intimidasi warga\" sebagai informasi yang akurat. Teks lengkap yang ditampilkan dalam unggahan tersebut berbunyi: \"Bocoran survei internal TKN posisi jaenuddin sdh tertinggal 4% dari Prabowo. Polisi mulai intimidasi warga *InfoAkurat\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa polisi mulai mengintimidasi warga ditolak oleh bukti yang menunjukkan bahwa tidak ada tindakan intimidasi oleh polisi, melainkan adanya perlawanan dari massa dan insiden spesifik yang dikritik sebagai tidak profesional, bukan sebagai intimidasi sistematis terhadap warga.",
+    "QA_pairs": [
+        {
+            "question": "Apakah polisi mulai mengintimidasi warga?",
+            "answer": "Tidak ada bukti dalam teks yang menyatakan polisi mulai mengintimidasi warga; justru bukti menunjukkan massa yang melakukan perlawanan terhadap aparat dengan melempar batu dan kayu. Selain itu, terdapat insiden di mana oknum polisi menggunakan ular untuk menginterogasi pelaku kejahatan, yang kemudian dikritik karena kurang profesional dan bukan tindakan intimidasi terhadap warga secara umum. Bukti lain juga menyebutkan polisi membatasi waktu aksi demi keamanan, bukan melakukan intimidasi."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            424,
+            854,
+            532,
+            814
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 532,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah artikel berita di situs web wartaplus.com yang menampilkan foto hasil suntingan. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan memuat kutipan teks \"Rakyat Papua di Manokwari sangat terhinna dengan kata 'Monyet' yang dilontarkan oleh organisasi masyarakat (ormas) di Surabaya, Malang dan Semarang di Provinsi Jawa Timur pasca insiden pada 17 Agustus 2019.\" Foto yang ditampilkan menunjukkan adegan kerusuhan dengan asap tebal, massa warga, dan aparat keamanan yang duduk di tanah.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.4",
+                        "text": "namun, massa tidak mundur dan melawan kepolisian. bahkan terpantau langsung di tempat kejadian perkara (tkp), massa melakukan perlawanan dengan aparat kepolisian dengan jarak kurang lebih 100 meter. terlihat batu dan kayu tak luput dari massa untuk dipergunakan sebagai perlawanan kepada polisi yang sudah siaga dengan rantis dan mobil water cannon. bahkan, batu yang digunakan mengenai polisi. kapolda terus melakukan negosiasi dengan gabungan massa, namun kurang lebih tiga jam belum berhasil. beberapa tokoh masyarakat dari maluku dan perwakilan masyarakat serta tokoh pemuda papua berupaya melakukan negosiasi, namun upaya tersebut tak kunjung berhasil. kapolsek kota akp sawal dan kabid humas polda papua barat akbp mathias krey terus mendekati massa yang terus meluapkan emosi dan ancaman perlawanan. namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 814,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/814_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jubi, dengan judul utama \"Polisi jelaskan soal 'interogasi pakai ular untuk terduga jambret' di Jayawijaya\". Artikel tersebut memuat foto konferensi pers yang dihadiri oleh pejabat Polda Papua dan Kapolres Jayawijaya, AKBP Tonny Ananda Swadaya, yang sedang menjelaskan penggunaan ular dalam penyelidikan kasus kriminal. Teks dalam gambar mengutip pernyataan Kapolres mengenai penggunaan ular tersebut sebagai metode investigasi terhadap pelaku kejahatan yang sempat viral di media sosial.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "saat di kantor polisi, pelaku tidak mengakuinya. seorang oknum polisi kemudian berinisiatif melilitkan ular di tubuh pelaku sehingga pelaku mengakui perbuatannya. langkah yang dilakukan anggota tersebut adalah berupaya meyakinkan dan memberi tahu bahwa pelaku sebenarnya adalah pelakunya. namun, karena tidak ada pengakuan, timbul inisiatif menggunakan ular dengan maksud dan tujuan untuk mengetahui kejujuran pelaku, dan langkah tersebut efektif hingga pelaku mengakui perbuatannya, kata kabid propam polda papua, kombes polisi jannus p. siregar. kapolres jayawijaya, akbp tonny ananda swadaya, juga menyampaikan permohonan maaf karena penyidik kurang profesional dalam bertugas. \"ke depan, polres jayawijaya akan bekerja lebih profesional,\" kata tonny. menurutnya, ular tersebut jinak serta tidak berbisa dan berbahaya. tindakan yang dilakukan oleh anggota merupakan inisiatif sendiri agar dalam waktu sekejap ada pengakuan dan tidak ada tindakan pemukulan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 532,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah artikel berita di situs web wartaplus.com yang menampilkan foto hasil suntingan. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan memuat kutipan teks \"Rakyat Papua di Manokwari sangat terhinna dengan kata 'Monyet' yang dilontarkan oleh organisasi masyarakat (ormas) di Surabaya, Malang dan Semarang di Provinsi Jawa Timur pasca insiden pada 17 Agustus 2019.\" Foto yang ditampilkan menunjukkan adegan kerusuhan dengan asap tebal, massa warga, dan aparat keamanan yang duduk di tanah.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "kapolda papua barat, irjen pol herry rudolf nahak, turun ke tengah kericuhan dan melakukan negosiasi agar situasi aman. namun, massa tidak mundur dan melawan kepolisian. terpantau langsung di tempat kejadian perkara (tkp), massa melakukan perlawanan dengan aparat kepolisian dari jarak kurang lebih 100 meter. terlihat batu dan kayu digunakan sebagai perlawanan kepada polisi yang sudah siaga dengan senjata api dan mobil water cannon. bahkan, batu yang digunakan mengenai polisi. kapolda terus melakukan negosiasi dengan gabungan massa, namun setelah kurang lebih 3 jam, upaya tersebut belum berhasil. beberapa tokoh masyarakat dari maluku dan perwakilan tokoh pemuda papua berusaha melakukan negosiasi, tetapi tidak kunjung berhasil. aksi massa yang turun ke jalan membuat kapolsek kota, akp sawal, dan kabid humas polda papua barat, akbp mathias krey, terus mendekati massa yang meluapkan emosi dan ancaman perlawanan. keduanya berhasil mengamankan situasi sesaat, dan massa pun tenang."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 424,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/424_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar yang menggabungkan postingan Facebook dari pengguna bernama Idris Hady dan artikel berita online dari situs Mafindo. Artikel berita tersebut, yang dipublikasikan pada Kamis, 27 September 2018, berjudul \"Peluk Demonstran yang Kenakan Niqab, Polwan Denmark Diselidiki\" dan berlokasi di Copenhagen. Teks dalam artikel menyebutkan insiden di mana seorang polisi wanita (polwan) memeluk seorang demonstran wanita yang mengenakan niqab, yang kemudian memicu penyelidikan oleh badan pengaduan kepolisian Denmark.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: polwan denmark diselidiki setelah memeluk demonstran berhijab seorang polisi wanita di kopenhagen diselidiki setelah dia memeluk seorang demonstran wanita yang mengenakan niqab. penyelidikan ini telah dikonfirmasi oleh badan pengaduan kepolisian denmark. pelukan itu terjadi saat demonstran wanita tersebut memprotes larangan busana cadar di negara tersebut. insiden itu terjadi pada tanggal 1 agustus 2018, hari di mana larangan terhadap busana penutup wajah, termasuk cadar dan niqab, mulai berlaku secara nasional. adegan pelukan itu diabadikan oleh fotografer reuters, yang membuat marah partai liberal yang dikenal anti-imigrasi dan partai lainnya. partai liberal kemudian mengadukannya ke polisi. foto tersebut membuat polisi menjadi aktor yang tidak disengaja dalam perdebatan politik yang sangat sensitif yang seharusnya tidak mereka ikuti, kata anggota parlemen partai liberal, marcus knuth, yang termasuk di antara para pelapor."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 854,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/854_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari tvOneNews. Screenshot kiri berasal dari video YouTube berjudul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019 dengan 531K penayangan. Screenshot kanan adalah unggahan dari akun Facebook \"Media oposisi\" pada 13 Januari pukul 5:04 PM yang menyertakan kutipan teks \"Jadi sudah tau kan kalau rezim jokowi anti islam\" di atas cuplikan video yang sama.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.3",
+                        "text": "harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy. dia menilai justru kepolisian sudah memberikan kelonggaran kepada panitia sehingga acara tetap bisa berjalan. polisi pun membatasi waktunya sampai pukul 09.30 wib. ketua pa 212 solo raya, jayendra dewa, menyayangkan tindakan aparat tersebut. menurutnya, kepolisian tidak seharusnya melakukan razia secara besar-besaran. \"banyak saudara-saudara kami dari madiun masih tertahan. kenapa selalu dihalangi? siapa di balik itu?\" kata jayendra. salah satu pembicara tabligh akbar, m. taufiq, mengatakan jumlah peserta seharusnya bisa lebih banyak. dia juga menilai aksi kepolisian tersebut justru membuat kondisi solo menjadi mencekam. \"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk,\" katanya. \"ini kan mencekam menurut saya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: polisi mulai mengintimidasi warga.\n\nKonten Klaim: bocoran survei internal tkn menunjukkan posisi jaenuddin tertinggal 4 poin dari prabowo. polisi mulai mengintimidasi warga. informasi akurat.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @jurnalis_gaek yang memuat klaim mengenai hasil survei internal TKN dan tuduhan intimidasi oleh aparat. Unggahan tersebut menyertakan teks yang menyatakan bahwa posisi Jaenuddin tertinggal 4% dari Prabowo dan mengklaim bahwa \"Polisi mulai intimidasi warga\" sebagai informasi yang akurat. Teks lengkap yang ditampilkan dalam unggahan tersebut berbunyi: \"Bocoran survei internal TKN posisi jaenuddin sdh tertinggal 4% dari Prabowo. Polisi mulai intimidasi warga *InfoAkurat\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-02-02\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah polisi mulai mengintimidasi warga?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah polisi mulai mengintimidasi warga?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah polisi mulai mengintimidasi warga?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah artikel berita di situs web wartaplus.com yang menampilkan foto hasil suntingan. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan memuat kutipan teks \"Rakyat Papua di Manokwari sangat terhinna dengan kata 'Monyet' yang dilontarkan oleh organisasi masyarakat (ormas) di Surabaya, Malang dan Semarang di Provinsi Jawa Timur pasca insiden pada 17 Agustus 2019.\" Foto yang ditampilkan menunjukkan adegan kerusuhan dengan asap tebal, massa warga, dan aparat keamanan yang duduk di tanah.\nPotongan Teks Bukti 1:\n[1.4] namun, massa tidak mundur dan melawan kepolisian. bahkan terpantau langsung di tempat kejadian perkara (tkp), massa melakukan perlawanan dengan aparat kepolisian dengan jarak kurang lebih 100 meter. terlihat batu dan kayu tak luput dari massa untuk dipergunakan sebagai perlawanan kepada polisi yang sudah siaga dengan rantis dan mobil water cannon. bahkan, batu yang digunakan mengenai polisi. kapolda terus melakukan negosiasi dengan gabungan massa, namun kurang lebih tiga jam belum berhasil. beberapa tokoh masyarakat dari maluku dan perwakilan masyarakat serta tokoh pemuda papua berupaya melakukan negosiasi, namun upaya tersebut tak kunjung berhasil. kapolsek kota akp sawal dan kabid humas polda papua barat akbp mathias krey terus mendekati massa yang terus meluapkan emosi dan ancaman perlawanan. namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jubi, dengan judul utama \"Polisi jelaskan soal 'interogasi pakai ular untuk terduga jambret' di Jayawijaya\". Artikel tersebut memuat foto konferensi pers yang dihadiri oleh pejabat Polda Papua dan Kapolres Jayawijaya, AKBP Tonny Ananda Swadaya, yang sedang menjelaskan penggunaan ular dalam penyelidikan kasus kriminal. Teks dalam gambar mengutip pernyataan Kapolres mengenai penggunaan ular tersebut sebagai metode investigasi terhadap pelaku kejahatan yang sempat viral di media sosial.\nPotongan Teks Bukti 2:\n[2.2] saat di kantor polisi, pelaku tidak mengakuinya. seorang oknum polisi kemudian berinisiatif melilitkan ular di tubuh pelaku sehingga pelaku mengakui perbuatannya. langkah yang dilakukan anggota tersebut adalah berupaya meyakinkan dan memberi tahu bahwa pelaku sebenarnya adalah pelakunya. namun, karena tidak ada pengakuan, timbul inisiatif menggunakan ular dengan maksud dan tujuan untuk mengetahui kejujuran pelaku, dan langkah tersebut efektif hingga pelaku mengakui perbuatannya, kata kabid propam polda papua, kombes polisi jannus p. siregar. kapolres jayawijaya, akbp tonny ananda swadaya, juga menyampaikan permohonan maaf karena penyidik kurang profesional dalam bertugas. \"ke depan, polres jayawijaya akan bekerja lebih profesional,\" kata tonny. menurutnya, ular tersebut jinak serta tidak berbisa dan berbahaya. tindakan yang dilakukan oleh anggota merupakan inisiatif sendiri agar dalam waktu sekejap ada pengakuan dan tidak ada tindakan pemukulan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar dari sebuah artikel berita di situs web wartaplus.com yang menampilkan foto hasil suntingan. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan memuat kutipan teks \"Rakyat Papua di Manokwari sangat terhinna dengan kata 'Monyet' yang dilontarkan oleh organisasi masyarakat (ormas) di Surabaya, Malang dan Semarang di Provinsi Jawa Timur pasca insiden pada 17 Agustus 2019.\" Foto yang ditampilkan menunjukkan adegan kerusuhan dengan asap tebal, massa warga, dan aparat keamanan yang duduk di tanah.\nPotongan Teks Bukti 3:\n[3.2] kapolda papua barat, irjen pol herry rudolf nahak, turun ke tengah kericuhan dan melakukan negosiasi agar situasi aman. namun, massa tidak mundur dan melawan kepolisian. terpantau langsung di tempat kejadian perkara (tkp), massa melakukan perlawanan dengan aparat kepolisian dari jarak kurang lebih 100 meter. terlihat batu dan kayu digunakan sebagai perlawanan kepada polisi yang sudah siaga dengan senjata api dan mobil water cannon. bahkan, batu yang digunakan mengenai polisi. kapolda terus melakukan negosiasi dengan gabungan massa, namun setelah kurang lebih 3 jam, upaya tersebut belum berhasil. beberapa tokoh masyarakat dari maluku dan perwakilan tokoh pemuda papua berusaha melakukan negosiasi, tetapi tidak kunjung berhasil. aksi massa yang turun ke jalan membuat kapolsek kota, akp sawal, dan kabid humas polda papua barat, akbp mathias krey, terus mendekati massa yang meluapkan emosi dan ancaman perlawanan. keduanya berhasil mengamankan situasi sesaat, dan massa pun tenang.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar yang menggabungkan postingan Facebook dari pengguna bernama Idris Hady dan artikel berita online dari situs Mafindo. Artikel berita tersebut, yang dipublikasikan pada Kamis, 27 September 2018, berjudul \"Peluk Demonstran yang Kenakan Niqab, Polwan Denmark Diselidiki\" dan berlokasi di Copenhagen. Teks dalam artikel menyebutkan insiden di mana seorang polisi wanita (polwan) memeluk seorang demonstran wanita yang mengenakan niqab, yang kemudian memicu penyelidikan oleh badan pengaduan kepolisian Denmark.\nPotongan Teks Bukti 4:\n[4.1] passage: polwan denmark diselidiki setelah memeluk demonstran berhijab seorang polisi wanita di kopenhagen diselidiki setelah dia memeluk seorang demonstran wanita yang mengenakan niqab. penyelidikan ini telah dikonfirmasi oleh badan pengaduan kepolisian denmark. pelukan itu terjadi saat demonstran wanita tersebut memprotes larangan busana cadar di negara tersebut. insiden itu terjadi pada tanggal 1 agustus 2018, hari di mana larangan terhadap busana penutup wajah, termasuk cadar dan niqab, mulai berlaku secara nasional. adegan pelukan itu diabadikan oleh fotografer reuters, yang membuat marah partai liberal yang dikenal anti-imigrasi dan partai lainnya. partai liberal kemudian mengadukannya ke polisi. foto tersebut membuat polisi menjadi aktor yang tidak disengaja dalam perdebatan politik yang sangat sensitif yang seharusnya tidak mereka ikuti, kata anggota parlemen partai liberal, marcus knuth, yang termasuk di antara para pelapor.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari tvOneNews. Screenshot kiri berasal dari video YouTube berjudul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019 dengan 531K penayangan. Screenshot kanan adalah unggahan dari akun Facebook \"Media oposisi\" pada 13 Januari pukul 5:04 PM yang menyertakan kutipan teks \"Jadi sudah tau kan kalau rezim jokowi anti islam\" di atas cuplikan video yang sama.\nPotongan Teks Bukti 5:\n[5.3] harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy. dia menilai justru kepolisian sudah memberikan kelonggaran kepada panitia sehingga acara tetap bisa berjalan. polisi pun membatasi waktunya sampai pukul 09.30 wib. ketua pa 212 solo raya, jayendra dewa, menyayangkan tindakan aparat tersebut. menurutnya, kepolisian tidak seharusnya melakukan razia secara besar-besaran. \"banyak saudara-saudara kami dari madiun masih tertahan. kenapa selalu dihalangi? siapa di balik itu?\" kata jayendra. salah satu pembicara tabligh akbar, m. taufiq, mengatakan jumlah peserta seharusnya bisa lebih banyak. dia juga menilai aksi kepolisian tersebut justru membuat kondisi solo menjadi mencekam. \"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk,\" katanya. \"ini kan mencekam menurut saya.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyatakan polisi mulai mengintimidasi warga; justru bukti menunjukkan massa yang melakukan perlawanan terhadap aparat dengan melempar batu dan kayu. Selain itu, terdapat insiden di mana oknum polisi menggunakan ular untuk menginterogasi pelaku kejahatan, yang kemudian dikritik karena kurang profesional dan bukan tindakan intimidasi terhadap warga secara umum. Bukti lain juga menyebutkan polisi membatasi waktu aksi demi keamanan, bukan melakukan intimidasi."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: polisi mulai mengintimidasi warga.\n\nKonten Klaim: bocoran survei internal tkn menunjukkan posisi jaenuddin tertinggal 4 poin dari prabowo. polisi mulai mengintimidasi warga. informasi akurat.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @jurnalis_gaek yang memuat klaim mengenai hasil survei internal TKN dan tuduhan intimidasi oleh aparat. Unggahan tersebut menyertakan teks yang menyatakan bahwa posisi Jaenuddin tertinggal 4% dari Prabowo dan mengklaim bahwa \"Polisi mulai intimidasi warga\" sebagai informasi yang akurat. Teks lengkap yang ditampilkan dalam unggahan tersebut berbunyi: \"Bocoran survei internal TKN posisi jaenuddin sdh tertinggal 4% dari Prabowo. Polisi mulai intimidasi warga *InfoAkurat\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah polisi mulai mengintimidasi warga?', 'Tidak ada bukti dalam teks yang menyatakan polisi mulai mengintimidasi warga; justru bukti menunjukkan massa yang melakukan perlawanan terhadap aparat dengan melempar batu dan kayu. Selain itu, terdapat insiden di mana oknum polisi menggunakan ular untuk menginterogasi pelaku kejahatan, yang kemudian dikritik karena kurang profesional dan bukan tindakan intimidasi terhadap warga secara umum. Bukti lain juga menyebutkan polisi membatasi waktu aksi demi keamanan, bukan melakukan intimidasi.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-02-02\n\n\n<claim>\nKlaim Teks: polisi mulai mengintimidasi warga.\n\nKonten Klaim: bocoran survei internal tkn menunjukkan posisi jaenuddin tertinggal 4 poin dari prabowo. polisi mulai mengintimidasi warga. informasi akurat.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @jurnalis_gaek yang memuat klaim mengenai hasil survei internal TKN dan tuduhan intimidasi oleh aparat. Unggahan tersebut menyertakan teks yang menyatakan bahwa posisi Jaenuddin tertinggal 4% dari Prabowo dan mengklaim bahwa \"Polisi mulai intimidasi warga\" sebagai informasi yang akurat. Teks lengkap yang ditampilkan dalam unggahan tersebut berbunyi: \"Bocoran survei internal TKN posisi jaenuddin sdh tertinggal 4% dari Prabowo. Polisi mulai intimidasi warga *InfoAkurat\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah polisi mulai mengintimidasi warga?\nAnswer 1: Tidak ada bukti dalam teks yang menyatakan polisi mulai mengintimidasi warga; justru bukti menunjukkan massa yang melakukan perlawanan terhadap aparat dengan melempar batu dan kayu. Selain itu, terdapat insiden di mana oknum polisi menggunakan ular untuk menginterogasi pelaku kejahatan, yang kemudian dikritik karena kurang profesional dan bukan tindakan intimidasi terhadap warga secara umum. Bukti lain juga menyebutkan polisi membatasi waktu aksi demi keamanan, bukan melakukan intimidasi.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa polisi mulai mengintimidasi warga ditolak oleh bukti yang menunjukkan bahwa tidak ada tindakan intimidasi oleh polisi, melainkan adanya perlawanan dari massa dan insiden spesifik yang dikritik sebagai tidak profesional, bukan sebagai intimidasi sistematis terhadap warga."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "2ef89cb7-99e5-4118-8d83-f0e8e4d90216",
+            "0f271cdf-46e8-4ef5-ba37-0e076b9e2888",
+            "3595691e-d20c-4e62-9ff9-768faa19e291",
+            "fd242fd7-6bb1-4ad9-8338-6325976c09cc"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ubah hutan lindung menjadi kebun sawit. adik wakil gubernur sumatera utara, dody shah, diamankan oleh tim redaksi medan kompas dari direktorat reserse kriminal khusus polda sumut. penggeledahan dilakukan di rumah dody di komplek cemara asri, jalan boulevard raya, medan estate, kecamatan percut seituan, kabupaten deli serdang, sumatera utara, pada rabu, 30 januari 2019. dody merupakan adik kandung wakil gubernur sumatera utara, musa rajekshah. usai menggeledah perumahan mewah tersebut, polisi melakukan hal yang sama di kantor pt anugerah langkat makmur alam yang berada di jalan seideli, kelurahan silalas, kecamatan medan barat, kota medan. kedatangan personel kepolisian bersenjata laras panjang membuat aktivitas perkantoran mendadak berhenti. direktur reskrimsus polda sumut, kombes pol rony samtana, yang dikonfirmasi, membenarkan penggeledahan tersebut, namun belum bersedia memberikan banyak informasi.",
+            "direktur reskrimsus polda sumut, kombes pol rony samtana, yang dikonfirmasi, membenarkan penggeledahan tersebut, namun belum bersedia memberikan banyak informasi. sementara itu, kepala bidang humas polda sumut, kombes pol tatan dirsan atmaja, mengatakan bahwa penggeledahan terkait dugaan alih fungsi hutan lindung menjadi perkebunan sawit di kabupaten langkat, sumatera utara. penggeledahan dilakukan setelah sebelumnya polda sumut mengamankan dody shah pada selasa, 29 januari 2019, karena dua kali tidak memenuhi panggilan. saat ini, statusnya masih sebagai saksi dan sedang menjalani pemeriksaan lebih lanjut, kata tatan. dari informasi yang didapat, komisaris pt alam, anif shah, yang merupakan ayah dari dody shah, bersama mantan bupati langkat, ngogesa sitepu, melakukan penanaman perdana replanting bibit kelapa sawit di areal koperasi unit desa rahmat tani kud rata seluas 1.245 hektar di desa pir adb, kecamatan besitang, kabupaten langkat pada 2013 lalu.",
+            "direktur utama pt alam adalah musa rajekshah. anif shah dan keluarganya cukup terkenal, bisnis mereka meliputi perkebunan dan pabrik kelapa sawit, properti, kompos, spbu, sarang burung walet, dan pengelolaan limbah cpo. anif mulai dikenal sejak sukses membangun perumahan mewah di medan, yaitu kompleks cemara asri dan cemara abadi yang luasnya mencapai 300-an hektare. sementara bisnis perkebunan sawit dimulai pada 1982, saat komoditas ini belum menjadi primadona dan harga tanah masih sangat murah. perkebunan perdana dibuka di kabupaten langkat, lalu berkembang ke kabupaten deli serdang, mandailing natal, dan riau. kini diperkirakan luasnya mencapai lebih dari 30.000 hektar di kabupaten langkat. perkebunan yang dikelola pt alam diduga masuk ke dalam zona rehabilitasi kawasan taman nasional gunung leuser (tngl).",
+            "kini diperkirakan luasnya mencapai lebih dari 30.000 hektar di kabupaten langkat. perkebunan yang dikelola pt alam diduga masuk ke dalam zona rehabilitasi kawasan taman nasional gunung leuser (tngl). hutan negara yang dilindungi ini terus mengalami ancaman dan kerusakan, mulai dari musnahnya tumbuhan dan satwa dilindungi, perambahan, illegal logging, serta perubahan fungsi hutan menjadi perladangan, perkebunan sawit, dan permukiman."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "829_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 829
+            },
+            {
+                "original_id": 829,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "829_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 829,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "829_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "829_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 829
+            }
+        ]
+    },
+    "reasoning": null
+}

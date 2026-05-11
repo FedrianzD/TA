@@ -1,0 +1,223 @@
+{
+    "id": 58,
+    "date": "2018-09-15",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: jelas, manusia ini adalah seorang yang berpikiran terbuka.\n\nKonten Klaim: manusia ini yang kemarin memasang tagar \"tetap pancasila\" jelas prabowo lebih pancasilais karena tidak pernah miring ke kiri, komunis, dan tidak juga miring ke kanan, isis, wahabi. hanya cebong dungu yang masih mau mengikuti kegiatannya karena jelas-jelas manusia ini pro-pki.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang memuat dua potongan berita dari detiknews dan Kompas TV mengenai Rieke Diah Pitaloka, yang kemudian dikaitkan dengan klaim bahwa ia adalah \"pro-PKI\". Narasi provokatif dalam teks unggahan tersebut menuduh Rieke sebagai \"cebong dungu\" dan menyatakan bahwa ia \"jelas manusia ini pro PKI\" meskipun ia memasang tagar \"tetap pancasila\". Teks utama dalam unggahan tersebut berbunyi: \"Jelas Prabowo lah yg lbh pancasilais krn tdk pernah miring ke kiri (komunis) dan tdk jg miring ke kanan (isis, wahabi dll). Hanya cebong dungu yg msh mau ikutin kegiatannya...krn jelas jelas manusia ini pro PKI\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim yang menyatakan Rieke Diah Pitaloka adalah 'pro-PKI' ditolak oleh bukti yang menyatakan tidak ada bukti yang mendukung tuduhan tersebut dan mengonfirmasi bahwa klaim kepemilikan media oleh PKI adalah salah dan tidak berdasar.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?",
+            "answer": "Tidak ada bukti dalam dokumen yang tersedia yang menyebutkan Rieke Diah Pitaloka pro-PKI atau tuduhan terkait dirinya. Bukti yang ada hanya memverifikasi bahwa klaim mengenai kepemilikan media oleh PKI adalah salah dan tidak berdasar, serta membahas isu lain seperti demo mahasiswa dan foto sejarah yang disalahgunakan. Oleh karena itu, tidak dapat disimpulkan bahwa tuduhan tersebut benar berdasarkan informasi yang diberikan."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            480,
+            602,
+            357,
+            362
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 602,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/602_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Nurhayati Diamond\" di grup \"Jokowi Bapak Pembangunan\" yang diposting pada \"Yesterday at 11:42 AM\" dari lokasi \"Taipei, Taiwan\". Unggahan tersebut berisi teks yang mengklaim \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak Mereka Antusias Berbondong2 Untuk Melawan FPI\" demi menjaga NKRI. Di bawah teks tersebut terdapat gambar yang menampilkan sekelompok orang berpakaian merah dan mengenakan penutup kepala merah, yang telah mendapatkan 4.3K reaksi dan 1,760 Shares.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 480,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/480_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Hasil verifikasi ditandai dengan label \"KELIRU\" dan penjelasan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "2.4",
+                        "text": "benarkah ada pengaruh china dan pki dalam dimuatnya pemberitaan tentang demo mahasiswa oleh sejumlah televisi indonesia? hal ini menggugurkan narasi pertama yang ditulis akun aninta rozana. sementara terkait klaim bahwa televisi indonesia dikuasai oleh china, bisa ditelusuri dari susunan pemilik saham, komisaris, dan direksi. klaim bahwa televisi indonesia telah dikuasai oleh pki atau partai komunis indonesia juga tidak berdasar, karena era pki telah berakhir setelah gerakan 30 september 1965. pembubaran pki pun telah dituangkan dalam ketetapan mprs nomor 25 tahun 1966 tentang pembubaran partai komunis indonesia. berdasarkan penjelasan tersebut, klaim bahwa tidak ada media televisi yang meliput demonstrasi mahasiswa merupakan klaim yang salah. selain itu, klaim mengenai pemilik media televisi yang merupakan china komunis atau pki juga salah. oleh sebab itu, postingan tersebut masuk ke dalam kategori konteks yang salah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 357,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/357_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Judul artikel tersebut adalah \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan ditulis oleh Sudrajat. Di bawah foto hitam putih yang menampilkan empat pria, terdapat keterangan foto yang mengidentifikasi mereka dari kiri ke kanan sebagai M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: jumat, 26 juni 2020, 14:31 wib. foto hitam putih yang memperlihatkan presiden ri pertama, sukarno, bersama tiga pria beredar di media sosial. salah satu pria dalam foto itu, yakni yang berada di samping bung karno yang dilingkari biru, diklaim sebagai hussein bin muhammad shihab, ayah dari imam besar front pembela islam (fpi) muhammad rizieq shihab. di bawah foto tersebut terdapat narasi yang berbunyi, \"ingat sejarah biar tidak ditipu. mereka yang di lingkaran warna biru adalah habib hussein bin shihab, ayahanda dari habib rizieq shihab, yang membantu memproklamatorkan kemerdekaan nkri untuk memperoleh pengakuan kedaulatan dari negara-negara arab timur tengah.\" salah satu akun yang membagikan foto itu adalah akun facebook pedongkelan bangkit, yang pada 22 juni 2020 menuliskan narasi, \"ingatlah sejarah wahai saudaraku.\" hingga artikel ini dimuat, unggahan akun tersebut telah disukai lebih dari 250 kali dan dibagikan sebanyak 146 kali."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 480,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/480_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Hasil verifikasi ditandai dengan label \"KELIRU\" dan penjelasan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "4.4",
+                        "text": "benarkah ada pengaruh cina dan pki dalam dimuatnya pemberitaan tentang demo mahasiswa oleh sejumlah televisi indonesia? hal ini menggugurkan narasi pertama yang ditulis akun aninta rozana. sementara itu, terkait klaim bahwa televisi indonesia dikuasai oleh cina, bisa ditelusuri dari susunan pemilik saham, komisaris, dan direksi. susunan pemilik saham, komisaris, dan direksi tvone bisa dibaca lebih lanjut di situs resmi mereka. sementara itu, klaim bahwa televisi indonesia telah dikuasai oleh pki atau partai komunis indonesia juga tidak berdasar, karena era pki telah berakhir setelah gerakan 30 september 1965. pembubaran pki pun telah dituangkan dalam ketetapan mprs nomor 25 tahun 1966 tentang pembubaran partai komunis indonesia. kesimpulan: berdasarkan pemeriksaan fakta di atas, pernyataan bahwa demo mahasiswa tidak diliput televisi indonesia tidak akurat. begitu pula dengan narasi bahwa televisi indonesia telah dikuasai oleh cina dan pki."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 362,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/362_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" di bawah kategori \"News\". Artikel tersebut menampilkan judul besar yang berbunyi \"Megawati: Ajarí Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\" dan menyertakan foto seorang wanita yang tersenyum. Tidak terdapat tanggal publikasi atau nama lain yang relevan dengan klaim investigasi yang terlihat dalam gambar ini.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: ketua umum dpp pdi perjuangan, megawati soekarnoputri, sebelum pelantikan tri rismaharini sebagai ketua bidang kebudayaan pdi perjuangan di dpp pdip jakarta pada senin, 19 agustus, menyatakan bahwa presiden ke-5 ri, megawati soekarnoputri, yang juga ketua dewan pengarah badan pembinaan ideologi pancasila (bpip), prihatin dengan adanya aksi-aksi teroris yang keji. bahkan lebih miris lagi, semangat aksi-aksi tersebut kadang ditumbuhkan sejak dini dan diturunkan kepada anak-anak pelaku terorisme. menurut megawati, aksi seperti itu bukanlah cerminan dari manusia indonesia yang seharusnya memegang asas pancasila. \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya membunuh orang?\" kata megawati di gedung konvensi tmpn utama kalibata, jakarta selatan, pada senin, 9 desember."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: jelas, manusia ini adalah seorang yang berpikiran terbuka.\n\nKonten Klaim: manusia ini yang kemarin memasang tagar \"tetap pancasila\" jelas prabowo lebih pancasilais karena tidak pernah miring ke kiri, komunis, dan tidak juga miring ke kanan, isis, wahabi. hanya cebong dungu yang masih mau mengikuti kegiatannya karena jelas-jelas manusia ini pro-pki.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang memuat dua potongan berita dari detiknews dan Kompas TV mengenai Rieke Diah Pitaloka, yang kemudian dikaitkan dengan klaim bahwa ia adalah \"pro-PKI\". Narasi provokatif dalam teks unggahan tersebut menuduh Rieke sebagai \"cebong dungu\" dan menyatakan bahwa ia \"jelas manusia ini pro PKI\" meskipun ia memasang tagar \"tetap pancasila\". Teks utama dalam unggahan tersebut berbunyi: \"Jelas Prabowo lah yg lbh pancasilais krn tdk pernah miring ke kiri (komunis) dan tdk jg miring ke kanan (isis, wahabi dll). Hanya cebong dungu yg msh mau ikutin kegiatannya...krn jelas jelas manusia ini pro PKI\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-15\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Nurhayati Diamond\" di grup \"Jokowi Bapak Pembangunan\" yang diposting pada \"Yesterday at 11:42 AM\" dari lokasi \"Taipei, Taiwan\". Unggahan tersebut berisi teks yang mengklaim \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak Mereka Antusias Berbondong2 Untuk Melawan FPI\" demi menjaga NKRI. Di bawah teks tersebut terdapat gambar yang menampilkan sekelompok orang berpakaian merah dan mengenakan penutup kepala merah, yang telah mendapatkan 4.3K reaksi dan 1,760 Shares.\nPotongan Teks Bukti 1:\n[1.1] passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Hasil verifikasi ditandai dengan label \"KELIRU\" dan penjelasan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.4] benarkah ada pengaruh china dan pki dalam dimuatnya pemberitaan tentang demo mahasiswa oleh sejumlah televisi indonesia? hal ini menggugurkan narasi pertama yang ditulis akun aninta rozana. sementara terkait klaim bahwa televisi indonesia dikuasai oleh china, bisa ditelusuri dari susunan pemilik saham, komisaris, dan direksi. klaim bahwa televisi indonesia telah dikuasai oleh pki atau partai komunis indonesia juga tidak berdasar, karena era pki telah berakhir setelah gerakan 30 september 1965. pembubaran pki pun telah dituangkan dalam ketetapan mprs nomor 25 tahun 1966 tentang pembubaran partai komunis indonesia. berdasarkan penjelasan tersebut, klaim bahwa tidak ada media televisi yang meliput demonstrasi mahasiswa merupakan klaim yang salah. selain itu, klaim mengenai pemilik media televisi yang merupakan china komunis atau pki juga salah. oleh sebab itu, postingan tersebut masuk ke dalam kategori konteks yang salah.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Judul artikel tersebut adalah \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan ditulis oleh Sudrajat. Di bawah foto hitam putih yang menampilkan empat pria, terdapat keterangan foto yang mengidentifikasi mereka dari kiri ke kanan sebagai M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.\nPotongan Teks Bukti 3:\n[3.1] passage: jumat, 26 juni 2020, 14:31 wib. foto hitam putih yang memperlihatkan presiden ri pertama, sukarno, bersama tiga pria beredar di media sosial. salah satu pria dalam foto itu, yakni yang berada di samping bung karno yang dilingkari biru, diklaim sebagai hussein bin muhammad shihab, ayah dari imam besar front pembela islam (fpi) muhammad rizieq shihab. di bawah foto tersebut terdapat narasi yang berbunyi, \"ingat sejarah biar tidak ditipu. mereka yang di lingkaran warna biru adalah habib hussein bin shihab, ayahanda dari habib rizieq shihab, yang membantu memproklamatorkan kemerdekaan nkri untuk memperoleh pengakuan kedaulatan dari negara-negara arab timur tengah.\" salah satu akun yang membagikan foto itu adalah akun facebook pedongkelan bangkit, yang pada 22 juni 2020 menuliskan narasi, \"ingatlah sejarah wahai saudaraku.\" hingga artikel ini dimuat, unggahan akun tersebut telah disukai lebih dari 250 kali dan dibagikan sebanyak 146 kali.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Hasil verifikasi ditandai dengan label \"KELIRU\" dan penjelasan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 4:\n[4.4] benarkah ada pengaruh cina dan pki dalam dimuatnya pemberitaan tentang demo mahasiswa oleh sejumlah televisi indonesia? hal ini menggugurkan narasi pertama yang ditulis akun aninta rozana. sementara itu, terkait klaim bahwa televisi indonesia dikuasai oleh cina, bisa ditelusuri dari susunan pemilik saham, komisaris, dan direksi. susunan pemilik saham, komisaris, dan direksi tvone bisa dibaca lebih lanjut di situs resmi mereka. sementara itu, klaim bahwa televisi indonesia telah dikuasai oleh pki atau partai komunis indonesia juga tidak berdasar, karena era pki telah berakhir setelah gerakan 30 september 1965. pembubaran pki pun telah dituangkan dalam ketetapan mprs nomor 25 tahun 1966 tentang pembubaran partai komunis indonesia. kesimpulan: berdasarkan pemeriksaan fakta di atas, pernyataan bahwa demo mahasiswa tidak diliput televisi indonesia tidak akurat. begitu pula dengan narasi bahwa televisi indonesia telah dikuasai oleh cina dan pki.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" di bawah kategori \"News\". Artikel tersebut menampilkan judul besar yang berbunyi \"Megawati: Ajarí Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\" dan menyertakan foto seorang wanita yang tersenyum. Tidak terdapat tanggal publikasi atau nama lain yang relevan dengan klaim investigasi yang terlihat dalam gambar ini.\nPotongan Teks Bukti 5:\n[5.1] passage: ketua umum dpp pdi perjuangan, megawati soekarnoputri, sebelum pelantikan tri rismaharini sebagai ketua bidang kebudayaan pdi perjuangan di dpp pdip jakarta pada senin, 19 agustus, menyatakan bahwa presiden ke-5 ri, megawati soekarnoputri, yang juga ketua dewan pengarah badan pembinaan ideologi pancasila (bpip), prihatin dengan adanya aksi-aksi teroris yang keji. bahkan lebih miris lagi, semangat aksi-aksi tersebut kadang ditumbuhkan sejak dini dan diturunkan kepada anak-anak pelaku terorisme. menurut megawati, aksi seperti itu bukanlah cerminan dari manusia indonesia yang seharusnya memegang asas pancasila. \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya membunuh orang?\" kata megawati di gedung konvensi tmpn utama kalibata, jakarta selatan, pada senin, 9 desember.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang tersedia yang menyebutkan Rieke Diah Pitaloka pro-PKI atau tuduhan terkait dirinya. Bukti yang ada hanya memverifikasi bahwa klaim mengenai kepemilikan media oleh PKI adalah salah dan tidak berdasar, serta membahas isu lain seperti demo mahasiswa dan foto sejarah yang disalahgunakan. Oleh karena itu, tidak dapat disimpulkan bahwa tuduhan tersebut benar berdasarkan informasi yang diberikan."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: jelas, manusia ini adalah seorang yang berpikiran terbuka.\n\nKonten Klaim: manusia ini yang kemarin memasang tagar \"tetap pancasila\" jelas prabowo lebih pancasilais karena tidak pernah miring ke kiri, komunis, dan tidak juga miring ke kanan, isis, wahabi. hanya cebong dungu yang masih mau mengikuti kegiatannya karena jelas-jelas manusia ini pro-pki.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang memuat dua potongan berita dari detiknews dan Kompas TV mengenai Rieke Diah Pitaloka, yang kemudian dikaitkan dengan klaim bahwa ia adalah \"pro-PKI\". Narasi provokatif dalam teks unggahan tersebut menuduh Rieke sebagai \"cebong dungu\" dan menyatakan bahwa ia \"jelas manusia ini pro PKI\" meskipun ia memasang tagar \"tetap pancasila\". Teks utama dalam unggahan tersebut berbunyi: \"Jelas Prabowo lah yg lbh pancasilais krn tdk pernah miring ke kiri (komunis) dan tdk jg miring ke kanan (isis, wahabi dll). Hanya cebong dungu yg msh mau ikutin kegiatannya...krn jelas jelas manusia ini pro PKI\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?', 'Tidak ada bukti dalam dokumen yang tersedia yang menyebutkan Rieke Diah Pitaloka pro-PKI atau tuduhan terkait dirinya. Bukti yang ada hanya memverifikasi bahwa klaim mengenai kepemilikan media oleh PKI adalah salah dan tidak berdasar, serta membahas isu lain seperti demo mahasiswa dan foto sejarah yang disalahgunakan. Oleh karena itu, tidak dapat disimpulkan bahwa tuduhan tersebut benar berdasarkan informasi yang diberikan.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-15\n\n\n<claim>\nKlaim Teks: jelas, manusia ini adalah seorang yang berpikiran terbuka.\n\nKonten Klaim: manusia ini yang kemarin memasang tagar \"tetap pancasila\" jelas prabowo lebih pancasilais karena tidak pernah miring ke kiri, komunis, dan tidak juga miring ke kanan, isis, wahabi. hanya cebong dungu yang masih mau mengikuti kegiatannya karena jelas-jelas manusia ini pro-pki.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang memuat dua potongan berita dari detiknews dan Kompas TV mengenai Rieke Diah Pitaloka, yang kemudian dikaitkan dengan klaim bahwa ia adalah \"pro-PKI\". Narasi provokatif dalam teks unggahan tersebut menuduh Rieke sebagai \"cebong dungu\" dan menyatakan bahwa ia \"jelas manusia ini pro PKI\" meskipun ia memasang tagar \"tetap pancasila\". Teks utama dalam unggahan tersebut berbunyi: \"Jelas Prabowo lah yg lbh pancasilais krn tdk pernah miring ke kiri (komunis) dan tdk jg miring ke kanan (isis, wahabi dll). Hanya cebong dungu yg msh mau ikutin kegiatannya...krn jelas jelas manusia ini pro PKI\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Rieke Diah Pitaloka benar-benar pro-PKI seperti yang dituduhkan dalam unggahan tersebut?\nAnswer 1: Tidak ada bukti dalam dokumen yang tersedia yang menyebutkan Rieke Diah Pitaloka pro-PKI atau tuduhan terkait dirinya. Bukti yang ada hanya memverifikasi bahwa klaim mengenai kepemilikan media oleh PKI adalah salah dan tidak berdasar, serta membahas isu lain seperti demo mahasiswa dan foto sejarah yang disalahgunakan. Oleh karena itu, tidak dapat disimpulkan bahwa tuduhan tersebut benar berdasarkan informasi yang diberikan.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim yang menyatakan Rieke Diah Pitaloka adalah 'pro-PKI' ditolak oleh bukti yang menyatakan tidak ada bukti yang mendukung tuduhan tersebut dan mengonfirmasi bahwa klaim kepemilikan media oleh PKI adalah salah dan tidak berdasar."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "36f23dd6-dcaf-4716-b673-bee0a568b013",
+            "a0c655fd-7e7e-4012-ad27-430be710b942",
+            "2257a7d3-efc3-4c0a-8e62-d5d1a6e438eb",
+            "0bfbdc03-fc7c-4e1c-b463-1e35607eb5f1",
+            "78b31b41-705e-47e4-8807-97795995dc37",
+            "b55011b1-5b26-4c83-bce2-9f5d551bb12c",
+            "50826800-0505-436e-96cc-58ec0d00e339",
+            "d3be2510-ecac-46d7-957e-738e50e499ae"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pemerintahan presiden jokowi merancang paket kebijakan jilid keempat untuk kaum buruh, yaitu berupa perubahan formula perhitungan upah yang baru. namun, anggota dpr rieke diah pitaloka menilai paket tersebut justru merupakan kado pahit untuk buruh indonesia. dampak dari formula ini adalah kenaikan upah minimum yang menjadi tidak signifikan, hanya sekitar 10 persen, sehingga tingkat kesejahteraan buruh yang selama ini sudah rendah akan semakin merosot tajam. tutur anggota komisi ix dpr itu dalam keterangannya di jakarta, jumat, 16 oktober. formulasi pengupahan yang dirancang pemerintah sendiri adalah penambahan elemen inflasi dan pertumbuhan ke dalam upah minimum tahun berjalan sebagai perhitungan upah minimum tahun berikutnya. pemerintah menyatakan bahwa formulasi pengupahan ini akan dituangkan dalam peraturan pemerintah (pp) dan peraturan menteri ketenagakerjaan (permenaker) tentang pengupahan.",
+            "pemerintah menyatakan bahwa formulasi pengupahan ini akan dituangkan dalam peraturan pemerintah (pp) dan peraturan menteri ketenagakerjaan (permenaker) tentang pengupahan. politikus pdi perjuangan ini menilai perumusan itu dilakukan sepihak tanpa survei pasar dan peran tripartit. pp dan permenaker ini adalah kado pahit untuk buruh, katanya. dia menilai formulasi yang hanya ditentukan oleh faktor pertumbuhan ekonomi dan inflasi adalah kesalahan fatal, sebab kenaikan upah hanya berbasis angka semu, bukan kemampuan atau daya beli riil dari para buruh dan pekerja. angka inflasi tidak mencerminkan tingkat daya beli dan kesejahteraan buruh. adapun pertumbuhan ekonomi hanyalah variabel makro yang tidak relevan sebagai indikator perhitungan upah pemerintah, kata dia. pemerintah tidak memperhitungkan faktor risiko ekonomi, di mana sering terjadi fluktuasi dan ketidakstabilan ekonomi, seperti depresiasi rupiah, kenaikan harga bahan bakar minyak, dan listrik.",
+            "pemerintah tidak memperhitungkan faktor risiko ekonomi, di mana sering terjadi fluktuasi dan ketidakstabilan ekonomi, seperti depresiasi rupiah, kenaikan harga bahan bakar minyak, dan listrik. dia menganggap peraturan itu nantinya cacat hukum karena melanggar pasal 88 ayat 1 uu no. 13 tahun 2003 tentang ketenagakerjaan, yang menyatakan bahwa setiap pekerja/buruh berhak memperoleh penghasilan yang memenuhi penghidupan yang layak bagi kemanusiaan. selain itu, melanggar pasal 89 ayat 3 uu no. 13 tahun 2003 yang menyatakan upah minimum ditetapkan gubernur dengan memperhatikan rekomendasi dari dewan pengupahan provinsi dan/atau bupati/walikota. pp dan permenaker itu juga akan bertentangan dengan pasal 98 ayat 1 uu no.",
+            "pp dan permenaker itu juga akan bertentangan dengan pasal 98 ayat 1 uu no. 13 tahun 2003 tentang ketenagakerjaan, yang menyatakan untuk memberikan saran pertimbangan dan merumuskan kebijakan pengupahan yang akan ditetapkan oleh pemerintah, serta untuk pengembangan sistem pengupahan nasional dibentuk dewan pengupahan nasional, provinsi, dan kabupaten/kota. pada akhirnya, rieke meminta formulasi itu dicabut. sebelumnya, menteri ketenagakerjaan hanif dhakiri sudah memastikan perhitungan baru untuk upah itu berlaku mulai januari 2016, kendati penetapan upah sudah akan diteken pada 1 november mendatang. \"kebijakan upah minimum kami putuskan pada 1 november yang berlaku nanti januari 2016,\" katanya, kamis, 15 oktober. dia juga bilang bahwa buruh sudah dilibatkan meski tidak dalam pembahasan pasal per pasal, begitu juga para pengusaha dan praktisi.",
+            "dia juga bilang bahwa buruh sudah dilibatkan meski tidak dalam pembahasan pasal per pasal, begitu juga para pengusaha dan praktisi. dia yakin kebijakan pengupahan ini juga demi kepentingan pekerja dan calon pekerja serta akan membuat lapangan pekerjaan semakin terbuka karena iklim investasi semakin kondusif. menteri hanif mengatakan sikap pengusaha maupun buruh sudah dipertimbangkan oleh pemerintah. soal kemungkinan aturan ini akan membatasi kenaikan upah, hanif mengingatkan bahwa perhitungan itu adalah untuk upah minimum dan bagi mereka yang bekerja di bawah satu tahun. untuk yang lebih dari itu, ada penambahan struktur dan skala upah, misalnya bekerja berapa tahun dan pendidikannya sampai mana.",
+            "passage: politisi pdip, rieke diah pitaloka, memberikan sinyal siap kembali maju pada pilgub jabar 2018. namun, langkah besarnya untuk kedua kalinya ini menunggu instruksi partai. pada pilgub jabar 2013, rieke maju berpasangan dengan teten masduki. keduanya meraih suara 28,41 persen atau 5.714.997, terpaut 3 persen dari pasangan ahmad heryawan dan deddy mizwar yang meraih suara terbanyak 32,39 persen atau 6.515.313. sebagai kader partai pdip, saya harus siap ditugaskan di mana pun, kata rieke via pesan singkat pada jumat, 17 maret 2017. wanita yang juga anggota dpr ri ini masih menunggu rekomendasi partai berlambang banteng moncong putih mengenai langkah politiknya mendatang. namun saat ini, ia masih fokus bertugas di senayan, jakarta.",
+            "namun saat ini, ia masih fokus bertugas di senayan, jakarta. mau ditugaskan kembali di pileg 2019, maju pilkada tingkat i provinsi, atau tingkat ii kota/kabupaten, atau ditugaskan mengurus partai, saya siap saja, tentu saja sesuai mekanisme ad/art partai, ungkap rieke yang sempat terkenal dalam perannya sebagai oneng dalam situasi komedi bajaj bajur. berangkat dari kegagalan periode sebelumnya, rieke menilai terlalu dini untuk menyatakan kesiapannya kembali bersaing dalam pilgub jabar. terlebih secara pribadi, ia masih mengemban tugas sebagai wakil rakyat. \"ayeuna kan masih 2017, isin atuh, tebih keneh tos kukurusukan urusan pencalonan pilkada. ayeuna mah simkuring fokus heula gaduh tanggel waler di dpr ri. sekarang 2017, malu dong, masih lama. tapi blusukan urusan pencalonan pilkada, sekarang saya fokus di dpr saja dulu,\" jelas rieke.",
+            "ayeuna mah simkuring fokus heula gaduh tanggel waler di dpr ri. sekarang 2017, malu dong, masih lama. tapi blusukan urusan pencalonan pilkada, sekarang saya fokus di dpr saja dulu,\" jelas rieke. sejumlah nama sudah digadang-gadang maju pada pilgub jabar 2018, di antaranya wali kota bandung ridwan kamil, wagub jabar deddy mizwar, netty presetyani, dedi mulyadi, dan eks bupati garut aceng fikri. pdip sendiri adalah satu-satunya partai politik yang bisa mengusung calonnya sendiri tanpa harus koalisi. pada pemilu legislatif (pileg) 2014 di jabar, jumlah kursi tertinggi di dprd jabar diraih oleh pdip sebanyak 20 kursi, kemudian golkar sebanyak 17 kursi, pks 12 kursi, demokrat 12 kursi, dan gerindra 11 kursi. partai lainnya, yakni ppp memiliki 9 kursi, pkb 7 kursi, nasdem 5 kursi, pan 4 kursi, dan hanura 3 kursi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 58,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 58
+            },
+            {
+                "original_id": 58,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 58,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "original_id": 58,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 58,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 58,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "58_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 58,
+                "evidence_id": 2
+            }
+        ]
+    },
+    "reasoning": null
+}

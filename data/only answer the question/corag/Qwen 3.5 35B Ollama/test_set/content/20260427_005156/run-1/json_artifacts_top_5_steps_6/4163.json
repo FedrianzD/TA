@@ -1,0 +1,133 @@
+{
+    "id": 4163,
+    "date": "2023-05-22",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ikan dapat berubah warna dalam sekejap.\n\nKonten Klaim: ikan unik dapat berubah warna dalam sekejap.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video yang mengklaim bahwa seekor ikan unik dapat berubah warna secara instan. Teks utama di bagian bawah video menyatakan \"is magic ikan berubah warna\" dan \"ikan unik dapat berubah warna dalam sekejap\", yang didukung oleh emoji wajah sedih. Selain itu, terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" di sisi kanan, yang menandakan bahwa klaim ini sedang diperiksa kebenarannya.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa ikan dapat berubah warna dalam sekejap ditolak oleh bukti yang menyatakan tidak ada bukti pendukung untuk hal tersebut dan mengidentifikasi klaim serupa sebagai video buatan komputer yang menampilkan makhluk fiktif.",
+    "QA_pairs": [
+        {
+            "question": "Apakah ikan dapat berubah warna dalam sekejap?",
+            "answer": "Tidak ada bukti yang mendukung bahwa ikan dapat berubah warna dalam sekejap; klaim serupa yang beredar di media sosial justru terbukti palsu karena merupakan video buatan komputer yang menampilkan makhluk fiktif."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            371,
+            4163
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4163,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah video, yang ditandai dengan ikon segitiga pemutar di tengah dan lingkaran merah yang menyoroti area tertentu. Objek utama dalam gambar adalah seekor ikan berwarna hitam yang berada di dalam wadah putih berisi air, di mana sebagian tubuhnya tampak berubah menjadi berwarna biru. Tidak ada teks, tanggal, atau nama spesifik yang terlihat dalam gambar ini.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: klaim pada april 2023 menyebutkan bahwa sebuah video secara autentik menunjukkan seekor newt yang dengan cepat mengubah warna kulitnya. penilaian ini salah. pada 26 april 2023, akun-akun di twitter dan facebook membagikan video viral yang diduga menunjukkan seekor newt atau axolotl, sejenis salamander yang ditemukan di meksiko, yang dengan cepat mengubah warnanya. seorang pengguna twitter bertanya, \"ini newt kan? ada yang tahu bagaimana mereka mengubah warna seperti ini?\" namun, alih-alih newt, video tersebut menunjukkan dua axolotl dalam sebuah wadah berisi air. ciri paling mencolok dari video adalah hanya satu dari makhluk tersebut yang mengubah warnanya, sementara yang berwarna hitam tetap sama sepanjang video. beberapa pengguna di kedua platform media sosial berkomentar bahwa video tersebut, yang telah ditonton lebih dari 2 juta kali, terlihat palsu dan dihasilkan komputer. video tersebut memang dibuat secara digital."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "dalam video tersebut, kedua makhluk tampak memiliki kulit yang halus dan tanpa bercak. selain itu, axolotl dikenal mempunyai insang yang cukup mencolok di dekat kepala mereka, namun kedua makhluk dalam video tersebut tidak memilikinya. sekitar tujuh detik dalam video, kaki di bagian bawah makhluk yang mengubah warna tersebut menghilang. mengingat bahwa makhluk dalam video tidak tampak nyata dan video itu berasal dari akun yang ditandai sebagai parodi, kami menilai klaim tersebut sebagai salah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 371,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan potongan artikel berita yang diterbitkan pada Selasa, 10 Desember 2019 pukul 17:22 WIB, dengan judul utama \"[Fakta atau Hoaks] Benarkah Munculnya Ikan Oarfish di Selayar adalah Pertanda Gempa dan Tsunami?\". Di bagian bawah, terdapat label verifikasi fakta berbentuk lingkaran berwarna-warni dengan teks \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": 8,
+                        "text": "namun, studi lain pada 2018 menemukan korelasi antara penampakan ikan oarfish dan el niño, ketika air di samudera pasifik tengah dan timur ekuatorial lebih hangat dari biasanya. el niño mempengaruhi kedalaman laut yang berbeda dari permukaan, sehingga rumah pelagis ikan oarfish berubah menjadi lebih dingin. pada saat yang sama, air di permukaan memanas. beberapa ilmuwan menduga kedalaman yang lebih dingin mungkin mendorong ikan oarfish berenang ke perairan dangkal untuk mengejar plankton. hingga saat ini, datangnya gempa dan tsunami belum bisa diprediksi baik oleh teknologi maupun hewan."
+                    },
+                    {
+                        "chunk_id": 5,
+                        "text": "berdasarkan jenisnya, ikan oarfish hidup di berbagai macam lokasi. tipe regalecus glesne (ascanius, 1772) hidup di hampir semua lautan, tipe agrostichthys parkeri hidup di perairan selatan seperti selandia baru, sementara tipe regalecus russelli hidup di perairan indopasifik. peneliti taksonomi ikan dari lembaga ilmu pengetahuan indonesia (lipi), teguh peristiwady, mengatakan bahwa ikan oarfish pada dasarnya tidak berbahaya, bahkan daging ikan oarfish dapat dikonsumsi. isu yang mengaitkan antara naiknya ikan ke permukaan laut dan terjadinya gempa serta tsunami sudah lama terjadi. sebelum di selayar, sulawesi selatan, naiknya ikan di pelabuhan muncar, banyuwangi, jawa timur, pada 28 juli 2019, serta di pantai batu bolong, badung, bali, pada 3 dan 15 juli 2019, juga dikaitkan dengan gempa. jauh sebelum ini, jepang memiliki legenda yang mengaitkan munculnya ikan oarfish atau ikan laut dalam sebagai tanda gempa besar akan melanda negara itu."
+                    },
+                    {
+                        "chunk_id": 4,
+                        "text": "oleh karena itu, kemunculan ikan oarfish bukanlah pertanda akan terjadinya gempa besar. menurut teori oseanografi, terangkatnya biota laut dalam ke permukaan air hingga terbawa ke pesisir berkaitan dengan fenomena upwelling. upwelling adalah fenomena di mana air laut yang lebih dingin dan bermassa jenis lebih besar bergerak dari dasar laut ke permukaan. sejumlah penelitian menyebutkan jika hanya ada satu atau dua ikan oarfish yang mengambang di permukaan laut, kemungkinan karena ikan tersebut sakit atau sekarat. selain itu, ada faktor lain yang memicu ikan muncul ke permukaan laut, seperti mengikuti arus laut. ikan oarfish merupakan ikan yang tinggal di dasar laut sehingga jarang muncul ke permukaan. ikan ini terdiri dari tiga jenis, yakni regalecus glesne (ascanius, 1772), agrostichthys parkeri (benham, 1904), dan regalecus russelli (cuvier, 1816). berdasarkan jenisnya, ikan oarfish hidup di berbagai macam lokasi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: ikan dapat berubah warna dalam sekejap.\n\nKonten Klaim: ikan unik dapat berubah warna dalam sekejap.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video yang mengklaim bahwa seekor ikan unik dapat berubah warna secara instan. Teks utama di bagian bawah video menyatakan \"is magic ikan berubah warna\" dan \"ikan unik dapat berubah warna dalam sekejap\", yang didukung oleh emoji wajah sedih. Selain itu, terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" di sisi kanan, yang menandakan bahwa klaim ini sedang diperiksa kebenarannya.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-22\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah ikan dapat berubah warna dalam sekejap?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ikan dapat berubah warna dalam sekejap?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah ikan dapat berubah warna dalam sekejap?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah video, yang ditandai dengan ikon segitiga pemutar di tengah dan lingkaran merah yang menyoroti area tertentu. Objek utama dalam gambar adalah seekor ikan berwarna hitam yang berada di dalam wadah putih berisi air, di mana sebagian tubuhnya tampak berubah menjadi berwarna biru. Tidak ada teks, tanggal, atau nama spesifik yang terlihat dalam gambar ini.\nPotongan Teks Bukti 1:\n[1.1] passage: klaim pada april 2023 menyebutkan bahwa sebuah video secara autentik menunjukkan seekor newt yang dengan cepat mengubah warna kulitnya. penilaian ini salah. pada 26 april 2023, akun-akun di twitter dan facebook membagikan video viral yang diduga menunjukkan seekor newt atau axolotl, sejenis salamander yang ditemukan di meksiko, yang dengan cepat mengubah warnanya. seorang pengguna twitter bertanya, \"ini newt kan? ada yang tahu bagaimana mereka mengubah warna seperti ini?\" namun, alih-alih newt, video tersebut menunjukkan dua axolotl dalam sebuah wadah berisi air. ciri paling mencolok dari video adalah hanya satu dari makhluk tersebut yang mengubah warnanya, sementara yang berwarna hitam tetap sama sepanjang video. beberapa pengguna di kedua platform media sosial berkomentar bahwa video tersebut, yang telah ditonton lebih dari 2 juta kali, terlihat palsu dan dihasilkan komputer. video tersebut memang dibuat secara digital.\n[1.3] dalam video tersebut, kedua makhluk tampak memiliki kulit yang halus dan tanpa bercak. selain itu, axolotl dikenal mempunyai insang yang cukup mencolok di dekat kepala mereka, namun kedua makhluk dalam video tersebut tidak memilikinya. sekitar tujuh detik dalam video, kaki di bagian bawah makhluk yang mengubah warna tersebut menghilang. mengingat bahwa makhluk dalam video tidak tampak nyata dan video itu berasal dari akun yang ditandai sebagai parodi, kami menilai klaim tersebut sebagai salah.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan potongan artikel berita yang diterbitkan pada Selasa, 10 Desember 2019 pukul 17:22 WIB, dengan judul utama \"[Fakta atau Hoaks] Benarkah Munculnya Ikan Oarfish di Selayar adalah Pertanda Gempa dan Tsunami?\". Di bagian bawah, terdapat label verifikasi fakta berbentuk lingkaran berwarna-warni dengan teks \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.8] namun, studi lain pada 2018 menemukan korelasi antara penampakan ikan oarfish dan el niño, ketika air di samudera pasifik tengah dan timur ekuatorial lebih hangat dari biasanya. el niño mempengaruhi kedalaman laut yang berbeda dari permukaan, sehingga rumah pelagis ikan oarfish berubah menjadi lebih dingin. pada saat yang sama, air di permukaan memanas. beberapa ilmuwan menduga kedalaman yang lebih dingin mungkin mendorong ikan oarfish berenang ke perairan dangkal untuk mengejar plankton. hingga saat ini, datangnya gempa dan tsunami belum bisa diprediksi baik oleh teknologi maupun hewan.\n[2.5] berdasarkan jenisnya, ikan oarfish hidup di berbagai macam lokasi. tipe regalecus glesne (ascanius, 1772) hidup di hampir semua lautan, tipe agrostichthys parkeri hidup di perairan selatan seperti selandia baru, sementara tipe regalecus russelli hidup di perairan indopasifik. peneliti taksonomi ikan dari lembaga ilmu pengetahuan indonesia (lipi), teguh peristiwady, mengatakan bahwa ikan oarfish pada dasarnya tidak berbahaya, bahkan daging ikan oarfish dapat dikonsumsi. isu yang mengaitkan antara naiknya ikan ke permukaan laut dan terjadinya gempa serta tsunami sudah lama terjadi. sebelum di selayar, sulawesi selatan, naiknya ikan di pelabuhan muncar, banyuwangi, jawa timur, pada 28 juli 2019, serta di pantai batu bolong, badung, bali, pada 3 dan 15 juli 2019, juga dikaitkan dengan gempa. jauh sebelum ini, jepang memiliki legenda yang mengaitkan munculnya ikan oarfish atau ikan laut dalam sebagai tanda gempa besar akan melanda negara itu.\n[2.4] oleh karena itu, kemunculan ikan oarfish bukanlah pertanda akan terjadinya gempa besar. menurut teori oseanografi, terangkatnya biota laut dalam ke permukaan air hingga terbawa ke pesisir berkaitan dengan fenomena upwelling. upwelling adalah fenomena di mana air laut yang lebih dingin dan bermassa jenis lebih besar bergerak dari dasar laut ke permukaan. sejumlah penelitian menyebutkan jika hanya ada satu atau dua ikan oarfish yang mengambang di permukaan laut, kemungkinan karena ikan tersebut sakit atau sekarat. selain itu, ada faktor lain yang memicu ikan muncul ke permukaan laut, seperti mengikuti arus laut. ikan oarfish merupakan ikan yang tinggal di dasar laut sehingga jarang muncul ke permukaan. ikan ini terdiri dari tiga jenis, yakni regalecus glesne (ascanius, 1772), agrostichthys parkeri (benham, 1904), dan regalecus russelli (cuvier, 1816). berdasarkan jenisnya, ikan oarfish hidup di berbagai macam lokasi.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti yang mendukung bahwa ikan dapat berubah warna dalam sekejap; klaim serupa yang beredar di media sosial justru terbukti palsu karena merupakan video buatan komputer yang menampilkan makhluk fiktif."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: ikan dapat berubah warna dalam sekejap.\n\nKonten Klaim: ikan unik dapat berubah warna dalam sekejap.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video yang mengklaim bahwa seekor ikan unik dapat berubah warna secara instan. Teks utama di bagian bawah video menyatakan \"is magic ikan berubah warna\" dan \"ikan unik dapat berubah warna dalam sekejap\", yang didukung oleh emoji wajah sedih. Selain itu, terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" di sisi kanan, yang menandakan bahwa klaim ini sedang diperiksa kebenarannya.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah ikan dapat berubah warna dalam sekejap?', 'Tidak ada bukti yang mendukung bahwa ikan dapat berubah warna dalam sekejap; klaim serupa yang beredar di media sosial justru terbukti palsu karena merupakan video buatan komputer yang menampilkan makhluk fiktif.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-22\n\n\n<claim>\nKlaim Teks: ikan dapat berubah warna dalam sekejap.\n\nKonten Klaim: ikan unik dapat berubah warna dalam sekejap.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video yang mengklaim bahwa seekor ikan unik dapat berubah warna secara instan. Teks utama di bagian bawah video menyatakan \"is magic ikan berubah warna\" dan \"ikan unik dapat berubah warna dalam sekejap\", yang didukung oleh emoji wajah sedih. Selain itu, terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" di sisi kanan, yang menandakan bahwa klaim ini sedang diperiksa kebenarannya.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ikan dapat berubah warna dalam sekejap?\nAnswer 1: Tidak ada bukti yang mendukung bahwa ikan dapat berubah warna dalam sekejap; klaim serupa yang beredar di media sosial justru terbukti palsu karena merupakan video buatan komputer yang menampilkan makhluk fiktif.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa ikan dapat berubah warna dalam sekejap ditolak oleh bukti yang menyatakan tidak ada bukti pendukung untuk hal tersebut dan mengidentifikasi klaim serupa sebagai video buatan komputer yang menampilkan makhluk fiktif."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "5a72f56f-dc7f-440c-a46c-ab797ae2bdf5",
+            "4bfa171b-5313-426c-9571-b42dbd339133",
+            "61f33011-1663-414d-a82e-9f339885bab7"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: klaim pada april 2023 menyebutkan bahwa sebuah video secara autentik menunjukkan seekor newt yang dengan cepat mengubah warna kulitnya. penilaian ini salah. pada 26 april 2023, akun-akun di twitter dan facebook membagikan video viral yang diduga menunjukkan seekor newt atau axolotl, sejenis salamander yang ditemukan di meksiko, yang dengan cepat mengubah warnanya. seorang pengguna twitter bertanya, \"ini newt kan? ada yang tahu bagaimana mereka mengubah warna seperti ini?\" namun, alih-alih newt, video tersebut menunjukkan dua axolotl dalam sebuah wadah berisi air. ciri paling mencolok dari video adalah hanya satu dari makhluk tersebut yang mengubah warnanya, sementara yang berwarna hitam tetap sama sepanjang video. beberapa pengguna di kedua platform media sosial berkomentar bahwa video tersebut, yang telah ditonton lebih dari 2 juta kali, terlihat palsu dan dihasilkan komputer. video tersebut memang dibuat secara digital.",
+            "video tersebut memang dibuat secara digital. klip tersebut awalnya diposting di twitter oleh akun yang bernama research from human, yang menggambarkan dirinya sebagai akun parodi, dan linimasa mereka memuat berbagai video palsu. snopes menghubungi pengguna twitter yang awalnya memposting klip tersebut untuk menanyakan sumber video, tetapi belum menerima tanggapan. kami akan memperbarui laporan ini jika ada respons. sebuah video serupa dengan deskripsi salamander yang mengubah warna viral, tetapi dengan audio yang berbeda, muncul di youtube pada 2019. analisis terhadap video research from human menunjukkan bahwa video tersebut dihasilkan komputer. pertama, semua penelitian tentang newt, salamander, dan axolotl menunjukkan bahwa mereka memiliki beberapa bercak di kulit. dalam video tersebut, kedua makhluk tampak memiliki kulit yang halus dan tanpa bercak.",
+            "dalam video tersebut, kedua makhluk tampak memiliki kulit yang halus dan tanpa bercak. selain itu, axolotl dikenal mempunyai insang yang cukup mencolok di dekat kepala mereka, namun kedua makhluk dalam video tersebut tidak memilikinya. sekitar tujuh detik dalam video, kaki di bagian bawah makhluk yang mengubah warna tersebut menghilang. mengingat bahwa makhluk dalam video tidak tampak nyata dan video itu berasal dari akun yang ditandai sebagai parodi, kami menilai klaim tersebut sebagai salah."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 4163
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 4163
+            },
+            {
+                "original_id": 4163,
+                "chunk_id": 3,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

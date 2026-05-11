@@ -1,0 +1,109 @@
+{
+    "id": 390,
+    "date": "2019-12-01",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: tokopedia care mulai menggunakan bahasa arab.\n\nKonten Klaim: halo tokopedia care, kamu sudah mulai menggunakan bahasa arab ya? keren! dari mana kamu belajar? dari ustad haikal hassan? pantas saja.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar berita dari Tempo.co dan Kumparan yang membahas fenomena tagar \"UninstallTokopedia\" yang sedang trending di Twitter. Kedua artikel tersebut mengaitkan tren tersebut dengan tanggapan warganet atas video yang menghadirkan Ustaz Haikal Hassan sebagai pembicara. Teks utama yang terlihat pada gambar adalah \"Tagar Uninstall Tokopedia Trending di Twitter, Apa Sebabbnya?\" dan kutipan \"Tagar #UninstallTokopedia menjadi trending topic di twitter. Hal tersebut merupakan tanggapan warganet atas video yang menghadirkan Ustaz Haikal Hassan sebagai pembicara di salah satu\".\n",
+    "explanation": "Bukti 1 secara jelas menunjukkan bahwa klaim tersebut adalah cuitan sarkastik dari pengguna Twitter yang menuduh Tokopedia menggunakan bahasa Arab sebagai bentuk protes terhadap kehadiran Ustaz Haikal Hassan, bukan fakta bahwa Tokopedia Care secara resmi mulai menggunakan bahasa Arab; Tokopedia sendiri kemudian mengklarifikasi bahwa nama 'Ana' yang digunakan adalah nama panggilan karyawan mereka, bukan indikasi penggunaan bahasa Arab.",
+    "retrieved_original_ids": [
+        764,
+        390
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 390,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/390_picture2.png",
+            "image_caption": "Gambar ini menampilkan empat tangkapan layar dari akun Twitter resmi TokopediaCare (@TokopediaCare) yang diposting pada tanggal 1 Desember 2019 dan 29 November 2019. Dalam unggahan-unggahan tersebut, akun resmi membalas keluhan pengguna dengan menyisipkan nama-nama pengguna seperti \"Deona\", \"Gisya\", \"Diva\", dan \"Ana\" di dalam kalimat respons. Teks respons yang terlihat secara verbatim antara lain \"Hai Kak, maaf banget bikin nggak nyaman. Deona saranin Kakak bisa re-login akun Tokopedianya dulu...\" dan \"Hai Kak, Ana infokan Tokopedia adalah perusahaan teknologi Indonesia...\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib. berdasarkan pantauan kumparan hingga sabtu, 30 november, cuitan itu telah mendapatkan 682 retweet dan 769 suka. \"astaga, tokopedia mengundang @haikalhassan sebagai pembicara,\" demikian bunyi cuitan tersebut. pihak tokopedia merespons protes warganet melalui akun @tokopediacare, sebab mayoritas warganet menyesalkan tokopedia mengundang figur yang dipandang tidak menghargai persatuan bangsa. selengkapnya dapat dilihat di cadangan referensi permintaan pos oleh salah satu anggota fafhh."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia. sumber menambahkan narasi yang tidak sesuai dengan fakta sehingga menimbulkan premis yang salah. 2. \"ana\" dalam cuitan memiliki format yang konsisten dengan cuitan lainnya, misalnya \"gisya\" di diva dan \"deona\". 3. klarifikasi dari @tokopediacare di twitter: \"duh, mimin sedih. teman mimin ana disangka yang enggak-enggak sama banyak orang. mohon maaf teman-teman, nama ana lengkapnya silviana.\" 4. mengenai #uninstalltokopedia, beberapa artikel terkait menyebutkan nuraini razak, vp of corporate communications tokopedia, merespons ihwal tagar tersebut di media sosial twitter. dia mengatakan seluruh konten, konsep, dan pengisi acara ria miranda the annual show 2020 (#rmts2020) merupakan sepenuhnya inisiasi dari ria miranda. selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 1 desember 2019, aribowo sasmito mengungkapkan bahwa \"ana\" adalah nama panggilan dari silviana. terkait latar belakang cuitan mengenai #uninstalltokopedia, acara ria miranda the annual show 2020 sepenuhnya ditangani oleh ria miranda, termasuk penentuan pengisi acara. selengkapnya dapat dilihat di bagian penjelasan dan referensi. sumber cadangan akun nashir di twitter mencuitkan narasi, \"halo @tokopediacare, bahasamu sudah mulai pakai bahasa arab ya? ana keren, dah belajar dari mana? mind dari ustadz haikal hassan.\" pantas saja, cuitan lainnya berasal dari akun @anakkolong, @amrudinnejad, @elhurrykorn, @wagimandeep, @narkosun, @riuutomoritzki, @airinnz, dan @7intaputih. penjelasan: 1. konten yang salah terjadi ketika konten asli dipadankan dengan konteks informasi yang salah. sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 764,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web *medcom.id* dengan judul utama \"Tokopedia Bantah Ekspos Data Penjual\" yang dipublikasikan pada 22 Februari 2019. Artikel tersebut memuat foto logo Tokopedia dan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Teks tambahan di bagian bawah artikel mencantumkan tagar \"cyber security\" dan \"e-commerce,\" serta nama penulis Ellavie Ichlasa Amalia.",
+            "chunks": [
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "salah satu pengguna twitter yang meminta konfirmasi mengenai kebocoran data adalah ahmad, pemilik akun penjaga kijang. tokopedia melalui akun twitter tokopediacare menanggapi pertanyaan ahmad dengan permintaan maaf disertai informasi mengenai upaya investigasi terkait beredarnya data penjual tersebut. tokopedia juga baru saja mendapatkan suntikan dana sebesar usd 1 miliar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 764,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web *medcom.id* dengan judul utama \"Tokopedia Bantah Ekspos Data Penjual\" yang dipublikasikan pada 22 Februari 2019. Artikel tersebut memuat foto logo Tokopedia dan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Teks tambahan di bagian bawah artikel mencantumkan tagar \"cyber security\" dan \"e-commerce,\" serta nama penulis Ellavie Ichlasa Amalia.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "aefe5a53-c6a3-4bef-afd8-27f3caf73824",
+            "8b5c4e18-d7c7-4b23-9cb2-fb50afd162b2",
+            "3961ee5b-7cb2-4e62-9b03-9dda609de895"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 1 desember 2019, aribowo sasmito mengungkapkan bahwa \"ana\" adalah nama panggilan dari silviana. terkait latar belakang cuitan mengenai #uninstalltokopedia, acara ria miranda the annual show 2020 sepenuhnya ditangani oleh ria miranda, termasuk penentuan pengisi acara. selengkapnya dapat dilihat di bagian penjelasan dan referensi. sumber cadangan akun nashir di twitter mencuitkan narasi, \"halo @tokopediacare, bahasamu sudah mulai pakai bahasa arab ya? ana keren, dah belajar dari mana? mind dari ustadz haikal hassan.\" pantas saja, cuitan lainnya berasal dari akun @anakkolong, @amrudinnejad, @elhurrykorn, @wagimandeep, @narkosun, @riuutomoritzki, @airinnz, dan @7intaputih. penjelasan: 1. konten yang salah terjadi ketika konten asli dipadankan dengan konteks informasi yang salah. sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia.",
+            "sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia. sumber menambahkan narasi yang tidak sesuai dengan fakta sehingga menimbulkan premis yang salah. 2. \"ana\" dalam cuitan memiliki format yang konsisten dengan cuitan lainnya, misalnya \"gisya\" di diva dan \"deona\". 3. klarifikasi dari @tokopediacare di twitter: \"duh, mimin sedih. teman mimin ana disangka yang enggak-enggak sama banyak orang. mohon maaf teman-teman, nama ana lengkapnya silviana.\" 4. mengenai #uninstalltokopedia, beberapa artikel terkait menyebutkan nuraini razak, vp of corporate communications tokopedia, merespons ihwal tagar tersebut di media sosial twitter. dia mengatakan seluruh konten, konsep, dan pengisi acara ria miranda the annual show 2020 (#rmts2020) merupakan sepenuhnya inisiasi dari ria miranda. selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib.",
+            "selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib. berdasarkan pantauan kumparan hingga sabtu, 30 november, cuitan itu telah mendapatkan 682 retweet dan 769 suka. \"astaga, tokopedia mengundang @haikalhassan sebagai pembicara,\" demikian bunyi cuitan tersebut. pihak tokopedia merespons protes warganet melalui akun @tokopediacare, sebab mayoritas warganet menyesalkan tokopedia mengundang figur yang dipandang tidak menghargai persatuan bangsa. selengkapnya dapat dilihat di cadangan referensi permintaan pos oleh salah satu anggota fafhh."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "390_picture2.png"
+                ],
+                "original_id": 390
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 390,
+                "picture2_path": [
+                    "390_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "390_picture2.png"
+                ],
+                "original_id": 390,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-12-01\n\n\n<claim>\nKlaim Teks: tokopedia care mulai menggunakan bahasa arab.\n\nKonten Klaim: halo tokopedia care, kamu sudah mulai menggunakan bahasa arab ya? keren! dari mana kamu belajar? dari ustad haikal hassan? pantas saja.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar berita dari Tempo.co dan Kumparan yang membahas fenomena tagar \"UninstallTokopedia\" yang sedang trending di Twitter. Kedua artikel tersebut mengaitkan tren tersebut dengan tanggapan warganet atas video yang menghadirkan Ustaz Haikal Hassan sebagai pembicara. Teks utama yang terlihat pada gambar adalah \"Tagar Uninstall Tokopedia Trending di Twitter, Apa Sebabbnya?\" dan kutipan \"Tagar #UninstallTokopedia menjadi trending topic di twitter. Hal tersebut merupakan tanggapan warganet atas video yang menghadirkan Ustaz Haikal Hassan sebagai pembicara di salah satu\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan empat tangkapan layar dari akun Twitter resmi TokopediaCare (@TokopediaCare) yang diposting pada tanggal 1 Desember 2019 dan 29 November 2019. Dalam unggahan-unggahan tersebut, akun resmi membalas keluhan pengguna dengan menyisipkan nama-nama pengguna seperti \"Deona\", \"Gisya\", \"Diva\", dan \"Ana\" di dalam kalimat respons. Teks respons yang terlihat secara verbatim antara lain \"Hai Kak, maaf banget bikin nggak nyaman. Deona saranin Kakak bisa re-login akun Tokopedianya dulu...\" dan \"Hai Kak, Ana infokan Tokopedia adalah perusahaan teknologi Indonesia...\".\nPotongan Teks Bukti 1:\n    <chunk id='1.3'>selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib. berdasarkan pantauan kumparan hingga sabtu, 30 november, cuitan itu telah mendapatkan 682 retweet dan 769 suka. \"astaga, tokopedia mengundang @haikalhassan sebagai pembicara,\" demikian bunyi cuitan tersebut. pihak tokopedia merespons protes warganet melalui akun @tokopediacare, sebab mayoritas warganet menyesalkan tokopedia mengundang figur yang dipandang tidak menghargai persatuan bangsa. selengkapnya dapat dilihat di cadangan referensi permintaan pos oleh salah satu anggota fafhh.</chunk>\n    <chunk id='1.2'>sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia. sumber menambahkan narasi yang tidak sesuai dengan fakta sehingga menimbulkan premis yang salah. 2. \"ana\" dalam cuitan memiliki format yang konsisten dengan cuitan lainnya, misalnya \"gisya\" di diva dan \"deona\". 3. klarifikasi dari @tokopediacare di twitter: \"duh, mimin sedih. teman mimin ana disangka yang enggak-enggak sama banyak orang. mohon maaf teman-teman, nama ana lengkapnya silviana.\" 4. mengenai #uninstalltokopedia, beberapa artikel terkait menyebutkan nuraini razak, vp of corporate communications tokopedia, merespons ihwal tagar tersebut di media sosial twitter. dia mengatakan seluruh konten, konsep, dan pengisi acara ria miranda the annual show 2020 (#rmts2020) merupakan sepenuhnya inisiasi dari ria miranda. selengkapnya dapat dilihat di cadangan kumparan. adapun video tersebut diunggah oleh akun twitter @tolakbigotri pada kamis, 28 november, pukul 14:10 wib.</chunk>\n    <chunk id='1.1'>passage: pada 1 desember 2019, aribowo sasmito mengungkapkan bahwa \"ana\" adalah nama panggilan dari silviana. terkait latar belakang cuitan mengenai #uninstalltokopedia, acara ria miranda the annual show 2020 sepenuhnya ditangani oleh ria miranda, termasuk penentuan pengisi acara. selengkapnya dapat dilihat di bagian penjelasan dan referensi. sumber cadangan akun nashir di twitter mencuitkan narasi, \"halo @tokopediacare, bahasamu sudah mulai pakai bahasa arab ya? ana keren, dah belajar dari mana? mind dari ustadz haikal hassan.\" pantas saja, cuitan lainnya berasal dari akun @anakkolong, @amrudinnejad, @elhurrykorn, @wagimandeep, @narkosun, @riuutomoritzki, @airinnz, dan @7intaputih. penjelasan: 1. konten yang salah terjadi ketika konten asli dipadankan dengan konteks informasi yang salah. sumber mencuitkan nama panggilan yang dikaitkan dengan hal lain dalam rangka merespons #uninstalltokopedia.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar artikel berita dari situs web *medcom.id* dengan judul utama \"Tokopedia Bantah Ekspos Data Penjual\" yang dipublikasikan pada 22 Februari 2019. Artikel tersebut memuat foto logo Tokopedia dan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Teks tambahan di bagian bawah artikel mencantumkan tagar \"cyber security\" dan \"e-commerce,\" serta nama penulis Ellavie Ichlasa Amalia.\nPotongan Teks Bukti 2:\n    <chunk id='2.3'>salah satu pengguna twitter yang meminta konfirmasi mengenai kebocoran data adalah ahmad, pemilik akun penjaga kijang. tokopedia melalui akun twitter tokopediacare menanggapi pertanyaan ahmad dengan permintaan maaf disertai informasi mengenai upaya investigasi terkait beredarnya data penjual tersebut. tokopedia juga baru saja mendapatkan suntikan dana sebesar usd 1 miliar.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar artikel berita dari situs web *medcom.id* dengan judul utama \"Tokopedia Bantah Ekspos Data Penjual\" yang dipublikasikan pada 22 Februari 2019. Artikel tersebut memuat foto logo Tokopedia dan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Teks tambahan di bagian bawah artikel mencantumkan tagar \"cyber security\" dan \"e-commerce,\" serta nama penulis Ellavie Ichlasa Amalia.\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

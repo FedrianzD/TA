@@ -1,0 +1,140 @@
+{
+    "id": 1914,
+    "date": "2020-03-16",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video presiden jokowi membiarkan tenaga kerja asing (tka) asal china yang datang dari pusat wabah corona untuk masuk dan tinggal di indonesia.\n\nKonten Klaim: nan",
+    "claim_image_caption": "",
+    "explanation": "Klaim bahwa Presiden Jokowi membiarkan tenaga kerja asing (TKA) asal China yang datang langsung dari pusat wabah corona masuk dan tinggal di Indonesia adalah tidak benar karena bukti menunjukkan bahwa TKA tersebut berasal dari Jakarta (bukan langsung dari China) dan telah berada di Indonesia sejak lama, serta kedatangan mereka telah diklarifikasi oleh pihak berwenang sebagai perpanjangan visa, bukan kedatangan baru dari pusat wabah.",
+    "retrieved_original_ids": [
+        1914,
+        1997,
+        46
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1914,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china. kategori konten yang menyesatkan beredar video yang salah satunya diunggah oleh akun telegram angin gunung dengan narasi sebagai berikut: \"awas corona datang! jokowi, gilaaaaaa! saat-saat sangat genting wabah corona di tanah air seperti sekarang ini, justru masih mengizinkan tka china ramai-ramai datang ke kendari, sulawesi tenggara. pesan buat jokowi, otakmu di mana? jamaah mau ibadah umrah saja yang hanya seminggu dilarang masuk saudi demi menjaga keselamatan publik, tapi kau jokowi biarkan tka china yang datang dari pusat wabah corona untuk masuk dan tinggal di indonesia. kau waras? ayo usir tka turis china! ayo ramaikan tagar #usirtkachina!\" video ini juga diunggah oleh akun santy bundax reza dengan narasi: \"kita dihimbau untuk menghindari tempat-tempat keramaian, sekolah-sekolah diliburkan, tapi yang ini dibiarkan terus datang ke kendari."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "corona, bro! satu pesawat corona baru datang, corona, bro! luar biasa!\" di bandara haluoleo kendari, sebut seseorang di dalam video menanggapi video viral tersebut. kepala polda sulawesi tenggara, brigjen pol merdisyam, kepada kendarinesia menjelaskan bahwa video tersebut benar, tka asal china yang ada di dalam video itu bekerja di salah satu perusahaan pemurnian nikel di kecamatan morosi, kabupaten konawe, sulawesi tenggara. jumlah tka yang datang di dalam video tersebut adalah 40 orang. \"puluhan tka itu bukan datang dari china, tetapi dari jakarta. jadi kami sudah konfirmasi bersama dengan pak danlanud atas video itu. kami juga sudah melakukan pengecekan langsung bahwa benar mereka adalah tka yang bekerja di salah satu perusahaan smelter yang ada di sulawesi tenggara, yang kembali dari memperpanjang visa di jakarta. jadi bukan mereka baru datang dari china,\" jelas merdisyam. merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 16 maret 2020, adi syafitrah, kepala kantor perwakilan kemenkumham sulawesi tenggara, sofyan, mengonfirmasi bahwa 49 tenaga kerja asing (tka) asal china yang tiba di bandara haluoleo kendari pada minggu, 15 maret 2020, adalah tka yang berangkat dari china dan bukan tka lama yang berangkat dari jakarta. sofyan juga mengatakan bahwa warga negara tiongkok tersebut memiliki dokumen perjalanan yang sah dan masih berlaku. gubernur sulawesi tenggara, ali mazi, mengaku sudah memerintahkan agar dilakukan karantina di area perusahaan tempat mereka bekerja. sebelumnya, kepala polda sulawesi tenggara, brigjen pol merdisyam, mengatakan bahwa para tka tersebut berangkat dari jakarta dan merupakan tka lama yang belum pulang ke negara asalnya, china. pernyataan kapolda itu, menurut sofyan, adalah hasil penyelidikan awal. \"itu praduga awal, namanya penyelidikan. bukan tidak benar, namanya penyelidikan sebagai pendapat awal sah-sah saja."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1997,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: jakarta, antara - sebuah tangkapan layar dari akun media sosial tampak membagikan unggahan yang mengutip salah satu berita di media nasional berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\". unggahan itu beredar di grup media sosial facebook bernama \"jokowi for president 2019\" beserta narasi sebagai berikut: \"ini adalah salah satu faktor kenapa kami melakukan impor tka besar-besaran dari china. selain mereka lebih ahli, mereka juga lebih mudah diarahkan. tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 46,
+            "evidence_id": 5,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 20 september 2018, sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok sedang mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd., yang merupakan vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. menurut hanif, jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin dari kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6689d8e1-dd3d-4a62-9654-db5ac995441e",
+            "2de40d6b-2042-4c6f-bffc-d596f1136e5d",
+            "10c4d657-b01f-4f70-862d-bb5098318aff",
+            "9a802a1a-2679-41b6-880b-b49c14d9238e",
+            "a1cd255f-c442-4d3a-95da-b3fdb8bfe551",
+            "d71e5b01-f5b1-4b27-b216-c6303fc38148"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 16 maret 2020, adi syafitrah, kepala kantor perwakilan kemenkumham sulawesi tenggara, sofyan, mengonfirmasi bahwa 49 tenaga kerja asing (tka) asal china yang tiba di bandara haluoleo kendari pada minggu, 15 maret 2020, adalah tka yang berangkat dari china dan bukan tka lama yang berangkat dari jakarta. sofyan juga mengatakan bahwa warga negara tiongkok tersebut memiliki dokumen perjalanan yang sah dan masih berlaku. gubernur sulawesi tenggara, ali mazi, mengaku sudah memerintahkan agar dilakukan karantina di area perusahaan tempat mereka bekerja. sebelumnya, kepala polda sulawesi tenggara, brigjen pol merdisyam, mengatakan bahwa para tka tersebut berangkat dari jakarta dan merupakan tka lama yang belum pulang ke negara asalnya, china. pernyataan kapolda itu, menurut sofyan, adalah hasil penyelidikan awal. \"itu praduga awal, namanya penyelidikan. bukan tidak benar, namanya penyelidikan sebagai pendapat awal sah-sah saja.",
+            "pernyataan kapolda itu, menurut sofyan, adalah hasil penyelidikan awal. \"itu praduga awal, namanya penyelidikan. bukan tidak benar, namanya penyelidikan sebagai pendapat awal sah-sah saja. setelah ada penyelidikan awal, kami mendalami serta berkoordinasi, dan inilah hasilnya,\" katanya. selengkapnya, kapolda sulawesi tenggara, brigjen pol merdisyam, mengatakan puluhan tka itu bukan datang dari china, tetapi dari jakarta setelah memperpanjang visa dan mengurus izin kerja. seluruh tka yang datang itu juga sudah mengantongi surat keterangan sehat dari balai karantina kesehatan. merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china.",
+            "merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china. kategori konten yang menyesatkan beredar video yang salah satunya diunggah oleh akun telegram angin gunung dengan narasi sebagai berikut: \"awas corona datang! jokowi, gilaaaaaa! saat-saat sangat genting wabah corona di tanah air seperti sekarang ini, justru masih mengizinkan tka china ramai-ramai datang ke kendari, sulawesi tenggara. pesan buat jokowi, otakmu di mana? jamaah mau ibadah umrah saja yang hanya seminggu dilarang masuk saudi demi menjaga keselamatan publik, tapi kau jokowi biarkan tka china yang datang dari pusat wabah corona untuk masuk dan tinggal di indonesia. kau waras? ayo usir tka turis china! ayo ramaikan tagar #usirtkachina!\" video ini juga diunggah oleh akun santy bundax reza dengan narasi: \"kita dihimbau untuk menghindari tempat-tempat keramaian, sekolah-sekolah diliburkan, tapi yang ini dibiarkan terus datang ke kendari.",
+            "corona, bro! satu pesawat corona baru datang, corona, bro! luar biasa!\" di bandara haluoleo kendari, sebut seseorang di dalam video menanggapi video viral tersebut. kepala polda sulawesi tenggara, brigjen pol merdisyam, kepada kendarinesia menjelaskan bahwa video tersebut benar, tka asal china yang ada di dalam video itu bekerja di salah satu perusahaan pemurnian nikel di kecamatan morosi, kabupaten konawe, sulawesi tenggara. jumlah tka yang datang di dalam video tersebut adalah 40 orang. \"puluhan tka itu bukan datang dari china, tetapi dari jakarta. jadi kami sudah konfirmasi bersama dengan pak danlanud atas video itu. kami juga sudah melakukan pengecekan langsung bahwa benar mereka adalah tka yang bekerja di salah satu perusahaan smelter yang ada di sulawesi tenggara, yang kembali dari memperpanjang visa di jakarta. jadi bukan mereka baru datang dari china,\" jelas merdisyam. merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china.",
+            "jadi bukan mereka baru datang dari china,\" jelas merdisyam. merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china. \"selama ini mereka memang tidak kembali ke china. jadi para tka tersebut dari jakarta mengurus izin kerja dan memperpanjang kontrak di jakarta, akan kembali ke tempat smelter melalui bandara haluoleo kendari,\" katanya. merdi juga menyampaikan bahwa setelah dilakukan pengecekan, seluruh tka yang datang itu sudah mengantongi surat keterangan sehat dari balai karantina kesehatan. mereka juga sudah dilengkapi dengan surat keterangan dari karantina kesehatan dan perizinan dari imigrasi sebelum mereka tiba di kendari. merdi mengatakan bahwa memang sempat terjadi kepanikan warga sejak beredarnya video tersebut. dia mengimbau agar warga tidak mempublikasikan sesuatu yang dapat meresahkan masyarakat karena terancam pidana. \"hal ini kepanikan warga terjadi karena ada yang mengupload sesuai dengan video yang kita terima.",
+            "\"hal ini kepanikan warga terjadi karena ada yang mengupload sesuai dengan video yang kita terima. saya ingatkan, jangan membuat hal-hal yang dapat meresahkan masyarakat tanpa ada dasar, karena bisa dikenakan dengan tindak pidana, khususnya uu ite. jadi, peringatan keras bagi masyarakat, jangan sembarangan mengupload dan membuat resah masyarakat,\" pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 1914,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1914,
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1914,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "original_id": 1914,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1914,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1914,
+                "picture2_path": [
+                    "1914_picture2.png"
+                ],
+                "chunk_id": 6,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-16\n\n\n<claim>\nKlaim Teks: video presiden jokowi membiarkan tenaga kerja asing (tka) asal china yang datang dari pusat wabah corona untuk masuk dan tinggal di indonesia.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n    <chunk id='1.3'>merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china. kategori konten yang menyesatkan beredar video yang salah satunya diunggah oleh akun telegram angin gunung dengan narasi sebagai berikut: \"awas corona datang! jokowi, gilaaaaaa! saat-saat sangat genting wabah corona di tanah air seperti sekarang ini, justru masih mengizinkan tka china ramai-ramai datang ke kendari, sulawesi tenggara. pesan buat jokowi, otakmu di mana? jamaah mau ibadah umrah saja yang hanya seminggu dilarang masuk saudi demi menjaga keselamatan publik, tapi kau jokowi biarkan tka china yang datang dari pusat wabah corona untuk masuk dan tinggal di indonesia. kau waras? ayo usir tka turis china! ayo ramaikan tagar #usirtkachina!\" video ini juga diunggah oleh akun santy bundax reza dengan narasi: \"kita dihimbau untuk menghindari tempat-tempat keramaian, sekolah-sekolah diliburkan, tapi yang ini dibiarkan terus datang ke kendari.</chunk>\n    <chunk id='1.4'>corona, bro! satu pesawat corona baru datang, corona, bro! luar biasa!\" di bandara haluoleo kendari, sebut seseorang di dalam video menanggapi video viral tersebut. kepala polda sulawesi tenggara, brigjen pol merdisyam, kepada kendarinesia menjelaskan bahwa video tersebut benar, tka asal china yang ada di dalam video itu bekerja di salah satu perusahaan pemurnian nikel di kecamatan morosi, kabupaten konawe, sulawesi tenggara. jumlah tka yang datang di dalam video tersebut adalah 40 orang. \"puluhan tka itu bukan datang dari china, tetapi dari jakarta. jadi kami sudah konfirmasi bersama dengan pak danlanud atas video itu. kami juga sudah melakukan pengecekan langsung bahwa benar mereka adalah tka yang bekerja di salah satu perusahaan smelter yang ada di sulawesi tenggara, yang kembali dari memperpanjang visa di jakarta. jadi bukan mereka baru datang dari china,\" jelas merdisyam. merdisyam menjelaskan bahwa sejak kedatangan mereka di morosi, para tka itu tidak pernah kembali ke china.</chunk>\n    <chunk id='1.1'>passage: 16 maret 2020, adi syafitrah, kepala kantor perwakilan kemenkumham sulawesi tenggara, sofyan, mengonfirmasi bahwa 49 tenaga kerja asing (tka) asal china yang tiba di bandara haluoleo kendari pada minggu, 15 maret 2020, adalah tka yang berangkat dari china dan bukan tka lama yang berangkat dari jakarta. sofyan juga mengatakan bahwa warga negara tiongkok tersebut memiliki dokumen perjalanan yang sah dan masih berlaku. gubernur sulawesi tenggara, ali mazi, mengaku sudah memerintahkan agar dilakukan karantina di area perusahaan tempat mereka bekerja. sebelumnya, kepala polda sulawesi tenggara, brigjen pol merdisyam, mengatakan bahwa para tka tersebut berangkat dari jakarta dan merupakan tka lama yang belum pulang ke negara asalnya, china. pernyataan kapolda itu, menurut sofyan, adalah hasil penyelidikan awal. \"itu praduga awal, namanya penyelidikan. bukan tidak benar, namanya penyelidikan sebagai pendapat awal sah-sah saja.</chunk>\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: jakarta, antara - sebuah tangkapan layar dari akun media sosial tampak membagikan unggahan yang mengutip salah satu berita di media nasional berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\". unggahan itu beredar di grup media sosial facebook bernama \"jokowi for president 2019\" beserta narasi sebagai berikut: \"ini adalah salah satu faktor kenapa kami melakukan impor tka besar-besaran dari china. selain mereka lebih ahli, mereka juga lebih mudah diarahkan. tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook.</chunk>\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: pada 20 september 2018, sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok sedang mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd., yang merupakan vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. menurut hanif, jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin dari kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

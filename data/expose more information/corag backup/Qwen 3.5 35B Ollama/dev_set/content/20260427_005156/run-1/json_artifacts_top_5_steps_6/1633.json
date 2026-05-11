@@ -1,0 +1,193 @@
+{
+    "id": 1633,
+    "date": "2020-06-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan Twitter yang memuat klaim bahwa Gedung Putih sedang diserbu oleh para pendemo di Amerika. Unggahan utama menggunakan narasi emosional dengan teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan deskripsi mengenai kerusuhan serta penjarahan ritel akibat kemarahan atas kematian George Floyd. Selain itu, terdapat teks overlay besar \"SCREENSHOT BY\" yang menutupi sebagian video, serta unggahan balasan yang menyertakan klaim \"I rotated this for you\" terkait video yang diputar.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Gedung Putih diserbu oleh pendemo akibat kematian George Floyd telah dibantah oleh bukti yang menunjukkan bahwa klaim tersebut adalah hoaks yang menggunakan rekaman demonstrasi di Iran, bukan peristiwa di Amerika Serikat.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyatakan Gedung Putih diserbu atau dirangsek oleh para pendemo akibat kematian George Floyd. Bukti yang tersedia justru mengonfirmasi bahwa klaim serupa adalah hoaks yang menggunakan rekaman demonstrasi pemakaman Qasem Soleimani di Iran pada Januari 2020, bukan peristiwa di Amerika Serikat. Selain itu, bukti lain hanya mendokumentasikan aksi demonstrasi di Indonesia yang tidak terkait dengan Gedung Putih atau George Floyd."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            5,
+            602,
+            1581,
+            55
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1581,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks yang membahas \"demo di Amerika\" dan \"masa pandemik #COVID-19\", serta menyertakan tautan hashtag #ChinaVirusKonspirasi. Di bagian bawah gambar terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" dan logo MAFINDO yang menandakan verifikasi fakta.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: 28 juni 2020. adi syafitrah. video yang beredar bukanlah demonstrasi di amerika serikat. video tersebut adalah rekaman ribuan orang di iran yang menghadiri prosesi pemakaman pemimpin militer qasem soleimani pada bulan januari 2020. akun alexandra di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"demonstrasi di amerika saat ini di masa pandemi covid-19. jika dalam satu minggu mayat bergelimpangan di amerika, berarti benar virus corona itu ganas dan nyata. tapi apabila tidak terjadi apa-apa, berarti silakan pikirkan sendiri.\" sumber penjelasan berdasarkan hasil penelusuran tim periksa fakta afp menyatakan bahwa klaim bahwa video pemandangan udara orang-orang berkumpul di jalanan yang diunggah sebagai demonstrasi di amerika serikat adalah klaim yang salah. peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020. video yang sama diunggah pada tanggal 5 januari 2020 di saluran youtube situs berita berbahasa inggris al masdar news dengan rotasi 90 derajat. keterangan video tersebut, jika diterjemahkan ke dalam bahasa indonesia, berbunyi: \"ribuan orang berduyun-duyun ke jalan-jalan di kota ahvaz, iran, pada hari minggu untuk memberikan penghormatan kepada komandan pasukan quds dari korps pengawal revolusi islam, mayor jenderal qassem soleimani.\" video yang sama dengan rotasi yang sama juga diunggah di twitter pada tanggal 5 januari 2020."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 55,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook dan artikel berita online dari detikNews yang memuat foto demonstrasi mahasiswa. Artikel tersebut berjudul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\" yang dipublikasikan pada Kamis, 10 September 2015, dan ditulis oleh Yulida Medistiara. Foto yang ditampilkan menunjukkan ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten yang turun ke jalan dari Patung Kuda menuju Istana.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 5,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter dari akun resmi @asahi_kokusai (Asahi Shimbun) yang diposting pada 2 Desember 2018, serta hasil terjemahan Google Translate dari artikel berita terkait. Unggahan tersebut memuat judul berita \"「大統領交代を！」ジャカルタ、数百万人が埋め尽くす\" dan terjemahan Inggrisnya \"A Presidential change! JAKARTA, millions fill: Asahi Shimbun Digital\". Artikel berita asli yang ditampilkan di sebelah kanan berjudul \"'President's change!' Jakarta, a large citizen fills up\" dan menyebutkan lokasi peristiwa di Jakarta pada tanggal 2 Desember 2018.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: **judul: aksi besar di jakarta: seruan untuk perubahan presiden** pada tanggal 2 desember, di ibu kota indonesia, jakarta, berlangsung sebuah pertemuan besar yang menyerukan pergantian presiden menjelang pemilihan presiden yang akan diadakan pada bulan april tahun depan. dalam pertemuan tersebut, presiden joko widodo dikritik sebagai anti-islam, dan banyak warga dari berbagai daerah berkumpul memenuhi pusat kota. pertemuan ini diprakarsai oleh organisasi nasional yang mendukung ketua oposisi prabowo subianto, yaitu front pembela islam (fpi). di atas panggung, prabowo menyatakan bahwa merupakan suatu kehormatan untuk diundang. ia bangga menjadi seorang muslim, yang disambut dengan sorakan \"ayo ganti presiden\" dan dukungan untuk prabowo. kritik terhadap joko semakin meningkat setelah bendera yang memuat ajaran islam dibakar dalam acara tersebut, yang dihadiri oleh organisasi islam moderat terbesar yang mendukung joko. populasi pemilih yang mendukung joko mendekati 90%."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 602,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama \"Nurhayati Diamond\" di halaman \"Jokowi Bapak Pembangunan\" pada tanggal 11 April 2021 di Taipei, Taiwan. Postingan tersebut berisi teks yang mengklaim \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak\" untuk melawan FPI, serta menyertakan gambar yang menampilkan sekelompok orang berpakaian merah dan mengenakan aksesoris kepala merah.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan Twitter yang memuat klaim bahwa Gedung Putih sedang diserbu oleh para pendemo di Amerika. Unggahan utama menggunakan narasi emosional dengan teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan deskripsi mengenai kerusuhan serta penjarahan ritel akibat kemarahan atas kematian George Floyd. Selain itu, terdapat teks overlay besar \"SCREENSHOT BY\" yang menutupi sebagian video, serta unggahan balasan yang menyertakan klaim \"I rotated this for you\" terkait video yang diputar.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-06-17\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks yang membahas \"demo di Amerika\" dan \"masa pandemik #COVID-19\", serta menyertakan tautan hashtag #ChinaVirusKonspirasi. Di bagian bawah gambar terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" dan logo MAFINDO yang menandakan verifikasi fakta.\nPotongan Teks Bukti 1:\n[1.1] passage: 28 juni 2020. adi syafitrah. video yang beredar bukanlah demonstrasi di amerika serikat. video tersebut adalah rekaman ribuan orang di iran yang menghadiri prosesi pemakaman pemimpin militer qasem soleimani pada bulan januari 2020. akun alexandra di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"demonstrasi di amerika saat ini di masa pandemi covid-19. jika dalam satu minggu mayat bergelimpangan di amerika, berarti benar virus corona itu ganas dan nyata. tapi apabila tidak terjadi apa-apa, berarti silakan pikirkan sendiri.\" sumber penjelasan berdasarkan hasil penelusuran tim periksa fakta afp menyatakan bahwa klaim bahwa video pemandangan udara orang-orang berkumpul di jalanan yang diunggah sebagai demonstrasi di amerika serikat adalah klaim yang salah. peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020.\n[1.2] peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020. video yang sama diunggah pada tanggal 5 januari 2020 di saluran youtube situs berita berbahasa inggris al masdar news dengan rotasi 90 derajat. keterangan video tersebut, jika diterjemahkan ke dalam bahasa indonesia, berbunyi: \"ribuan orang berduyun-duyun ke jalan-jalan di kota ahvaz, iran, pada hari minggu untuk memberikan penghormatan kepada komandan pasukan quds dari korps pengawal revolusi islam, mayor jenderal qassem soleimani.\" video yang sama dengan rotasi yang sama juga diunggah di twitter pada tanggal 5 januari 2020.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook dan artikel berita online dari detikNews yang memuat foto demonstrasi mahasiswa. Artikel tersebut berjudul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\" yang dipublikasikan pada Kamis, 10 September 2015, dan ditulis oleh Yulida Medistiara. Foto yang ditampilkan menunjukkan ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten yang turun ke jalan dari Patung Kuda menuju Istana.\nPotongan Teks Bukti 2:\n[2.2] latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter dari akun resmi @asahi_kokusai (Asahi Shimbun) yang diposting pada 2 Desember 2018, serta hasil terjemahan Google Translate dari artikel berita terkait. Unggahan tersebut memuat judul berita \"「大統領交代を！」ジャカルタ、数百万人が埋め尽くす\" dan terjemahan Inggrisnya \"A Presidential change! JAKARTA, millions fill: Asahi Shimbun Digital\". Artikel berita asli yang ditampilkan di sebelah kanan berjudul \"'President's change!' Jakarta, a large citizen fills up\" dan menyebutkan lokasi peristiwa di Jakarta pada tanggal 2 Desember 2018.\nPotongan Teks Bukti 3:\n[3.1] passage: **judul: aksi besar di jakarta: seruan untuk perubahan presiden** pada tanggal 2 desember, di ibu kota indonesia, jakarta, berlangsung sebuah pertemuan besar yang menyerukan pergantian presiden menjelang pemilihan presiden yang akan diadakan pada bulan april tahun depan. dalam pertemuan tersebut, presiden joko widodo dikritik sebagai anti-islam, dan banyak warga dari berbagai daerah berkumpul memenuhi pusat kota. pertemuan ini diprakarsai oleh organisasi nasional yang mendukung ketua oposisi prabowo subianto, yaitu front pembela islam (fpi). di atas panggung, prabowo menyatakan bahwa merupakan suatu kehormatan untuk diundang. ia bangga menjadi seorang muslim, yang disambut dengan sorakan \"ayo ganti presiden\" dan dukungan untuk prabowo. kritik terhadap joko semakin meningkat setelah bendera yang memuat ajaran islam dibakar dalam acara tersebut, yang dihadiri oleh organisasi islam moderat terbesar yang mendukung joko. populasi pemilih yang mendukung joko mendekati 90%.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama \"Nurhayati Diamond\" di halaman \"Jokowi Bapak Pembangunan\" pada tanggal 11 April 2021 di Taipei, Taiwan. Postingan tersebut berisi teks yang mengklaim \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak\" untuk melawan FPI, serta menyertakan gambar yang menampilkan sekelompok orang berpakaian merah dan mengenakan aksesoris kepala merah.\nPotongan Teks Bukti 4:\n[4.1] passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017.\n\nInstructions:\n1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n2. Answer the question directly using relevant evidence.\n3. Expose more information from the evidence that is relevant to the question.\n4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyatakan Gedung Putih diserbu atau dirangsek oleh para pendemo akibat kematian George Floyd. Bukti yang tersedia justru mengonfirmasi bahwa klaim serupa adalah hoaks yang menggunakan rekaman demonstrasi pemakaman Qasem Soleimani di Iran pada Januari 2020, bukan peristiwa di Amerika Serikat. Selain itu, bukti lain hanya mendokumentasikan aksi demonstrasi di Indonesia yang tidak terkait dengan Gedung Putih atau George Floyd."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan Twitter yang memuat klaim bahwa Gedung Putih sedang diserbu oleh para pendemo di Amerika. Unggahan utama menggunakan narasi emosional dengan teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan deskripsi mengenai kerusuhan serta penjarahan ritel akibat kemarahan atas kematian George Floyd. Selain itu, terdapat teks overlay besar \"SCREENSHOT BY\" yang menutupi sebagian video, serta unggahan balasan yang menyertakan klaim \"I rotated this for you\" terkait video yang diputar.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?', 'Tidak ada bukti dalam dokumen yang menyatakan Gedung Putih diserbu atau dirangsek oleh para pendemo akibat kematian George Floyd. Bukti yang tersedia justru mengonfirmasi bahwa klaim serupa adalah hoaks yang menggunakan rekaman demonstrasi pemakaman Qasem Soleimani di Iran pada Januari 2020, bukan peristiwa di Amerika Serikat. Selain itu, bukti lain hanya mendokumentasikan aksi demonstrasi di Indonesia yang tidak terkait dengan Gedung Putih atau George Floyd.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-06-17\n\n\n<claim>\nKlaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan Twitter yang memuat klaim bahwa Gedung Putih sedang diserbu oleh para pendemo di Amerika. Unggahan utama menggunakan narasi emosional dengan teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan deskripsi mengenai kerusuhan serta penjarahan ritel akibat kemarahan atas kematian George Floyd. Selain itu, terdapat teks overlay besar \"SCREENSHOT BY\" yang menutupi sebagian video, serta unggahan balasan yang menyertakan klaim \"I rotated this for you\" terkait video yang diputar.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Gedung Putih diserbu dan dirangsek oleh para pendemo akibat kematian George Floyd?\nAnswer 1: Tidak ada bukti dalam dokumen yang menyatakan Gedung Putih diserbu atau dirangsek oleh para pendemo akibat kematian George Floyd. Bukti yang tersedia justru mengonfirmasi bahwa klaim serupa adalah hoaks yang menggunakan rekaman demonstrasi pemakaman Qasem Soleimani di Iran pada Januari 2020, bukan peristiwa di Amerika Serikat. Selain itu, bukti lain hanya mendokumentasikan aksi demonstrasi di Indonesia yang tidak terkait dengan Gedung Putih atau George Floyd.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Gedung Putih diserbu oleh pendemo akibat kematian George Floyd telah dibantah oleh bukti yang menunjukkan bahwa klaim tersebut adalah hoaks yang menggunakan rekaman demonstrasi di Iran, bukan peristiwa di Amerika Serikat."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "64eaed77-7f93-4171-957e-65b75674bfc9",
+            "16e20a5d-ea19-48c2-a3b4-570b5e61a340",
+            "1b671fcd-924e-4782-9d30-317687c10eca",
+            "e0cfd029-4089-4c4a-a293-b079a44b1c43",
+            "dfd2f019-5990-412c-8539-c49ab3b55bfe",
+            "9116fc4b-4fd3-44b5-8c40-6b6e3cd34138",
+            "64283855-6ff0-4b3a-9338-1aac4d4fbfe0",
+            "040a6511-532a-44f0-80c7-ebf173fad67c",
+            "25f63812-4cae-45de-88c6-4872e813f129"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: gedung ohio statehouse adalah gedung ibu kota negara bagian ohio dan tempat pemerintahan untuk negara bagian ohio, as. bangunan bergaya revival yunani ini terletak di capitol square di pusat kota columbus. gedung ini menampung ohio general assembly yang terdiri dari dewan perwakilan dan senat. selain itu, gedung ini juga mengandung kantor seremonial gubernur, wakil gubernur, bendahara negara, dan auditor negara. dibangun antara tahun 1839 dan 1861, ohio statehouse merupakan salah satu gedung negara bagian tertua yang masih berfungsi di amerika serikat. lahan sekitar statehouse mencakup dua bangunan lainnya, yaitu judiciary annex atau gedung senat dan atrium. ketiganya secara kolektif masih dikenal sebagai ohio statehouse hingga saat ini. arsitektur mencolok gedung ini telah memberikannya beberapa penunjukan bersejarah, termasuk sebagai national historic landmark. sekitar 500.000 pengunjung datang ke gedung ini setiap tahun.",
+            "arsitektur mencolok gedung ini telah memberikannya beberapa penunjukan bersejarah, termasuk sebagai national historic landmark. sekitar 500.000 pengunjung datang ke gedung ini setiap tahun. chillicothe adalah ibu kota negara bagian ohio yang pertama dari tahun 1803. karena perseteruan politik di antara para pemimpin ohio general assembly, ibu kota dipindahkan ke zanesville pada tahun 1810. pada tahun yang sama, undang-undang disahkan untuk memilih ibu kota baru tidak lebih dari 40 mil dari pusat umum negara bagian. pada tahun 1812, chillicothe dipulihkan sebagai ibu kota sementara hingga gedung baru dapat dibangun. beberapa pemilik tanah terkemuka di daerah franklinton mengusulkan sebidang tanah kosong yang melewati sungai dari franklinton. mereka menawarkan untuk menyumbangkan dua parcel tanah seluas 10 acre kepada negara dan mengusulkan untuk menghabiskan hingga 50.000 dolar untuk membangun struktur dan meningkatkan area tersebut.",
+            "mereka menawarkan untuk menyumbangkan dua parcel tanah seluas 10 acre kepada negara dan mengusulkan untuk menghabiskan hingga 50.000 dolar untuk membangun struktur dan meningkatkan area tersebut. pada 14 februari 1812, general assembly menciptakan kota ibu kota baru di high banks yang berhadapan dengan franklinton di forks of the scioto, yang paling dikenal sebagai wolfs ridge. sekitar seminggu kemudian, setelah debat intens, legislatif memilih columbus sebagai nama kota baru. dalam bulan-bulan berikutnya, kota baru itu dipetakan dan dibangun dalam kisi kotak tata letaknya, menetapkan dua parcel tanah seluas 10 acre, satu untuk gedung negara bagian di lokasi gedung statehouse saat ini dan parcel lainnya akan menjadi lokasi penjara ohio. penjualan publik lot-lot kota untuk kota baru dimulai pada juni 1812. pada tahun 1816, general assembly mengadakan pertemuan pertama di columbus di sebuah bangunan bata di sudut high dan state streets.",
+            "pada tahun 1816, general assembly mengadakan pertemuan pertama di columbus di sebuah bangunan bata di sudut high dan state streets. tanah untuk gedung negara bagian yang permanen direncanakan selama pemetaan awal kota, 10 acre dipilih dan jarvis pike dipekerjakan untuk membersihkan lahan dan melindunginya dengan pagar tiang. sebagai imbalan, pike diizinkan menanam jagung dan gandum di lahan tersebut selama bertahun-tahun. pada tahun 1838, pemerintah ohio mengumumkan kompetisi untuk memilih desain gedung negara bagian baru. tiga pemenang terpilih dari sekitar lima puluh entri, di mana hadiah pertama diberikan kepada henry walter dari cincinnati, kedua kepada martin thompson dari new york, dan ketiga kepada pelukis thomas cole, juga dari new york. namun, komisi penata yang bertanggung jawab memilih pemenang tidak dapat menyetujui desain akhir untuk pembangunan. ketika batu fondasi diletakkan pada 4 juli 1839, komisi masih tanpa desain akhir.",
+            "namun, komisi penata yang bertanggung jawab memilih pemenang tidak dapat menyetujui desain akhir untuk pembangunan. ketika batu fondasi diletakkan pada 4 juli 1839, komisi masih tanpa desain akhir. konsultasi dengan arsitek new york, alexander jackson davis, menghasilkan desain komposit yang menggabungkan beberapa fitur kunci dari ketiga entri pemenang, tetapi ditolak karena dianggap terlalu mahal. henry walter, pemenang pertama kontes desain, dipilih untuk mengawasi pembangunan gedung baru dan mulai mengerjakan desain komposit lainnya yang sebagian besar berdasarkan desain pemenang ketiga, thomas cole. pekerjaan pada fondasi bangunan dan tingkat bawah baru saja dimulai ketika proyek statehouse menghadapi kesulitan pertama dari banyak masalah. ketentuan legislatif yang menjadikan columbus sebagai ibu kota resmi ohio akan berakhir, sementara berbagai fraksi dalam pemerintahan terlibat dalam perdebatan mengenai pemindahan ibu kota ke kota lain.",
+            "konstruksi statehouse dihentikan, ekskavasi terbuka ditimbun kembali, dan capitol square menjadi padang terbuka untuk ternak. proyek statehouse tetap terbengkalai sampai februari 1848 ketika william russell west dan jo sawyer dari cincinnati diangkat sebagai arsitek dan pengawas umum proyek. pekerjaan pada statehouse berlanjut setelah wabah kolera di columbus, dan statehouse baru dibuka untuk umum pada 7 januari 1857. segera setelahnya, ohio general assembly berkumpul di ruang mereka yang baru. meskipun sebagian besar gedung telah selesai, pengecualian yang mencolok adalah rotunda. ohio statehouse adalah contoh utama gaya revival yunani dan dirancang dengan elemen gaya yang berasal dari sumber-sumber yunani, digabungkan dengan kebutuhan dan fungsi kontemporer. gedung ini berfungsi baik sebagai gedung pemerintahan yang aktif maupun sebagai museum. selain itu, ia berfungsi sebagai tempat untuk berbagai kegiatan dan acara pemerintah.",
+            "gedung ini berfungsi baik sebagai gedung pemerintahan yang aktif maupun sebagai museum. selain itu, ia berfungsi sebagai tempat untuk berbagai kegiatan dan acara pemerintah. dengan dimulainya renovasi besar-besaran pada tahun 1989, banyak perubahan dilakukan untuk mengembalikan gedung-gedung ke kemegahan yang diimpikan oleh para penciptanya serta memastikan mereka tetap fungsional dan praktis. salah satu hiasan menonjol di interior statehouse adalah lukisan yang menghormati para astronot asal ohio, dipajang di rotunda. saat ini, kunjungan hanya tersedia berdasarkan permintaan khusus, dan para pengunjung tradisional menandatangani nama mereka di dinding cupola, yang tertua tertulis \"j. cook 1870\". capitol square yang mengelilingi gedung telah dirombak beberapa kali, termasuk pembangunan garasi parkir di bawah halaman depan pada tahun 1960-an.",
+            "cook 1870\". capitol square yang mengelilingi gedung telah dirombak beberapa kali, termasuk pembangunan garasi parkir di bawah halaman depan pada tahun 1960-an. statehouse ohio memiliki banyak karya seni berskala besar di halaman gedung, termasuk monumen william mckinley yang menghormati mantan gubernur ohio dan presiden as. sebagai bangunan pemerintahan yang aktif, statehouse ohio juga menarik sekitar 70.000 pengunjung setiap tahunnya untuk mengikuti tur. tur ini disediakan tanpa biaya dan dirancang untuk disesuaikan dengan usia dan tingkat minat kelompok pengunjung.",
+            "passage: setiap hari, saya akan berjuang untuk anda dengan setiap napas dalam tubuh saya. saya tidak akan beristirahat sampai kita berhasil memberikan amerika yang kuat, aman, dan sejahtera, yang pantas diterima oleh anak-anak kita. ini benar-benar akan menjadi era keemasan amerika. presiden trump berkomitmen untuk menurunkan biaya bagi semua warga amerika, mengamankan perbatasan kita, memaksimalkan dominasi energi amerika, memulihkan perdamaian melalui kekuatan, dan memastikan semua warga amerika aman dan terlindungi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1633
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 1633
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 1633
+            },
+            {
+                "original_id": 1633,
+                "evidence_id": 1,
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1633,
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 6,
+                "evidence_id": 1,
+                "original_id": 1633
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 7,
+                "original_id": 1633
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1633,
+                "chunk_id": 8
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 1633
+            }
+        ]
+    },
+    "reasoning": null
+}

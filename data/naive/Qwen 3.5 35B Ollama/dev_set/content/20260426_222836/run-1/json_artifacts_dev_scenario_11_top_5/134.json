@@ -1,0 +1,140 @@
+{
+    "id": 134,
+    "date": "2018-08-14",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: maafkan kami, masyarakat lombok.\n\nKonten Klaim: maafkan kami, masyarakat lombok.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter dari akun @rillamaria_ yang berisi permintaan maaf kepada masyarakat Lombok disertai emoji menangis. Unggahan tersebut menyertakan gambar pemandangan udara sebuah desa yang sedang mengalami kerusakan dan tautan berita dengan judul \"Pemerintah Putuskan Gempa Lombok Bukan Bencana Nasional\".\n",
+    "explanation": "Bukti yang disediakan berisi artikel berita tentang keputusan pemerintah terkait status bencana gempa Lombok dan permintaan maaf atas kesalahan penulisan keterangan foto, namun tidak memuat informasi atau konfirmasi mengenai unggahan Twitter spesifik dari akun @rillamaria_ yang berisi permintaan maaf 'maafkan kami, masyarakat lombok' sebagaimana disebutkan dalam klaim.",
+    "retrieved_original_ids": [
+        59,
+        134,
+        126
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 126,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/126_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 20 Desember 2014. Artikel tersebut berjudul \"Ini Syarat Bencana Dikatakan Bencana Nasional\" dan memuat kutipan dari Direktur Jenderal Perlindungan dan Jaminan Sosial, Andi Zaenal Abidin Dulung, mengenai kriteria bencana nasional. Foto yang disertakan menampilkan pekerja yang sedang memperbaiki jalan di Dusun Jemblung, Banjarnegara, pada 17 Desember 2014 akibat tanah longsor.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pemerintah memutuskan untuk tidak menaikkan status bencana gempa di lombok, nusa tenggara barat, sebagai bencana nasional. penanganan tetap diserahkan kepada pemerintah daerah. namun, sebagai gantinya, akan dikeluarkan peraturan presiden tentang dukungan dari pemerintah pusat. payung peraturan presiden untuk itu akan disiapkan, meskipun bencana ini tetap ditangani oleh daerah. seluruh dukungan akan maksimal diberikan oleh pusat, kata gubernur ntb tuan guru bajang tgb muhammad zainul majdi, seusai rapat dengan presiden joko widodo di kantor presiden jakarta, jumat, 10 agustus 2018. korban tewas akibat gempa lombok bertambah hampir dua kali lipat. menteri keuangan sri mulyani indrawati mengatakan, hingga saat ini, pemerintah sudah mencairkan rp 3,738 triliun sesuai permintaan badan nasional penanggulangan bencana (bnpb) yang digunakan sebagai dana tanggap darurat. mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo atau jokowi, dalam pengantar rapatnya, memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang, sementara itu jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 134,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/134_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita online dari situs TEMPO.CO yang diterbitkan pada 20 Desember 2014. Artikel tersebut berjudul \"Ini Syarat Bencana Dikatakan Bencana Nasional\" dan memuat kutipan dari Direktur Jenderal Perlindungan dan Jaminan Sosial, Andi Zaenal Abidin Dulung, mengenai kriteria bencana nasional. Foto yang disertakan menampilkan pekerja yang sedang memperbaiki jalan di Dusun Jemblung, Banjarnegara, pada 17 Desember 2014 akibat longsoran tanah.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pemerintah memutuskan untuk tidak menaikkan status bencana gempa di lombok, nusa tenggara barat, sebagai bencana nasional. penanganan tetap diserahkan kepada pemerintah daerah. namun, sebagai gantinya, akan dikeluarkan peraturan presiden tentang dukungan dari pemerintah pusat. payung peraturan presiden untuk itu akan disiapkan, meskipun bencana ini tetap ditangani oleh daerah. seluruh dukungan akan maksimal diberikan oleh pusat, kata gubernur ntb tuan guru bajang tgb muhammad zainul majdi, seusai rapat dengan presiden joko widodo di kantor presiden jakarta, jumat, 10 agustus 2018. korban tewas akibat gempa lombok bertambah hampir dua kali lipat. menteri keuangan sri mulyani indrawati mengatakan, hingga saat ini, pemerintah sudah mencairkan rp 3.738 miliar sesuai permintaan badan nasional penanggulangan bencana (bnpb) yang digunakan sebagai dana tanggap darurat. mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo (jokowi) dalam pengantar rapatnya memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang. sementara itu, jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 59,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/59_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web Tempo.co yang diterbitkan pada 6 September 2018. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok, yang dibangun sebagai solusi tempat tinggal permanen bagi pengungsi.",
+            "chunks": [
+                {
+                    "chunk_id": "3.5",
+                    "text_content": "catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b1636abd-a09c-409d-9bac-9255597cdc06",
+            "e823c969-51ef-496f-837f-b45329cd50a9",
+            "ac4d36f2-f25c-4980-aab9-54c1ac9a0b8f",
+            "a392cc2e-c59f-455b-9096-ef50163727aa",
+            "dab9c83c-d4d2-4242-b387-2d7ea523a5ef",
+            "3ed8e32b-8aed-4c7b-8bf3-5c54252f3d3b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pemerintah memutuskan untuk tidak menaikkan status bencana gempa di lombok, nusa tenggara barat, sebagai bencana nasional. penanganan tetap diserahkan kepada pemerintah daerah. namun, sebagai gantinya, akan dikeluarkan peraturan presiden tentang dukungan dari pemerintah pusat. payung peraturan presiden untuk itu akan disiapkan, meskipun bencana ini tetap ditangani oleh daerah. seluruh dukungan akan maksimal diberikan oleh pusat, kata gubernur ntb tuan guru bajang tgb muhammad zainul majdi, seusai rapat dengan presiden joko widodo di kantor presiden jakarta, jumat, 10 agustus 2018. korban tewas akibat gempa lombok bertambah hampir dua kali lipat. menteri keuangan sri mulyani indrawati mengatakan, hingga saat ini, pemerintah sudah mencairkan rp 3.738 miliar sesuai permintaan badan nasional penanggulangan bencana (bnpb) yang digunakan sebagai dana tanggap darurat. mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan.",
+            "mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan. \"itu kan baru emergency awal, jadi tinggal tunggu bnpb saja,\" kata dia. sementara itu, sekretaris utama bnpb dody ruswandi mengatakan, pihaknya secara umum memiliki dana siap pakai on call jika terjadi bencana sebesar rp 700 miliar. uang tersebut kini sudah terpakai setengahnya, namun menurut dia, masih ada dana cadangan yang tersedia di kementerian keuangan sebesar rp 4 triliun. dody mengatakan, uang tersebut setiap saat bisa dicairkan. \"anytime ada, menteri keuangan siap,\" ujarnya. menteri pekerjaan umum dan perumahan rakyat basuki hadimuljono menuturkan, pemerintah memberikan santunan bagi warga yang rumahnya rusak akibat gempa lombok dengan jumlah yang bervariasi. jika rumah mereka rusak ringan, mendapat rp 10 juta; sedang, rp 25 juta; dan berat, rp 50 juta. masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya.",
+            "masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo (jokowi) dalam pengantar rapatnya memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang. sementara itu, jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik.",
+            "passage: usulkan di sini. pemerintah hingga saat ini belum menetapkan kabut asap sebagai bencana nasional. badan nasional penanggulangan bencana (bnpb) menyebut kabut asap tidak memenuhi seluruh kriteria yang menjadi dasar penetapan status bencana nasional. penetapan status dan tingkatan bencana, seperti yang diamanatkan dalam uu no. 24 tahun 2007 tentang penanggulangan bencana, dalam bentuk peraturan presiden belum ditetapkan karena dalam praktiknya sulit. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa status dan tingkatan bencana didasarkan pada indikator yang meliputi: a) jumlah korban, b) kerugian harta benda, c) kerusakan sarana dan prasarana, d) cakupan luas wilayah yang terkena bencana, dan e) dampak sosial ekonomi yang ditimbulkan. dalam praktiknya, hal itu sulit. misalnya, bencana asap akibat kebakaran hutan dan lahan, apakah memenuhi syarat untuk dinyatakan sebagai bencana nasional? indikator a, b, dan c tidak memenuhi syarat tersebut.",
+            "misalnya, bencana asap akibat kebakaran hutan dan lahan, apakah memenuhi syarat untuk dinyatakan sebagai bencana nasional? indikator a, b, dan c tidak memenuhi syarat tersebut. begitu juga dengan longsor yang terjadi di banjarnegara pada awal tahun 2015 yang menyebabkan 110 orang meninggal. indikator b, c, d, dan e juga tidak memenuhi syarat. bencana erupsi sinabung yang banyak pihak inginkan sebagai bencana nasional ternyata hanya memenuhi indikator b dan e, karena itu hanya terjadi di beberapa kecamatan dalam satu kabupaten. itulah yang menyebabkan status dan tingkatan bencana nasional sulit ditetapkan. menurutnya, presiden yang berwenang menetapkan status bencana nasional setelah memperoleh masukan dari bnpb dan kementerian/lembaga terkait. dalam praktiknya, indonesia baru sekali menyatakan bencana nasional, yaitu saat tsunami aceh 2004.",
+            "dalam praktiknya, indonesia baru sekali menyatakan bencana nasional, yaitu saat tsunami aceh 2004. itu terjadi karena semua indikator memenuhi, dan yang paling penting adalah bagaimana keberfungsian dan potensi daerah yang ada saat terjadi bencana, apakah hancur semua ataukah masih utuh."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "134_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 134,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 134,
+                "picture2_path": [
+                    "134_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "134_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 134
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 134,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "134_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "134_picture2.png"
+                ],
+                "original_id": 134
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "134_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 134
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-08-14\n\n\n<claim>\nKlaim Teks: maafkan kami, masyarakat lombok.\n\nKonten Klaim: maafkan kami, masyarakat lombok.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter dari akun @rillamaria_ yang berisi permintaan maaf kepada masyarakat Lombok disertai emoji menangis. Unggahan tersebut menyertakan gambar pemandangan udara sebuah desa yang sedang mengalami kerusakan dan tautan berita dengan judul \"Pemerintah Putuskan Gempa Lombok Bukan Bencana Nasional\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 20 Desember 2014. Artikel tersebut berjudul \"Ini Syarat Bencana Dikatakan Bencana Nasional\" dan memuat kutipan dari Direktur Jenderal Perlindungan dan Jaminan Sosial, Andi Zaenal Abidin Dulung, mengenai kriteria bencana nasional. Foto yang disertakan menampilkan pekerja yang sedang memperbaiki jalan di Dusun Jemblung, Banjarnegara, pada 17 Desember 2014 akibat tanah longsor.\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: pemerintah memutuskan untuk tidak menaikkan status bencana gempa di lombok, nusa tenggara barat, sebagai bencana nasional. penanganan tetap diserahkan kepada pemerintah daerah. namun, sebagai gantinya, akan dikeluarkan peraturan presiden tentang dukungan dari pemerintah pusat. payung peraturan presiden untuk itu akan disiapkan, meskipun bencana ini tetap ditangani oleh daerah. seluruh dukungan akan maksimal diberikan oleh pusat, kata gubernur ntb tuan guru bajang tgb muhammad zainul majdi, seusai rapat dengan presiden joko widodo di kantor presiden jakarta, jumat, 10 agustus 2018. korban tewas akibat gempa lombok bertambah hampir dua kali lipat. menteri keuangan sri mulyani indrawati mengatakan, hingga saat ini, pemerintah sudah mencairkan rp 3,738 triliun sesuai permintaan badan nasional penanggulangan bencana (bnpb) yang digunakan sebagai dana tanggap darurat. mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan.</chunk>\n    <chunk id='1.3'>masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo atau jokowi, dalam pengantar rapatnya, memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang, sementara itu jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel berita online dari situs TEMPO.CO yang diterbitkan pada 20 Desember 2014. Artikel tersebut berjudul \"Ini Syarat Bencana Dikatakan Bencana Nasional\" dan memuat kutipan dari Direktur Jenderal Perlindungan dan Jaminan Sosial, Andi Zaenal Abidin Dulung, mengenai kriteria bencana nasional. Foto yang disertakan menampilkan pekerja yang sedang memperbaiki jalan di Dusun Jemblung, Banjarnegara, pada 17 Desember 2014 akibat longsoran tanah.\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: pemerintah memutuskan untuk tidak menaikkan status bencana gempa di lombok, nusa tenggara barat, sebagai bencana nasional. penanganan tetap diserahkan kepada pemerintah daerah. namun, sebagai gantinya, akan dikeluarkan peraturan presiden tentang dukungan dari pemerintah pusat. payung peraturan presiden untuk itu akan disiapkan, meskipun bencana ini tetap ditangani oleh daerah. seluruh dukungan akan maksimal diberikan oleh pusat, kata gubernur ntb tuan guru bajang tgb muhammad zainul majdi, seusai rapat dengan presiden joko widodo di kantor presiden jakarta, jumat, 10 agustus 2018. korban tewas akibat gempa lombok bertambah hampir dua kali lipat. menteri keuangan sri mulyani indrawati mengatakan, hingga saat ini, pemerintah sudah mencairkan rp 3.738 miliar sesuai permintaan badan nasional penanggulangan bencana (bnpb) yang digunakan sebagai dana tanggap darurat. mayoritas uang tersebut dipakai untuk memberikan makanan, minuman, dan obat-obatan.</chunk>\n    <chunk id='2.3'>masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo (jokowi) dalam pengantar rapatnya memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang. sementara itu, jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar artikel berita dari situs web Tempo.co yang diterbitkan pada 6 September 2018. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok, yang dibangun sebagai solusi tempat tinggal permanen bagi pengungsi.\nPotongan Teks Bukti 3:\n    <chunk id='3.5'>catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

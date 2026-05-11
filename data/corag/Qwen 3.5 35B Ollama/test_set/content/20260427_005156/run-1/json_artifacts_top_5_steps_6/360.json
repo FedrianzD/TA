@@ -1,0 +1,172 @@
+{
+    "id": 360,
+    "date": "2019-12-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menyajikan klaim visual yang menampilkan rekaman video dan berita terkait insiden seekor harimau menyerang seseorang di kebun binatang. Teks utama di bagian atas menyatakan \"Detik2 dimana Bapak Mistadi diterkam Harimau Sumatera,\" yang mengaitkan kejadian tersebut dengan korban bernama Mistadi. Selain itu, terdapat cuplikan berita dari South China Morning Post yang menyebutkan seorang pria bernama Zhang berusia 40 tahun yang diterkam harimau di Kebun Binatang Youngor Ningbo, serta tautan ke video YouTube berjudul \"Man attacked by tiger at zoo in Ningbo\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim yang menyebutkan korban bernama Bapak Mistadi ditolak oleh bukti yang menyatakan bahwa nama korban yang diterkam harimau adalah Suprianda atau Abusali Hasibuan, bukan Mistadi.",
+    "QA_pairs": [
+        {
+            "question": "Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?",
+            "answer": "Tidak, nama korban yang diterkam harimau bukan Bapak Mistadi; berdasarkan bukti yang tersedia, korban yang tewas diterkam harimau adalah Suprianda (di Samarinda) dan Abusali Hasibuan (di Sumatera Utara)."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            360,
+            383
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 360,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/360_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web *The Straits Times* yang diterjemahkan ke Bahasa Indonesia, dengan tanggal publikasi 1 FEB 2017. Artikel tersebut berjudul \"Seorang pria yang terbunuh oleh harimau di dinding kebun binatang China memanjat untuk menghindari membayar biaya masuk\" dan menyebutkan nama korban sebagai \"Zhang\" berusia 40 tahun. Foto dalam artikel menunjukkan seekor harimau di Kebun Binatang Youngor Ningbo, dengan keterangan bahwa pria tersebut diseret oleh harimau setelah memanjat pagar untuk menghindari biaya masuk sebesar 130 yuan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "\"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 383,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/383_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: ahli hasibuan, warga desa siraisan, kecamatan ulu barumun, kabupaten padang lawas, sumatra utara, ditemukan tewas dengan kondisi kepala dan badannya terpisah di kebun miliknya sendiri pada jumat, 17 mei 2019. ironisnya, tangan kanan korban juga terpisah dari badan. diduga, korban tewas akibat diterkam binatang buas, yaitu harimau. warga humbahas menemukan jejak harimau, dan bbksda sumut menyatakan bahwa ukuran harimau tersebut sudah besar. sopir angkot yang oleng di mandailing natal juga diamankan polisi. tiga warga palas diciduk berdasarkan informasi yang diperoleh. tewasnya ahli hasibuan diketahui setelah istrinya, dancun (45), mendatangi perangkat dan kepala desa setempat untuk melaporkan bahwa suaminya belum pulang dari kebun. kemudian, kepala desa langsung meminta warga di tempat untuk bersama-sama mencari korban ke kebun. setelah tubuh korban ditemukan, warga membawanya ke rumah sakit umum setempat. berdasarkan hasil visum, korban tewas karena diserang binatang buas."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 383,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/383_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: kisah ini mengenai gambar-gambar mengejutkan seorang pekerja yang dilaporkan diterkam hingga tewas oleh seekor harimau, yang memisahkan kepalanya dari tubuhnya dan meninggalkannya sejauh 50 meter. insiden yang mengganggu ini terjadi di distrik ulu barumun, kabupaten padang lawas, provinsi sumatera utara, indonesia. saat abusali hasibuan yang berusia 61 tahun sedang bekerja di perkebunan karet, media lokal melaporkan bahwa hasibuan tidak kembali ke rumah setelah jam kerjanya, sehingga keluarganya mulai mencarinya bersama warga setempat. saudara abusali, sapran, mengungkapkan bahwa mereka menghabiskan berjam-jam untuk mencari saudaranya sebelum menemukan kepala yang terpenggal dekat sebuah gubuk. mereka kemudian menemukan tubuh abusali yang terpotong 50 meter jaraknya, dengan lengan kanannya hilang. gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 383,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/383_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: diduga diterkam harimau, kepala dan badan petani ahli hasibuan, warga desa siraisan, kecamatan ulu barumun, kabupaten padang lawas, sumatera utara, ditemukan terpisah. ia tewas dengan kondisi kepala dan badannya terpisah di kebun miliknya sendiri pada jumat, 17 mei 2019. ironisnya, tangan kanannya juga terpisah dari badan, dan hingga saat ini, tangan korban itu belum ditemukan dan masih dalam pencarian. diduga korban tewas akibat diterkam binatang buas harimau. menurut informasi yang diperoleh, tewasnya ahli hasibuan diketahui setelah istrinya, dancun (45), mendatangi perangkat dan kepala desa setempat untuk melaporkan bahwa suaminya belum pulang dari kebun. selanjutnya, kepala desa langsung meminta warga di tempat untuk bersama-sama mencari korban ke kebun. setelah tubuh korban ditemukan, warga membawanya ke rumah sakit umum setempat. berdasarkan hasil visum, korban tewas karena diserang binatang buas."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menyajikan klaim visual yang menampilkan rekaman video dan berita terkait insiden seekor harimau menyerang seseorang di kebun binatang. Teks utama di bagian atas menyatakan \"Detik2 dimana Bapak Mistadi diterkam Harimau Sumatera,\" yang mengaitkan kejadian tersebut dengan korban bernama Mistadi. Selain itu, terdapat cuplikan berita dari South China Morning Post yang menyebutkan seorang pria bernama Zhang berusia 40 tahun yang diterkam harimau di Kebun Binatang Youngor Ningbo, serta tautan ke video YouTube berjudul \"Man attacked by tiger at zoo in Ningbo\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-12-17\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web *The Straits Times* yang diterjemahkan ke Bahasa Indonesia, dengan tanggal publikasi 1 FEB 2017. Artikel tersebut berjudul \"Seorang pria yang terbunuh oleh harimau di dinding kebun binatang China memanjat untuk menghindari membayar biaya masuk\" dan menyebutkan nama korban sebagai \"Zhang\" berusia 40 tahun. Foto dalam artikel menunjukkan seekor harimau di Kebun Binatang Youngor Ningbo, dengan keterangan bahwa pria tersebut diseret oleh harimau setelah memanjat pagar untuk menghindari biaya masuk sebesar 130 yuan.\n  <text_chunks>\n    <chunk id='1.2'>\"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut.</chunk>\n    <chunk id='1.1'>passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.\n  <text_chunks>\n    <chunk id='2.1'>passage: ahli hasibuan, warga desa siraisan, kecamatan ulu barumun, kabupaten padang lawas, sumatra utara, ditemukan tewas dengan kondisi kepala dan badannya terpisah di kebun miliknya sendiri pada jumat, 17 mei 2019. ironisnya, tangan kanan korban juga terpisah dari badan. diduga, korban tewas akibat diterkam binatang buas, yaitu harimau. warga humbahas menemukan jejak harimau, dan bbksda sumut menyatakan bahwa ukuran harimau tersebut sudah besar. sopir angkot yang oleng di mandailing natal juga diamankan polisi. tiga warga palas diciduk berdasarkan informasi yang diperoleh. tewasnya ahli hasibuan diketahui setelah istrinya, dancun (45), mendatangi perangkat dan kepala desa setempat untuk melaporkan bahwa suaminya belum pulang dari kebun. kemudian, kepala desa langsung meminta warga di tempat untuk bersama-sama mencari korban ke kebun. setelah tubuh korban ditemukan, warga membawanya ke rumah sakit umum setempat. berdasarkan hasil visum, korban tewas karena diserang binatang buas.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.\n  <text_chunks>\n    <chunk id='3.1'>passage: kisah ini mengenai gambar-gambar mengejutkan seorang pekerja yang dilaporkan diterkam hingga tewas oleh seekor harimau, yang memisahkan kepalanya dari tubuhnya dan meninggalkannya sejauh 50 meter. insiden yang mengganggu ini terjadi di distrik ulu barumun, kabupaten padang lawas, provinsi sumatera utara, indonesia. saat abusali hasibuan yang berusia 61 tahun sedang bekerja di perkebunan karet, media lokal melaporkan bahwa hasibuan tidak kembali ke rumah setelah jam kerjanya, sehingga keluarganya mulai mencarinya bersama warga setempat. saudara abusali, sapran, mengungkapkan bahwa mereka menghabiskan berjam-jam untuk mencari saudaranya sebelum menemukan kepala yang terpenggal dekat sebuah gubuk. mereka kemudian menemukan tubuh abusali yang terpotong 50 meter jaraknya, dengan lengan kanannya hilang. gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diunggah oleh pengguna bernama \"Gabe Hangoluan\" sekitar 13 jam sebelum tangkapan layar dibuat. Konten visual menampilkan rekaman video yang sebagian besar disensor dengan teks \"SCREENSHOT BY\" dan peringatan \"Kami menutupi foto ini sehingga Anda tidak perlu melihatnya atau tidak,\" yang mengindikasikan adanya adegan yang tidak pantas atau sensitif. Di kolom komentar, terdapat diskusi mengenai \"korban\" dan \"aparat desa,\" serta komentar dari pengguna \"Rahman Sy\" yang menyebutkan \"kabar korban tsb\" dan \"Riri Titha Innalillahi,\" yang relevan dengan konteks pencarian nama korban.\n  <text_chunks>\n    <chunk id='4.1'>passage: diduga diterkam harimau, kepala dan badan petani ahli hasibuan, warga desa siraisan, kecamatan ulu barumun, kabupaten padang lawas, sumatera utara, ditemukan terpisah. ia tewas dengan kondisi kepala dan badannya terpisah di kebun miliknya sendiri pada jumat, 17 mei 2019. ironisnya, tangan kanannya juga terpisah dari badan, dan hingga saat ini, tangan korban itu belum ditemukan dan masih dalam pencarian. diduga korban tewas akibat diterkam binatang buas harimau. menurut informasi yang diperoleh, tewasnya ahli hasibuan diketahui setelah istrinya, dancun (45), mendatangi perangkat dan kepala desa setempat untuk melaporkan bahwa suaminya belum pulang dari kebun. selanjutnya, kepala desa langsung meminta warga di tempat untuk bersama-sama mencari korban ke kebun. setelah tubuh korban ditemukan, warga membawanya ke rumah sakit umum setempat. berdasarkan hasil visum, korban tewas karena diserang binatang buas.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, nama korban yang diterkam harimau bukan Bapak Mistadi; berdasarkan bukti yang tersedia, korban yang tewas diterkam harimau adalah Suprianda (di Samarinda) dan Abusali Hasibuan (di Sumatera Utara)."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menyajikan klaim visual yang menampilkan rekaman video dan berita terkait insiden seekor harimau menyerang seseorang di kebun binatang. Teks utama di bagian atas menyatakan \"Detik2 dimana Bapak Mistadi diterkam Harimau Sumatera,\" yang mengaitkan kejadian tersebut dengan korban bernama Mistadi. Selain itu, terdapat cuplikan berita dari South China Morning Post yang menyebutkan seorang pria bernama Zhang berusia 40 tahun yang diterkam harimau di Kebun Binatang Youngor Ningbo, serta tautan ke video YouTube berjudul \"Man attacked by tiger at zoo in Ningbo\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?', 'Tidak, nama korban yang diterkam harimau bukan Bapak Mistadi; berdasarkan bukti yang tersedia, korban yang tewas diterkam harimau adalah Suprianda (di Samarinda) dan Abusali Hasibuan (di Sumatera Utara).')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-12-17\n\n\n<claim>\nKlaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menyajikan klaim visual yang menampilkan rekaman video dan berita terkait insiden seekor harimau menyerang seseorang di kebun binatang. Teks utama di bagian atas menyatakan \"Detik2 dimana Bapak Mistadi diterkam Harimau Sumatera,\" yang mengaitkan kejadian tersebut dengan korban bernama Mistadi. Selain itu, terdapat cuplikan berita dari South China Morning Post yang menyebutkan seorang pria bernama Zhang berusia 40 tahun yang diterkam harimau di Kebun Binatang Youngor Ningbo, serta tautan ke video YouTube berjudul \"Man attacked by tiger at zoo in Ningbo\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah nama korban yang diterkam harimau di kebun binatang adalah Bapak Mistadi?\nAnswer 1: Tidak, nama korban yang diterkam harimau bukan Bapak Mistadi; berdasarkan bukti yang tersedia, korban yang tewas diterkam harimau adalah Suprianda (di Samarinda) dan Abusali Hasibuan (di Sumatera Utara).\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim yang menyebutkan korban bernama Bapak Mistadi ditolak oleh bukti yang menyatakan bahwa nama korban yang diterkam harimau adalah Suprianda atau Abusali Hasibuan, bukan Mistadi."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7f032a08-4c99-49d5-ada6-9db55985ce10",
+            "e667972c-db41-40fa-ae05-78c8eee1ec46",
+            "ad85fbba-d32d-4aa5-ab22-5c9bf1630af3",
+            "f32d7b20-3a7a-4d2f-9d65-4f55844d834b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang.",
+            "\"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut.",
+            "a adalah pemilik hewan buas tersebut. \"pemilik sudah ditetapkan sebagai tersangka,\" ujar kasat reskrim polresta samarinda, kompol rengga puspo saputro, kepada wartawan, minggu, 19 november 2023. rengga mengatakan a dikenakan pasal 359 kuhpidana atau pasal 21 ayat 2 juncto pasal 40 ayat 2 uu nomor 5 tahun 1990 tentang hewan yang dilindungi negara. polisi telah memeriksa lima orang saksi dalam kasus ini. harimau milik a, 41 tahun, menerkam seorang pemuda hingga tewas. diketahui a telah memelihara harimau sumatera tersebut sejak kecil, namun polisi belum mengetahui dari mana a mendapatkan hewan buas tersebut. \"dari kecil dipelihara dan sudah 3 tahun tahap pengembangan asal harimau didapat dan hewan lainnya,\" kata rengga. balai konservasi sumber daya alam (bksda) kalimantan timur mengevakuasi harimau sumatera yang menerkam pemuda bernama suprianda, 27 tahun, di samarinda hingga tewas. hewan buas itu dievakuasi dengan cara dibius.",
+            "hewan buas itu dievakuasi dengan cara dibius. \"iya, dievakuasi dengan cara dibius,\" ujar dokter hewan badan riset dan inovasi nasional (brin) kaltim, dr. amir maaruf, kepada detikcom, minggu, 19 november 2023. harimau sumatera itu dievakuasi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada minggu, 19 november 2023, sekitar pukul 16.00 wita. harimau itu lalu diangkut menggunakan kren untuk dipindahkan ke kandang khusus. \"nanti setelah dibius biasanya menunggu sampai 15 menit, setelah itu 30 menit kemudian. kalau sudah mulai bisa bergerak, baru bisa dimobilisasi,\" terangnya. harimau itu akan langsung dikirim ke lembaga konservasi umum bksda kaltim di kutai kartanegara (kukar). \"di sana sudah tersedia tempat khusus untuk harimau,\" pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 360
+            },
+            {
+                "original_id": 360,
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 360,
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 360,
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 4
+            }
+        ]
+    },
+    "reasoning": null
+}

@@ -1,0 +1,140 @@
+{
+    "id": 49,
+    "date": "2018-09-19",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: heboh soal prasasti sby, begini sejarah bandara lombok.\n\nKonten Klaim: pak jokowi, apakah anda tidak merasa malu ingin mengganti prasasti bandara lombok dengan prasasti baru yang bertandatangan anda? ini adalah video sby meresmikan dan membangun bandara lombok.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang berisi kutipan teks yang ditujukan kepada Presiden Joko Widodo, menuduhnya tidak memiliki rasa malu karena berencana mengganti prasasti Bandara Lombok. Unggahan tersebut menyertakan klaim bahwa video yang disertakan menunjukkan mantan Presiden Susilo Bambang Yudhoyono (SBY) meresmikan dan membangun bandara tersebut. Teks provokatif dalam gambar berbunyi: \"Pak Jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti Bandara Lombok dengan prasasti baru bertandatangan anda? ini Video SBY meresmikan membangun dab meresmikan Bandara Lombok\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa SBY meresmikan dan membangun Bandara Lombok didukung oleh bukti yang menyatakan bahwa SBY meresmikan bandara tersebut pada 20 Oktober 2011 dan pembangunan dilakukan selama periode kepemimpinannya.",
+    "QA_pairs": [
+        {
+            "question": "Apakah SBY meresmikan dan membangun Bandara Lombok?",
+            "answer": "Ya, SBY meresmikan Bandara Internasional Lombok pada 20 Oktober 2011, dan bandara tersebut dibangun pada periode kepemimpinannya (dimulai tahun 2005)."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            49,
+            156
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 49,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Rabu, 12 September 2018. Foto utama dalam artikel menampilkan prasasti peresmian Bandara Internasional Lombok yang bertuliskan \"DIRESMIKAN OLEH PRESIDEN REPUBLIK INDONESIA DR. H. SUSILO BAMBANG YUDHOYONO\" pada tanggal 20 Oktober 2011. Artikel tersebut membahas rencana perubahan nama bandara menjadi Bandara Internasional Zainuddin Abdul Majid.",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter. kepada menteri perhubungan, saya minta ini tidak terlalu lama, kan hanya diperpanjang 250 meter,\" kata sby saat berpidato dalam peresmian bandara pada kamis, 20 oktober 2011. dalam acara peresmian tersebut juga hadir jusuf kalla, yang kala itu merupakan mantan wakil presiden. sby berpasangan dengan jusuf kalla pada periode 2004-2009. selain itu, sby langsung bertemu dengan pm malaysia yang kini telah lengser, najib razak, di lombok setelah meresmikan bandara. bandara internasional lombok dibangun pada 2005 atau pada periode pertama kepemimpinan sby. saat itu, yang menjabat menteri perhubungan adalah hatta rajasa. sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur. \"itu kan tokoh nasional, pahlawan nasional satu-satunya dari ntb,\" kata menhub budi karya sumadi saat dimintai konfirmasi oleh detikcom. bandara internasional lombok diresmikan oleh sby pada 2011. sebelumnya, bandara di ntb adalah selaparang. bandara tersebut dibangun karena bandara selaparang dianggap tak mampu menampung laju penumpang dari dan ke lombok kala itu. lombok mulai dilirik mata internasional sebagai destinasi wisata selain bali. sby meresmikan bandara internasional lombok bersama dua menteri barunya, menteri bumn dahlan iskan dan menteri perhubungan ee mangindaan. saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: bandara internasional lombok di ntb akan berganti nama menjadi bandara internasional zainuddin abdul majid. elite partai demokrat memprotes rencana ini karena khawatir prasasti yang ditandatangani presiden ke-6 ri, susilo bambang yudhoyono (sby), akan diganti oleh jokowi. \"pak jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti bandara lombok dengan prasasti baru bertanda tangan anda?\" kata wasekjen pd andi arief melalui akun twitter pada rabu, 12 september 2018. penggantian nama bandara ini sesuai dengan surat keputusan menteri perhubungan nomor kp 1421 tahun 2018. zainuddin abdul majid merupakan tokoh ntb yang ditetapkan menjadi pahlawan nasional berdasarkan keppres nomor 115 tk tahun 2017. kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur."
+                    },
+                    {
+                        "chunk_id": 4,
+                        "text": "sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara. hatta rajasa, yang sedianya melakukan peletakan batu pertama waktu itu, sempat diminta pulang oleh aparat kepolisian karena situasi genting. namun, hatta menolak kembali ke jakarta dan tetap melanjutkan prosesi peletakan batu pertama. pembangunan bandar udara lombok menelan biaya rp 9.458 miliar. meski berbiaya relatif tinggi, kehadiran bandara ini dianggap mampu menarik lebih banyak wisatawan mancanegara."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 156,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Merdeka.com pada tanggal 2 September 2014. Artikel tersebut berjudul \"Di balik ide politisi PDIP agar Jokowi jual pesawat kepresidenan\" dan ditulis oleh reporter Wisnoe Moerti. Teks dalam gambar menyebutkan bahwa pada Kamis, 10 April 2014, pesawat kepresidenan Indonesia jenis Boeing Business Jet II mendarat mulus di Bandara Halim Perdanakusuma, Jakarta.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: lebih cepat paham, rangkuman informasi berbasis ai. politisi pdip mengusulkan agar jokowi menjual pesawat kepresidenan. merdekacom melaporkan, sekitar satu dekade yang lalu, pesawat kepresidenan ri 2014 mendarat mulus di bandara halim perdanakusuma, jakarta, pada kamis, 10 april 2014, sekitar pukul 10.05 wib. kedatangan pesawat berkelir biru muda dan putih itu sekaligus mencatat sejarah baru bagi indonesia yang memiliki pesawat kepresidenan. pesawat ini membutuhkan empat hari untuk tiba di indonesia dari delaware, amerika serikat, dan dibeli seharga usd 896 juta atau sekitar rp 847 miliar di tahun terakhir pemerintahan susilo bambang yudhoyono (sby). pesawat boeing 737-800 ini diproduksi oleh boeing company. sejak 2014, pesawat ini memiliki rentang sayap 35,79 meter, tinggi 12,5 meter, dan panjang 38 meter. pesawat ini juga dipasangi dua mesin cfm 567."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: heboh soal prasasti sby, begini sejarah bandara lombok.\n\nKonten Klaim: pak jokowi, apakah anda tidak merasa malu ingin mengganti prasasti bandara lombok dengan prasasti baru yang bertandatangan anda? ini adalah video sby meresmikan dan membangun bandara lombok.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang berisi kutipan teks yang ditujukan kepada Presiden Joko Widodo, menuduhnya tidak memiliki rasa malu karena berencana mengganti prasasti Bandara Lombok. Unggahan tersebut menyertakan klaim bahwa video yang disertakan menunjukkan mantan Presiden Susilo Bambang Yudhoyono (SBY) meresmikan dan membangun bandara tersebut. Teks provokatif dalam gambar berbunyi: \"Pak Jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti Bandara Lombok dengan prasasti baru bertandatangan anda? ini Video SBY meresmikan membangun dab meresmikan Bandara Lombok\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-19\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah SBY meresmikan dan membangun Bandara Lombok?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah SBY meresmikan dan membangun Bandara Lombok?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah SBY meresmikan dan membangun Bandara Lombok?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Rabu, 12 September 2018. Foto utama dalam artikel menampilkan prasasti peresmian Bandara Internasional Lombok yang bertuliskan \"DIRESMIKAN OLEH PRESIDEN REPUBLIK INDONESIA DR. H. SUSILO BAMBANG YUDHOYONO\" pada tanggal 20 Oktober 2011. Artikel tersebut membahas rencana perubahan nama bandara menjadi Bandara Internasional Zainuddin Abdul Majid.\nPotongan Teks Bukti 1:\n[1.3] saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter. kepada menteri perhubungan, saya minta ini tidak terlalu lama, kan hanya diperpanjang 250 meter,\" kata sby saat berpidato dalam peresmian bandara pada kamis, 20 oktober 2011. dalam acara peresmian tersebut juga hadir jusuf kalla, yang kala itu merupakan mantan wakil presiden. sby berpasangan dengan jusuf kalla pada periode 2004-2009. selain itu, sby langsung bertemu dengan pm malaysia yang kini telah lengser, najib razak, di lombok setelah meresmikan bandara. bandara internasional lombok dibangun pada 2005 atau pada periode pertama kepemimpinan sby. saat itu, yang menjabat menteri perhubungan adalah hatta rajasa. sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara.\n[1.2] kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur. \"itu kan tokoh nasional, pahlawan nasional satu-satunya dari ntb,\" kata menhub budi karya sumadi saat dimintai konfirmasi oleh detikcom. bandara internasional lombok diresmikan oleh sby pada 2011. sebelumnya, bandara di ntb adalah selaparang. bandara tersebut dibangun karena bandara selaparang dianggap tak mampu menampung laju penumpang dari dan ke lombok kala itu. lombok mulai dilirik mata internasional sebagai destinasi wisata selain bali. sby meresmikan bandara internasional lombok bersama dua menteri barunya, menteri bumn dahlan iskan dan menteri perhubungan ee mangindaan. saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter.\n[1.1] passage: bandara internasional lombok di ntb akan berganti nama menjadi bandara internasional zainuddin abdul majid. elite partai demokrat memprotes rencana ini karena khawatir prasasti yang ditandatangani presiden ke-6 ri, susilo bambang yudhoyono (sby), akan diganti oleh jokowi. \"pak jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti bandara lombok dengan prasasti baru bertanda tangan anda?\" kata wasekjen pd andi arief melalui akun twitter pada rabu, 12 september 2018. penggantian nama bandara ini sesuai dengan surat keputusan menteri perhubungan nomor kp 1421 tahun 2018. zainuddin abdul majid merupakan tokoh ntb yang ditetapkan menjadi pahlawan nasional berdasarkan keppres nomor 115 tk tahun 2017. kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur.\n[1.4] sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara. hatta rajasa, yang sedianya melakukan peletakan batu pertama waktu itu, sempat diminta pulang oleh aparat kepolisian karena situasi genting. namun, hatta menolak kembali ke jakarta dan tetap melanjutkan prosesi peletakan batu pertama. pembangunan bandar udara lombok menelan biaya rp 9.458 miliar. meski berbiaya relatif tinggi, kehadiran bandara ini dianggap mampu menarik lebih banyak wisatawan mancanegara.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Merdeka.com pada tanggal 2 September 2014. Artikel tersebut berjudul \"Di balik ide politisi PDIP agar Jokowi jual pesawat kepresidenan\" dan ditulis oleh reporter Wisnoe Moerti. Teks dalam gambar menyebutkan bahwa pada Kamis, 10 April 2014, pesawat kepresidenan Indonesia jenis Boeing Business Jet II mendarat mulus di Bandara Halim Perdanakusuma, Jakarta.\nPotongan Teks Bukti 2:\n[2.1] passage: lebih cepat paham, rangkuman informasi berbasis ai. politisi pdip mengusulkan agar jokowi menjual pesawat kepresidenan. merdekacom melaporkan, sekitar satu dekade yang lalu, pesawat kepresidenan ri 2014 mendarat mulus di bandara halim perdanakusuma, jakarta, pada kamis, 10 april 2014, sekitar pukul 10.05 wib. kedatangan pesawat berkelir biru muda dan putih itu sekaligus mencatat sejarah baru bagi indonesia yang memiliki pesawat kepresidenan. pesawat ini membutuhkan empat hari untuk tiba di indonesia dari delaware, amerika serikat, dan dibeli seharga usd 896 juta atau sekitar rp 847 miliar di tahun terakhir pemerintahan susilo bambang yudhoyono (sby). pesawat boeing 737-800 ini diproduksi oleh boeing company. sejak 2014, pesawat ini memiliki rentang sayap 35,79 meter, tinggi 12,5 meter, dan panjang 38 meter. pesawat ini juga dipasangi dua mesin cfm 567.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Ya, SBY meresmikan Bandara Internasional Lombok pada 20 Oktober 2011, dan bandara tersebut dibangun pada periode kepemimpinannya (dimulai tahun 2005)."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: heboh soal prasasti sby, begini sejarah bandara lombok.\n\nKonten Klaim: pak jokowi, apakah anda tidak merasa malu ingin mengganti prasasti bandara lombok dengan prasasti baru yang bertandatangan anda? ini adalah video sby meresmikan dan membangun bandara lombok.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang berisi kutipan teks yang ditujukan kepada Presiden Joko Widodo, menuduhnya tidak memiliki rasa malu karena berencana mengganti prasasti Bandara Lombok. Unggahan tersebut menyertakan klaim bahwa video yang disertakan menunjukkan mantan Presiden Susilo Bambang Yudhoyono (SBY) meresmikan dan membangun bandara tersebut. Teks provokatif dalam gambar berbunyi: \"Pak Jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti Bandara Lombok dengan prasasti baru bertandatangan anda? ini Video SBY meresmikan membangun dab meresmikan Bandara Lombok\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah SBY meresmikan dan membangun Bandara Lombok?', 'Ya, SBY meresmikan Bandara Internasional Lombok pada 20 Oktober 2011, dan bandara tersebut dibangun pada periode kepemimpinannya (dimulai tahun 2005).')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-19\n\n\n<claim>\nKlaim Teks: heboh soal prasasti sby, begini sejarah bandara lombok.\n\nKonten Klaim: pak jokowi, apakah anda tidak merasa malu ingin mengganti prasasti bandara lombok dengan prasasti baru yang bertandatangan anda? ini adalah video sby meresmikan dan membangun bandara lombok.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang berisi kutipan teks yang ditujukan kepada Presiden Joko Widodo, menuduhnya tidak memiliki rasa malu karena berencana mengganti prasasti Bandara Lombok. Unggahan tersebut menyertakan klaim bahwa video yang disertakan menunjukkan mantan Presiden Susilo Bambang Yudhoyono (SBY) meresmikan dan membangun bandara tersebut. Teks provokatif dalam gambar berbunyi: \"Pak Jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti Bandara Lombok dengan prasasti baru bertandatangan anda? ini Video SBY meresmikan membangun dab meresmikan Bandara Lombok\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah SBY meresmikan dan membangun Bandara Lombok?\nAnswer 1: Ya, SBY meresmikan Bandara Internasional Lombok pada 20 Oktober 2011, dan bandara tersebut dibangun pada periode kepemimpinannya (dimulai tahun 2005).\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim bahwa SBY meresmikan dan membangun Bandara Lombok didukung oleh bukti yang menyatakan bahwa SBY meresmikan bandara tersebut pada 20 Oktober 2011 dan pembangunan dilakukan selama periode kepemimpinannya."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "93220ac9-7de9-4232-9d9c-511036d2159a",
+            "a150c6f2-6891-4c64-b370-3366d44c2f2f",
+            "a884e107-cb6e-47d4-9b14-5b0ab61f75b9",
+            "8d5c2d55-444b-499d-ae8a-846a38fdef3f"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: bandara internasional lombok di ntb akan berganti nama menjadi bandara internasional zainuddin abdul majid. elite partai demokrat memprotes rencana ini karena khawatir prasasti yang ditandatangani presiden ke-6 ri, susilo bambang yudhoyono (sby), akan diganti oleh jokowi. \"pak jokowi, apakah anda tidak punya rasa malu mau mengganti prasasti bandara lombok dengan prasasti baru bertanda tangan anda?\" kata wasekjen pd andi arief melalui akun twitter pada rabu, 12 september 2018. penggantian nama bandara ini sesuai dengan surat keputusan menteri perhubungan nomor kp 1421 tahun 2018. zainuddin abdul majid merupakan tokoh ntb yang ditetapkan menjadi pahlawan nasional berdasarkan keppres nomor 115 tk tahun 2017. kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur.",
+            "kebetulan, zainuddin abdul majid adalah kakek gubernur ntb, tgh m. zainul majdi, alias tuan guru bajang. pergantian itu sudah mendapat persetujuan dari dprd dan gubernur. \"itu kan tokoh nasional, pahlawan nasional satu-satunya dari ntb,\" kata menhub budi karya sumadi saat dimintai konfirmasi oleh detikcom. bandara internasional lombok diresmikan oleh sby pada 2011. sebelumnya, bandara di ntb adalah selaparang. bandara tersebut dibangun karena bandara selaparang dianggap tak mampu menampung laju penumpang dari dan ke lombok kala itu. lombok mulai dilirik mata internasional sebagai destinasi wisata selain bali. sby meresmikan bandara internasional lombok bersama dua menteri barunya, menteri bumn dahlan iskan dan menteri perhubungan ee mangindaan. saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter.",
+            "saat meresmikan, sby langsung meminta runway bandara itu diperpanjang. \"sekarang runway baru 2.750 meter, perlu diperpanjang menjadi 3.000 meter. kepada menteri perhubungan, saya minta ini tidak terlalu lama, kan hanya diperpanjang 250 meter,\" kata sby saat berpidato dalam peresmian bandara pada kamis, 20 oktober 2011. dalam acara peresmian tersebut juga hadir jusuf kalla, yang kala itu merupakan mantan wakil presiden. sby berpasangan dengan jusuf kalla pada periode 2004-2009. selain itu, sby langsung bertemu dengan pm malaysia yang kini telah lengser, najib razak, di lombok setelah meresmikan bandara. bandara internasional lombok dibangun pada 2005 atau pada periode pertama kepemimpinan sby. saat itu, yang menjabat menteri perhubungan adalah hatta rajasa. sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara.",
+            "sempat ada penolakan oleh sekelompok masyarakat atas pembangunan bandara tersebut, padahal pihak angkasa pura i sudah membebaskan lahan seluas 500 hektare untuk pembangunan bandara. hatta rajasa, yang sedianya melakukan peletakan batu pertama waktu itu, sempat diminta pulang oleh aparat kepolisian karena situasi genting. namun, hatta menolak kembali ke jakarta dan tetap melanjutkan prosesi peletakan batu pertama. pembangunan bandar udara lombok menelan biaya rp 9.458 miliar. meski berbiaya relatif tinggi, kehadiran bandara ini dianggap mampu menarik lebih banyak wisatawan mancanegara."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 49
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 49,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 49,
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "original_id": 49
+            }
+        ]
+    },
+    "reasoning": null
+}

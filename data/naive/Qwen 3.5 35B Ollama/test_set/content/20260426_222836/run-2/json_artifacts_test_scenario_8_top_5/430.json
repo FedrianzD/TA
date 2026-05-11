@@ -1,0 +1,139 @@
+{
+    "id": 430,
+    "date": "2019-11-10",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: video yang harus ditonton mengenai situasi sebenarnya terkait cedera andre gomes.\n\nKonten Klaim: nan",
+    "claim_image_caption": "",
+    "explanation": "Bukti yang tersedia membahas fakta mengenai cedera Andre Gomes dan operasi yang dilakukannya pada November 2019, namun tidak memuat informasi mengenai keberadaan, isi, atau validitas video spesifik yang diklaim dalam teks sebagai 'video yang harus ditonton', sehingga tidak dapat diverifikasi apakah klaim tersebut benar atau salah berdasarkan bukti yang ada.",
+    "retrieved_original_ids": [
+        4372,
+        430
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 430,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: everton menyatakan bahwa operasi andre gomes, yang mengalami patah dan dislokasi engkel kanan, berjalan sukses pada senin, 4 november 2019. pihak klub juga menyebut bahwa sang pemain diperkirakan bisa pulih sepenuhnya. cedera tersebut didapatkan andre gomes pada pertandingan everton kontra tottenham hotspur di goodison park, minggu, 3 november 2019. pada menit ke-78, pemain tottenham hotspur, son heung-min, menekel gelandang everton, andre gomes, dalam kondisi kehilangan keseimbangan. akibat tekel itu, gomes bertabrakan dengan serge aurier. pemandangan miris terlihat dalam situasi itu di mana pergelangan kaki kanan gomes cedera parah. seluruh pemain terkejut dengan kondisi cedera yang dialami pemain asal portugal tersebut. para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes. everton football club mengonfirmasi bahwa andre gomes telah menjalani operasi untuk memperbaiki dislokasi di engkel kanannya dan operasi berjalan sangat baik. kata pihak everton, andre akan menghabiskan beberapa waktu pemulihan di rumah sakit sebelum kembali ke finch farm untuk memulai proses rehabilitasi dengan bimbingan staf medis klub. mewakili andre gomes, klub berterima kasih kepada seluruh suporter everton dan anggota keluarga sepak bola atas pesan dukungan hangat yang diterima sejak pertandingan. tottenham hotspur resmi mengajukan banding atas kartu merah yang diterima son heung-min setelah menekel pemain everton, andre gomes, pada laga premier league, minggu, 3 november 2019. spurs akan mengetahui jawaban banding tersebut pada akhir pekan ini. spurs keberatan dengan kartu merah tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 430,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat. tottenham harus mengakhiri laga dengan 10 pemain setelah son heung-min dikartu merah pada menit ke-80. son awalnya akan mendapatkan kartu kuning setelah melakukan pelanggaran kepada andre gomes dari belakang, namun kondisi gomes yang terjatuh diperparah dengan tubrukan dari serge aurier. eks pemain barcelona itu pun mengerang kesakitan. tidak ada tayangan ulang untuk tekel son yang mengindikasikan betapa parahnya cedera gomes. penonton yang berada di dekat tempat kejadian dan pemain sayap tottenham, lucas moura, tampak syok melihat cedera parah yang dialami andre gomes. son langsung dikartu merah oleh wasit. keputusan kartu merah itu tampak membuat son kecewa. tanpa cedera gomes, son tentu tidak akan dikartu merah oleh wasit, ulas legenda timnas inggris, gary lineker."
+                },
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: drama terjadi dalam laga everton vs tottenham hotspur pada lanjutan pekan ke-11 premier league, kasta teratas liga inggris. duel yang berlangsung di stadion goodison park pada minggu, 3 november 2019, atau senin dini hari wib itu berakhir dengan skor 1-1. tim tamu unggul terlebih dahulu melalui dele alli pada menit ke-63, yang bermula dari kesalahan alex iwobi. son heung-min mengoper bola yang diteruskan oleh dele alli lewat tembakan rendah yang tidak mampu dijangkau jordan pickford. tujuh menit berselang, alli kembali menjadi sorotan, namun kali ini bukan karena golnya. gelandang timnas inggris itu mendapat perhatian setelah bola dianggap mengenai lengannya di kotak penalti tottenham. dilansir dari bbc, setelah 25 menit mempertimbangkan video alat bantu wasit (var), wasit martin atkinson tidak menganggap kejadian itu sebagai penalti. keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 4372,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "namun, setelah menonton keseluruhan video, tidak ada informasi yang menjelaskan peristiwa yang dituliskan dalam klaim video. narator dalam video hanya membacakan artikel grid oto yang berjudul \"mario dandy cs bergetar, david ozora pulang dari rs dikawal klub motor satudarah mc.\" dalam artikel yang diunggah pada 17 april 2023 tersebut, dijelaskan bahwa kepulangan david dari rumah sakit dikawal oleh klub motor satudarah mc. sebelumnya, david dirawat di rs mayapada selama 53 hari setelah menjadi korban penganiayaan mario dendy. prosesi kepulangan david ke rumahnya juga didokumentasikan oleh alto banditos luger, selaku kerabat dari jonathan latumahina, di akun twitternya @altoluger. selain klub motor satudarah mc, alto mengatakan kepulangan david juga diantar oleh keluarga besar maluku tenggara raya, kb mtr, dan angkatan muda kei amkei. terima kasih kepada satudarah maluku mc yang mengawal david kembali ke rumah untuk melanjutkan pemulihan intensif."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "8a968105-17dc-421b-ae9d-f1ff6952fbd1",
+            "3cbb7d3e-c8f0-427b-a336-62c37892c17f",
+            "b1bee00a-3506-43bf-96b5-cee2cb92d2b6",
+            "b93d85b3-f622-4320-abcc-7197489b2770",
+            "87c33772-a5a7-4d2b-8754-3e0d50a077d9",
+            "643fe742-fa0e-427f-901b-d82024e948d5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: drama terjadi dalam laga everton vs tottenham hotspur pada lanjutan pekan ke-11 premier league, kasta teratas liga inggris. duel yang berlangsung di stadion goodison park pada minggu, 3 november 2019, atau senin dini hari wib itu berakhir dengan skor 1-1. tim tamu unggul terlebih dahulu melalui dele alli pada menit ke-63, yang bermula dari kesalahan alex iwobi. son heung-min mengoper bola yang diteruskan oleh dele alli lewat tembakan rendah yang tidak mampu dijangkau jordan pickford. tujuh menit berselang, alli kembali menjadi sorotan, namun kali ini bukan karena golnya. gelandang timnas inggris itu mendapat perhatian setelah bola dianggap mengenai lengannya di kotak penalti tottenham. dilansir dari bbc, setelah 25 menit mempertimbangkan video alat bantu wasit (var), wasit martin atkinson tidak menganggap kejadian itu sebagai penalti. keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat.",
+            "keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat. tottenham harus mengakhiri laga dengan 10 pemain setelah son heung-min dikartu merah pada menit ke-80. son awalnya akan mendapatkan kartu kuning setelah melakukan pelanggaran kepada andre gomes dari belakang, namun kondisi gomes yang terjatuh diperparah dengan tubrukan dari serge aurier. eks pemain barcelona itu pun mengerang kesakitan. tidak ada tayangan ulang untuk tekel son yang mengindikasikan betapa parahnya cedera gomes. penonton yang berada di dekat tempat kejadian dan pemain sayap tottenham, lucas moura, tampak syok melihat cedera parah yang dialami andre gomes. son langsung dikartu merah oleh wasit. keputusan kartu merah itu tampak membuat son kecewa. tanpa cedera gomes, son tentu tidak akan dikartu merah oleh wasit, ulas legenda timnas inggris, gary lineker.",
+            "keputusan kartu merah itu tampak membuat son kecewa. tanpa cedera gomes, son tentu tidak akan dikartu merah oleh wasit, ulas legenda timnas inggris, gary lineker. sejumlah drama yang terjadi membuat laga everton vs tottenham memiliki waktu tambahan yang panjang. hal itu dimanfaatkan tuan rumah untuk mencetak gol penyama kedudukan melalui sundulan cenk tosun yang memanfaatkan umpan silang lucas digne pada menit ke-8 masa tambahan. laga everton vs tottenham pun berakhir imbang 1-1. dengan hasil ini, posisi kedua tim di klasemen tidak mengalami banyak perubahan. tottenham menempati posisi ke-11 klasemen liga inggris dengan 13 poin, kalah selisih gol dari manchester united, sementara everton berada di posisi ketiga dari bawah.",
+            "passage: everton menyatakan bahwa operasi andre gomes, yang mengalami patah dan dislokasi engkel kanan, berjalan sukses pada senin, 4 november 2019. pihak klub juga menyebut bahwa sang pemain diperkirakan bisa pulih sepenuhnya. cedera tersebut didapatkan andre gomes pada pertandingan everton kontra tottenham hotspur di goodison park, minggu, 3 november 2019. pada menit ke-78, pemain tottenham hotspur, son heung-min, menekel gelandang everton, andre gomes, dalam kondisi kehilangan keseimbangan. akibat tekel itu, gomes bertabrakan dengan serge aurier. pemandangan miris terlihat dalam situasi itu di mana pergelangan kaki kanan gomes cedera parah. seluruh pemain terkejut dengan kondisi cedera yang dialami pemain asal portugal tersebut. para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes.",
+            "para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes. everton football club mengonfirmasi bahwa andre gomes telah menjalani operasi untuk memperbaiki dislokasi di engkel kanannya dan operasi berjalan sangat baik. kata pihak everton, andre akan menghabiskan beberapa waktu pemulihan di rumah sakit sebelum kembali ke finch farm untuk memulai proses rehabilitasi dengan bimbingan staf medis klub. mewakili andre gomes, klub berterima kasih kepada seluruh suporter everton dan anggota keluarga sepak bola atas pesan dukungan hangat yang diterima sejak pertandingan. tottenham hotspur resmi mengajukan banding atas kartu merah yang diterima son heung-min setelah menekel pemain everton, andre gomes, pada laga premier league, minggu, 3 november 2019. spurs akan mengetahui jawaban banding tersebut pada akhir pekan ini. spurs keberatan dengan kartu merah tersebut.",
+            "spurs akan mengetahui jawaban banding tersebut pada akhir pekan ini. spurs keberatan dengan kartu merah tersebut. salah satu alasan yang diajukan spurs adalah sanksi tiga laga hanya untuk pelanggaran yang menyebabkan penalti. sidang kasus tersebut akan digelar pekan ini. gelandang barcelona, andre gomes, mengungkapkan ketidaknyamanan di barcelona."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "430_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 430,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 430,
+                "picture2_path": [
+                    "430_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "430_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 430
+            },
+            {
+                "picture2_path": [
+                    "430_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "original_id": 430
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "430_picture2.png"
+                ],
+                "original_id": 430
+            },
+            {
+                "picture2_path": [
+                    "430_picture2.png"
+                ],
+                "original_id": 430,
+                "evidence_id": 2,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-11-10\n\n\n<claim>\nKlaim Teks: video yang harus ditonton mengenai situasi sebenarnya terkait cedera andre gomes.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: everton menyatakan bahwa operasi andre gomes, yang mengalami patah dan dislokasi engkel kanan, berjalan sukses pada senin, 4 november 2019. pihak klub juga menyebut bahwa sang pemain diperkirakan bisa pulih sepenuhnya. cedera tersebut didapatkan andre gomes pada pertandingan everton kontra tottenham hotspur di goodison park, minggu, 3 november 2019. pada menit ke-78, pemain tottenham hotspur, son heung-min, menekel gelandang everton, andre gomes, dalam kondisi kehilangan keseimbangan. akibat tekel itu, gomes bertabrakan dengan serge aurier. pemandangan miris terlihat dalam situasi itu di mana pergelangan kaki kanan gomes cedera parah. seluruh pemain terkejut dengan kondisi cedera yang dialami pemain asal portugal tersebut. para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes.\n[1.2] para pemain tottenham dan everton tampak syok melihat cedera parah yang dialami gomes. namun kini mereka mendapat kabar positif dari everton tentang kondisi gomes. everton football club mengonfirmasi bahwa andre gomes telah menjalani operasi untuk memperbaiki dislokasi di engkel kanannya dan operasi berjalan sangat baik. kata pihak everton, andre akan menghabiskan beberapa waktu pemulihan di rumah sakit sebelum kembali ke finch farm untuk memulai proses rehabilitasi dengan bimbingan staf medis klub. mewakili andre gomes, klub berterima kasih kepada seluruh suporter everton dan anggota keluarga sepak bola atas pesan dukungan hangat yang diterima sejak pertandingan. tottenham hotspur resmi mengajukan banding atas kartu merah yang diterima son heung-min setelah menekel pemain everton, andre gomes, pada laga premier league, minggu, 3 november 2019. spurs akan mengetahui jawaban banding tersebut pada akhir pekan ini. spurs keberatan dengan kartu merah tersebut.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.2] keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat. tottenham harus mengakhiri laga dengan 10 pemain setelah son heung-min dikartu merah pada menit ke-80. son awalnya akan mendapatkan kartu kuning setelah melakukan pelanggaran kepada andre gomes dari belakang, namun kondisi gomes yang terjatuh diperparah dengan tubrukan dari serge aurier. eks pemain barcelona itu pun mengerang kesakitan. tidak ada tayangan ulang untuk tekel son yang mengindikasikan betapa parahnya cedera gomes. penonton yang berada di dekat tempat kejadian dan pemain sayap tottenham, lucas moura, tampak syok melihat cedera parah yang dialami andre gomes. son langsung dikartu merah oleh wasit. keputusan kartu merah itu tampak membuat son kecewa. tanpa cedera gomes, son tentu tidak akan dikartu merah oleh wasit, ulas legenda timnas inggris, gary lineker.\n[2.1] passage: drama terjadi dalam laga everton vs tottenham hotspur pada lanjutan pekan ke-11 premier league, kasta teratas liga inggris. duel yang berlangsung di stadion goodison park pada minggu, 3 november 2019, atau senin dini hari wib itu berakhir dengan skor 1-1. tim tamu unggul terlebih dahulu melalui dele alli pada menit ke-63, yang bermula dari kesalahan alex iwobi. son heung-min mengoper bola yang diteruskan oleh dele alli lewat tembakan rendah yang tidak mampu dijangkau jordan pickford. tujuh menit berselang, alli kembali menjadi sorotan, namun kali ini bukan karena golnya. gelandang timnas inggris itu mendapat perhatian setelah bola dianggap mengenai lengannya di kotak penalti tottenham. dilansir dari bbc, setelah 25 menit mempertimbangkan video alat bantu wasit (var), wasit martin atkinson tidak menganggap kejadian itu sebagai penalti. keputusan atkinson sempat mendapat cemoohan dari suporter tuan rumah, dan siulan kekecewaan semakin kencang setelah putusan akhir dibuat.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.2] namun, setelah menonton keseluruhan video, tidak ada informasi yang menjelaskan peristiwa yang dituliskan dalam klaim video. narator dalam video hanya membacakan artikel grid oto yang berjudul \"mario dandy cs bergetar, david ozora pulang dari rs dikawal klub motor satudarah mc.\" dalam artikel yang diunggah pada 17 april 2023 tersebut, dijelaskan bahwa kepulangan david dari rumah sakit dikawal oleh klub motor satudarah mc. sebelumnya, david dirawat di rs mayapada selama 53 hari setelah menjadi korban penganiayaan mario dendy. prosesi kepulangan david ke rumahnya juga didokumentasikan oleh alto banditos luger, selaku kerabat dari jonathan latumahina, di akun twitternya @altoluger. selain klub motor satudarah mc, alto mengatakan kepulangan david juga diantar oleh keluarga besar maluku tenggara raya, kb mtr, dan angkatan muda kei amkei. terima kasih kepada satudarah maluku mc yang mengawal david kembali ke rumah untuk melanjutkan pemulihan intensif.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

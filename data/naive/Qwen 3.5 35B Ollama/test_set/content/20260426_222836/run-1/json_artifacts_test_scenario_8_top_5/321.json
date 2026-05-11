@@ -1,0 +1,119 @@
+{
+    "id": 321,
+    "date": "2018-04-30",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: lambangnya dicatut, sekber gerindra, pks, dan pbb memberikan klarifikasi.\n\nKonten Klaim: atas terpampangnya logo partai bulan bintang (pbb) di peresmian sekretariat bersama sekber partai gerakan indonesia raya (gerindra), partai keadilan sejahtera (pks), dan partai amanat nasional (pan), pihak pbb melakukan klarifikasi. dilansir dari tempo.co, ketua bidang pemenangan pbb, sukmo harsono, membantah bahwa partainya terlibat dalam peresmian sekber tersebut. \"pencantuman logo pbb dalam rumah sekretariat bersama tanpa konfirmasi kepada saya selaku ketua bidang pemenangan presiden dan tanpa ada surat ke sekretariat jenderal pbb,\" ujar sukmo.",
+    "claim_image_caption": "",
+    "explanation": "Bukti 1 dan Bukti 2 secara jelas mengonfirmasi bahwa Sukmo Harsono (ketua bidang pemenangan PBB) dan Yusril Ihza Mahendra (ketua umum PBB) telah memberikan klarifikasi dan membantah keterlibatan partai mereka dalam peresmian sekretariat bersama Gerindra dan PKS, serta meminta logo mereka dicopot karena dicantumkan tanpa konfirmasi.",
+    "retrieved_original_ids": [
+        321,
+        101
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 321,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: ketua bidang pemenangan presiden partai bulan bintang (pbb), sukmo harsono, membantah bahwa partainya terlibat dalam peresmian sekretariat bersama partai gerakan indonesia raya (gerindra), partai keadilan sejahtera (pks), dan partai amanat nasional (pan) untuk pemenangan pemilihan presiden 2019. peresmian tersebut berlangsung di the kemuning, jalan taman amir hamzah, jakarta pusat, pada jumat, 27 april 2018. menurut sukmo, pbb tidak terlibat dan tidak melibatkan diri dalam peresmian sekretariat bersama tersebut. \"pencantuman logo pbb dalam rumah sekretariat bersama tanpa konfirmasi kepada saya selaku ketua bidang pemenangan presiden dan tanpa ada surat ke sekretariat jenderal pbb,\" kata sukmo dalam keterangan tertulis yang diterima tempo pada sabtu, 28 april 2018. sebelumnya, beredar poster undangan berlatar belakang merah putih yang bertuliskan \"undangan peresmian sekretariat bersama gerindra, pks, pbb untuk pilpres 2019\" pada jumat, 27 april 2018, pukul 18.30 wib."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "di akhir kalimat tertera kata-kata \"hormat kami, gerindra, pks, pbb\" disertai lambang partai masing-masing. menurut sukmo, pbb tengah mempersiapkan diri menghadapi pemilu legislatif dan mengkaji kemungkinan melakukan judicial review ke mahkamah konstitusi terkait undang-undang pemilihan presiden 2019. \"kami akan mengkaji posisi pencapresan di mukernas dan mdp pada tanggal 5 mei, apakah akan memposisikan sebagai oposisi atau mendukung calon,\" ujarnya. sekretariat bersama itu baru atas nama gerindra dan pks. anggota tim pemenangan partai gerindra, muhammad taufik, mengatakan bahwa sekretariat tersebut bertujuan untuk merumuskan langkah pemenangan bersama koalisi partai pendukung prabowo subianto sebagai calon presiden. \"tugas sekretariat bersama ini merumuskan langkah bersama untuk komunikasi politik dengan partai-partai lain. di dalamnya ada diskusi-diskusi sampai nanti pembicaraan cawapres,\" ujar taufik."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 321,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber. sementara itu, meskipun tidak terlibat secara resmi, partai tersebut mengirimkan wakil ketua umum hanafi rais saat peresmian di jalan t. amir hamzah, menteng, jakarta pusat, kemarin, jumat, 27 agustus. dua hari lalu, gerindra dan pks mendirikan sekber sebagai langkah awal untuk melakukan komunikasi politik dengan partai lainnya, tidak terkecuali dengan partai amanat nasional (pan), partai kebangkitan bangsa (pkb), partai bulan bintang, dan partai demokrat. pendirian sekber ini juga sebagai penegasan bahwa prabowo subianto tidak akan menjadi bakal calon wakil presiden (cawapres) pendamping joko widodo. pbb juga meminta logonya dicopot dari sekber gerindra dan pks."
+                },
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: ketua umum partai bulan bintang (pbb) yusril ihza mahendra membantah bahwa partainya terlibat dalam pembentukan sekretariat bersama (sekber) yang didirikan oleh partai keadilan sejahtera (pks) dan gerindra. yusril menegaskan bahwa ia tidak pernah diajak berkomunikasi terkait pembentukan sekber untuk kepentingan pilpres 2019. \"benar, pbb tidak pernah diajak bicara membentuk koalisi. tiba-tiba meresmikan sekber seolah-olah pbb adalah bagian dari koalisi,\" kata yusril melalui cuitan di akun twitternya, @yusrilihzamhd, pada ahad, 29 agustus. yusril turut menyesalkan nama partainya disebut dalam empat partai yang terlibat di dalam sekber gerindra dan pks. \"kalaupun ingin membawa nama pbb, seharusnya pihak penggagas sekber lebih dulu mengajak pbb berbicara. pbb menyesalkan namanya dicantumkan begitu saja tanpa pembicaraan lebih dahulu,\" ucapnya. sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 101,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "a3a99cba-5f7e-4a30-8357-2b49a38400c5",
+            "61c2694f-3bcf-42a7-8b24-4726f0a26ba8",
+            "69a16da7-3cbb-4a1d-ac88-dbb720cfc534",
+            "1da51ee5-559e-49d6-b87a-9b1a9ebe99f3"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ketua umum partai bulan bintang (pbb) yusril ihza mahendra membantah bahwa partainya terlibat dalam pembentukan sekretariat bersama (sekber) yang didirikan oleh partai keadilan sejahtera (pks) dan gerindra. yusril menegaskan bahwa ia tidak pernah diajak berkomunikasi terkait pembentukan sekber untuk kepentingan pilpres 2019. \"benar, pbb tidak pernah diajak bicara membentuk koalisi. tiba-tiba meresmikan sekber seolah-olah pbb adalah bagian dari koalisi,\" kata yusril melalui cuitan di akun twitternya, @yusrilihzamhd, pada ahad, 29 agustus. yusril turut menyesalkan nama partainya disebut dalam empat partai yang terlibat di dalam sekber gerindra dan pks. \"kalaupun ingin membawa nama pbb, seharusnya pihak penggagas sekber lebih dulu mengajak pbb berbicara. pbb menyesalkan namanya dicantumkan begitu saja tanpa pembicaraan lebih dahulu,\" ucapnya. sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber.",
+            "sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber. sementara itu, meskipun tidak terlibat secara resmi, partai tersebut mengirimkan wakil ketua umum hanafi rais saat peresmian di jalan t. amir hamzah, menteng, jakarta pusat, kemarin, jumat, 27 agustus. dua hari lalu, gerindra dan pks mendirikan sekber sebagai langkah awal untuk melakukan komunikasi politik dengan partai lainnya, tidak terkecuali dengan partai amanat nasional (pan), partai kebangkitan bangsa (pkb), partai bulan bintang, dan partai demokrat. pendirian sekber ini juga sebagai penegasan bahwa prabowo subianto tidak akan menjadi bakal calon wakil presiden (cawapres) pendamping joko widodo. pbb juga meminta logonya dicopot dari sekber gerindra dan pks.",
+            "passage: ketua bidang pemenangan presiden partai bulan bintang (pbb), sukmo harsono, membantah bahwa partainya terlibat dalam peresmian sekretariat bersama partai gerakan indonesia raya (gerindra), partai keadilan sejahtera (pks), dan partai amanat nasional (pan) untuk pemenangan pemilihan presiden 2019. peresmian tersebut berlangsung di the kemuning, jalan taman amir hamzah, jakarta pusat, pada jumat, 27 april 2018. menurut sukmo, pbb tidak terlibat dan tidak melibatkan diri dalam peresmian sekretariat bersama tersebut. \"pencantuman logo pbb dalam rumah sekretariat bersama tanpa konfirmasi kepada saya selaku ketua bidang pemenangan presiden dan tanpa ada surat ke sekretariat jenderal pbb,\" kata sukmo dalam keterangan tertulis yang diterima tempo pada sabtu, 28 april 2018. sebelumnya, beredar poster undangan berlatar belakang merah putih yang bertuliskan \"undangan peresmian sekretariat bersama gerindra, pks, pbb untuk pilpres 2019\" pada jumat, 27 april 2018, pukul 18.30 wib.",
+            "di akhir kalimat tertera kata-kata \"hormat kami, gerindra, pks, pbb\" disertai lambang partai masing-masing. menurut sukmo, pbb tengah mempersiapkan diri menghadapi pemilu legislatif dan mengkaji kemungkinan melakukan judicial review ke mahkamah konstitusi terkait undang-undang pemilihan presiden 2019. \"kami akan mengkaji posisi pencapresan di mukernas dan mdp pada tanggal 5 mei, apakah akan memposisikan sebagai oposisi atau mendukung calon,\" ujarnya. sekretariat bersama itu baru atas nama gerindra dan pks. anggota tim pemenangan partai gerindra, muhammad taufik, mengatakan bahwa sekretariat tersebut bertujuan untuk merumuskan langkah pemenangan bersama koalisi partai pendukung prabowo subianto sebagai calon presiden. \"tugas sekretariat bersama ini merumuskan langkah bersama untuk komunikasi politik dengan partai-partai lain. di dalamnya ada diskusi-diskusi sampai nanti pembicaraan cawapres,\" ujar taufik."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "321_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 321
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 321,
+                "picture2_path": [
+                    "321_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 321,
+                "picture2_path": [
+                    "321_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 321,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "321_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-04-30\n\n\n<claim>\nKlaim Teks: lambangnya dicatut, sekber gerindra, pks, dan pbb memberikan klarifikasi.\n\nKonten Klaim: atas terpampangnya logo partai bulan bintang (pbb) di peresmian sekretariat bersama sekber partai gerakan indonesia raya (gerindra), partai keadilan sejahtera (pks), dan partai amanat nasional (pan), pihak pbb melakukan klarifikasi. dilansir dari tempo.co, ketua bidang pemenangan pbb, sukmo harsono, membantah bahwa partainya terlibat dalam peresmian sekber tersebut. \"pencantuman logo pbb dalam rumah sekretariat bersama tanpa konfirmasi kepada saya selaku ketua bidang pemenangan presiden dan tanpa ada surat ke sekretariat jenderal pbb,\" ujar sukmo.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: ketua bidang pemenangan presiden partai bulan bintang (pbb), sukmo harsono, membantah bahwa partainya terlibat dalam peresmian sekretariat bersama partai gerakan indonesia raya (gerindra), partai keadilan sejahtera (pks), dan partai amanat nasional (pan) untuk pemenangan pemilihan presiden 2019. peresmian tersebut berlangsung di the kemuning, jalan taman amir hamzah, jakarta pusat, pada jumat, 27 april 2018. menurut sukmo, pbb tidak terlibat dan tidak melibatkan diri dalam peresmian sekretariat bersama tersebut. \"pencantuman logo pbb dalam rumah sekretariat bersama tanpa konfirmasi kepada saya selaku ketua bidang pemenangan presiden dan tanpa ada surat ke sekretariat jenderal pbb,\" kata sukmo dalam keterangan tertulis yang diterima tempo pada sabtu, 28 april 2018. sebelumnya, beredar poster undangan berlatar belakang merah putih yang bertuliskan \"undangan peresmian sekretariat bersama gerindra, pks, pbb untuk pilpres 2019\" pada jumat, 27 april 2018, pukul 18.30 wib.</chunk>\n    <chunk id='1.2'>di akhir kalimat tertera kata-kata \"hormat kami, gerindra, pks, pbb\" disertai lambang partai masing-masing. menurut sukmo, pbb tengah mempersiapkan diri menghadapi pemilu legislatif dan mengkaji kemungkinan melakukan judicial review ke mahkamah konstitusi terkait undang-undang pemilihan presiden 2019. \"kami akan mengkaji posisi pencapresan di mukernas dan mdp pada tanggal 5 mei, apakah akan memposisikan sebagai oposisi atau mendukung calon,\" ujarnya. sekretariat bersama itu baru atas nama gerindra dan pks. anggota tim pemenangan partai gerindra, muhammad taufik, mengatakan bahwa sekretariat tersebut bertujuan untuk merumuskan langkah pemenangan bersama koalisi partai pendukung prabowo subianto sebagai calon presiden. \"tugas sekretariat bersama ini merumuskan langkah bersama untuk komunikasi politik dengan partai-partai lain. di dalamnya ada diskusi-diskusi sampai nanti pembicaraan cawapres,\" ujar taufik.</chunk>\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n    <chunk id='2.2'>sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber. sementara itu, meskipun tidak terlibat secara resmi, partai tersebut mengirimkan wakil ketua umum hanafi rais saat peresmian di jalan t. amir hamzah, menteng, jakarta pusat, kemarin, jumat, 27 agustus. dua hari lalu, gerindra dan pks mendirikan sekber sebagai langkah awal untuk melakukan komunikasi politik dengan partai lainnya, tidak terkecuali dengan partai amanat nasional (pan), partai kebangkitan bangsa (pkb), partai bulan bintang, dan partai demokrat. pendirian sekber ini juga sebagai penegasan bahwa prabowo subianto tidak akan menjadi bakal calon wakil presiden (cawapres) pendamping joko widodo. pbb juga meminta logonya dicopot dari sekber gerindra dan pks.</chunk>\n    <chunk id='2.1'>passage: ketua umum partai bulan bintang (pbb) yusril ihza mahendra membantah bahwa partainya terlibat dalam pembentukan sekretariat bersama (sekber) yang didirikan oleh partai keadilan sejahtera (pks) dan gerindra. yusril menegaskan bahwa ia tidak pernah diajak berkomunikasi terkait pembentukan sekber untuk kepentingan pilpres 2019. \"benar, pbb tidak pernah diajak bicara membentuk koalisi. tiba-tiba meresmikan sekber seolah-olah pbb adalah bagian dari koalisi,\" kata yusril melalui cuitan di akun twitternya, @yusrilihzamhd, pada ahad, 29 agustus. yusril turut menyesalkan nama partainya disebut dalam empat partai yang terlibat di dalam sekber gerindra dan pks. \"kalaupun ingin membawa nama pbb, seharusnya pihak penggagas sekber lebih dulu mengajak pbb berbicara. pbb menyesalkan namanya dicantumkan begitu saja tanpa pembicaraan lebih dahulu,\" ucapnya. sebelumnya, ketua bidang pemenangan presiden sukmo harsono juga membantah keterlibatan partainya di dalam sekber.</chunk>\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

@@ -1,0 +1,142 @@
+{
+    "id": 1827,
+    "date": "2020-04-04",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: menaruh amoksilin dalam tandon air dapat menangkal covid-19.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua kotak obat Amoxicillin 500 mg yang diposisikan sebagai bukti visual untuk klaim pengobatan alternatif. Teks yang ditumpahkan di bagian bawah gambar menguraikan instruksi spesifik untuk memasukkan dua butir obat tersebut ke dalam tandon air rumah tangga, dengan klaim bahwa metode ini telah disebarkan oleh Habib Ja'far bin Muhammad bin Hamid dan dilaksanakan di lingkungan kepresidenan.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa menaruh amoksilin dalam tandon air dapat menangkal COVID-19 telah dibantah oleh bukti yang menyatakan bahwa amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, sehingga tidak dapat menangkal COVID-19.",
+    "QA_pairs": [
+        {
+            "question": "Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?",
+            "answer": "Tidak, menaruh amoksilin dalam tandon air tidak dapat menangkal COVID-19 karena amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, dan penggunaannya tanpa resep dapat menyebabkan resistensi bakteri."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1891,
+            1827,
+            1823
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1827,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita di platform \"kumparan\" yang diterbitkan di bawah rubrik \"Hoaxbuster\". Judul artikel yang tertera secara jelas adalah \"Hoaxbuster: Heboh Obat Amoxicillin Ditampung di Tandon Air untuk Cegah Corona\". Di dalam konten visual, terdapat gambar kotak obat dengan label \"Amoxicillin\" dan teks yang menyebutkan penggunaan obat tersebut di dalam tandon air.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "amin. belum lama ini beredar informasi di media sosial, khususnya pesan berantai whatsapp, yang mengklaim bahwa obat amoxicillin dapat mencegah virus corona baru atau covid-19 dengan meletakkannya dalam tandon air. dalam pesan yang beredar, disebutkan bahwa metode ini merupakan pesan dari habib jafar muhammad bin hamid dan cara ini sudah disampaikan kepada pak luhut binsar pandjaitan serta diterapkan di rumah kepresidenan. setelah ditelusuri, guru besar bidang farmakologi dan farmasi klinik universitas padjadjaran, keri lestari, mengatakan tidak ada keterangan yang jelas soal fungsi tandon air yang dicampur amoxicillin dalam pesan tersebut. menurutnya, jika memang untuk membunuh virus, harus jelas mekanismenya. selain itu, amoxicillin bukan untuk virus; amoxicillin adalah obat antibiotik yang sudah resisten terhadap bakteri. keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: 31 maret 2020, syarief ramaputra menyampaikan bahwa terdapat informasi yang menyesatkan mengenai penggunaan amoxicillin. amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri dan termasuk dalam golongan antibiotik penisilin. penggunaan amoxicillin tidak boleh sembarangan tanpa resep dokter karena dapat menyebabkan munculnya superbakteri, yaitu bakteri yang resisten terhadap antibiotik seperti amoxicillin. sumber media sosial menyebutkan pesan dari habib jafar bin muhammad bin hamid yang mengatakan untuk menaruh dua biji obat amoxicillin ke dalam tandon air di rumah. pesan ini disampaikan kepada pak luhut binsar pandjaitan dan sudah dilaksanakan di rumah kepresidenan. dalam pesan tersebut, habib jafar bin muhammad alkaff menyampaikan agar tandon air diberi amoxicillin dua butir dengan diawali tawassul fatihah kepada beliau, semoga kita semua, khususnya bangsa indonesia, diselamatkan dari wabah covid-19, tetap dalam iman islam, dan akhir hayat husnul khotimah."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat. penggunaan antibiotik ini harus dengan resep dokter; jika tidak, bisa menyebabkan resistensi. jika amoxicillin digunakan untuk mencegah covid-19, mekanisme kerjanya harus jelas, apakah membunuh virusnya. jelas tidak, karena antibiotik tidak dapat meningkatkan daya tahan tubuh. dilansir dari hellosehat.com, amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri. amoxicillin bekerja menghentikan bakteri berkembang biak dan membunuh bakteri penyebab infeksi dalam tubuh. antibiotik ini harus didapatkan dan dikonsumsi berdasarkan resep dokter dan tidak bisa dibeli secara bebas. antibiotik ini hanya mengobati infeksi bakteri dan tidak akan bekerja memberantas infeksi virus seperti pilek dan flu. penggunaan antibiotik secara sembarangan atau yang tidak perlu dapat menyebabkan efektivitasnya menurun."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1823,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan potongan artikel berita yang diterbitkan pada Kamis, 2 April 2020 pukul 16:01 WIB dengan judul utama \"[Fakta atau Hoaks] Benarkah Virus Corona Bisa Dibunuh dengan Konsumsi Makanan Alkali?\". Di bagian bawah terdapat label verifikasi \"KELIRU\" yang disertai penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "gambar tangkapan layar pesan berantai yang beredar di whatsapp memuat klaim keliru mengenai derajat keasaman atau ph virus corona covid-19. apakah benar konsumsi makanan alkali bisa membunuh virus corona covid-19? pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo menunjukkan bahwa pesan berantai itu tidak hanya beredar di indonesia, tetapi juga di india dan afrika dalam versi bahasa inggris dengan klaim bahwa informasi itu berasal dari penelitian yang diterbitkan di journal of virology. tempo pun memeriksa jurnal tersebut dan menemukan penelitian yang berjudul \"alteration of the ph dependence of coronavirus induced cell fusion: effect of mutations in the spike glycoprotein.\" penelitian ini dilakukan oleh thomas gallagher, cristina escarmis, dan michael buchmeier dari departemen neurofarmakologi scripps clinic and research foundation, california."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1891,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada Senin, 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi teks menjelaskan bahwa pesan WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin adalah obat untuk COVID-19, namun hal tersebut dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan penggunaan obat tanpa resep.",
+                "chunks": [
+                    {
+                        "chunk_id": 4,
+                        "text": "dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium. ada beberapa bukti anekdotal dari dokter yang mengatakan bahwa obat itu tampaknya membantu, kata james gallagher, koresponden kesehatan bbc. namun, yang harus diperhatikan adalah belum ada uji klinis lengkap yang menunjukkan bagaimana obat tersebut bereaksi pada pasien yang sebenarnya, meskipun uji coba sedang berlangsung di china, as, inggris, dan spanyol. organisasi kesehatan dunia (who) mengatakan bahwa sejauh ini tidak ada bukti definitif terhadap efektivitas klorokuin, tetapi uji coba berkelanjutan sedang dilaksanakan untuk mengetahui terapi mana yang dapat bekerja untuk mengobati infeksi virus. \"kita perlu melakukan uji klinis untuk mendapatkan bukti lengkap untuk mengetahui apakah obat itu bekerja atau tidak,\" kata prof. trudie lang, direktur jaringan kesehatan global di universitas oxford."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: menaruh amoksilin dalam tandon air dapat menangkal covid-19.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua kotak obat Amoxicillin 500 mg yang diposisikan sebagai bukti visual untuk klaim pengobatan alternatif. Teks yang ditumpahkan di bagian bawah gambar menguraikan instruksi spesifik untuk memasukkan dua butir obat tersebut ke dalam tandon air rumah tangga, dengan klaim bahwa metode ini telah disebarkan oleh Habib Ja'far bin Muhammad bin Hamid dan dilaksanakan di lingkungan kepresidenan.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-04-04\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita di platform \"kumparan\" yang diterbitkan di bawah rubrik \"Hoaxbuster\". Judul artikel yang tertera secara jelas adalah \"Hoaxbuster: Heboh Obat Amoxicillin Ditampung di Tandon Air untuk Cegah Corona\". Di dalam konten visual, terdapat gambar kotak obat dengan label \"Amoxicillin\" dan teks yang menyebutkan penggunaan obat tersebut di dalam tandon air.\nPotongan Teks Bukti 1:\n[1.2] amin. belum lama ini beredar informasi di media sosial, khususnya pesan berantai whatsapp, yang mengklaim bahwa obat amoxicillin dapat mencegah virus corona baru atau covid-19 dengan meletakkannya dalam tandon air. dalam pesan yang beredar, disebutkan bahwa metode ini merupakan pesan dari habib jafar muhammad bin hamid dan cara ini sudah disampaikan kepada pak luhut binsar pandjaitan serta diterapkan di rumah kepresidenan. setelah ditelusuri, guru besar bidang farmakologi dan farmasi klinik universitas padjadjaran, keri lestari, mengatakan tidak ada keterangan yang jelas soal fungsi tandon air yang dicampur amoxicillin dalam pesan tersebut. menurutnya, jika memang untuk membunuh virus, harus jelas mekanismenya. selain itu, amoxicillin bukan untuk virus; amoxicillin adalah obat antibiotik yang sudah resisten terhadap bakteri. keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat.\n[1.1] passage: 31 maret 2020, syarief ramaputra menyampaikan bahwa terdapat informasi yang menyesatkan mengenai penggunaan amoxicillin. amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri dan termasuk dalam golongan antibiotik penisilin. penggunaan amoxicillin tidak boleh sembarangan tanpa resep dokter karena dapat menyebabkan munculnya superbakteri, yaitu bakteri yang resisten terhadap antibiotik seperti amoxicillin. sumber media sosial menyebutkan pesan dari habib jafar bin muhammad bin hamid yang mengatakan untuk menaruh dua biji obat amoxicillin ke dalam tandon air di rumah. pesan ini disampaikan kepada pak luhut binsar pandjaitan dan sudah dilaksanakan di rumah kepresidenan. dalam pesan tersebut, habib jafar bin muhammad alkaff menyampaikan agar tandon air diberi amoxicillin dua butir dengan diawali tawassul fatihah kepada beliau, semoga kita semua, khususnya bangsa indonesia, diselamatkan dari wabah covid-19, tetap dalam iman islam, dan akhir hayat husnul khotimah.\n[1.3] keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat. penggunaan antibiotik ini harus dengan resep dokter; jika tidak, bisa menyebabkan resistensi. jika amoxicillin digunakan untuk mencegah covid-19, mekanisme kerjanya harus jelas, apakah membunuh virusnya. jelas tidak, karena antibiotik tidak dapat meningkatkan daya tahan tubuh. dilansir dari hellosehat.com, amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri. amoxicillin bekerja menghentikan bakteri berkembang biak dan membunuh bakteri penyebab infeksi dalam tubuh. antibiotik ini harus didapatkan dan dikonsumsi berdasarkan resep dokter dan tidak bisa dibeli secara bebas. antibiotik ini hanya mengobati infeksi bakteri dan tidak akan bekerja memberantas infeksi virus seperti pilek dan flu. penggunaan antibiotik secara sembarangan atau yang tidak perlu dapat menyebabkan efektivitasnya menurun.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan potongan artikel berita yang diterbitkan pada Kamis, 2 April 2020 pukul 16:01 WIB dengan judul utama \"[Fakta atau Hoaks] Benarkah Virus Corona Bisa Dibunuh dengan Konsumsi Makanan Alkali?\". Di bagian bawah terdapat label verifikasi \"KELIRU\" yang disertai penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.3] gambar tangkapan layar pesan berantai yang beredar di whatsapp memuat klaim keliru mengenai derajat keasaman atau ph virus corona covid-19. apakah benar konsumsi makanan alkali bisa membunuh virus corona covid-19? pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo menunjukkan bahwa pesan berantai itu tidak hanya beredar di indonesia, tetapi juga di india dan afrika dalam versi bahasa inggris dengan klaim bahwa informasi itu berasal dari penelitian yang diterbitkan di journal of virology. tempo pun memeriksa jurnal tersebut dan menemukan penelitian yang berjudul \"alteration of the ph dependence of coronavirus induced cell fusion: effect of mutations in the spike glycoprotein.\" penelitian ini dilakukan oleh thomas gallagher, cristina escarmis, dan michael buchmeier dari departemen neurofarmakologi scripps clinic and research foundation, california.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada Senin, 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi teks menjelaskan bahwa pesan WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin adalah obat untuk COVID-19, namun hal tersebut dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan penggunaan obat tanpa resep.\nPotongan Teks Bukti 3:\n[3.4] dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium. ada beberapa bukti anekdotal dari dokter yang mengatakan bahwa obat itu tampaknya membantu, kata james gallagher, koresponden kesehatan bbc. namun, yang harus diperhatikan adalah belum ada uji klinis lengkap yang menunjukkan bagaimana obat tersebut bereaksi pada pasien yang sebenarnya, meskipun uji coba sedang berlangsung di china, as, inggris, dan spanyol. organisasi kesehatan dunia (who) mengatakan bahwa sejauh ini tidak ada bukti definitif terhadap efektivitas klorokuin, tetapi uji coba berkelanjutan sedang dilaksanakan untuk mengetahui terapi mana yang dapat bekerja untuk mengobati infeksi virus. \"kita perlu melakukan uji klinis untuk mendapatkan bukti lengkap untuk mengetahui apakah obat itu bekerja atau tidak,\" kata prof. trudie lang, direktur jaringan kesehatan global di universitas oxford.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, menaruh amoksilin dalam tandon air tidak dapat menangkal COVID-19 karena amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, dan penggunaannya tanpa resep dapat menyebabkan resistensi bakteri."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: menaruh amoksilin dalam tandon air dapat menangkal covid-19.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua kotak obat Amoxicillin 500 mg yang diposisikan sebagai bukti visual untuk klaim pengobatan alternatif. Teks yang ditumpahkan di bagian bawah gambar menguraikan instruksi spesifik untuk memasukkan dua butir obat tersebut ke dalam tandon air rumah tangga, dengan klaim bahwa metode ini telah disebarkan oleh Habib Ja'far bin Muhammad bin Hamid dan dilaksanakan di lingkungan kepresidenan.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?', 'Tidak, menaruh amoksilin dalam tandon air tidak dapat menangkal COVID-19 karena amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, dan penggunaannya tanpa resep dapat menyebabkan resistensi bakteri.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-04-04\n\n\n<claim>\nKlaim Teks: menaruh amoksilin dalam tandon air dapat menangkal covid-19.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua kotak obat Amoxicillin 500 mg yang diposisikan sebagai bukti visual untuk klaim pengobatan alternatif. Teks yang ditumpahkan di bagian bawah gambar menguraikan instruksi spesifik untuk memasukkan dua butir obat tersebut ke dalam tandon air rumah tangga, dengan klaim bahwa metode ini telah disebarkan oleh Habib Ja'far bin Muhammad bin Hamid dan dilaksanakan di lingkungan kepresidenan.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah menaruh amoksilin dalam tandon air dapat menangkal covid-19?\nAnswer 1: Tidak, menaruh amoksilin dalam tandon air tidak dapat menangkal COVID-19 karena amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, dan penggunaannya tanpa resep dapat menyebabkan resistensi bakteri.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa menaruh amoksilin dalam tandon air dapat menangkal COVID-19 telah dibantah oleh bukti yang menyatakan bahwa amoksilin adalah antibiotik yang hanya efektif melawan bakteri, bukan virus, sehingga tidak dapat menangkal COVID-19."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "01b662df-ac7f-4ea7-85af-e6686f5881d8",
+            "7e698419-26d4-4af6-b856-9fd220ed6034",
+            "5ec3c866-83fb-439d-a488-248fb954cc88"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 31 maret 2020, syarief ramaputra menyampaikan bahwa terdapat informasi yang menyesatkan mengenai penggunaan amoxicillin. amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri dan termasuk dalam golongan antibiotik penisilin. penggunaan amoxicillin tidak boleh sembarangan tanpa resep dokter karena dapat menyebabkan munculnya superbakteri, yaitu bakteri yang resisten terhadap antibiotik seperti amoxicillin. sumber media sosial menyebutkan pesan dari habib jafar bin muhammad bin hamid yang mengatakan untuk menaruh dua biji obat amoxicillin ke dalam tandon air di rumah. pesan ini disampaikan kepada pak luhut binsar pandjaitan dan sudah dilaksanakan di rumah kepresidenan. dalam pesan tersebut, habib jafar bin muhammad alkaff menyampaikan agar tandon air diberi amoxicillin dua butir dengan diawali tawassul fatihah kepada beliau, semoga kita semua, khususnya bangsa indonesia, diselamatkan dari wabah covid-19, tetap dalam iman islam, dan akhir hayat husnul khotimah.",
+            "amin. belum lama ini beredar informasi di media sosial, khususnya pesan berantai whatsapp, yang mengklaim bahwa obat amoxicillin dapat mencegah virus corona baru atau covid-19 dengan meletakkannya dalam tandon air. dalam pesan yang beredar, disebutkan bahwa metode ini merupakan pesan dari habib jafar muhammad bin hamid dan cara ini sudah disampaikan kepada pak luhut binsar pandjaitan serta diterapkan di rumah kepresidenan. setelah ditelusuri, guru besar bidang farmakologi dan farmasi klinik universitas padjadjaran, keri lestari, mengatakan tidak ada keterangan yang jelas soal fungsi tandon air yang dicampur amoxicillin dalam pesan tersebut. menurutnya, jika memang untuk membunuh virus, harus jelas mekanismenya. selain itu, amoxicillin bukan untuk virus; amoxicillin adalah obat antibiotik yang sudah resisten terhadap bakteri. keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat.",
+            "keri menambahkan bahwa logikanya jika memang untuk antibakteri dalam tubuh, kemudian untuk meningkatkan daya tahan tubuh, itu juga kurang tepat. penggunaan antibiotik ini harus dengan resep dokter; jika tidak, bisa menyebabkan resistensi. jika amoxicillin digunakan untuk mencegah covid-19, mekanisme kerjanya harus jelas, apakah membunuh virusnya. jelas tidak, karena antibiotik tidak dapat meningkatkan daya tahan tubuh. dilansir dari hellosehat.com, amoxicillin adalah obat untuk mengobati berbagai macam infeksi bakteri. amoxicillin bekerja menghentikan bakteri berkembang biak dan membunuh bakteri penyebab infeksi dalam tubuh. antibiotik ini harus didapatkan dan dikonsumsi berdasarkan resep dokter dan tidak bisa dibeli secara bebas. antibiotik ini hanya mengobati infeksi bakteri dan tidak akan bekerja memberantas infeksi virus seperti pilek dan flu. penggunaan antibiotik secara sembarangan atau yang tidak perlu dapat menyebabkan efektivitasnya menurun."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 1827,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 1827
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 1827,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

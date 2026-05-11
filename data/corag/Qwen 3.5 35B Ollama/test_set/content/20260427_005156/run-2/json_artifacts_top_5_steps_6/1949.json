@@ -1,0 +1,183 @@
+{
+    "id": 1949,
+    "date": "2020-02-20",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ashraf sinclair meninggal kemungkinan akibat gerd yang menekan jantung hingga tidak berfungsi.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari halaman \"Filsafat dan Refleksi\" yang memuat klaim mengenai penyebab kematian Ashraf Sinclair. Unggahan tersebut menyertakan foto keluarga di latar belakang pemandangan alam dan teks naratif yang menyatakan bahwa suami BCL meninggal karena serangan jantung akibat GERD yang menekan jantung hingga tidak berfungsi. Teks dalam gambar secara spesifik mengajukan pertanyaan provokatif, \"Kenapa orang bisa meninggal karena asam lambung???\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi telah dibantah secara langsung oleh bukti yang menyatakan pernyataan tersebut keliru dan tidak akurat, serta menegaskan bahwa GERD tidak menyebabkan serangan jantung.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?",
+            "answer": "Pernyataan bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi adalah keliru dan tidak akurat. Spesialis jantung, dr. Vito A. Damay, menegaskan bahwa GERD tidak menyebabkan serangan jantung maupun menekan jantung hingga tidak berfungsi. Hingga saat ini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap Ashraf Sinclair sebelum meninggal dunia."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1949
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1949,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1949_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel verifikasi fakta yang diterbitkan pada Rabu, 19 Februari 2020 pukul 14:47 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Pesan Berantai yang Sebut Ashraf Sinclair Meninggal Karena GERD?\". Di bagian bawah, terdapat label status \"KELIRU\" bersama logo International Fact-Checking Network (IFCN) yang menandakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: berita yang beredar menyebutkan bahwa mendiang ashraf sinclair kemungkinan meninggal karena serangan jantung yang dipicu oleh gerd (gastroesophageal reflux disease) yang menekan jantung hingga tidak berfungsi. spekulasi tersebut kemudian dibantah oleh spesialis jantung, dr. vito a. damay, sp.jp(k) dari rs siloam karawaci. menurutnya, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi. selain itu, isi pesan yang menjelaskan mengenai penyebab gerd serta cara mencegahnya pun tidak sepenuhnya benar. pesan viral tersebut sebenarnya pernah beredar beberapa waktu lalu dan sepertinya diviralkan lagi bertepatan dengan meninggalnya tokoh terkenal, sehingga narasinya sedikit mengalami modifikasi. sebelumnya, detikcom pernah menghubungi spesialis saluran cerna dari fakultas kedokteran universitas indonesia rs cipto mangunkusumo, dr. ari fahrial syam, sp.pd-kgeh, untuk mengklarifikasi beberapa informasi dalam pesan viral tersebut. dr."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "dalam pesan tersebut juga tertulis bahwa konsumsi daging dianggap mampu membantu mengatasi gangguan lambung. menanggapi hal ini, dr. ari menuturkan bahwa makan daging sebetulnya boleh-boleh saja asal tidak terlalu banyak dalam waktu singkat, tetapi tentunya bukan untuk mengatasi sakit maag yang sedang kambuh. faktor yang menginduksi produksi asam lambung adalah karena mengonsumsi daging dalam waktu singkat secara berlebihan. faktor ini kemungkinan sudah ada sebelumnya, jelas dr. ari. hingga kini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap ashraf sinclair sebelum meninggal dunia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1949,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1949_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel verifikasi fakta yang diterbitkan pada Rabu, 19 Februari 2020 pukul 14:47 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Pesan Berantai yang Sebut Ashraf Sinclair Meninggal Karena GERD?\". Di bagian bawah, terdapat label status \"KELIRU\" bersama logo International Fact-Checking Network (IFCN) yang menandakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: belum lama setelah pemakaman almarhum ashraf sinclair, aktor sekaligus suami dari bunga citra lestari, beredar pesan mengenai penyebab meninggalnya yang diduga akibat penyakit tertentu. suami bcl tersebut dikatakan meninggal karena serangan jantung pada usia 40 tahun. ada seorang dokter yang menyebutkan kemungkinan penyebabnya adalah gerd yang menekan jantung hingga tidak berfungsi. dalam pesan viral tersebut dijelaskan bahwa gerd atau gastroesophageal reflux disease, yang biasanya dikenal sebagai asam lambung, dapat menyebabkan kematian mendadak. pengirim pesan menyertakan nama dokter yang tercantum sebagai dr. imam susilo. pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair. mengenai nama dokter yang tercantum dalam pesan tersebut, detikcom pernah melakukan penelusuran lewat situs kki atau konsil kedokteran indonesia dan ditemukan ada dua dokter dengan nama tersebut. namun, salah satu di antaranya memastikan bahwa dirinya bukan penulis pesan berantai itu, terlebih karena bidang yang ia dalami adalah patologi anatomi. \"sepertinya kok bukan saya ya,\" ujar dr. imam susilo, sppak, beberapa waktu lalu. sedangkan untuk kaitan antara gerd dan serangan jantung, spesialis jantung dari rs siloam karawaci, dr. vito a. damay, menyebutkan bahwa keduanya tidak memiliki hubungan sama sekali. \"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020."
+                    },
+                    {
+                        "chunk_id": "2.3",
+                        "text": "\"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020. dikatakan pula bahwa asam lambung tidak menyebabkan penyakit jantung, namun yang kerap terjadi adalah serangan jantung yang mengenai bagian bawah jantung. seringkali ini dirasakan sebagai nyeri ulu hati yang mirip dengan gerd, sehingga sering disalahartikan sebagai sakit maag dan berujung pada kematian. padahal, mungkin itu adalah serangan jantung, pungkas dr. vito."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: ashraf sinclair meninggal kemungkinan akibat gerd yang menekan jantung hingga tidak berfungsi.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari halaman \"Filsafat dan Refleksi\" yang memuat klaim mengenai penyebab kematian Ashraf Sinclair. Unggahan tersebut menyertakan foto keluarga di latar belakang pemandangan alam dan teks naratif yang menyatakan bahwa suami BCL meninggal karena serangan jantung akibat GERD yang menekan jantung hingga tidak berfungsi. Teks dalam gambar secara spesifik mengajukan pertanyaan provokatif, \"Kenapa orang bisa meninggal karena asam lambung???\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-02-20\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari artikel verifikasi fakta yang diterbitkan pada Rabu, 19 Februari 2020 pukul 14:47 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Pesan Berantai yang Sebut Ashraf Sinclair Meninggal Karena GERD?\". Di bagian bawah, terdapat label status \"KELIRU\" bersama logo International Fact-Checking Network (IFCN) yang menandakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.\nPotongan Teks Bukti 1:\n[1.1] passage: berita yang beredar menyebutkan bahwa mendiang ashraf sinclair kemungkinan meninggal karena serangan jantung yang dipicu oleh gerd (gastroesophageal reflux disease) yang menekan jantung hingga tidak berfungsi. spekulasi tersebut kemudian dibantah oleh spesialis jantung, dr. vito a. damay, sp.jp(k) dari rs siloam karawaci. menurutnya, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi. selain itu, isi pesan yang menjelaskan mengenai penyebab gerd serta cara mencegahnya pun tidak sepenuhnya benar. pesan viral tersebut sebenarnya pernah beredar beberapa waktu lalu dan sepertinya diviralkan lagi bertepatan dengan meninggalnya tokoh terkenal, sehingga narasinya sedikit mengalami modifikasi. sebelumnya, detikcom pernah menghubungi spesialis saluran cerna dari fakultas kedokteran universitas indonesia rs cipto mangunkusumo, dr. ari fahrial syam, sp.pd-kgeh, untuk mengklarifikasi beberapa informasi dalam pesan viral tersebut. dr.\n[1.4] dalam pesan tersebut juga tertulis bahwa konsumsi daging dianggap mampu membantu mengatasi gangguan lambung. menanggapi hal ini, dr. ari menuturkan bahwa makan daging sebetulnya boleh-boleh saja asal tidak terlalu banyak dalam waktu singkat, tetapi tentunya bukan untuk mengatasi sakit maag yang sedang kambuh. faktor yang menginduksi produksi asam lambung adalah karena mengonsumsi daging dalam waktu singkat secara berlebihan. faktor ini kemungkinan sudah ada sebelumnya, jelas dr. ari. hingga kini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap ashraf sinclair sebelum meninggal dunia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari artikel verifikasi fakta yang diterbitkan pada Rabu, 19 Februari 2020 pukul 14:47 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Pesan Berantai yang Sebut Ashraf Sinclair Meninggal Karena GERD?\". Di bagian bawah, terdapat label status \"KELIRU\" bersama logo International Fact-Checking Network (IFCN) yang menandakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.\nPotongan Teks Bukti 2:\n[2.1] passage: belum lama setelah pemakaman almarhum ashraf sinclair, aktor sekaligus suami dari bunga citra lestari, beredar pesan mengenai penyebab meninggalnya yang diduga akibat penyakit tertentu. suami bcl tersebut dikatakan meninggal karena serangan jantung pada usia 40 tahun. ada seorang dokter yang menyebutkan kemungkinan penyebabnya adalah gerd yang menekan jantung hingga tidak berfungsi. dalam pesan viral tersebut dijelaskan bahwa gerd atau gastroesophageal reflux disease, yang biasanya dikenal sebagai asam lambung, dapat menyebabkan kematian mendadak. pengirim pesan menyertakan nama dokter yang tercantum sebagai dr. imam susilo. pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair.\n[2.2] pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair. mengenai nama dokter yang tercantum dalam pesan tersebut, detikcom pernah melakukan penelusuran lewat situs kki atau konsil kedokteran indonesia dan ditemukan ada dua dokter dengan nama tersebut. namun, salah satu di antaranya memastikan bahwa dirinya bukan penulis pesan berantai itu, terlebih karena bidang yang ia dalami adalah patologi anatomi. \"sepertinya kok bukan saya ya,\" ujar dr. imam susilo, sppak, beberapa waktu lalu. sedangkan untuk kaitan antara gerd dan serangan jantung, spesialis jantung dari rs siloam karawaci, dr. vito a. damay, menyebutkan bahwa keduanya tidak memiliki hubungan sama sekali. \"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020.\n[2.3] \"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020. dikatakan pula bahwa asam lambung tidak menyebabkan penyakit jantung, namun yang kerap terjadi adalah serangan jantung yang mengenai bagian bawah jantung. seringkali ini dirasakan sebagai nyeri ulu hati yang mirip dengan gerd, sehingga sering disalahartikan sebagai sakit maag dan berujung pada kematian. padahal, mungkin itu adalah serangan jantung, pungkas dr. vito.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Pernyataan bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi adalah keliru dan tidak akurat. Spesialis jantung, dr. Vito A. Damay, menegaskan bahwa GERD tidak menyebabkan serangan jantung maupun menekan jantung hingga tidak berfungsi. Hingga saat ini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap Ashraf Sinclair sebelum meninggal dunia."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: ashraf sinclair meninggal kemungkinan akibat gerd yang menekan jantung hingga tidak berfungsi.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari halaman \"Filsafat dan Refleksi\" yang memuat klaim mengenai penyebab kematian Ashraf Sinclair. Unggahan tersebut menyertakan foto keluarga di latar belakang pemandangan alam dan teks naratif yang menyatakan bahwa suami BCL meninggal karena serangan jantung akibat GERD yang menekan jantung hingga tidak berfungsi. Teks dalam gambar secara spesifik mengajukan pertanyaan provokatif, \"Kenapa orang bisa meninggal karena asam lambung???\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?', 'Pernyataan bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi adalah keliru dan tidak akurat. Spesialis jantung, dr. Vito A. Damay, menegaskan bahwa GERD tidak menyebabkan serangan jantung maupun menekan jantung hingga tidak berfungsi. Hingga saat ini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap Ashraf Sinclair sebelum meninggal dunia.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-02-20\n\n\n<claim>\nKlaim Teks: ashraf sinclair meninggal kemungkinan akibat gerd yang menekan jantung hingga tidak berfungsi.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari halaman \"Filsafat dan Refleksi\" yang memuat klaim mengenai penyebab kematian Ashraf Sinclair. Unggahan tersebut menyertakan foto keluarga di latar belakang pemandangan alam dan teks naratif yang menyatakan bahwa suami BCL meninggal karena serangan jantung akibat GERD yang menekan jantung hingga tidak berfungsi. Teks dalam gambar secara spesifik mengajukan pertanyaan provokatif, \"Kenapa orang bisa meninggal karena asam lambung???\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi?\nAnswer 1: Pernyataan bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi adalah keliru dan tidak akurat. Spesialis jantung, dr. Vito A. Damay, menegaskan bahwa GERD tidak menyebabkan serangan jantung maupun menekan jantung hingga tidak berfungsi. Hingga saat ini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap Ashraf Sinclair sebelum meninggal dunia.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Ashraf Sinclair meninggal akibat GERD yang menekan jantung hingga tidak berfungsi telah dibantah secara langsung oleh bukti yang menyatakan pernyataan tersebut keliru dan tidak akurat, serta menegaskan bahwa GERD tidak menyebabkan serangan jantung."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "09053626-54bb-430d-a402-248995f068df",
+            "c1622391-1d7c-452c-b477-9f0174b376d5",
+            "3d4d43cc-e2f6-4911-a3b0-aa247193f777",
+            "5e61e556-d751-48f3-949e-259676983398",
+            "7ea9a3ab-240d-4273-8ae4-c85dc328b5fe",
+            "478b94fb-a26b-4086-bea3-a15479f7e7be",
+            "ac45938f-ee4b-4d4a-9f2a-3c8ab562009d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: belum lama setelah pemakaman almarhum ashraf sinclair, aktor sekaligus suami dari bunga citra lestari, beredar pesan mengenai penyebab meninggalnya yang diduga akibat penyakit tertentu. suami bcl tersebut dikatakan meninggal karena serangan jantung pada usia 40 tahun. ada seorang dokter yang menyebutkan kemungkinan penyebabnya adalah gerd yang menekan jantung hingga tidak berfungsi. dalam pesan viral tersebut dijelaskan bahwa gerd atau gastroesophageal reflux disease, yang biasanya dikenal sebagai asam lambung, dapat menyebabkan kematian mendadak. pengirim pesan menyertakan nama dokter yang tercantum sebagai dr. imam susilo. pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair.",
+            "pesan berantai dengan narasi nyaris sama sebenarnya sempat viral dan heboh di dunia maya beberapa waktu yang lalu. kali ini, pesan tersebut diviralkan lagi dengan versi meninggalnya ashraf sinclair. mengenai nama dokter yang tercantum dalam pesan tersebut, detikcom pernah melakukan penelusuran lewat situs kki atau konsil kedokteran indonesia dan ditemukan ada dua dokter dengan nama tersebut. namun, salah satu di antaranya memastikan bahwa dirinya bukan penulis pesan berantai itu, terlebih karena bidang yang ia dalami adalah patologi anatomi. \"sepertinya kok bukan saya ya,\" ujar dr. imam susilo, sppak, beberapa waktu lalu. sedangkan untuk kaitan antara gerd dan serangan jantung, spesialis jantung dari rs siloam karawaci, dr. vito a. damay, menyebutkan bahwa keduanya tidak memiliki hubungan sama sekali. \"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020.",
+            "\"jadi, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi,\" katanya kepada detikcom pada rabu, 19 februari 2020. dikatakan pula bahwa asam lambung tidak menyebabkan penyakit jantung, namun yang kerap terjadi adalah serangan jantung yang mengenai bagian bawah jantung. seringkali ini dirasakan sebagai nyeri ulu hati yang mirip dengan gerd, sehingga sering disalahartikan sebagai sakit maag dan berujung pada kematian. padahal, mungkin itu adalah serangan jantung, pungkas dr. vito.",
+            "passage: berita yang beredar menyebutkan bahwa mendiang ashraf sinclair kemungkinan meninggal karena serangan jantung yang dipicu oleh gerd (gastroesophageal reflux disease) yang menekan jantung hingga tidak berfungsi. spekulasi tersebut kemudian dibantah oleh spesialis jantung, dr. vito a. damay, sp.jp(k) dari rs siloam karawaci. menurutnya, gerd tidak menyebabkan serangan jantung, apalagi menekan jantung hingga tidak berfungsi. selain itu, isi pesan yang menjelaskan mengenai penyebab gerd serta cara mencegahnya pun tidak sepenuhnya benar. pesan viral tersebut sebenarnya pernah beredar beberapa waktu lalu dan sepertinya diviralkan lagi bertepatan dengan meninggalnya tokoh terkenal, sehingga narasinya sedikit mengalami modifikasi. sebelumnya, detikcom pernah menghubungi spesialis saluran cerna dari fakultas kedokteran universitas indonesia rs cipto mangunkusumo, dr. ari fahrial syam, sp.pd-kgeh, untuk mengklarifikasi beberapa informasi dalam pesan viral tersebut. dr.",
+            "ari fahrial syam, sp.pd-kgeh, untuk mengklarifikasi beberapa informasi dalam pesan viral tersebut. dr. ari kemudian merinci informasi yang kebenarannya belum bisa dipertanggungjawabkan. dalam pesan viral tersebut disebutkan bahwa penyebab utama sakit maag adalah stres. stres memang menduduki tempat paling utama sebagai penyebab tukak lambung, tetapi informasi tersebut dibantah oleh dr. ari yang menyatakan bahwa stres hanya mencetuskan timbulnya asam lambung yang memperburuk keluhan, bukan menjadi penyebab utama gangguan tersebut. stres tidak membuat seseorang mengalami asam lambung, meskipun mereka dengan keluhan asam lambung bisa mengalami gangguan tersebut saat berada dalam tekanan. golongan darah o dianggap paling berisiko mengalami gangguan asam lambung, maag, atau gerd. padahal, bukan golongan darah seseorang yang mempengaruhi tinggi rendahnya risiko sakit maag. setiap orang berisiko mengalami gerd bila tidak menerapkan pola hidup sehat, salah satunya dengan makan teratur.",
+            "setiap orang berisiko mengalami gerd bila tidak menerapkan pola hidup sehat, salah satunya dengan makan teratur. sakit maag tidak ada hubungannya dengan golongan darah, tegas dr. ari. dalam pesan tersebut juga disebutkan bahwa garam mampu menjadi pertolongan pertama dalam penanganan gangguan maag atau gerd. tertulis bahwa asam akan ternetralisir oleh sifat basa pada garam. asam lambung bersifat membantu pencernaan tetapi sangat merusak jika berlebihan. padahal kenyataannya, garam justru memperburuk gangguan maag yang sedang kambuh pada pasien. konsumsi garam bisa meningkatkan produksi asam lambung yang memperberat penyakit saluran cerna yang dialami pasien. jika sakit maag kambuh, pasien sebaiknya segera mengonsumsi obat antasida atau antiasam untuk mengendalikan produksi asam lambung. dalam pesan tersebut juga tertulis bahwa konsumsi daging dianggap mampu membantu mengatasi gangguan lambung. menanggapi hal ini, dr.",
+            "dalam pesan tersebut juga tertulis bahwa konsumsi daging dianggap mampu membantu mengatasi gangguan lambung. menanggapi hal ini, dr. ari menuturkan bahwa makan daging sebetulnya boleh-boleh saja asal tidak terlalu banyak dalam waktu singkat, tetapi tentunya bukan untuk mengatasi sakit maag yang sedang kambuh. faktor yang menginduksi produksi asam lambung adalah karena mengonsumsi daging dalam waktu singkat secara berlebihan. faktor ini kemungkinan sudah ada sebelumnya, jelas dr. ari. hingga kini, tidak ada keterangan resmi mengenai riwayat penyakit yang diidap ashraf sinclair sebelum meninggal dunia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "original_id": 1949
+            },
+            {
+                "original_id": 1949,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1949,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 1949,
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 1949
+            },
+            {
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 1949,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 1949,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1949_picture2.png"
+                ],
+                "chunk_id": 4
+            }
+        ]
+    },
+    "reasoning": null
+}

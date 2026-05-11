@@ -1,0 +1,178 @@
+{
+    "id": 187,
+    "date": "2018-07-19",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: pria misterius berkumis.\n\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video Presiden Jokowi dan mengajukan pertanyaan mengenai kehadiran seorang pria berkumis yang disebut sebagai \"pria misterius\" dalam acara kuliah umum pada 15 Juli 2018. Unggahan tersebut menggunakan narasi yang memancing rasa penasaran dengan teks \"Bro and sist, ada yang paham siapa doi?\" dan menyertakan tagar politik \"#2019GantiPresiden\". Teks utama dalam gambar berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti yang tersedia hanya mencatat kehadiran Riza Chalid dan ketidakhadiran Ali Mochtar Ngabalin, namun tidak memberikan informasi spesifik mengenai keberadaan atau ketiadaan 'pria berkumis misterius' yang diklaim dalam unggahan tersebut, sehingga tidak dapat dikonfirmasi atau dibantah secara langsung.",
+    "QA_pairs": [
+        {
+            "question": "Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyebutkan kehadiran pria berkumis tertentu dalam kuliah umum ABN yang dihadiri Presiden Jokowi; dokumen hanya mencatat kehadiran Riza Chalid dan menyebutkan bahwa Ali Mochtar Ngabalin tidak mendampingi Presiden saat acara tersebut berlangsung."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1872,
+            187,
+            716
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 187,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria berkumis yang sedang berbicara di depan mikrofon. Teks di bawah foto mengidentifikasi pria tersebut sebagai \"fahri hamzah\" dan menyebutkan nama Setya Novanto dalam konteks permohonan uji materi undang-undang penyadapan.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum. potongan video yang beredar itu menampilkan sejumlah tamu yang duduk di barisan depan acara kuliah umum yang diisi presiden jokowi. riza terlihat duduk sebaris dengan sejumlah tokoh yang diundang, di antaranya adalah anggota dewan pengarah bpip mahfud md, anggota wantimpres sidharto danusubroto, dan kepala bpn sofyan djalil."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 187,
+                "evidence_id": 3,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria berkumis yang sedang berbicara di depan mikrofon. Teks di bawah foto mengidentifikasi pria tersebut sebagai \"fahri hamzah\" dan menyebutkan nama Setya Novanto dalam konteks permohonan uji materi undang-undang penyadapan.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1872,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama \"Acho Acho\" yang berisi klaim terkait virus Corona dan FPI. Teks dalam gambar menyebutkan \"KORLAP FPI\" dan kutipan \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang sedang berbicara di podium dengan plakat bertuliskan \"PRESIDEN\", yang secara visual diidentifikasi sebagai Presiden Jokowi. Logo \"TURN BACK HOAX\" dari MAFINDO juga terlihat di pojok kanan atas gambar.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung."
+                    },
+                    {
+                        "chunk_id": 4,
+                        "text": "hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 716,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi foto seorang pria yang sedang berdiri dengan kedua tangan dilipat di depan dada, yang dilingkari dengan garis hijau tebal, disertai teks yang mengkritik posisi shalatnya. Teks dalam postingan tersebut berbunyi: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\".",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "seperti aksi bela islam sebelumnya pada 4 november 2016 yang membuat massa kecewa karena presiden justru memberikan mandat kepada orang lain untuk menemui massa aksi. namun, berbeda dengan aksi bela islam ketiga ini, pemandangan indah nampak terjadi kala secara tiba-tiba presiden jokowi datang ke lokasi di bawah guyuran hujan. presiden joko widodo nampak berjalan kaki sembari membawa sebuah payung berwarna biru. di dekatnya berdiri sejumlah petinggi negara lainnya seperti wakil presiden jusuf kalla, panglima tni gatot nurmantyo, menkopolhukam wiranto, dan lainnya. senyum mengembang pun terukir jelas dari bibir jokowi yang nampak samar karena guyuran air hujan. kehadiran jokowi ini pun membawa angin segar bagi sejumlah massa. ada kelegaan yang tersirat dari massa yang berada di monas. bahkan, presiden jokowi juga mengikuti salat jumat bersama di tempat itu. setelahnya, jokowi pun sempat menyampaikan beberapa patah kata di panggung."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: pria misterius berkumis.\n\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video Presiden Jokowi dan mengajukan pertanyaan mengenai kehadiran seorang pria berkumis yang disebut sebagai \"pria misterius\" dalam acara kuliah umum pada 15 Juli 2018. Unggahan tersebut menggunakan narasi yang memancing rasa penasaran dengan teks \"Bro and sist, ada yang paham siapa doi?\" dan menyertakan tagar politik \"#2019GantiPresiden\". Teks utama dalam gambar berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-07-19\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria berkumis yang sedang berbicara di depan mikrofon. Teks di bawah foto mengidentifikasi pria tersebut sebagai \"fahri hamzah\" dan menyebutkan nama Setya Novanto dalam konteks permohonan uji materi undang-undang penyadapan.\nPotongan Teks Bukti 1:\n[1.2] kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum. potongan video yang beredar itu menampilkan sejumlah tamu yang duduk di barisan depan acara kuliah umum yang diisi presiden jokowi. riza terlihat duduk sebaris dengan sejumlah tokoh yang diundang, di antaranya adalah anggota dewan pengarah bpip mahfud md, anggota wantimpres sidharto danusubroto, dan kepala bpn sofyan djalil.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com pada tanggal 08 September 2016. Artikel tersebut berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria berkumis yang sedang berbicara di depan mikrofon. Teks di bawah foto mengidentifikasi pria tersebut sebagai \"fahri hamzah\" dan menyebutkan nama Setya Novanto dalam konteks permohonan uji materi undang-undang penyadapan.\nPotongan Teks Bukti 2:\n[2.1] passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama \"Acho Acho\" yang berisi klaim terkait virus Corona dan FPI. Teks dalam gambar menyebutkan \"KORLAP FPI\" dan kutipan \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang sedang berbicara di podium dengan plakat bertuliskan \"PRESIDEN\", yang secara visual diidentifikasi sebagai Presiden Jokowi. Logo \"TURN BACK HOAX\" dari MAFINDO juga terlihat di pojok kanan atas gambar.\nPotongan Teks Bukti 3:\n[3.2] ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung.\n[3.4] hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi foto seorang pria yang sedang berdiri dengan kedua tangan dilipat di depan dada, yang dilingkari dengan garis hijau tebal, disertai teks yang mengkritik posisi shalatnya. Teks dalam postingan tersebut berbunyi: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\".\nPotongan Teks Bukti 4:\n[4.5] seperti aksi bela islam sebelumnya pada 4 november 2016 yang membuat massa kecewa karena presiden justru memberikan mandat kepada orang lain untuk menemui massa aksi. namun, berbeda dengan aksi bela islam ketiga ini, pemandangan indah nampak terjadi kala secara tiba-tiba presiden jokowi datang ke lokasi di bawah guyuran hujan. presiden joko widodo nampak berjalan kaki sembari membawa sebuah payung berwarna biru. di dekatnya berdiri sejumlah petinggi negara lainnya seperti wakil presiden jusuf kalla, panglima tni gatot nurmantyo, menkopolhukam wiranto, dan lainnya. senyum mengembang pun terukir jelas dari bibir jokowi yang nampak samar karena guyuran air hujan. kehadiran jokowi ini pun membawa angin segar bagi sejumlah massa. ada kelegaan yang tersirat dari massa yang berada di monas. bahkan, presiden jokowi juga mengikuti salat jumat bersama di tempat itu. setelahnya, jokowi pun sempat menyampaikan beberapa patah kata di panggung.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyebutkan kehadiran pria berkumis tertentu dalam kuliah umum ABN yang dihadiri Presiden Jokowi; dokumen hanya mencatat kehadiran Riza Chalid dan menyebutkan bahwa Ali Mochtar Ngabalin tidak mendampingi Presiden saat acara tersebut berlangsung."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: pria misterius berkumis.\n\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video Presiden Jokowi dan mengajukan pertanyaan mengenai kehadiran seorang pria berkumis yang disebut sebagai \"pria misterius\" dalam acara kuliah umum pada 15 Juli 2018. Unggahan tersebut menggunakan narasi yang memancing rasa penasaran dengan teks \"Bro and sist, ada yang paham siapa doi?\" dan menyertakan tagar politik \"#2019GantiPresiden\". Teks utama dalam gambar berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?', 'Tidak ada bukti dalam dokumen yang menyebutkan kehadiran pria berkumis tertentu dalam kuliah umum ABN yang dihadiri Presiden Jokowi; dokumen hanya mencatat kehadiran Riza Chalid dan menyebutkan bahwa Ali Mochtar Ngabalin tidak mendampingi Presiden saat acara tersebut berlangsung.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-19\n\n\n<claim>\nKlaim Teks: pria misterius berkumis.\n\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video Presiden Jokowi dan mengajukan pertanyaan mengenai kehadiran seorang pria berkumis yang disebut sebagai \"pria misterius\" dalam acara kuliah umum pada 15 Juli 2018. Unggahan tersebut menggunakan narasi yang memancing rasa penasaran dengan teks \"Bro and sist, ada yang paham siapa doi?\" dan menyertakan tagar politik \"#2019GantiPresiden\". Teks utama dalam gambar berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ada pria berkumis yang hadir dalam kuliah umum ABN Presiden Jokowi?\nAnswer 1: Tidak ada bukti dalam dokumen yang menyebutkan kehadiran pria berkumis tertentu dalam kuliah umum ABN yang dihadiri Presiden Jokowi; dokumen hanya mencatat kehadiran Riza Chalid dan menyebutkan bahwa Ali Mochtar Ngabalin tidak mendampingi Presiden saat acara tersebut berlangsung.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Not Enough Information",
+                "explanation": "Bukti yang tersedia hanya mencatat kehadiran Riza Chalid dan ketidakhadiran Ali Mochtar Ngabalin, namun tidak memberikan informasi spesifik mengenai keberadaan atau ketiadaan 'pria berkumis misterius' yang diklaim dalam unggahan tersebut, sehingga tidak dapat dikonfirmasi atau dibantah secara langsung."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "a969e75c-9f1a-44dc-a3dc-6c639b20f3d1",
+            "a0f1a780-a50f-40db-9917-be95d2fefb9b",
+            "fe69c747-de49-41f6-a8f3-794a4803dcc9",
+            "bf1d0e0d-b472-4821-a0e4-dbb87522d709",
+            "4a37f276-b049-4cef-a77b-f41f85c5874a",
+            "d7c2af24-559a-4d9a-806e-c40959168e62",
+            "66398a07-e15a-430e-9611-c1f337c40e46"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: putusan mk soal uu ite bebaskan setnov dari kasus papa minta saham putusan mahkamah konstitusi (mk) atas uji materi undang-undang nomor 11 tahun 2008 tentang informasi dan transaksi elektronik (ite) membebaskan ketua umum partai golkar setya novanto (setnov) dari kasus papa minta saham, yang juga dikenal sebagai pemufakatan jahat dalam perpanjangan kontrak pt freeport indonesia. kasus tersebut ditangani oleh kejaksaan agung. menanggapi putusan mk atas uji materi pasal 5 ayat 1 dan 2 serta pasal 44 huruf b uu ite, wakil sekretaris jenderal partai golkar ace hasan syadzily menilai bahwa alat bukti rekaman penyadapan yang bukan untuk penegakan hukum tidak bisa dijadikan alat bukti hukum. konsekuensinya, apa yang terjadi dengan pak novanto dengan segala tuduhannya dalam kasus papa minta saham itu ilegal. dengan demikian, pak novanto bebas dari tuduhan hukum apapun atas dirinya, ujar ace hasan saat dihubungi wartawan pada rabu, 7 september 2016.",
+            "dengan demikian, pak novanto bebas dari tuduhan hukum apapun atas dirinya, ujar ace hasan saat dihubungi wartawan pada rabu, 7 september 2016. walaupun demikian, lanjutnya, sebenarnya kejaksaan agung sudah menghentikan kasus papa minta saham tersebut. hal senada dikatakan oleh anggota komisi iii dpr dari fraksi partai golkar, adies kadir. ia menegaskan bahwa penyadapan tidak boleh dilakukan oleh sembarang orang atau pihak swasta, karena penyadapan merupakan domain penegakan hukum. tutur adies kadir di gedung dpr, maka itu ia menilai wajar mk mengabulkan gugatan setya novanto tersebut. secara otomatis, jika sudah seperti itu, apakah betul ada penyadapan terhadap novanto tentang papa minta saham, otomatis yang dilaporkan ke kejaksaan agung gugur, katanya. sehingga kasus itu tidak bisa diusut oleh kejaksaan agung dan otomatis tidak bisa berlanjut karena alat bukti yang dilaporkan ilegal. otomatis, pak setya novanto clear, pungkasnya.",
+            "passage: kehadiran pengusaha minyak riza chalid di akademi angkatan bela negara nasdem membuat heboh. nasdem menyebut riza chalid hadir sebagai undangan dan bukan sebagai kader. \"sebagai undangan, kami mengundang banyak pihak, banyak teman untuk mengetahui bahwa nasdem memiliki akademi bela negara,\" kata ketua dpp nasdem, irma chaniago, saat dikonfirmasi pada rabu, 18 juli 2018. irma mengatakan riza chalid tidak menjadi kader nasdem. pria yang sempat terseret dalam kasus \"papa minta saham\" itu diundang sebagai teman. \"enggaklah, riza chalid jadi kader nasdem. enggak. beliau biasa saja, kan kita undang banyak pihak. ada pak pramono, semua teman partai koalisi kita undang. itu saja, tidak ada yang lain,\" ujarnya. kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum.",
+            "kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum. potongan video yang beredar itu menampilkan sejumlah tamu yang duduk di barisan depan acara kuliah umum yang diisi presiden jokowi. riza terlihat duduk sebaris dengan sejumlah tokoh yang diundang, di antaranya adalah anggota dewan pengarah bpip mahfud md, anggota wantimpres sidharto danusubroto, dan kepala bpn sofyan djalil.",
+            "passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya.",
+            "\"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya. meski begitu, ia memastikan bahwa presiden jokowi juga tidak mengetahui adanya kehadiran riza di acara tersebut. ia mengatakan bahwa jokowi hanya menjalankan tugas sebagai pihak yang diundang oleh nasdem dengan kapasitas sebagai presiden untuk memberikan kuliah umum di depan para kader nasdem. \"tapi yang pasti itu acara nasdem, acara orang yang mengundang presiden. tapi saya pastikan presiden tak tahu dia hadir di situ,\" pungkasnya. nama riza chalid muncul di publik dalam kasus \"papa minta saham\" yang melibatkan mantan ketua umum partai golkar setya novanto pada tahun 2015. bersama novanto, suara riza terekam meminta jatah kepada pt freeport indonesia saat bertemu dengan direktur utama pt freeport indonesia, maroef sjamsuddin. permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua.",
+            "permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua. rekaman suara ini menjadi heboh karena novanto membawakan nama presiden jokowi. rekaman ini dibocorkan menteri esdm kala itu, sudirman said, kepada media. riza, yang dimintai keterangan oleh mahkamah kehormatan dewan (mkd) dpr, tak pernah muncul di dpr. jokowi kala itu terlihat marah besar dan meminta agar kasus pencatutan namanya diusut. pengusutan kasus riza oleh kejaksaan pun tidak terdengar kelanjutannya. namun, beberapa hari lalu, riza chalid justru muncul dan hadir bersama jokowi serta sejumlah jajaran menteri dan tokoh nasional di acara yang digagas nasdem."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 187
+            },
+            {
+                "original_id": 187,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 187,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 187,
+                "chunk_id": 2,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "original_id": 187
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "original_id": 187
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 187
+            }
+        ]
+    },
+    "reasoning": null
+}

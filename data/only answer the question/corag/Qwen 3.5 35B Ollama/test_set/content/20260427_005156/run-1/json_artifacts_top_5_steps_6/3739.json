@@ -1,0 +1,142 @@
+{
+    "id": 3739,
+    "date": "2022-12-15",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: pemeriksaan barang kw di bandara paris\n\nKonten Klaim: ini yang membuat saya sangat anti terhadap barang kw. saya merasa malu jika ketahuan membeli barang palsu. ternyata di luar negeri, masalah ini cukup serius, terutama sejak saya mulai mengoleksi sneakers. saya sangat anti terhadap barang kw dan akan memperhatikan setiap detailnya untuk memastikan barang yang saya beli tidak palsu.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Tweets ini menampilkan klaim dari pengguna bernama Andaaa yang menyatakan bahwa pengalaman di luar negeri membuatnya menjadi sangat anti terhadap barang KW dan merasa malu jika ketahuan membeli barang palsu. Narasi ini didukung oleh video TikTok yang menunjukkan kerumunan orang di sebuah bandara, yang dikaitkan dengan pemeriksaan barang palsu yang serius. Teks provokatif yang ditambahkan pada video tersebut berbunyi: \"Gue dapet pengalaman unik asli 😂\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim menyatakan bahwa terdapat prosedur pemeriksaan barang palsu yang ketat di bandara Paris, namun bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada prosedur tersebut karena wewenang bandara hanya terbatas pada pemeriksaan barang berbahaya, bukan orisinalitas barang.",
+    "QA_pairs": [
+        {
+            "question": "Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?",
+            "answer": "Tidak ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris; pemeriksaan yang dilakukan hanya untuk mendeteksi barang berbahaya seperti bahan peledak, bukan untuk memeriksa orisinalitas barang. Klaim mengenai pemeriksaan barang palsu di bandara Paris adalah informasi yang salah karena wewenang tersebut bukan menjadi tanggung jawab pihak bandara."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            424,
+            2017,
+            3739
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 3739,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah unggahan video di platform TikTok yang diunggah oleh pengguna dengan nama akun \"@julioeksport\". Visual menampilkan interior sebuah fasilitas keamanan bandara dengan peralatan inspeksi, termasuk mesin bertuliskan \"leidos\" dan unit pemindai lainnya yang diletakkan di atas troli berwarna merah. Di sisi kanan gambar, terlihat seorang petugas berpakaian seragam putih dan celana hitam berdiri di dekat area pemeriksaan, sementara watermark TikTok terlihat jelas di pojok kanan bawah.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat. berdasarkan hasil penelusuran, alat yang ditampilkan dalam video bukanlah alat deteksi barang kw, melainkan explosive trace detector merek leidos b220. juru bicara kementerian perhubungan, adita irawati, mengatakan bahwa pemeriksaan orisinalitas barang yang dibawa penumpang bukan menjadi wewenang pihak bandara. adita menjelaskan bahwa pemeriksaan di bandara yang dilakukan oleh petugas hanya untuk memeriksa syarat dan ketentuan penerbangan, sebab ada beberapa benda yang berbahaya dan tidak boleh dibawa oleh penumpang pesawat. senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: akun twitter lndmuslitanazir membagikan cuitan yang menyebut adanya pemeriksaan barang kw yang dilakukan di bandara paris, prancis. dalam cuitan tersebut disertai unggahan video, namun pengunggah bukanlah sosok pria yang ada dalam video. narasi dalam video tersebut menyatakan, \"ini nih yang bikin saya anti banget sama barang kw. malu sih kalau ketahuan palsu. plus, ternyata kalau di luar negeri cukup serius, apalagi sejak doyan koleksi sneakers. saya anti banget barang kw, saya bakal perhatiin sedetail-detailnya buat memastikan barang yang saya beli tidak palsu.\" setelah ditelusuri, video tersebut berasal dari akun tiktok julioekspor, namun video aslinya sudah dihapus oleh pemilik akun. dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya. barang-barang yang berbahaya tersebut di antaranya adalah barang yang bersifat mudah terbakar, mudah meledak, beracun, gas bertekanan, hingga barang-barang yang menyerupai senjata. cuitan yang disertai video yang beredar dengan klaim pemeriksaan barang kw di bandara paris adalah informasi yang salah. faktanya, pemeriksaan barang kw bukan merupakan wewenang dari pihak bandara."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 2017,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Republika.co.id pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Judul artikel yang tertera adalah \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\", yang mengacu pada Direktorat Jenderal Imigrasi dan Bandara Soekarno Hatta. Foto ilustrasi di dalam artikel menampilkan suasana pelayanan di salah satu kantor imigrasi dengan petugas dan pengunjung di loket.",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "pada jumat, 20 maret 2015, kepala biro humas ditjen imigrasi kemenkumham, heriyanto, menyebutkan bahwa semua orang tidak akan dipersulit sepanjang mereka telah membawa kelengkapan dokumen yang berlaku dan sah secara hukum. mengenai kasus yang terjadi di bandara soekarno-hatta beberapa waktu lalu, heriyanto menjelaskan bahwa itu merupakan prosedur standar untuk pemeriksaan dalam registrasi. ada nama-nama yang threshold-nya tinggi sehingga mungkin mengalami keterlambatan, namun nama siapapun bisa digunakan asal tidak masuk dalam daftar pencarian. jelas heriyanto, nama-nama yang masuk dalam daftar pencarian berasal dari pusat data keimigrasian yang bersumber dari berbagai instansi berkepentingan, termasuk kepolisian, kementerian keuangan, dan komisi pemberantasan korupsi (kpk). berikut penjelasan lengkap mengenai autogate: 1."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 424,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar yang menampilkan postingan Facebook dari pengguna bernama Idris Hady pada 8 November pukul 00.42, yang berisi kutipan teks dan video, serta artikel berita dari situs web \"Mafindo\" yang dipublikasikan pada Kamis, 27 September 2018. Judul artikel tersebut berbunyi \"Peluk Demonstran yang Kenakan Niqab, Polwan Denmark Diselidiki\" dan menyebutkan lokasi kejadian di Copenhagen. Teks dalam artikel mengutip laporan mengenai seorang polisi wanita (polwan) di Copenhagen yang diselidiki setelah memeluk seorang demonstran wanita yang mengenakan niqab.",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "mereka juga dapat mengenakan denda sebesar usd 160 untuk kasus pelanggaran pertama serta denda hingga usd 1.500 untuk pelanggaran keempat. sumber gambar: mads claus rasmussen, afp/getty images denmark, prancis, belgia, dan beberapa negara eropa lainnya telah mengadopsi langkah-langkah serupa terhadap larangan pemakaian cadar di tempat umum. bahkan, kepolisian prancis sudah menjatuhkan denda kepada seorang perempuan yang menutup seluruh wajahnya, kecuali matanya, di tempat umum. seorang perempuan berusia 27 tahun dikenakan denda sebesar sekitar rp 2 juta atau diwajibkan mengikuti kursus kewarganegaraan dalam waktu satu bulan sejak mendapat sanksi. larangan ini diberlakukan sejak 2011, dan prancis merupakan negara pertama di eropa yang melarang cadar atau burka di tempat umum."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: pemeriksaan barang kw di bandara paris\n\nKonten Klaim: ini yang membuat saya sangat anti terhadap barang kw. saya merasa malu jika ketahuan membeli barang palsu. ternyata di luar negeri, masalah ini cukup serius, terutama sejak saya mulai mengoleksi sneakers. saya sangat anti terhadap barang kw dan akan memperhatikan setiap detailnya untuk memastikan barang yang saya beli tidak palsu.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Tweets ini menampilkan klaim dari pengguna bernama Andaaa yang menyatakan bahwa pengalaman di luar negeri membuatnya menjadi sangat anti terhadap barang KW dan merasa malu jika ketahuan membeli barang palsu. Narasi ini didukung oleh video TikTok yang menunjukkan kerumunan orang di sebuah bandara, yang dikaitkan dengan pemeriksaan barang palsu yang serius. Teks provokatif yang ditambahkan pada video tersebut berbunyi: \"Gue dapet pengalaman unik asli 😂\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2022-12-15\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah unggahan video di platform TikTok yang diunggah oleh pengguna dengan nama akun \"@julioeksport\". Visual menampilkan interior sebuah fasilitas keamanan bandara dengan peralatan inspeksi, termasuk mesin bertuliskan \"leidos\" dan unit pemindai lainnya yang diletakkan di atas troli berwarna merah. Di sisi kanan gambar, terlihat seorang petugas berpakaian seragam putih dan celana hitam berdiri di dekat area pemeriksaan, sementara watermark TikTok terlihat jelas di pojok kanan bawah.\nPotongan Teks Bukti 1:\n[1.2] dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat. berdasarkan hasil penelusuran, alat yang ditampilkan dalam video bukanlah alat deteksi barang kw, melainkan explosive trace detector merek leidos b220. juru bicara kementerian perhubungan, adita irawati, mengatakan bahwa pemeriksaan orisinalitas barang yang dibawa penumpang bukan menjadi wewenang pihak bandara. adita menjelaskan bahwa pemeriksaan di bandara yang dilakukan oleh petugas hanya untuk memeriksa syarat dan ketentuan penerbangan, sebab ada beberapa benda yang berbahaya dan tidak boleh dibawa oleh penumpang pesawat. senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya.\n[1.1] passage: akun twitter lndmuslitanazir membagikan cuitan yang menyebut adanya pemeriksaan barang kw yang dilakukan di bandara paris, prancis. dalam cuitan tersebut disertai unggahan video, namun pengunggah bukanlah sosok pria yang ada dalam video. narasi dalam video tersebut menyatakan, \"ini nih yang bikin saya anti banget sama barang kw. malu sih kalau ketahuan palsu. plus, ternyata kalau di luar negeri cukup serius, apalagi sejak doyan koleksi sneakers. saya anti banget barang kw, saya bakal perhatiin sedetail-detailnya buat memastikan barang yang saya beli tidak palsu.\" setelah ditelusuri, video tersebut berasal dari akun tiktok julioekspor, namun video aslinya sudah dihapus oleh pemilik akun. dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat.\n[1.3] senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya. barang-barang yang berbahaya tersebut di antaranya adalah barang yang bersifat mudah terbakar, mudah meledak, beracun, gas bertekanan, hingga barang-barang yang menyerupai senjata. cuitan yang disertai video yang beredar dengan klaim pemeriksaan barang kw di bandara paris adalah informasi yang salah. faktanya, pemeriksaan barang kw bukan merupakan wewenang dari pihak bandara.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Republika.co.id pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Judul artikel yang tertera adalah \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\", yang mengacu pada Direktorat Jenderal Imigrasi dan Bandara Soekarno Hatta. Foto ilustrasi di dalam artikel menampilkan suasana pelayanan di salah satu kantor imigrasi dengan petugas dan pengunjung di loket.\nPotongan Teks Bukti 2:\n[2.3] pada jumat, 20 maret 2015, kepala biro humas ditjen imigrasi kemenkumham, heriyanto, menyebutkan bahwa semua orang tidak akan dipersulit sepanjang mereka telah membawa kelengkapan dokumen yang berlaku dan sah secara hukum. mengenai kasus yang terjadi di bandara soekarno-hatta beberapa waktu lalu, heriyanto menjelaskan bahwa itu merupakan prosedur standar untuk pemeriksaan dalam registrasi. ada nama-nama yang threshold-nya tinggi sehingga mungkin mengalami keterlambatan, namun nama siapapun bisa digunakan asal tidak masuk dalam daftar pencarian. jelas heriyanto, nama-nama yang masuk dalam daftar pencarian berasal dari pusat data keimigrasian yang bersumber dari berbagai instansi berkepentingan, termasuk kepolisian, kementerian keuangan, dan komisi pemberantasan korupsi (kpk). berikut penjelasan lengkap mengenai autogate: 1.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar yang menampilkan postingan Facebook dari pengguna bernama Idris Hady pada 8 November pukul 00.42, yang berisi kutipan teks dan video, serta artikel berita dari situs web \"Mafindo\" yang dipublikasikan pada Kamis, 27 September 2018. Judul artikel tersebut berbunyi \"Peluk Demonstran yang Kenakan Niqab, Polwan Denmark Diselidiki\" dan menyebutkan lokasi kejadian di Copenhagen. Teks dalam artikel mengutip laporan mengenai seorang polisi wanita (polwan) di Copenhagen yang diselidiki setelah memeluk seorang demonstran wanita yang mengenakan niqab.\nPotongan Teks Bukti 3:\n[3.3] mereka juga dapat mengenakan denda sebesar usd 160 untuk kasus pelanggaran pertama serta denda hingga usd 1.500 untuk pelanggaran keempat. sumber gambar: mads claus rasmussen, afp/getty images denmark, prancis, belgia, dan beberapa negara eropa lainnya telah mengadopsi langkah-langkah serupa terhadap larangan pemakaian cadar di tempat umum. bahkan, kepolisian prancis sudah menjatuhkan denda kepada seorang perempuan yang menutup seluruh wajahnya, kecuali matanya, di tempat umum. seorang perempuan berusia 27 tahun dikenakan denda sebesar sekitar rp 2 juta atau diwajibkan mengikuti kursus kewarganegaraan dalam waktu satu bulan sejak mendapat sanksi. larangan ini diberlakukan sejak 2011, dan prancis merupakan negara pertama di eropa yang melarang cadar atau burka di tempat umum.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris; pemeriksaan yang dilakukan hanya untuk mendeteksi barang berbahaya seperti bahan peledak, bukan untuk memeriksa orisinalitas barang. Klaim mengenai pemeriksaan barang palsu di bandara Paris adalah informasi yang salah karena wewenang tersebut bukan menjadi tanggung jawab pihak bandara."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: pemeriksaan barang kw di bandara paris\n\nKonten Klaim: ini yang membuat saya sangat anti terhadap barang kw. saya merasa malu jika ketahuan membeli barang palsu. ternyata di luar negeri, masalah ini cukup serius, terutama sejak saya mulai mengoleksi sneakers. saya sangat anti terhadap barang kw dan akan memperhatikan setiap detailnya untuk memastikan barang yang saya beli tidak palsu.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Tweets ini menampilkan klaim dari pengguna bernama Andaaa yang menyatakan bahwa pengalaman di luar negeri membuatnya menjadi sangat anti terhadap barang KW dan merasa malu jika ketahuan membeli barang palsu. Narasi ini didukung oleh video TikTok yang menunjukkan kerumunan orang di sebuah bandara, yang dikaitkan dengan pemeriksaan barang palsu yang serius. Teks provokatif yang ditambahkan pada video tersebut berbunyi: \"Gue dapet pengalaman unik asli 😂\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?', 'Tidak ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris; pemeriksaan yang dilakukan hanya untuk mendeteksi barang berbahaya seperti bahan peledak, bukan untuk memeriksa orisinalitas barang. Klaim mengenai pemeriksaan barang palsu di bandara Paris adalah informasi yang salah karena wewenang tersebut bukan menjadi tanggung jawab pihak bandara.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2022-12-15\n\n\n<claim>\nKlaim Teks: pemeriksaan barang kw di bandara paris\n\nKonten Klaim: ini yang membuat saya sangat anti terhadap barang kw. saya merasa malu jika ketahuan membeli barang palsu. ternyata di luar negeri, masalah ini cukup serius, terutama sejak saya mulai mengoleksi sneakers. saya sangat anti terhadap barang kw dan akan memperhatikan setiap detailnya untuk memastikan barang yang saya beli tidak palsu.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Tweets ini menampilkan klaim dari pengguna bernama Andaaa yang menyatakan bahwa pengalaman di luar negeri membuatnya menjadi sangat anti terhadap barang KW dan merasa malu jika ketahuan membeli barang palsu. Narasi ini didukung oleh video TikTok yang menunjukkan kerumunan orang di sebuah bandara, yang dikaitkan dengan pemeriksaan barang palsu yang serius. Teks provokatif yang ditambahkan pada video tersebut berbunyi: \"Gue dapet pengalaman unik asli 😂\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris?\nAnswer 1: Tidak ada prosedur pemeriksaan barang palsu yang ketat di bandara Paris; pemeriksaan yang dilakukan hanya untuk mendeteksi barang berbahaya seperti bahan peledak, bukan untuk memeriksa orisinalitas barang. Klaim mengenai pemeriksaan barang palsu di bandara Paris adalah informasi yang salah karena wewenang tersebut bukan menjadi tanggung jawab pihak bandara.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim menyatakan bahwa terdapat prosedur pemeriksaan barang palsu yang ketat di bandara Paris, namun bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada prosedur tersebut karena wewenang bandara hanya terbatas pada pemeriksaan barang berbahaya, bukan orisinalitas barang."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "aa332483-b49a-4af0-8880-c8c0698af069",
+            "2ccfaa16-3e8b-412c-87e5-6efbaffd630e",
+            "cd0a7649-02f2-4f52-832f-e09eb9d81bc3"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: akun twitter lndmuslitanazir membagikan cuitan yang menyebut adanya pemeriksaan barang kw yang dilakukan di bandara paris, prancis. dalam cuitan tersebut disertai unggahan video, namun pengunggah bukanlah sosok pria yang ada dalam video. narasi dalam video tersebut menyatakan, \"ini nih yang bikin saya anti banget sama barang kw. malu sih kalau ketahuan palsu. plus, ternyata kalau di luar negeri cukup serius, apalagi sejak doyan koleksi sneakers. saya anti banget barang kw, saya bakal perhatiin sedetail-detailnya buat memastikan barang yang saya beli tidak palsu.\" setelah ditelusuri, video tersebut berasal dari akun tiktok julioekspor, namun video aslinya sudah dihapus oleh pemilik akun. dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat.",
+            "dalam video disebutkan bahwa setiap tas yang masuk di bandara paris akan dicek dengan menggunakan metode scan dan akan dideteksi menggunakan sebuah alat. berdasarkan hasil penelusuran, alat yang ditampilkan dalam video bukanlah alat deteksi barang kw, melainkan explosive trace detector merek leidos b220. juru bicara kementerian perhubungan, adita irawati, mengatakan bahwa pemeriksaan orisinalitas barang yang dibawa penumpang bukan menjadi wewenang pihak bandara. adita menjelaskan bahwa pemeriksaan di bandara yang dilakukan oleh petugas hanya untuk memeriksa syarat dan ketentuan penerbangan, sebab ada beberapa benda yang berbahaya dan tidak boleh dibawa oleh penumpang pesawat. senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya.",
+            "senada dengan adita, pengamat penerbangan alvin lie juga mengatakan bahwa pengecekan dilakukan untuk memeriksa adanya barang-barang berbahaya. barang-barang yang berbahaya tersebut di antaranya adalah barang yang bersifat mudah terbakar, mudah meledak, beracun, gas bertekanan, hingga barang-barang yang menyerupai senjata. cuitan yang disertai video yang beredar dengan klaim pemeriksaan barang kw di bandara paris adalah informasi yang salah. faktanya, pemeriksaan barang kw bukan merupakan wewenang dari pihak bandara."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 3739
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 3739
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 3739,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

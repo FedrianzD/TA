@@ -1,0 +1,260 @@
+{
+    "id": 25,
+    "date": "2018-10-02",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: pesindo adalah organisasi yang berafiliasi dengan partai komunis indonesia (pki).\n\nKonten Klaim: surat kabar pesindo, yang merupakan organ partai komunis indonesia, berfokus pada kerja, kerja, dan kerja.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter yang memuat klaim mengenai hubungan antara surat kabar Pesindo dan Partai Komunis Indonesia (PKI). Narasi utama disajikan dalam teks besar yang menyatakan \"Suratkabar Pesindo (Organ PKI) : Bekerdja, Bekerdja, Bekerdja\" dan \"Versi low 'Kerja, Kerja dan Kerja'\". Di bawah teks tersebut, terdapat gambar dokumen koran lama dengan judul utama \"Bekerdja, Bekerdja, Bekerdja.\"\n",
+    "explanation": "Bukti secara eksplisit menyatakan bahwa Pesindo dan PKI tidak saling terkait, meskipun Pesindo pernah menyatakan bahwa PKI adalah satu-satunya partai yang mampu memimpin revolusi, dan Pesindo berhaluan sosialis bukan komunis, sehingga klaim bahwa Pesindo adalah organ PKI adalah tidak akurat.",
+    "retrieved_original_ids": [
+        25
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 25,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/25_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017 dengan judul \"Jejak Pesindo Dalam Revolusi\". Artikel tersebut memuat kutipan teks yang menyebutkan \"Pesindo bernasib tragis karena dikaitkan Peristiwa Madiun 1948\" dan menyertakan gambar sampul buku berjudul \"PESINDO PEMUDA SOSIALIS INDONESIA 1945-1950\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial. tujuannya memperteguh negara republik indonesia berdasarkan masyarakat sosialistis. pendeknya, pesindo ingin menggalang masyarakat sosialistis. selain ormas yang sudah disebutkan, juga berdiri beberapa ormas pemuda lainnya seperti angkatan muda kereta api (amka), angkatan muda gas dan listrik (amgl), angkatan muda pos telepon dan tilgrap (amptt), angkatan muda guru (amg), dan lain-lain. sedangkan kaum wanita bergabung dalam organisasi sendiri dengan nama persatuan pemuda putri indonesia (pppi), yang salah satu pemimpinnya adalah nyonya harkristuti subandrio. para pemuda yang berlatar belakang agama seperti islam mengorganisasi diri dalam gerakan pemuda islam indonesia (gpii), sementara pemuda kristen menyatukan diri dalam persatuan pemuda kristen indonesia (ppki)."
+                },
+                {
+                    "chunk_id": "1.12",
+                    "text_content": "pesindo juga mendirikan kursus bahasa prancis di surakarta pada 1 desember 1946. norman sendiri adalah cucu fransisca fanggidaej, salah satu pimpinan pesindo waktu itu. ia mengatakan pesindo tidak berada di bawah salah satu partai politik, tetapi pernah menyampaikan pernyataan resmi bahwa satu-satunya organisasi politik yang mampu memimpin revolusi indonesia adalah partai komunis indonesia (pki). pernyataan itu agak mengherankan, sebab pesindo dan pki tidak saling terkait. ditambah lagi, pesindo berhaluan sosialis, bukan komunis. itu sebabnya pesindo sejak awal dirancang sebagai organisasi pemuda yang bisa merangkul seluruh organisasi pemuda lain, semacam front nasional di bawah pengaruh amir sjarifuddin. melihat pernyataan pesindo yang demikian, norman mencoba mengaitkannya dengan amir sjarifuddin harahap. sosok ini dikenal sebagai tokoh gerakan rakyat indonesia (gerindo). ia pernah ditangkap dan diinterogasi polisi hindia belanda pada 1940-an."
+                },
+                {
+                    "chunk_id": "1.9",
+                    "text_content": "selain menerbitkan majalah revolusioner, pesindo juga menerbitkan koran \"bintang poetri\", \"suara pemuda\", \"keadilan\", serta \"penghela rakyat\". majalah revolusioner misalnya berisi kumpulan tulisan para tokoh-tokoh pesindo serta berita keorganisasian seperti perubahan ad/art dan pergantian pimpinan dalam kongres-kongres pesindo, serta propaganda yang fungsinya untuk membangkitkan semangat kepemudaan dalam konteks zaman itu. norman membenarkan pernyataan supeno soal pesindo sebagai ormas pemuda terbesar dan terkuat di masanya. sejak pertama kali berdiri hingga 1947, jumlah keanggotaan pesindo mencapai kira-kira lebih dari 300 ribu orang. namun, jumlah ini merosot menjadi 100 ribu pada februari 1948."
+                },
+                {
+                    "chunk_id": "1.16",
+                    "text_content": "karena ini pula, amir mampu membangun jaringan antifasis sebelum jepang mendarat di hindia belanda. setelah proklamasi, amir dijadikan sebagai menteri penerangan ri. melalui jabatannya ini, amir berupaya mengkonsolidasikan pengaruhnya terhadap kaum pemuda yang sempat surut ketika ia berada di penjara. faktor inilah, kata norman, yang membuat amir punya kedekatan dengan pesindo. itu sebabnya dalam struktur organisasi pesindo, amir duduk sebagai ketua dewan penasihat politik pesindo. setelah itu, semua sepak terjang pesindo tergambarkan dalam sikap politiknya yang tetap setia mendukung pemerintahan yang sah untuk menjaga kestabilan pemerintahan dan memastikan tetap berada di jalan undang-undang dasar. sikap demikian selalu diusung pesindo dari awal hingga dibubarkannya ormas pemuda tersebut. mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "supeno, yang kelak menjadi pimpinan pesindo, menyinggung soal kemunculan berbagai ormas pemuda setelah pembacaan proklamasi di jakarta. misalnya, muncul angkatan pemuda indonesia (api) di jawa tengah dan angkatan muda republik indonesia (amri) yang berpusat di semarang. salah satu pendiri amri adalah s. karno, yang nantinya akan menjadi tokoh pki, menjadi residen semarang, dan gugur dalam peristiwa madiun 1948. di yogyakarta, berdiri gerakan pemuda republik indonesia (gerpri) di bawah pimpinan s. lagiono. di jawa timur, berdiri pemuda republik indonesia (pri) dengan beberapa tokoh seperti sumarsono, bambang kaslan, dan ruslan widjajasastra. menurut supeno, umumnya asas dan tujuan ormas pemuda nyaris serupa: revolusioner, antikolonialisme, dan antifasisme. karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "dbb14e56-ee39-48f7-ba99-c20f9df2b839",
+            "66fc1d6c-3674-4ff6-8850-aaa28d87dca8",
+            "38fcc028-661c-4f9b-b033-bee5e00c2779",
+            "6ab23c38-c73b-492e-9417-21bf6bed6d61",
+            "4ab1c802-28ab-491b-86ef-cb1af004e549",
+            "19ea0872-7c39-49c0-949e-500e12ffa4d4",
+            "5a190b0a-9201-4455-bde0-dfdd2e2d5b9d",
+            "b902d653-5483-4ad1-9b4a-0fdad46b5b9d",
+            "ed3cd1c2-8dc6-4422-85f3-14ecf454dff7",
+            "365e4d37-fdf1-4e12-b982-e845e07c2d71",
+            "d9129116-0f7b-454f-8e0d-1d448661d1b7",
+            "00f270cf-f1de-4ce6-89ac-7c1151c3d881",
+            "29a09cfa-aad3-42bf-af1b-ef0f252e89f7",
+            "da0ab608-66ab-47fd-9987-714808350aa1",
+            "56f0b529-c446-4af5-9b19-0b67673c416f",
+            "afba2be7-5b51-4e89-9999-9957bcf602e8",
+            "d3838332-4b0e-44bb-90a6-3f8abf826526",
+            "33c9343f-1e8b-48a2-8a2c-e961a42a2c62",
+            "6cbff866-a88e-4ffd-bbd2-7010bdcad16c",
+            "68f4659a-f370-4844-8766-63ef2ccefde8"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tercatat sebagai organisasi kemasyarakatan pemuda terbesar di masanya, pesindo bernasib tragis karena dikaitkan dengan peristiwa madiun 1948. bagaimanapun, jejak pesindo pernah mewarnai sejarah republik indonesia. koran sulindo menceritakan sejarah perjuangan dalam mempertahankan republik dari kaum kolonialis tanpa menyinggung pemuda sosialis indonesia, yang rasanya kurang tepat. organisasi kemasyarakatan ini berperan aktif ketika revolusi fisik periode 1945 hingga 1949 sedang bergelora, tetapi tak banyak yang mengungkap kisahnya. mungkin orang-orang takut karena pesindo selalu dikaitkan dengan peristiwa madiun affair di tahun 1948. setelah itu, terutama di masa orde baru, pesindo mendapat stempel merah sebagai ormas yang memiliki kecenderungan sebagai pemberontak. pada masa rezim soeharto, jejak pesindo seakan dihapus dari sejarah indonesia.",
+            "pada masa rezim soeharto, jejak pesindo seakan dihapus dari sejarah indonesia. beruntung, sebuah penelitian yang kemudian dibukukan berjudul \"pemuda sosialis indonesia 1945-1950\" terbit tahun 2016 mendokumentasikan jejak ormas pemuda tersebut. buku ini boleh jadi yang pertama membahas organisasi pemuda terbesar di masa revolusi indonesia, sehingga menarik untuk mengikuti sejarahnya dan bagaimana sesungguhnya awal mula berdirinya ormas yang digawangi wikana, sudisman, djalaloeddin, jusuf nasution, djokosoedjono, ruslan widjajasastra, dan krissubanu. dalam buku \"sejarah singkat gerakan rakyat untuk kebebasan\" terbitan 1982, supeno bercerita bahwa pada tanggal 6-10 november 1945 dilangsungkan kongres pemuda yang pertama setelah indonesia merdeka. kongres ini diselenggarakan di balai mataram, yogyakarta, yang di masa kolonial disebut societeit mataram. supeno, yang kelak menjadi pimpinan pesindo, menyinggung soal kemunculan berbagai ormas pemuda setelah pembacaan proklamasi di jakarta.",
+            "supeno, yang kelak menjadi pimpinan pesindo, menyinggung soal kemunculan berbagai ormas pemuda setelah pembacaan proklamasi di jakarta. misalnya, muncul angkatan pemuda indonesia (api) di jawa tengah dan angkatan muda republik indonesia (amri) yang berpusat di semarang. salah satu pendiri amri adalah s. karno, yang nantinya akan menjadi tokoh pki, menjadi residen semarang, dan gugur dalam peristiwa madiun 1948. di yogyakarta, berdiri gerakan pemuda republik indonesia (gerpri) di bawah pimpinan s. lagiono. di jawa timur, berdiri pemuda republik indonesia (pri) dengan beberapa tokoh seperti sumarsono, bambang kaslan, dan ruslan widjajasastra. menurut supeno, umumnya asas dan tujuan ormas pemuda nyaris serupa: revolusioner, antikolonialisme, dan antifasisme. karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial.",
+            "karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial. tujuannya memperteguh negara republik indonesia berdasarkan masyarakat sosialistis. pendeknya, pesindo ingin menggalang masyarakat sosialistis. selain ormas yang sudah disebutkan, juga berdiri beberapa ormas pemuda lainnya seperti angkatan muda kereta api (amka), angkatan muda gas dan listrik (amgl), angkatan muda pos telepon dan tilgrap (amptt), angkatan muda guru (amg), dan lain-lain. sedangkan kaum wanita bergabung dalam organisasi sendiri dengan nama persatuan pemuda putri indonesia (pppi), yang salah satu pemimpinnya adalah nyonya harkristuti subandrio. para pemuda yang berlatar belakang agama seperti islam mengorganisasi diri dalam gerakan pemuda islam indonesia (gpii), sementara pemuda kristen menyatukan diri dalam persatuan pemuda kristen indonesia (ppki).",
+            "barisan pelopor yang berdiri pada zaman jepang berubah menjadi barisan banteng dan bermarkas di surakarta. pemuda-pemuda di luar jawa juga membentuk organisasi mereka seperti pemuda indonesia maluku (pim), kebaktian rakyat indonesia sulawesi (kris), dan lain-lain. kongres pemuda yogyakarta yang bersejarah itu, kata supeno, melahirkan dua organisasi yang ikut memainkan peranan dalam revolusi. pertama, melahirkan pesindo yang merupakan gabungan dari api, amri, gerpri, pri, amka, amptt, dan amgl. pesindo disebut menjadi ormas terbesar dan terkuat dalam hal persenjataan. pesindo juga menjadi anggota gabungan pemuda demokratis sedunia (wfdy) dan menjalin hubungan yang erat dengan organisasi pemuda belanda, algemene nederlandse jeugd vereniging, serta liga pemuda eureka (eureka youth league) australia. kedua, kongres pemuda juga melahirkan satu badan federasi dengan nama badan kongres pemuda republik indonesia (bkpri).",
+            "kedua, kongres pemuda juga melahirkan satu badan federasi dengan nama badan kongres pemuda republik indonesia (bkpri). badan ini terdiri atas ikatan pelajar indonesia (ipi), persatuan pemuda putri indonesia (pppi), barisan banteng, kris, pim, gpii, angkatan muda kalimantan (amk), angkatan muda pembangunan (amp), pesindo, dan 14 organisasi pemuda lainnya. badan tertinggi dalam bkpri adalah rapat presidium yang diwakili oleh semua anggota. untuk melaksanakan keputusan presidium, maka dibentuk dua badan eksekutif, yakni dewan pekerja pembangunan di bawah wikana dan dewan pekerja perjuangan di bawah sumarsono. badan eksekutif di bawah wikana mulanya berpusat di jakarta. seiring dengan pindahnya ibu kota republik ke yogyakarta, maka badan ini juga ikut pindah, sementara badan eksekutif di bawah sumarsono bermarkas di madiun. sesuai dengan situasi dan suasana ketika itu, badan yang paling menonjol adalah dewan pekerja perjuangan.",
+            "sesuai dengan situasi dan suasana ketika itu, badan yang paling menonjol adalah dewan pekerja perjuangan. badan ini juga memiliki pemancar radio sendiri yang dinamai gelora pemuda. juga terdapat radio pesindo jawa barat dan radio pesindo jawa tengah. kedua radio ini kemudian bekerja sama dengan radio gelora pemuda sebagai alat untuk berpropaganda. melalui wayang dalam bentuknya yang baru, ia tidak mengambil cerita pewayangan mahabharata atau ramayana, melainkan dari perjuangan kemerdekaan rakyat indonesia. wayang-wayangnya menggambarkan tokoh-tokoh perjuangan dengan kehidupan mereka sehari-hari. salah satu bukti hasil perjuangan bkpri adalah menetapkan pertempuran surabaya pada 10 november 1945 sebagai hari pahlawan. bkpri juga menjadi anggota gabungan pemuda demokratis sedunia (gpds), sehingga bkpri mempunyai hubungan dengan gerakan pemuda progresif di seluruh dunia. itu sebabnya bkpri selalu hadir dalam festival pemuda sedunia yang diselenggarakan oleh gpds.",
+            "itu sebabnya bkpri selalu hadir dalam festival pemuda sedunia yang diselenggarakan oleh gpds. maka ketika konferensi pemuda asia di kalkuta, india, diselenggarakan pada februari 1948 atas prakarsa gpds dan international union of students (ius), bkpri berhasil mengirimkan suatu delegasi. sementara itu, menurut norman joshua soelias dalam buku \"pemuda sosialis indonesia 1945-1950\", di samping radio dan perjuangan bersenjata, pesindo juga memiliki badan penerangan yang bertugas menerbitkan selebaran dan pamflet yang berisi advokasi serta propaganda yang berkaitan dengan perjuangan pemuda pada saat itu. selain menerbitkan majalah revolusioner, pesindo juga menerbitkan koran \"bintang poetri\", \"suara pemuda\", \"keadilan\", serta \"penghela rakyat\".",
+            "selain menerbitkan majalah revolusioner, pesindo juga menerbitkan koran \"bintang poetri\", \"suara pemuda\", \"keadilan\", serta \"penghela rakyat\". majalah revolusioner misalnya berisi kumpulan tulisan para tokoh-tokoh pesindo serta berita keorganisasian seperti perubahan ad/art dan pergantian pimpinan dalam kongres-kongres pesindo, serta propaganda yang fungsinya untuk membangkitkan semangat kepemudaan dalam konteks zaman itu. norman membenarkan pernyataan supeno soal pesindo sebagai ormas pemuda terbesar dan terkuat di masanya. sejak pertama kali berdiri hingga 1947, jumlah keanggotaan pesindo mencapai kira-kira lebih dari 300 ribu orang. namun, jumlah ini merosot menjadi 100 ribu pada februari 1948.",
+            "sejak pertama kali berdiri hingga 1947, jumlah keanggotaan pesindo mencapai kira-kira lebih dari 300 ribu orang. namun, jumlah ini merosot menjadi 100 ribu pada februari 1948. pada kongres pesindo i yang diadakan pada 11 november 1945 di bawah pimpinan chairul saleh, pesindo memiliki perwakilan dari jakarta, bogor, priangan, banten, cirebon, pekalongan, semarang, banyumas, kedu, mataram, surakarta, pati, bojonegoro, madiun, kediri, surabaya, malang, besuki, madura, sunda kecil, palembang, bengkulu, lampung, dan kalimantan. dalam perkembangannya, identitas pesindo mencapai sumatra dan mampu memengaruhi para pemuda di aceh, sumatra utara, tapanuli, serta sumatra timur. namun, mereka tidak memiliki korespondensi langsung dengan pesindo di jawa. dapat dikatakan bahwa para pemuda sumatra mengadopsi identitas pesindo hanya sebagai sebuah identitas umum.",
+            "namun, mereka tidak memiliki korespondensi langsung dengan pesindo di jawa. dapat dikatakan bahwa para pemuda sumatra mengadopsi identitas pesindo hanya sebagai sebuah identitas umum. tidak hanya berjuang lewat senjata, pesindo juga memiliki perhatian besar dalam bidang sosial, antara lain bidang pendidikan, budaya, serta memberi bantuan kepada masyarakat. kegiatan pesindo dalam bidang pendidikan dan kebudayaan salah satunya adalah mendirikan sekolah-sekolah di berbagai wilayah republik itu. misalnya, terwujud lewat pendirian sekolah menengah proletar di magelang pada 15 november 1945, juga mendirikan sekolah menengah putri di pematang siantar pada 19 februari 1947. pesindo juga mendirikan kursus bahasa prancis di surakarta pada 1 desember 1946. norman sendiri adalah cucu fransisca fanggidaej, salah satu pimpinan pesindo waktu itu.",
+            "pesindo juga mendirikan kursus bahasa prancis di surakarta pada 1 desember 1946. norman sendiri adalah cucu fransisca fanggidaej, salah satu pimpinan pesindo waktu itu. ia mengatakan pesindo tidak berada di bawah salah satu partai politik, tetapi pernah menyampaikan pernyataan resmi bahwa satu-satunya organisasi politik yang mampu memimpin revolusi indonesia adalah partai komunis indonesia (pki). pernyataan itu agak mengherankan, sebab pesindo dan pki tidak saling terkait. ditambah lagi, pesindo berhaluan sosialis, bukan komunis. itu sebabnya pesindo sejak awal dirancang sebagai organisasi pemuda yang bisa merangkul seluruh organisasi pemuda lain, semacam front nasional di bawah pengaruh amir sjarifuddin. melihat pernyataan pesindo yang demikian, norman mencoba mengaitkannya dengan amir sjarifuddin harahap. sosok ini dikenal sebagai tokoh gerakan rakyat indonesia (gerindo). ia pernah ditangkap dan diinterogasi polisi hindia belanda pada 1940-an.",
+            "sosok ini dikenal sebagai tokoh gerakan rakyat indonesia (gerindo). ia pernah ditangkap dan diinterogasi polisi hindia belanda pada 1940-an. pada saat yang sama, ia bekerja di departemen perekonomian pemerintahan hindia belanda. amir mendapat uang sebesar 25 ribu gulden dari charles van der plass untuk membangun kekuatan antifasis di hindia belanda. dalam kenyataannya, kerja sama menghadapi fasisme tidak berjalan lama, sebab pemerintah kolonial hindia belanda menyerah kepada jepang pada tanggal 8 maret 1942. lewat dana yang diterimanya dari van der plass, amir berhasil membangun jaringan bawah tanah antifasis. ia bertemu dengan berbagai tokoh seperti wikana, krissubanu, djokosoedjono, ruslan widjajasastra, dan soemarsono. gerakan ini kemudian berhasil dicium polisi rahasia jepang bernama kenpeitai, sehingga amir ditangkap bersama kelompoknya pada 1943.",
+            "gerakan ini kemudian berhasil dicium polisi rahasia jepang bernama kenpeitai, sehingga amir ditangkap bersama kelompoknya pada 1943. ia kemudian divonis hukuman mati, walau hukumannya kemudian dianulir menjadi hukuman seumur hidup setelah campur tangan soekarno dan hatta. perkenalan amir dengan marxisme-leninisme sesungguhnya ketika ia sedang menempuh pendidikannya di negeri belanda antara 1921 hingga 1927. ia sempat menjadi anggota perhimpunan indonesia (pi). di sini, amir bertemu dengan semaun, salah satu pimpinan pki yang dibuang ke belanda. dari semaun, amir dan kader-kader pi mendapat gemblengan marxisme-leninisme. kegagalan pemberontakan nasional pertama yang dipimpin pki pada 1926-1927 juga berdampak terhadap amir. ia kemudian memilih untuk tidak menyelesaikan pendidikannya di negeri belanda, dan pada pertengahan 1927, ia pulang ke hindia belanda. semaun berpesan kepadanya untuk kembali membantu sisa-sisa aktivis partai yang luput dari penangkapan.",
+            "semaun berpesan kepadanya untuk kembali membantu sisa-sisa aktivis partai yang luput dari penangkapan. amir juga pernah ditangkap karena tulisannya yang memerahkan telinga penguasa kolonial. akibatnya, ia dipenjara selama 15 tahun. sekeluarnya dari penjara pada 1935, musso, kader senior pki, pulang ke hindia belanda setelah delapan tahun di moskow. ia tiba di surabaya dan membangun kembali pki, dan amir turut dalam kegiatan itu. kader-kader partai diminta memasuki, memengaruhi, dan memimpin organisasi-organisasi sosial politik untuk berjuang merebut kemerdekaan indonesia. setelah proklamasi kemerdekaan, tidak banyak yang tahu bahwa amir telah menjadi anggota pki ilegal yang ada di indonesia sejak 1935. karena ini pula, amir mampu membangun jaringan antifasis sebelum jepang mendarat di hindia belanda. setelah proklamasi, amir dijadikan sebagai menteri penerangan ri.",
+            "karena ini pula, amir mampu membangun jaringan antifasis sebelum jepang mendarat di hindia belanda. setelah proklamasi, amir dijadikan sebagai menteri penerangan ri. melalui jabatannya ini, amir berupaya mengkonsolidasikan pengaruhnya terhadap kaum pemuda yang sempat surut ketika ia berada di penjara. faktor inilah, kata norman, yang membuat amir punya kedekatan dengan pesindo. itu sebabnya dalam struktur organisasi pesindo, amir duduk sebagai ketua dewan penasihat politik pesindo. setelah itu, semua sepak terjang pesindo tergambarkan dalam sikap politiknya yang tetap setia mendukung pemerintahan yang sah untuk menjaga kestabilan pemerintahan dan memastikan tetap berada di jalan undang-undang dasar. sikap demikian selalu diusung pesindo dari awal hingga dibubarkannya ormas pemuda tersebut. mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna.",
+            "mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna. keputusan ini dianggap tepat karena sejalan dengan sikap politik pesindo yang mengusung stabilisasi pemerintahan melalui oposisi korektif dan konstruktif. perkembangan politik pada waktu itu membuat pp menentang segala bentuk perundingan dengan pihak belanda dan sekutunya. melihat hal ini, pesindo beranggapan tindakan pp itu tidak lagi sebagai hal yang konstruktif. pimpinan pesindo menyadari tindakan pp justru bisa menggoyahkan pemerintahan, sikap yang tidak sesuai dengan cita-cita politik pesindo. karena itu, tepatnya pada maret 1946, pesindo memutuskan pisah dengan pp. pesindo lantas menarik perwakilannya dari pp. setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis.",
+            "setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis. norman mengatakan pesindo bernasib tragis setelah membaktikan diri sepenuhnya kepada republik. kemunduran nyata dialami ormas ini dimulai dari 1947 hingga 1948. ketika itu, pesindo yang berada di federasi politik sayap kiri mendukung kabinet amir sjarifuddin. pesindo ikut mengalami pukulan setelah amir sjarifuddin menandatangani perjanjian renville. ketika amir mundur dari kursi perdana menteri dan digantikan kabinet hatta, sayap kiri memilih menjadi oposisi pemerintahan hatta. pada era hatta, sayap kiri, khususnya pesindo, mengalami tekanan dari hatta dengan program reorganisasi rasionalisasi (rera), program yang memicu ketegangan. ini memuncak pada bulan juli hingga agustus 1948.",
+            "ini memuncak pada bulan juli hingga agustus 1948. sayap kiri yang berubah nama menjadi front demokrasi rakyat (fdr) menjadi garda terdepan dalam pemogokan buruh perkebunan kapas dan pabrik-pabrik di delanggu. kemudian, pada 2 juli 1948, terjadi pembunuhan terhadap kolonel sutarto, komandan divisi iv panembahan senopati di surakarta. dari semua kejadian yang disebut sebagai tindakan provokasi itu, memuncak pada 18 september 1948, yang kita kenal sebagai peristiwa madiun. peristiwa ini menjadi titik awal kejatuhan pesindo. setelah peristiwa itu, tokoh-tokoh fdr dan pesindo ditangkap. musso tewas dalam sebuah penyergapan, sedangkan amir termasuk yang ditangkap dan akhirnya ditembak mati. bkpri menskors keanggotaan pesindo, meski kemudian ormas ini tidak menjadi organisasi terlarang. setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat.",
+            "setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat. perjalanan sejarah pesindo yang berliku, bahkan mendapat cap atau stigma negatif, itu tidak serta merta menghilangkan perannya dalam revolusi. sebagaimana dengan sikap politiknya, ormas ini hingga akhir usianya membaktikan diri menjaga kestabilan pemerintahan. dengan begitu, pesindo sebagai golongan kiri pernah memberi dan mewarnai perjalanan republik untuk mewujudkan kedaulatan rakyat. kristian ginting, emir moeis, politikus senior, dan pegiat pendidikan memberikan kuliah umum di universitas mulawarman."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "original_id": 25
+            },
+            {
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "original_id": 25,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 25,
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "25_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "original_id": 25,
+                "chunk_id": 6,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 7,
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 8
+            },
+            {
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 9,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 10,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 25
+            },
+            {
+                "chunk_id": 11,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "original_id": 25
+            },
+            {
+                "original_id": 25,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 12
+            },
+            {
+                "original_id": 25,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 13
+            },
+            {
+                "original_id": 25,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 14
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 25,
+                "chunk_id": 15,
+                "picture2_path": [
+                    "25_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "original_id": 25,
+                "evidence_id": 1,
+                "chunk_id": 16
+            },
+            {
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 17,
+                "original_id": 25,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 18,
+                "original_id": 25
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 19,
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 25,
+                "picture2_path": [
+                    "25_picture2.png"
+                ],
+                "chunk_id": 20
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-10-02\n\n\n<claim>\nKlaim Teks: pesindo adalah organisasi yang berafiliasi dengan partai komunis indonesia (pki).\n\nKonten Klaim: surat kabar pesindo, yang merupakan organ partai komunis indonesia, berfokus pada kerja, kerja, dan kerja.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter yang memuat klaim mengenai hubungan antara surat kabar Pesindo dan Partai Komunis Indonesia (PKI). Narasi utama disajikan dalam teks besar yang menyatakan \"Suratkabar Pesindo (Organ PKI) : Bekerdja, Bekerdja, Bekerdja\" dan \"Versi low 'Kerja, Kerja dan Kerja'\". Di bawah teks tersebut, terdapat gambar dokumen koran lama dengan judul utama \"Bekerdja, Bekerdja, Bekerdja.\"\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017 dengan judul \"Jejak Pesindo Dalam Revolusi\". Artikel tersebut memuat kutipan teks yang menyebutkan \"Pesindo bernasib tragis karena dikaitkan Peristiwa Madiun 1948\" dan menyertakan gambar sampul buku berjudul \"PESINDO PEMUDA SOSIALIS INDONESIA 1945-1950\".\nPotongan Teks Bukti 1:\n[1.4] karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial. tujuannya memperteguh negara republik indonesia berdasarkan masyarakat sosialistis. pendeknya, pesindo ingin menggalang masyarakat sosialistis. selain ormas yang sudah disebutkan, juga berdiri beberapa ormas pemuda lainnya seperti angkatan muda kereta api (amka), angkatan muda gas dan listrik (amgl), angkatan muda pos telepon dan tilgrap (amptt), angkatan muda guru (amg), dan lain-lain. sedangkan kaum wanita bergabung dalam organisasi sendiri dengan nama persatuan pemuda putri indonesia (pppi), yang salah satu pemimpinnya adalah nyonya harkristuti subandrio. para pemuda yang berlatar belakang agama seperti islam mengorganisasi diri dalam gerakan pemuda islam indonesia (gpii), sementara pemuda kristen menyatukan diri dalam persatuan pemuda kristen indonesia (ppki).\n[1.12] pesindo juga mendirikan kursus bahasa prancis di surakarta pada 1 desember 1946. norman sendiri adalah cucu fransisca fanggidaej, salah satu pimpinan pesindo waktu itu. ia mengatakan pesindo tidak berada di bawah salah satu partai politik, tetapi pernah menyampaikan pernyataan resmi bahwa satu-satunya organisasi politik yang mampu memimpin revolusi indonesia adalah partai komunis indonesia (pki). pernyataan itu agak mengherankan, sebab pesindo dan pki tidak saling terkait. ditambah lagi, pesindo berhaluan sosialis, bukan komunis. itu sebabnya pesindo sejak awal dirancang sebagai organisasi pemuda yang bisa merangkul seluruh organisasi pemuda lain, semacam front nasional di bawah pengaruh amir sjarifuddin. melihat pernyataan pesindo yang demikian, norman mencoba mengaitkannya dengan amir sjarifuddin harahap. sosok ini dikenal sebagai tokoh gerakan rakyat indonesia (gerindo). ia pernah ditangkap dan diinterogasi polisi hindia belanda pada 1940-an.\n[1.9] selain menerbitkan majalah revolusioner, pesindo juga menerbitkan koran \"bintang poetri\", \"suara pemuda\", \"keadilan\", serta \"penghela rakyat\". majalah revolusioner misalnya berisi kumpulan tulisan para tokoh-tokoh pesindo serta berita keorganisasian seperti perubahan ad/art dan pergantian pimpinan dalam kongres-kongres pesindo, serta propaganda yang fungsinya untuk membangkitkan semangat kepemudaan dalam konteks zaman itu. norman membenarkan pernyataan supeno soal pesindo sebagai ormas pemuda terbesar dan terkuat di masanya. sejak pertama kali berdiri hingga 1947, jumlah keanggotaan pesindo mencapai kira-kira lebih dari 300 ribu orang. namun, jumlah ini merosot menjadi 100 ribu pada februari 1948.\n[1.16] karena ini pula, amir mampu membangun jaringan antifasis sebelum jepang mendarat di hindia belanda. setelah proklamasi, amir dijadikan sebagai menteri penerangan ri. melalui jabatannya ini, amir berupaya mengkonsolidasikan pengaruhnya terhadap kaum pemuda yang sempat surut ketika ia berada di penjara. faktor inilah, kata norman, yang membuat amir punya kedekatan dengan pesindo. itu sebabnya dalam struktur organisasi pesindo, amir duduk sebagai ketua dewan penasihat politik pesindo. setelah itu, semua sepak terjang pesindo tergambarkan dalam sikap politiknya yang tetap setia mendukung pemerintahan yang sah untuk menjaga kestabilan pemerintahan dan memastikan tetap berada di jalan undang-undang dasar. sikap demikian selalu diusung pesindo dari awal hingga dibubarkannya ormas pemuda tersebut. mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna.\n[1.3] supeno, yang kelak menjadi pimpinan pesindo, menyinggung soal kemunculan berbagai ormas pemuda setelah pembacaan proklamasi di jakarta. misalnya, muncul angkatan pemuda indonesia (api) di jawa tengah dan angkatan muda republik indonesia (amri) yang berpusat di semarang. salah satu pendiri amri adalah s. karno, yang nantinya akan menjadi tokoh pki, menjadi residen semarang, dan gugur dalam peristiwa madiun 1948. di yogyakarta, berdiri gerakan pemuda republik indonesia (gerpri) di bawah pimpinan s. lagiono. di jawa timur, berdiri pemuda republik indonesia (pri) dengan beberapa tokoh seperti sumarsono, bambang kaslan, dan ruslan widjajasastra. menurut supeno, umumnya asas dan tujuan ormas pemuda nyaris serupa: revolusioner, antikolonialisme, dan antifasisme. karena itu, dalam majalah revolusioner, asas pesindo disebutkan adalah kedaulatan rakyat penuh atau sosialisme dalam bidang politik, ekonomi, dan sosial.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

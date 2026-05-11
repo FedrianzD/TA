@@ -1,0 +1,144 @@
+{
+    "id": 4202,
+    "date": "2023-05-10",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: sampul majalah time mencari kesalahan jokowi sesulit mencari kejujuran anies.\n\nKonten Klaim: tolong dijelaskan dengan sebaik-baiknya mengenai makna dari tanda tangan \"i love you\", bendera, dan doa untuk kemerdekaan.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual berupa sampul majalah TIME yang dimodifikasi dengan foto Presiden Joko Widodo sebagai fokus utamanya. Klaim tersebut memuat teks provokatif yang disusun secara vertikal di bagian bawah gambar, menyatakan bahwa \"MENCARI KESALAHAN JOKOWI SESULIT MENCARI KEJUJURAN ANIS\". Teks ini menggunakan bingkai oranye khas sampul majalah TIME untuk memberikan kesan otoritas dan validitas pada pernyataan tersebut.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa sampul majalah TIME memuat pernyataan tersebut telah dibantah oleh bukti yang menunjukkan bahwa TIME tidak pernah memuat pernyataan itu, dengan satu-satunya edisi yang memuat foto Jokowi berjudul 'A NEW HOPE' tanpa menyebutkan Anies Baswedan.",
+    "QA_pairs": [
+        {
+            "question": "Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?",
+            "answer": "Tidak, sampul majalah TIME tidak pernah memuat pernyataan tersebut. Bukti yang tersedia hanya menunjukkan sampul TIME edisi 27 Oktober 2014 dengan judul \"A NEW HOPE\" yang memuat Joko Widodo, tanpa menyebutkan Anies Baswedan atau pernyataan tentang kesulitan mencari kejujuran."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            144,
+            617,
+            4202,
+            404
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4202,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web detikNews yang diterbitkan pada Kamis, 16 Oktober 2014 pukul 07:24 WIB. Artikel tersebut memuat foto sampul majalah TIME edisi 27 Oktober 2014 yang menampilkan Presiden Indonesia Joko Widodo dengan judul utama \"A NEW HOPE\". Teks tambahan pada sampul majalah mengidentifikasi subjek sebagai \"INDONESIAN PRESIDENT JOKO WIDODO\" dan \"A FORCE FOR DEMOCRACY\".",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: presiden terpilih joko widodo menjadi sampul majalah terkemuka di as, time. wajah jokowi menghiasi halaman depan edisi 27 oktober ini dengan tulisan besar yang terpampang jelas, \"a new hope\". seperti dikutip dari time pada kamis, 16 oktober 2014, jokowi disebutkan sebagai presiden yang menjadi harapan baru bagi indonesia. kepada wartawan time, hannah beech, yang mewawancarainya, jokowi menyatakan bahwa orang-orang khawatir dengan dirinya karena selalu blusukan. \"saya selalu mengecek. saya ingin orang takut karena ada sidak, dan kemudian mereka akan mendengar instruksi,\" ujar jokowi. ekspektasi orang-orang sangat tinggi, dan itu berbahaya bagi saya jika saya tidak bisa mewujudkan apa yang mereka inginkan, apa yang saya janjikan,\" tutur jokowi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 617,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Artikel-artikel tersebut ditulis oleh Fajar Pebrianto dengan editor Rahma Tri, dan memuat judul-judul berita yang berbeda mengenai Presiden Jokowi, yaitu \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\".",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 404,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan sampul majalah \"TEMPO\" edisi tanggal 18-24 November 2019 dengan harga Rp 45.000. Judul utama pada sampul adalah \"DERMAGA TOMY MENUJU MASELA\" yang mengacu pada pengusaha Tomy Winata dan proyek Blok Masela. Di bagian atas sampul terdapat judul-judul artikel lain seperti \"LANGKAH ZIGZAG SURYA PALOH\" dan \"BIANG PREMAN DI BEKASI\".",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "artikel kedua berisi wawancara dengan anak tomy winata, adithya prakarsa winata, yang berjudul \"infrastruktur di tual sudah siap\". artikel ketiga berisi wawancara dengan kepala skk migas, dwi soetjipto, yang berjudul \"kalau banyak pilihan harus tender\". sementara artikel keempat yang berjudul \"saur manuk saham daerah\" berisi cerita tentang maluku dan nusa tenggara timur yang sama-sama mengklaim berhak kebagian jatah saham blok masela. kesimpulan: berdasarkan pemeriksaan fakta di atas, gambar cover majalah tempo yang menyebut basuki tjahaja purnama alias ahok dijadikan bos pertamina untuk menguasai blok masela merupakan hasil suntingan. majalah tempo edisi 1824 november 2019 itu tidak memuat laporan utama yang menyebut bahwa ahok dijadikan bos pertamina untuk menguasai blok masela."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "tercium oleh tempo, kenapa ahok ngotot diusulkan ke pertamina? karena ada niat ingin menguasai blok masela, blok milik pertamina yang menguasai produksi gas terbesar dan selanjutnya akan diberikan kepada tomy winata, mafia china-indonesia. hingga artikel ini dimuat, unggahan akun ofik s itu telah disukai hingga 165 kali dan dibagikan hingga 616 kali. benarkah cover di atas adalah cover majalah tempo edisi 1824 november 2019? pemeriksaan fakta untuk menjawab pertanyaan tersebut, tim cek fakta tempo mengecek situs majalah tempo. dalam edisi 1824 november 2019, cover majalah tempo memang memuat judul \"dermaga tomy menuju masela\". terdapat pula subjudul yang bertuliskan \"pengusaha tomy winata mendadak masuk ke pembangunan blok masela, bisa menggelembungkan biaya proyek lng terbesar di indonesia\". namun, dua subjudul lain yang ada dalam gambar cover unggahan akun ofik s tidak terdapat dalam cover majalah tempo yang asli."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 144,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Postingan tersebut berisi teks keluhan mengenai kondisi sampah di Kali Marto dan menyertakan serangkaian foto yang menunjukkan tumpukan sampah di sungai serta anak-anak yang berenang di air tersebut. Teks dalam postingan tersebut mencakup kalimat \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "- **25-30 juli 2018:** di twitter dan media sosial lainnya, pernyataan anies baswedan dibantah. gubernur dki itu dibully, salah satunya oleh akun fajaristan yang menulis bahwa kali item dan kali sentiong sejak februari 2014 sudah dibersihkan dan ditata oleh gubernur joko widodo dan ahok. dia menjelaskan ada jejak digitalnya, yaitu video dari beritajakarta.com, media online milik biro humas pemerintah dki jakarta. di whatsapp grup beredar tulisan dari sosok yang mengaku bernama sudrun. menurutnya, anies baswedan memutarbalikkan fakta dan membodohi publik. dia membantah pernyataan anies dengan menyebut bahwa kali item dan kali sentiong adalah sungai yang sama. dia mengajak warganet mengetik \"kali sentiong era ahok\" di google search untuk membuktikan apa yang telah dilakukan ahok. menurut sudrun, ahok menjadi sosok yang pernah membuat kali item alias kali sentiong bersih, sehat, dan tidak berbau. sekali lagi, kali item alias kali sentiong pernah bersih di zaman ahok, ujarnya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: sampul majalah time mencari kesalahan jokowi sesulit mencari kejujuran anies.\n\nKonten Klaim: tolong dijelaskan dengan sebaik-baiknya mengenai makna dari tanda tangan \"i love you\", bendera, dan doa untuk kemerdekaan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual berupa sampul majalah TIME yang dimodifikasi dengan foto Presiden Joko Widodo sebagai fokus utamanya. Klaim tersebut memuat teks provokatif yang disusun secara vertikal di bagian bawah gambar, menyatakan bahwa \"MENCARI KESALAHAN JOKOWI SESULIT MENCARI KEJUJURAN ANIS\". Teks ini menggunakan bingkai oranye khas sampul majalah TIME untuk memberikan kesan otoritas dan validitas pada pernyataan tersebut.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-10\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web detikNews yang diterbitkan pada Kamis, 16 Oktober 2014 pukul 07:24 WIB. Artikel tersebut memuat foto sampul majalah TIME edisi 27 Oktober 2014 yang menampilkan Presiden Indonesia Joko Widodo dengan judul utama \"A NEW HOPE\". Teks tambahan pada sampul majalah mengidentifikasi subjek sebagai \"INDONESIAN PRESIDENT JOKO WIDODO\" dan \"A FORCE FOR DEMOCRACY\".\nPotongan Teks Bukti 1:\n[1.1] passage: presiden terpilih joko widodo menjadi sampul majalah terkemuka di as, time. wajah jokowi menghiasi halaman depan edisi 27 oktober ini dengan tulisan besar yang terpampang jelas, \"a new hope\". seperti dikutip dari time pada kamis, 16 oktober 2014, jokowi disebutkan sebagai presiden yang menjadi harapan baru bagi indonesia. kepada wartawan time, hannah beech, yang mewawancarainya, jokowi menyatakan bahwa orang-orang khawatir dengan dirinya karena selalu blusukan. \"saya selalu mengecek. saya ingin orang takut karena ada sidak, dan kemudian mereka akan mendengar instruksi,\" ujar jokowi. ekspektasi orang-orang sangat tinggi, dan itu berbahaya bagi saya jika saya tidak bisa mewujudkan apa yang mereka inginkan, apa yang saya janjikan,\" tutur jokowi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Artikel-artikel tersebut ditulis oleh Fajar Pebrianto dengan editor Rahma Tri, dan memuat judul-judul berita yang berbeda mengenai Presiden Jokowi, yaitu \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\".\nPotongan Teks Bukti 2:\n[2.2] postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan sampul majalah \"TEMPO\" edisi tanggal 18-24 November 2019 dengan harga Rp 45.000. Judul utama pada sampul adalah \"DERMAGA TOMY MENUJU MASELA\" yang mengacu pada pengusaha Tomy Winata dan proyek Blok Masela. Di bagian atas sampul terdapat judul-judul artikel lain seperti \"LANGKAH ZIGZAG SURYA PALOH\" dan \"BIANG PREMAN DI BEKASI\".\nPotongan Teks Bukti 3:\n[3.5] artikel kedua berisi wawancara dengan anak tomy winata, adithya prakarsa winata, yang berjudul \"infrastruktur di tual sudah siap\". artikel ketiga berisi wawancara dengan kepala skk migas, dwi soetjipto, yang berjudul \"kalau banyak pilihan harus tender\". sementara artikel keempat yang berjudul \"saur manuk saham daerah\" berisi cerita tentang maluku dan nusa tenggara timur yang sama-sama mengklaim berhak kebagian jatah saham blok masela. kesimpulan: berdasarkan pemeriksaan fakta di atas, gambar cover majalah tempo yang menyebut basuki tjahaja purnama alias ahok dijadikan bos pertamina untuk menguasai blok masela merupakan hasil suntingan. majalah tempo edisi 1824 november 2019 itu tidak memuat laporan utama yang menyebut bahwa ahok dijadikan bos pertamina untuk menguasai blok masela.\n[3.2] tercium oleh tempo, kenapa ahok ngotot diusulkan ke pertamina? karena ada niat ingin menguasai blok masela, blok milik pertamina yang menguasai produksi gas terbesar dan selanjutnya akan diberikan kepada tomy winata, mafia china-indonesia. hingga artikel ini dimuat, unggahan akun ofik s itu telah disukai hingga 165 kali dan dibagikan hingga 616 kali. benarkah cover di atas adalah cover majalah tempo edisi 1824 november 2019? pemeriksaan fakta untuk menjawab pertanyaan tersebut, tim cek fakta tempo mengecek situs majalah tempo. dalam edisi 1824 november 2019, cover majalah tempo memang memuat judul \"dermaga tomy menuju masela\". terdapat pula subjudul yang bertuliskan \"pengusaha tomy winata mendadak masuk ke pembangunan blok masela, bisa menggelembungkan biaya proyek lng terbesar di indonesia\". namun, dua subjudul lain yang ada dalam gambar cover unggahan akun ofik s tidak terdapat dalam cover majalah tempo yang asli.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Postingan tersebut berisi teks keluhan mengenai kondisi sampah di Kali Marto dan menyertakan serangkaian foto yang menunjukkan tumpukan sampah di sungai serta anak-anak yang berenang di air tersebut. Teks dalam postingan tersebut mencakup kalimat \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".\nPotongan Teks Bukti 4:\n[4.5] - **25-30 juli 2018:** di twitter dan media sosial lainnya, pernyataan anies baswedan dibantah. gubernur dki itu dibully, salah satunya oleh akun fajaristan yang menulis bahwa kali item dan kali sentiong sejak februari 2014 sudah dibersihkan dan ditata oleh gubernur joko widodo dan ahok. dia menjelaskan ada jejak digitalnya, yaitu video dari beritajakarta.com, media online milik biro humas pemerintah dki jakarta. di whatsapp grup beredar tulisan dari sosok yang mengaku bernama sudrun. menurutnya, anies baswedan memutarbalikkan fakta dan membodohi publik. dia membantah pernyataan anies dengan menyebut bahwa kali item dan kali sentiong adalah sungai yang sama. dia mengajak warganet mengetik \"kali sentiong era ahok\" di google search untuk membuktikan apa yang telah dilakukan ahok. menurut sudrun, ahok menjadi sosok yang pernah membuat kali item alias kali sentiong bersih, sehat, dan tidak berbau. sekali lagi, kali item alias kali sentiong pernah bersih di zaman ahok, ujarnya.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, sampul majalah TIME tidak pernah memuat pernyataan tersebut. Bukti yang tersedia hanya menunjukkan sampul TIME edisi 27 Oktober 2014 dengan judul \"A NEW HOPE\" yang memuat Joko Widodo, tanpa menyebutkan Anies Baswedan atau pernyataan tentang kesulitan mencari kejujuran."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: sampul majalah time mencari kesalahan jokowi sesulit mencari kejujuran anies.\n\nKonten Klaim: tolong dijelaskan dengan sebaik-baiknya mengenai makna dari tanda tangan \"i love you\", bendera, dan doa untuk kemerdekaan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual berupa sampul majalah TIME yang dimodifikasi dengan foto Presiden Joko Widodo sebagai fokus utamanya. Klaim tersebut memuat teks provokatif yang disusun secara vertikal di bagian bawah gambar, menyatakan bahwa \"MENCARI KESALAHAN JOKOWI SESULIT MENCARI KEJUJURAN ANIS\". Teks ini menggunakan bingkai oranye khas sampul majalah TIME untuk memberikan kesan otoritas dan validitas pada pernyataan tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?', 'Tidak, sampul majalah TIME tidak pernah memuat pernyataan tersebut. Bukti yang tersedia hanya menunjukkan sampul TIME edisi 27 Oktober 2014 dengan judul \"A NEW HOPE\" yang memuat Joko Widodo, tanpa menyebutkan Anies Baswedan atau pernyataan tentang kesulitan mencari kejujuran.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-10\n\n\n<claim>\nKlaim Teks: sampul majalah time mencari kesalahan jokowi sesulit mencari kejujuran anies.\n\nKonten Klaim: tolong dijelaskan dengan sebaik-baiknya mengenai makna dari tanda tangan \"i love you\", bendera, dan doa untuk kemerdekaan.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual berupa sampul majalah TIME yang dimodifikasi dengan foto Presiden Joko Widodo sebagai fokus utamanya. Klaim tersebut memuat teks provokatif yang disusun secara vertikal di bagian bawah gambar, menyatakan bahwa \"MENCARI KESALAHAN JOKOWI SESULIT MENCARI KEJUJURAN ANIS\". Teks ini menggunakan bingkai oranye khas sampul majalah TIME untuk memberikan kesan otoritas dan validitas pada pernyataan tersebut.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah sampul majalah TIME pernah memuat pernyataan bahwa mencari kesalahan Jokowi sesulit mencari kejujuran Anies?\nAnswer 1: Tidak, sampul majalah TIME tidak pernah memuat pernyataan tersebut. Bukti yang tersedia hanya menunjukkan sampul TIME edisi 27 Oktober 2014 dengan judul \"A NEW HOPE\" yang memuat Joko Widodo, tanpa menyebutkan Anies Baswedan atau pernyataan tentang kesulitan mencari kejujuran.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa sampul majalah TIME memuat pernyataan tersebut telah dibantah oleh bukti yang menunjukkan bahwa TIME tidak pernah memuat pernyataan itu, dengan satu-satunya edisi yang memuat foto Jokowi berjudul 'A NEW HOPE' tanpa menyebutkan Anies Baswedan."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "60350a8a-d3a9-4439-ad63-79f9cd105141",
+            "4aa2242b-a28b-40ef-a138-49f95d016065"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: presiden terpilih joko widodo menjadi sampul majalah terkemuka di as, time. wajah jokowi menghiasi halaman depan edisi 27 oktober ini dengan tulisan besar yang terpampang jelas, \"a new hope\". seperti dikutip dari time pada kamis, 16 oktober 2014, jokowi disebutkan sebagai presiden yang menjadi harapan baru bagi indonesia. kepada wartawan time, hannah beech, yang mewawancarainya, jokowi menyatakan bahwa orang-orang khawatir dengan dirinya karena selalu blusukan. \"saya selalu mengecek. saya ingin orang takut karena ada sidak, dan kemudian mereka akan mendengar instruksi,\" ujar jokowi. ekspektasi orang-orang sangat tinggi, dan itu berbahaya bagi saya jika saya tidak bisa mewujudkan apa yang mereka inginkan, apa yang saya janjikan,\" tutur jokowi.",
+            "ekspektasi orang-orang sangat tinggi, dan itu berbahaya bagi saya jika saya tidak bisa mewujudkan apa yang mereka inginkan, apa yang saya janjikan,\" tutur jokowi. wartawan time juga menulis bahwa jokowi akan memimpin indonesia, negara nomor empat dengan jumlah penduduk terbanyak, sebuah negara demokrasi yang memiliki kekayaan alam melimpah, dan negara dengan populasi muslim terbanyak di planet bumi. jokowi menang dalam pemilihan presiden juli lalu, mengalahkan prabowo subianto."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 4202
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 4202
+            }
+        ]
+    },
+    "reasoning": null
+}

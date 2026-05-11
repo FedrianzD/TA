@@ -1,0 +1,298 @@
+{
+    "id": 4269,
+    "date": "2023-01-24",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: gempa bumi di malang menelan ratusan korban jiwa.\n\nKonten Klaim: bencana hari ini menghancurkan dan mengakibatkan gempa bumi yang merenggut ratusan nyawa.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan cuplikan video yang diklaim sebagai rekaman bencana gempa bumi yang menghancurkan dan menelan ratusan korban jiwa. Visual tersebut ditandai dengan teks overlay besar \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" milik Mafindo, yang mengindikasikan adanya upaya verifikasi terhadap klaim tersebut. Judul video yang tertera di bawah layar secara eksplisit menyatakan, \"BENCANA HARI INI-HANCUR BERSERAKANI!GEMPA BUMI HARI INI TELAN RATUSAN NYAWA HINGGA TAK TERTOLONGLAGI\".\n",
+    "explanation": "Klaim yang menyatakan gempa bumi di Malang menelan ratusan korban jiwa pada 17 Januari 2023 telah dibantah oleh bukti yang menunjukkan bahwa gempa tersebut hanya berkekuatan magnitudo 5,1, tidak berpotensi tsunami, dan tidak ada laporan mengenai korban jiwa dalam kejadian tersebut, sehingga narasi 'ratusan nyawa' adalah informasi yang salah.",
+    "retrieved_original_ids": [
+        4269
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4269,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: gempa berkekuatan magnitudo 6,1 terjadi di malang, jawa timur. gempa yang juga terasa di 16 kabupaten/kota tersebut menewaskan 8 orang dan menyebabkan 39 orang terluka, serta ribuan bangunan mengalami kerusakan. sampai hari ini, terdata korban jiwa yang meninggal dunia ada 8 orang, dengan 5 orang di lumajang dan 3 orang di malang. ini adalah data yang kami dapatkan secara detail, kata kepala pusat data, informasi, dan komunikasi kebencanaan raditya jati dalam konferensi pers yang disiarkan secara langsung di youtube bnpb pada minggu, 11 april 2021. raditya mengatakan, gempa di malang dan sekitarnya juga menyebabkan 39 orang mengalami luka ringan hingga berat. selain itu, dia menyebut gempa berdampak pada ribuan rumah dan ratusan fasilitas umum yang rusak. dampak korban jiwa dan kerusakan mencatat 39 orang mengalami luka ringan, luka sedang, dan luka berat."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 4269,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: jumlah korban gempa malang hari ini dan data kerusakan rumah maupun gedung terus bertambah hingga sabtu malam, 10 april 2021. gempa kuat mengguncang kawasan malang, jawa timur, dan beberapa daerah lain pada hari ini. gempa dengan magnitudo 6,7 itu terjadi pada sabtu siang, 10 april 2021, sekitar pukul 14.00 wib. pusat gempa kuat ini berada di laut dengan kedalaman hanya 25 km, tepatnya di koordinat 8,95 ls 112,48 bt atau 90 km barat daya kabupaten malang. berdasarkan keterangan bmkg, gempa ini tidak memicu tsunami. guncangan akibat gempa malang hari ini terasa di banyak daerah hingga di luar jawa timur dengan skala ii sampai v mmi. guncangan paling kuat tercatat dirasakan di turen dan lumajang hingga skala v mmi. skala v mmi menunjukkan bahwa getaran gempa dirasakan hampir oleh semua penduduk; barang-barang terpelanting, tiang dan barang besar bergoyang, dan bandul lonceng pun berhenti."
+                },
+                {
+                    "chunk_id": "2.9",
+                    "text_content": "data korban jiwa akibat gempa malang hari ini juga masih terus bergerak. hingga sabtu malam, 10 april 2021, bnpb mencatat berdasarkan laporan bpbd jawa timur yang mengumpulkan data sampai pukul 20.00 wib, tercatat ada 7 korban meninggal akibat gempa hari ini. tujuh korban jiwa itu terdiri dari 3 warga meninggal di kabupaten malang, 2 di lumajang, dan 2 lainnya di wilayah perjalanan lumajang-malang. selain itu, ada 2 korban luka berat dan 10 luka ringan. korban luka-luka teridentifikasi di wilayah kabupaten lumajang. data korban jiwa tampaknya masih terus bertambah. mengutip laporan dari bpbd lumajang pada sabtu malam, bpbd lumajang melaporkan ada 5 korban meninggal akibat gempa hari ini di daerah tersebut. setelah petugas melakukan pengecekan di lapangan, benar ada 5 korban meninggal dunia akibat gempa yang berpusat di malang, kata kepala bidang pencegahan, kesiapsiagaan, dan logistik bpbd lumajang, m. wawan hadi siswoyo."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 4269,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023."
+                },
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023. gempa bumi terjadi di 125 kilometer barat data kabupaten malang dengan kekuatan magnitudo 5.1 dan kedalaman 17 kilometer. bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami. dalam artikel juga dituliskan beberapa hal yang harus dilakukan sebelum dan sesudah gempa, seperti yang disampaikan pada narasi video."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "192139f4-4926-4ca0-a062-5e6cacba8c83",
+            "344dccb3-b479-4023-a57d-58191bf334ce",
+            "aad06f30-8bf6-4d7b-ad44-324402ca873f",
+            "38a7dd73-0032-457b-9dea-310ee68a8d50",
+            "7a498fd4-3cd4-410d-aab7-d998aa044070",
+            "0c0eea75-401b-4a0d-b421-9f4a8bf30148",
+            "d5023635-bf6e-42a6-a77e-11f734a821e3",
+            "6daf958b-7795-41da-a08d-0d61809a7358",
+            "334d767a-8768-492e-a633-92496199ebda",
+            "77bd509d-0612-41b5-b41d-a7f9c0affd62",
+            "a5e5d8c9-4a7c-4a7c-a082-f48a2625a02c",
+            "44f1695d-29e8-4c06-b610-5f337527fb60",
+            "b6e1fa00-95b6-4ec0-aefd-bc771648ffb0",
+            "a0d6605e-f9b1-4ed1-9616-ff01b0f36341",
+            "20c6ea6b-245b-448b-bd5d-988cdebeeef4",
+            "e6dbd087-2f5e-4feb-91a0-828191e37987",
+            "f9421d99-0477-4fbe-9741-ef982d46a818",
+            "9456d3ac-d9c8-4654-9bf7-c6494c783b0d",
+            "63bf6ec4-f343-4d8b-9778-ca6697f4e6f3",
+            "2be3ffce-11b7-4f64-b372-cb1893275494",
+            "48b75156-f8e0-4501-900f-37813ec6733b",
+            "3ecd79cb-a489-4dd3-b874-a9fd74a16c92"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jumlah korban gempa malang hari ini dan data kerusakan rumah maupun gedung terus bertambah hingga sabtu malam, 10 april 2021. gempa kuat mengguncang kawasan malang, jawa timur, dan beberapa daerah lain pada hari ini. gempa dengan magnitudo 6,7 itu terjadi pada sabtu siang, 10 april 2021, sekitar pukul 14.00 wib. pusat gempa kuat ini berada di laut dengan kedalaman hanya 25 km, tepatnya di koordinat 8,95 ls 112,48 bt atau 90 km barat daya kabupaten malang. berdasarkan keterangan bmkg, gempa ini tidak memicu tsunami. guncangan akibat gempa malang hari ini terasa di banyak daerah hingga di luar jawa timur dengan skala ii sampai v mmi. guncangan paling kuat tercatat dirasakan di turen dan lumajang hingga skala v mmi. skala v mmi menunjukkan bahwa getaran gempa dirasakan hampir oleh semua penduduk; barang-barang terpelanting, tiang dan barang besar bergoyang, dan bandul lonceng pun berhenti.",
+            "skala v mmi menunjukkan bahwa getaran gempa dirasakan hampir oleh semua penduduk; barang-barang terpelanting, tiang dan barang besar bergoyang, dan bandul lonceng pun berhenti. salah satu unggahan akun instagram resmi milik pbnu menunjukkan video yang merekam runtuhnya sebagian atap salah satu sekolah di kecamatan turen, kabupaten malang. unggahan akun instagram resmi pemkab lumajang juga menunjukkan foto rumah di daerah itu yang ambruk setelah gempa. ada juga rumah di lumajang yang retak dan terkelupas temboknya. di karangkates, malang, dan blitar, guncangan juga terasa kuat dengan skala iv mmi. guncangan dengan skala iii sampai iv mmi pun dirasakan warga kediri, trenggalek, dan jombang. selain dirasakan di sejumlah daerah di jawa timur, termasuk nganjuk hingga ngawi dan ponorogo, guncangan juga terasa hingga bali, lombok, klaten, yogyakarta, bahkan sampai banjarnegara.",
+            "selain dirasakan di sejumlah daerah di jawa timur, termasuk nganjuk hingga ngawi dan ponorogo, guncangan juga terasa hingga bali, lombok, klaten, yogyakarta, bahkan sampai banjarnegara. kerusakan akibat gempa malang, update data sementara, bupati lumajang thoriqul haq hari ini segera meminta para camat memakai balai desa sebagai posko sementara dan memerintahkan mereka mengidentifikasi bangunan dan rumah yang rusak. \"semua camat identifikasi rumah yang rusak, persiapkan balai desa untuk tempat sementara, dan persiapkan kebutuhan makanan secara swadaya,\" ujar thoriqul, dikutip dari siaran pers pemkab lumajang pada sabtu, 10 april 2021. data sementara pemkab lumajang menunjukkan kerusakan sejumlah rumah terjadi di kecamatan pronojiwo, tempursari, candipuro, dan pasrujambe dengan intensitas ringan hingga berat. beberapa rumah rusak parah dan rusak sedang ringan ini masih diidentifikasi.",
+            "beberapa rumah rusak parah dan rusak sedang ringan ini masih diidentifikasi. rumah yang rusak tidak hanya di perbatasan lumajang-malang saja, tetapi juga beberapa rumah di sekitar kota juga dilaporkan terdampak, kata wakil bupati lumajang indah amperawati. sementara di kabupaten tulungagung, puluhan rumah yang tersebar di 28 desa di 12 kecamatan dilaporkan mengalami kerusakan akibat gempa. kepala bpbd tulungagung, suroto, mengatakan kerusakan bangunan bervariasi; ada yang rusak di bagian teras saja, pagar, genting berguguran, hingga sebagian atap rumah yang ambruk. data masih terus berjalan, jumlah kerusakan dimungkinkan masih terus bertambah, kata suroto. pada sabtu malam hingga pukul 19.25 wib, jumlah rumah yang rusak di tulungagung tercatat ada 49 unit, dua mushala, dan dua masjid. kerusakan terbanyak di wilayah kecamatan kalidawir.",
+            "pada sabtu malam hingga pukul 19.25 wib, jumlah rumah yang rusak di tulungagung tercatat ada 49 unit, dua mushala, dan dua masjid. kerusakan terbanyak di wilayah kecamatan kalidawir. kembali mengutip laporan dari kabupaten blitar, laporan kerusakan bangunan dan rumah sementara datang dari kecamatan kesamben, kademangan, kanigoro, dan beberapa daerah lain. kepala pelaksana harian bpbd kabupaten blitar, achmad cholik, mencatat kerusakan terjadi di 23 bangunan, baik rumah warga maupun fasilitas publik seperti kantor kecamatan, kantor dprd kabupaten blitar, hingga rumah sakit. tingkat kerusakan beragam, ada yang ringan dan sedang, kata cholik. kerusakan yang terjadi itu seperti rumah roboh, genting runtuh, teras rumah roboh, dinding retak, dan lain sebagainya. anggota dprd kabupaten blitar, wasis kunto atmojo, mengatakan kondisi kantor dprd kabupaten blitar berantakan karena banyak genting dan plafon runtuh hingga tembok retak.",
+            "anggota dprd kabupaten blitar, wasis kunto atmojo, mengatakan kondisi kantor dprd kabupaten blitar berantakan karena banyak genting dan plafon runtuh hingga tembok retak. berdasarkan data bpbd jawa timur yang dilansir badan nasional penanggulangan bencana (bnpb) pada sabtu malam hingga pukul 20.00 wib, dilaporkan ada lebih dari 300 rumah rusak ringan dan berat. jumlah rumah rusak berat ada 11 unit, 194 unit rusak sedang, dan 126 unit lainnya rusak ringan. kerusakan terjadi pada 13 rumah lainnya tetapi belum ditentukan tingkat kerusakannya. selain itu, tercatat ada sejumlah kerusakan fasilitas umum, antara lain sarana pendidikan 11 unit, 7 kantor pemerintah, 6 sarana ibadah, 1 rsud, dan 1 bangunan pondok pesantren. bnpb juga menerima laporan dari bpbd lumajang yang menginformasikan ada titik pengungsian di desa kali uling, kecamatan tempursari.",
+            "bnpb juga menerima laporan dari bpbd lumajang yang menginformasikan ada titik pengungsian di desa kali uling, kecamatan tempursari. bpbd lumajang masih mendata jumlah pengungsi dan mengidentifikasi kerusakan rumah dan bangunan yang tersebar di daerah berikut: kecamatan tempursari, desa kali uling, tempursari, dan pundungsari; kecamatan pronojiwo, desa tamanayu, sidomulyo, supiturang, dan oro oro ombo; kecamatan pasrujambe, desa pasrujambe; kecamatan senduro, desa argosari dan wonocempoko; kecamatan yosowilangun, desa kebonsari; dan kecamatan tekung, desa tukum. bpbd kabupaten malang melaporkan sementara 97 unit rumah rusak, sebagian besar rumah rusak pada kategori sedang. adapun bpbd blitar melaporkan rumah rusak berat 6 unit, rusak sedang 85 rumah, dan 111 rumah rusak ringan. kerusakan juga terjadi di 1 rs, 5 sekolah, 3 kantor, dan 2 rumah ibadah.",
+            "adapun bpbd blitar melaporkan rumah rusak berat 6 unit, rusak sedang 85 rumah, dan 111 rumah rusak ringan. kerusakan juga terjadi di 1 rs, 5 sekolah, 3 kantor, dan 2 rumah ibadah. laporan dari bpbd kabupaten jember menyebutkan sementara ada 3 rumah rusak berat, 11 rumah rusak sedang, 14 rumah rusak ringan, dan 1 masjid rusak sedang. kemudian, bpbd kabupaten trenggalek menginformasikan 13 unit rumah rusak dengan kategori ringan hingga berat, sedangkan kerusakan fasilitas umum lainnya terdiri dari 1 pondok pesantren, 2 sarana pendidikan, 2 tempat ibadah, dan 3 kantor. bpbd kota malang pun mencatat sementara ditemukan 2 rumah rusak berat dan 1 rusak ringan. di kota kediri, bpbd setempat melaporkan kerusakan terjadi di gedung iik bakti wiyata. demikian juga di kabupaten pasuruan, 1 unit tempat ibadah rusak, sedangkan bpbd kabupaten gresik baru mendata 1 rumah rusak ringan. data korban jiwa akibat gempa malang hari ini juga masih terus bergerak.",
+            "data korban jiwa akibat gempa malang hari ini juga masih terus bergerak. hingga sabtu malam, 10 april 2021, bnpb mencatat berdasarkan laporan bpbd jawa timur yang mengumpulkan data sampai pukul 20.00 wib, tercatat ada 7 korban meninggal akibat gempa hari ini. tujuh korban jiwa itu terdiri dari 3 warga meninggal di kabupaten malang, 2 di lumajang, dan 2 lainnya di wilayah perjalanan lumajang-malang. selain itu, ada 2 korban luka berat dan 10 luka ringan. korban luka-luka teridentifikasi di wilayah kabupaten lumajang. data korban jiwa tampaknya masih terus bertambah. mengutip laporan dari bpbd lumajang pada sabtu malam, bpbd lumajang melaporkan ada 5 korban meninggal akibat gempa hari ini di daerah tersebut. setelah petugas melakukan pengecekan di lapangan, benar ada 5 korban meninggal dunia akibat gempa yang berpusat di malang, kata kepala bidang pencegahan, kesiapsiagaan, dan logistik bpbd lumajang, m. wawan hadi siswoyo.",
+            "wawan hadi siswoyo. dari 5 korban yang meninggal itu, 3 orang tertimpa reruntuhan bangunan rumahnya di kecamatan tempursari dan pasrujambe, lalu 2 korban jiwa lainnya merupakan suami istri yang tertimpa batu besar saat berkendara di jalur piket nol lumajang. \"kami masih melakukan pendataan jumlah rumah yang rusak di tujuh kecamatan, yakni kecamatan tempursari, pronojiwo, gucialit, pasrujambe, senduro, yosowilangun, dan tekung,\" kata wawan. peringatan bmkg untuk waspada longsor. kepala badan meteorologi, klimatologi, dan geofisika (bmkg), dwikorita karnawati, mengimbau agar masyarakat memeriksa kondisi rumahnya di daerah-daerah terdampak setelah gempa terjadi. hal ini untuk mengantisipasi jika ada kerusakan bangunan yang dapat membawa risiko bahaya.",
+            "hal ini untuk mengantisipasi jika ada kerusakan bangunan yang dapat membawa risiko bahaya. dwikorita juga menyarankan masyarakat di daerah-daerah yang terdampak guncangan kuat untuk mengantisipasi datangnya hujan, sebab kondisi tebing dan lereng biasanya lebih rapuh usai ada gempa kuat seperti yang mengguncang malang dan sejumlah daerah lain di jawa timur hari ini. dengan kondisi tersebut, hujan lebat meski singkat ataupun hujan sedang yang berlangsung lama bisa memantik bencana lain semacam longsor dan banjir bandang. \"mohon diperhatikan wilayah-wilayah yang berpotensi mengalami hujan lebat,\" kata dwikorita dalam konferensi pers online pada hari ini. dia mencatat sejumlah daerah di jawa timur yang diprediksi mengalami hujan sedang hingga lebat adalah malang, mojokerto, pasuruan, bondowoso, jember, blitar, ponorogo, dan lain sebagainya.",
+            "passage: gempa berkekuatan magnitudo 6,1 terjadi di malang, jawa timur. gempa yang juga terasa di 16 kabupaten/kota tersebut menewaskan 8 orang dan menyebabkan 39 orang terluka, serta ribuan bangunan mengalami kerusakan. sampai hari ini, terdata korban jiwa yang meninggal dunia ada 8 orang, dengan 5 orang di lumajang dan 3 orang di malang. ini adalah data yang kami dapatkan secara detail, kata kepala pusat data, informasi, dan komunikasi kebencanaan raditya jati dalam konferensi pers yang disiarkan secara langsung di youtube bnpb pada minggu, 11 april 2021. raditya mengatakan, gempa di malang dan sekitarnya juga menyebabkan 39 orang mengalami luka ringan hingga berat. selain itu, dia menyebut gempa berdampak pada ribuan rumah dan ratusan fasilitas umum yang rusak. dampak korban jiwa dan kerusakan mencatat 39 orang mengalami luka ringan, luka sedang, dan luka berat.",
+            "dampak korban jiwa dan kerusakan mencatat 39 orang mengalami luka ringan, luka sedang, dan luka berat. beberapa rumah juga rusak, jadi jika kita lihat, 642 unit rumah rusak berat, 845 unit rumah rusak sedang, dan lebih dari seribu, yaitu 1.361 rumah rusak ringan, serta 179 unit fasilitas umum rusak. jadi, ini cukup berdampak pada fasilitas umum, ucapnya. raditya menyampaikan ada dua wilayah yang mengalami dampak yang cukup besar, yakni di kabupaten malang dan blitar. sementara itu, ada 6 kabupaten lainnya yang mengalami dampak dengan skala sedang, yaitu kabupaten kediri, kabupaten trenggalek, kabupaten jombang, dan kota blitar. hampir seluruh kabupaten/kota di jawa timur merasakan dampak dari getaran tersebut, ujarnya. sebelumnya, presiden joko widodo (jokowi) sudah mendapatkan laporan mengenai gempa yang terjadi di malang, jawa timur. jokowi memerintahkan langkah-langkah darurat segera dilakukan.",
+            "sebelumnya, presiden joko widodo (jokowi) sudah mendapatkan laporan mengenai gempa yang terjadi di malang, jawa timur. jokowi memerintahkan langkah-langkah darurat segera dilakukan. \"saya telah memerintahkan kepada kepala bnpb, kepala basarnas, menteri sosial, menteri kesehatan, menteri pupr, serta panglima tni, kapolri, beserta seluruh jajaran aparat lainnya, juga pemprov, pemerintah kota, dan kabupaten untuk segera melakukan langkah-langkah tanggap darurat, mencari dan menemukan korban yang tertimpa reruntuhan, serta segera melakukan perawatan pada korban yang luka-luka dan penanganan dampak dari adanya gempa bumi tersebut,\" kata jokowi dalam pernyataan pers yang disiarkan di akun youtube sekretariat presiden pada minggu, 11 april 2021. jokowi menyampaikan dukacita mendalam atas jatuhnya para korban. selain itu, jokowi mengingatkan pemerintah daerah untuk terus mengimbau warga mengenai kewaspadaan terhadap bencana.",
+            "jokowi menyampaikan dukacita mendalam atas jatuhnya para korban. selain itu, jokowi mengingatkan pemerintah daerah untuk terus mengimbau warga mengenai kewaspadaan terhadap bencana. \"saya mengingatkan kepada gubernur, bupati, wali kota untuk terus mengimbau masyarakat untuk mempererat kerja sama dan meningkatkan kesiapsiagaan serta kewaspadaan akan datangnya sebuah bencana,\" ujar jokowi.",
+            "passage: bmkg mengimbau masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi setelah gempa di kabupaten malang, jawa timur. diperbarui pada 18 januari 2023 pukul 06.14 wib, gempa kembali mengguncang kabupaten malang pada selasa, 17 januari 2023. namun, badan meteorologi, klimatologi, dan geofisika (bmkg) menyatakan bahwa gempa tersebut tidak berpotensi tsunami. gempa bumi terjadi pada 125 km barat data kabupaten malang pada selasa, 17 januari 2023 pukul 11.36.12 wib dengan kekuatan magnitudo 5,1. meski demikian, bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami dan berkedalaman 17 kilometer. bmkg juga mengingatkan masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi. warga fukushima merekam detik-detik gempa bumi berkekuatan magnitudo 7,3 yang mengguncang jepang pada hari rabu, 16 maret. sedikitnya 2 orang meninggal akibat musibah ini.",
+            "warga fukushima merekam detik-detik gempa bumi berkekuatan magnitudo 7,3 yang mengguncang jepang pada hari rabu, 16 maret. sedikitnya 2 orang meninggal akibat musibah ini. berikut ini yang harus dilakukan sebelum, saat, dan sesudah gempa bumi: **sebelum gempa:** 1. pastikan bahwa struktur dan letak rumah anda dapat terhindar dari bahaya yang disebabkan oleh gempa, seperti longsor atau likuefaksi. 2. evaluasi dan renovasi ulang struktur bangunan anda agar terhindar dari bahaya gempa bumi. 3. kenali lingkungan tempat anda bekerja, perhatikan letak pintu lift serta tangga darurat, dan ketahui tempat paling aman untuk berlindung. 4. belajar melakukan pertolongan pertama dan menggunakan alat pemadam kebakaran. 5. catat nomor telepon penting yang dapat dihubungi saat terjadi gempa bumi. 6. atur perabotan agar menempel kuat pada dinding untuk menghindari jatuh atau roboh saat terjadi gempa. 7. atur benda berat sedapat mungkin berada pada bagian bawah. 8.",
+            "6. atur perabotan agar menempel kuat pada dinding untuk menghindari jatuh atau roboh saat terjadi gempa. 7. atur benda berat sedapat mungkin berada pada bagian bawah. 8. cek kestabilan benda yang tergantung yang dapat jatuh saat gempa bumi terjadi. 9. simpan bahan yang mudah terbakar di tempat yang tidak mudah pecah untuk menghindari kebakaran. 10. selalu matikan air, gas, dan listrik apabila tidak sedang digunakan. 11. siapkan alat yang harus ada di setiap tempat, seperti kotak p3k, senter, lampu baterai, radio, makanan suplemen, dan air. **saat terjadi gempa:** 1. jika anda berada dalam bangunan, lindungi badan dan kepala anda dari reruntuhan dengan bersembunyi di bawah meja. 2. cari tempat yang paling aman dari reruntuhan dan guncangan, lalu lari ke luar jika masih dapat dilakukan. 3. jika berada di luar bangunan atau area terbuka, hindari bangunan di sekitar anda, seperti gedung, tiang listrik, dan pohon. 4. perhatikan tempat anda berpijak dan hindari jika terjadi rekahan tanah.",
+            "jika berada di luar bangunan atau area terbuka, hindari bangunan di sekitar anda, seperti gedung, tiang listrik, dan pohon. 4. perhatikan tempat anda berpijak dan hindari jika terjadi rekahan tanah. 5. jika anda sedang mengendarai mobil, keluar dan menjauh dari mobil serta hindari jika terjadi pergeseran atau kebakaran. 6. jika anda tinggal atau berada di pantai, jauhi pantai untuk menghindari bahaya tsunami. 7. jika anda tinggal di daerah pegunungan, hindari daerah yang mungkin terjadi longsoran. **sesudah gempa:** 1. jika anda berada di dalam bangunan, keluar dengan tertib. jangan menggunakan tangga berjalan atau lift, gunakan tangga biasa. 2. periksa apakah ada yang terluka dan lakukan pertolongan pertama. telepon atau mintalah pertolongan jika terjadi luka parah pada anda atau sekitar anda. 3. periksa lingkungan sekitar anda jika terjadi kebakaran, kebocoran gas, atau hubungan arus pendek listrik. 4. periksa aliran dan pipa air serta hal-hal yang membahayakan. 5.",
+            "3. periksa lingkungan sekitar anda jika terjadi kebakaran, kebocoran gas, atau hubungan arus pendek listrik. 4. periksa aliran dan pipa air serta hal-hal yang membahayakan. 5. jangan memasuki bangunan yang sudah terkena gempa karena kemungkinan masih terdapat reruntuhan. 6. jangan berjalan di daerah sekitar gempa karena kemungkinan terjadi bahaya susulan masih ada. 7. dengarkan informasi mengenai gempa bumi dari radio. jika terjadi gempa susulan, jangan mudah terpancing oleh isu atau berita yang tidak jelas sumbernya. 8. isi angket yang diberikan oleh instansi terkait untuk mengetahui seberapa besar kerusakan yang terjadi. 9. jangan panik dan selalu berdoa kepada tuhan demi keamanan dan keselamatan kita semua.",
+            "passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023.",
+            "artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023. gempa bumi terjadi di 125 kilometer barat data kabupaten malang dengan kekuatan magnitudo 5.1 dan kedalaman 17 kilometer. bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami. dalam artikel juga dituliskan beberapa hal yang harus dilakukan sebelum dan sesudah gempa, seperti yang disampaikan pada narasi video."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 4269
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 4269
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "original_id": 4269,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "original_id": 4269,
+                "chunk_id": 6,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 7
+            },
+            {
+                "chunk_id": 8,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "original_id": 4269
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 4269,
+                "chunk_id": 9
+            },
+            {
+                "original_id": 4269,
+                "evidence_id": 1,
+                "chunk_id": 10,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 11,
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 4269
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 4269,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "original_id": 4269,
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "original_id": 4269,
+                "chunk_id": 4,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "original_id": 4269
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 4269
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 4269,
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "original_id": 4269,
+                "evidence_id": 3,
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 4269,
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "picture2_path": [
+                    "4269_picture2.png"
+                ],
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "original_id": 4269
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-01-24\n\n\n<claim>\nKlaim Teks: gempa bumi di malang menelan ratusan korban jiwa.\n\nKonten Klaim: bencana hari ini menghancurkan dan mengakibatkan gempa bumi yang merenggut ratusan nyawa.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan cuplikan video yang diklaim sebagai rekaman bencana gempa bumi yang menghancurkan dan menelan ratusan korban jiwa. Visual tersebut ditandai dengan teks overlay besar \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" milik Mafindo, yang mengindikasikan adanya upaya verifikasi terhadap klaim tersebut. Judul video yang tertera di bawah layar secara eksplisit menyatakan, \"BENCANA HARI INI-HANCUR BERSERAKANI!GEMPA BUMI HARI INI TELAN RATUSAN NYAWA HINGGA TAK TERTOLONGLAGI\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: gempa berkekuatan magnitudo 6,1 terjadi di malang, jawa timur. gempa yang juga terasa di 16 kabupaten/kota tersebut menewaskan 8 orang dan menyebabkan 39 orang terluka, serta ribuan bangunan mengalami kerusakan. sampai hari ini, terdata korban jiwa yang meninggal dunia ada 8 orang, dengan 5 orang di lumajang dan 3 orang di malang. ini adalah data yang kami dapatkan secara detail, kata kepala pusat data, informasi, dan komunikasi kebencanaan raditya jati dalam konferensi pers yang disiarkan secara langsung di youtube bnpb pada minggu, 11 april 2021. raditya mengatakan, gempa di malang dan sekitarnya juga menyebabkan 39 orang mengalami luka ringan hingga berat. selain itu, dia menyebut gempa berdampak pada ribuan rumah dan ratusan fasilitas umum yang rusak. dampak korban jiwa dan kerusakan mencatat 39 orang mengalami luka ringan, luka sedang, dan luka berat.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: jumlah korban gempa malang hari ini dan data kerusakan rumah maupun gedung terus bertambah hingga sabtu malam, 10 april 2021. gempa kuat mengguncang kawasan malang, jawa timur, dan beberapa daerah lain pada hari ini. gempa dengan magnitudo 6,7 itu terjadi pada sabtu siang, 10 april 2021, sekitar pukul 14.00 wib. pusat gempa kuat ini berada di laut dengan kedalaman hanya 25 km, tepatnya di koordinat 8,95 ls 112,48 bt atau 90 km barat daya kabupaten malang. berdasarkan keterangan bmkg, gempa ini tidak memicu tsunami. guncangan akibat gempa malang hari ini terasa di banyak daerah hingga di luar jawa timur dengan skala ii sampai v mmi. guncangan paling kuat tercatat dirasakan di turen dan lumajang hingga skala v mmi. skala v mmi menunjukkan bahwa getaran gempa dirasakan hampir oleh semua penduduk; barang-barang terpelanting, tiang dan barang besar bergoyang, dan bandul lonceng pun berhenti.</chunk>\n    <chunk id='2.9'>data korban jiwa akibat gempa malang hari ini juga masih terus bergerak. hingga sabtu malam, 10 april 2021, bnpb mencatat berdasarkan laporan bpbd jawa timur yang mengumpulkan data sampai pukul 20.00 wib, tercatat ada 7 korban meninggal akibat gempa hari ini. tujuh korban jiwa itu terdiri dari 3 warga meninggal di kabupaten malang, 2 di lumajang, dan 2 lainnya di wilayah perjalanan lumajang-malang. selain itu, ada 2 korban luka berat dan 10 luka ringan. korban luka-luka teridentifikasi di wilayah kabupaten lumajang. data korban jiwa tampaknya masih terus bertambah. mengutip laporan dari bpbd lumajang pada sabtu malam, bpbd lumajang melaporkan ada 5 korban meninggal akibat gempa hari ini di daerah tersebut. setelah petugas melakukan pengecekan di lapangan, benar ada 5 korban meninggal dunia akibat gempa yang berpusat di malang, kata kepala bidang pencegahan, kesiapsiagaan, dan logistik bpbd lumajang, m. wawan hadi siswoyo.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Judul artikel menyatakan bahwa gempa bumi dengan magnitudo 5,1 mengguncang Malang, Jawa Timur, dan memuat imbauan dari BMKG. Teks di bagian bawah artikel secara spesifik menyebutkan bahwa BMKG menyatakan gempa tersebut \"tidak berpotensi tsunami.\"\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023.</chunk>\n    <chunk id='3.2'>artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023. gempa bumi terjadi di 125 kilometer barat data kabupaten malang dengan kekuatan magnitudo 5.1 dan kedalaman 17 kilometer. bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami. dalam artikel juga dituliskan beberapa hal yang harus dilakukan sebelum dan sesudah gempa, seperti yang disampaikan pada narasi video.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

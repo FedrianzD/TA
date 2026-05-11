@@ -1,0 +1,154 @@
+{
+    "id": 833,
+    "date": "2019-01-25",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: imbas ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing (tka).\n\nKonten Klaim: imbas dari ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing, para pekerja lokal pt imip morowali, sulteng, melakukan demonstrasi. semoga bapak prabowo dan saudara sandi uno dapat mensejahterakan para pekerja lokal. selamat datang, indonesia menang.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan media sosial yang memuat klaim terkait demonstrasi pekerja lokal PT IMIP di Morowali, Sulawesi Tengah. Narasi utama yang disajikan adalah bahwa aksi tersebut terjadi sebagai akibat dari ketidaksetaraan kesejahteraan gaji antara pekerja lokal dan tenaga kerja asing (TKA), serta menyertakan harapan agar para pemimpin dapat mensejahterakan mereka. Unggahan tersebut menggunakan teks provokatif seperti \"CHINA sudah semena mena merendahkan PRIBUMI\" dan menyertakan hashtag \"#SelamatDatangIndonesiaMenang\" untuk memperkuat pesan politik dan emosionalnya.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim yang menyatakan demonstrasi pekerja lokal PT IMIP Morowali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing telah dibantah oleh bukti yang menunjukkan bahwa demonstrasi tersebut sebenarnya disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK), bukan isu TKA.",
+    "QA_pairs": [
+        {
+            "question": "Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?",
+            "answer": "Tidak, demonstrasi pekerja lokal PT IMIP Morawali pada Januari 2019 disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK) sebesar 20 persen, bukan karena ketidaksetaraan gaji dengan tenaga kerja asing. Bukti mengenai isu tenaga kerja asing (TKA) yang disebutkan dalam dokumen lain terjadi di Bekasi pada tahun 2018 dan tidak terkait dengan mogok kerja di Morowali."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            833,
+            46
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 833,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/833_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web ANTARA SULTENG yang diterbitkan pada Kamis, 24 Januari 2019. Artikel tersebut berjudul \"Ribuan karyawan IMIP Morowali mogok, Disnaker: karyawan-menejemen tak boleh saling intimidasi\" dan memuat kutipan teks yang dilingkari merah yang menyatakan bahwa aksi mogok dilakukan untuk mendesak Gubernur Sulteng mengeluarkan keputusan menaikkan UMSK tahun 2019 sebesar 20 persen.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum. ribuan buruh menyerukan agar seluruh buruh di kawasan imip melakukan mogok kerja selama umsk sebesar 20 persen belum ditetapkan. ketua spn kabupaten morowali, katsaing, mengatakan bahwa aksi mogok kerja dilakukan dengan alasan gagalnya kesepakatan yang terbangun antara pihak perusahaan, serikat pekerja, dan dewan pengupahan kabupaten morowali. selain itu, terdapat surat dari dinas tenaga kerja provinsi sulawesi tengah no. 5610151 bit phi wanaker tentang hasil perundingan antara perusahaan dan apindo dengan serikat pekerja yang tidak mencapai kesepakatan. sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: tanggal 24 januari 2019, kontributor berita melaporkan bahwa buruh menuntut agar gubernur sulawesi tengah menetapkan upah minimum sektoral kabupaten (umsk) sektor pertambangan sebesar 20 persen dari upah minimum kabupaten (umk) 2019 yang sebelumnya telah direkomendasikan oleh bupati morowali. puluhan serikat pekerja, termasuk serikat buruh kawasan indonesia (sbki) morowali industrial park (imip) yang tergabung dalam front perjuangan buruh (fpb) morowali, termasuk di dalamnya spn kabupaten morowali, melakukan aksi mogok kerja pada 24 januari 2019. massa buruh mendesak pihak perusahaan dan gubernur sulawesi tengah untuk segera menetapkan umsk morowali 2019 sebesar 20 persen. aksi mogok kerja tersebut dimulai pada 24 januari 2019 dan direncanakan berlangsung hingga 27 januari 2019 di kompleks kantor pt imip, desa fatufia, kecamatan bahodopi, morowali. peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen. sebelumnya, semua pihak telah menyepakati umsk 20 persen, namun pihak perusahaan melayangkan surat keberatan kepada gubernur sulawesi tengah setelah kesepakatan tersebut dituangkan dalam berita acara. selain itu, perusahaan harus segera membangun seluruh fasilitas yang layak sesuai dengan hak-hak karyawan dan menciptakan penegakan hukum dalam lingkup perusahaan yang adil dan beradab dengan mengedepankan harkat, martabat, dan harga diri karyawan. ratusan aparat keamanan dari tni, polri, serta sejumlah security pt imip melakukan pengamanan di sejumlah titik dan dipimpin langsung oleh kapolres morowali yang didampingi kasdim kodim 1311 morowali."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "akibat aksi mogok kerja ini dan demonstrasi, jalan trans sulawesi kawasan imip macet dan jalan utama perusahaan diblokade oleh massa peserta aksi yang berhasil menduduki jalan utama pt imip sekitar pukul 06.00 pagi, hingga mengakibatkan angkutan material terhenti total."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 46,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/46_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web antaranews.com pada Rabu, 19 September 2018 pukul 20:53 WIB. Judul utama artikel tersebut berbunyi \"TKA viral di Bekasi, tenaga ahli bukan pekerja kasar\", yang mengacu pada isu Tenaga Kerja Asing (TKA). Di dalam foto berita, terlihat dua pejabat yang sedang duduk di meja rapat, di mana salah satu di antaranya memiliki papan nama bertuliskan \"MENTERI KETENAGAKERJAAN RI\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: menteri ketenagakerjaan hanif dhakiri mengklarifikasi legalitas tenaga kerja asing yang bersitegang dengan warga saat menjalankan tugas pengukuran lahan di kelurahan jatimulya, kecamatan tambun selatan, kabupaten bekasi, jawa barat. kasus viralnya video tenaga kerja asing yang bersitegang dengan ketua rt itu sudah kami cek. intinya, saya sudah tugaskan direktorat jenderal pembinaan dan pengawasan tenaga kerja untuk melakukan klarifikasi, katanya usai membuka acara job fair 2018 di balai latihan kerja cevest, kota bekasi, jawa barat, rabu. hasilnya, kata hanif, sebanyak tiga tenaga kerja asing yang terlibat dalam video tersebut seluruhnya telah memenuhi legalitas dokumen keimigrasian. ketiga tenaga kerja asing asal china itu diketahui bernama fu zhibo, wu min, dan shen li, yang berprofesi sebagai tenaga ahli di pt sinohydro graha persada 2 yang berkantor di kecamatan tambun selatan, kabupaten bekasi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: imbas ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing (tka).\n\nKonten Klaim: imbas dari ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing, para pekerja lokal pt imip morowali, sulteng, melakukan demonstrasi. semoga bapak prabowo dan saudara sandi uno dapat mensejahterakan para pekerja lokal. selamat datang, indonesia menang.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan media sosial yang memuat klaim terkait demonstrasi pekerja lokal PT IMIP di Morowali, Sulawesi Tengah. Narasi utama yang disajikan adalah bahwa aksi tersebut terjadi sebagai akibat dari ketidaksetaraan kesejahteraan gaji antara pekerja lokal dan tenaga kerja asing (TKA), serta menyertakan harapan agar para pemimpin dapat mensejahterakan mereka. Unggahan tersebut menggunakan teks provokatif seperti \"CHINA sudah semena mena merendahkan PRIBUMI\" dan menyertakan hashtag \"#SelamatDatangIndonesiaMenang\" untuk memperkuat pesan politik dan emosionalnya.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-01-25\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web ANTARA SULTENG yang diterbitkan pada Kamis, 24 Januari 2019. Artikel tersebut berjudul \"Ribuan karyawan IMIP Morowali mogok, Disnaker: karyawan-menejemen tak boleh saling intimidasi\" dan memuat kutipan teks yang dilingkari merah yang menyatakan bahwa aksi mogok dilakukan untuk mendesak Gubernur Sulteng mengeluarkan keputusan menaikkan UMSK tahun 2019 sebesar 20 persen.\n  <text_chunks>\n    <chunk id='1.2'>peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum. ribuan buruh menyerukan agar seluruh buruh di kawasan imip melakukan mogok kerja selama umsk sebesar 20 persen belum ditetapkan. ketua spn kabupaten morowali, katsaing, mengatakan bahwa aksi mogok kerja dilakukan dengan alasan gagalnya kesepakatan yang terbangun antara pihak perusahaan, serikat pekerja, dan dewan pengupahan kabupaten morowali. selain itu, terdapat surat dari dinas tenaga kerja provinsi sulawesi tengah no. 5610151 bit phi wanaker tentang hasil perundingan antara perusahaan dan apindo dengan serikat pekerja yang tidak mencapai kesepakatan. sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen.</chunk>\n    <chunk id='1.1'>passage: tanggal 24 januari 2019, kontributor berita melaporkan bahwa buruh menuntut agar gubernur sulawesi tengah menetapkan upah minimum sektoral kabupaten (umsk) sektor pertambangan sebesar 20 persen dari upah minimum kabupaten (umk) 2019 yang sebelumnya telah direkomendasikan oleh bupati morowali. puluhan serikat pekerja, termasuk serikat buruh kawasan indonesia (sbki) morowali industrial park (imip) yang tergabung dalam front perjuangan buruh (fpb) morowali, termasuk di dalamnya spn kabupaten morowali, melakukan aksi mogok kerja pada 24 januari 2019. massa buruh mendesak pihak perusahaan dan gubernur sulawesi tengah untuk segera menetapkan umsk morowali 2019 sebesar 20 persen. aksi mogok kerja tersebut dimulai pada 24 januari 2019 dan direncanakan berlangsung hingga 27 januari 2019 di kompleks kantor pt imip, desa fatufia, kecamatan bahodopi, morowali. peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum.</chunk>\n    <chunk id='1.3'>sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen. sebelumnya, semua pihak telah menyepakati umsk 20 persen, namun pihak perusahaan melayangkan surat keberatan kepada gubernur sulawesi tengah setelah kesepakatan tersebut dituangkan dalam berita acara. selain itu, perusahaan harus segera membangun seluruh fasilitas yang layak sesuai dengan hak-hak karyawan dan menciptakan penegakan hukum dalam lingkup perusahaan yang adil dan beradab dengan mengedepankan harkat, martabat, dan harga diri karyawan. ratusan aparat keamanan dari tni, polri, serta sejumlah security pt imip melakukan pengamanan di sejumlah titik dan dipimpin langsung oleh kapolres morowali yang didampingi kasdim kodim 1311 morowali.</chunk>\n    <chunk id='1.4'>akibat aksi mogok kerja ini dan demonstrasi, jalan trans sulawesi kawasan imip macet dan jalan utama perusahaan diblokade oleh massa peserta aksi yang berhasil menduduki jalan utama pt imip sekitar pukul 06.00 pagi, hingga mengakibatkan angkutan material terhenti total.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web antaranews.com pada Rabu, 19 September 2018 pukul 20:53 WIB. Judul utama artikel tersebut berbunyi \"TKA viral di Bekasi, tenaga ahli bukan pekerja kasar\", yang mengacu pada isu Tenaga Kerja Asing (TKA). Di dalam foto berita, terlihat dua pejabat yang sedang duduk di meja rapat, di mana salah satu di antaranya memiliki papan nama bertuliskan \"MENTERI KETENAGAKERJAAN RI\".\n  <text_chunks>\n    <chunk id='2.1'>passage: menteri ketenagakerjaan hanif dhakiri mengklarifikasi legalitas tenaga kerja asing yang bersitegang dengan warga saat menjalankan tugas pengukuran lahan di kelurahan jatimulya, kecamatan tambun selatan, kabupaten bekasi, jawa barat. kasus viralnya video tenaga kerja asing yang bersitegang dengan ketua rt itu sudah kami cek. intinya, saya sudah tugaskan direktorat jenderal pembinaan dan pengawasan tenaga kerja untuk melakukan klarifikasi, katanya usai membuka acara job fair 2018 di balai latihan kerja cevest, kota bekasi, jawa barat, rabu. hasilnya, kata hanif, sebanyak tiga tenaga kerja asing yang terlibat dalam video tersebut seluruhnya telah memenuhi legalitas dokumen keimigrasian. ketiga tenaga kerja asing asal china itu diketahui bernama fu zhibo, wu min, dan shen li, yang berprofesi sebagai tenaga ahli di pt sinohydro graha persada 2 yang berkantor di kecamatan tambun selatan, kabupaten bekasi.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, demonstrasi pekerja lokal PT IMIP Morawali pada Januari 2019 disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK) sebesar 20 persen, bukan karena ketidaksetaraan gaji dengan tenaga kerja asing. Bukti mengenai isu tenaga kerja asing (TKA) yang disebutkan dalam dokumen lain terjadi di Bekasi pada tahun 2018 dan tidak terkait dengan mogok kerja di Morowali."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: imbas ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing (tka).\n\nKonten Klaim: imbas dari ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing, para pekerja lokal pt imip morowali, sulteng, melakukan demonstrasi. semoga bapak prabowo dan saudara sandi uno dapat mensejahterakan para pekerja lokal. selamat datang, indonesia menang.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan media sosial yang memuat klaim terkait demonstrasi pekerja lokal PT IMIP di Morowali, Sulawesi Tengah. Narasi utama yang disajikan adalah bahwa aksi tersebut terjadi sebagai akibat dari ketidaksetaraan kesejahteraan gaji antara pekerja lokal dan tenaga kerja asing (TKA), serta menyertakan harapan agar para pemimpin dapat mensejahterakan mereka. Unggahan tersebut menggunakan teks provokatif seperti \"CHINA sudah semena mena merendahkan PRIBUMI\" dan menyertakan hashtag \"#SelamatDatangIndonesiaMenang\" untuk memperkuat pesan politik dan emosionalnya.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?', 'Tidak, demonstrasi pekerja lokal PT IMIP Morawali pada Januari 2019 disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK) sebesar 20 persen, bukan karena ketidaksetaraan gaji dengan tenaga kerja asing. Bukti mengenai isu tenaga kerja asing (TKA) yang disebutkan dalam dokumen lain terjadi di Bekasi pada tahun 2018 dan tidak terkait dengan mogok kerja di Morowali.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-01-25\n\n\n<claim>\nKlaim Teks: imbas ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing (tka).\n\nKonten Klaim: imbas dari ketidaksetaraan kesejahteraan gaji pekerja lokal dan tenaga kerja asing, para pekerja lokal pt imip morowali, sulteng, melakukan demonstrasi. semoga bapak prabowo dan saudara sandi uno dapat mensejahterakan para pekerja lokal. selamat datang, indonesia menang.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar unggahan media sosial yang memuat klaim terkait demonstrasi pekerja lokal PT IMIP di Morowali, Sulawesi Tengah. Narasi utama yang disajikan adalah bahwa aksi tersebut terjadi sebagai akibat dari ketidaksetaraan kesejahteraan gaji antara pekerja lokal dan tenaga kerja asing (TKA), serta menyertakan harapan agar para pemimpin dapat mensejahterakan mereka. Unggahan tersebut menggunakan teks provokatif seperti \"CHINA sudah semena mena merendahkan PRIBUMI\" dan menyertakan hashtag \"#SelamatDatangIndonesiaMenang\" untuk memperkuat pesan politik dan emosionalnya.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah demonstrasi pekerja lokal PT IMIP Morawali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing?\nAnswer 1: Tidak, demonstrasi pekerja lokal PT IMIP Morawali pada Januari 2019 disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK) sebesar 20 persen, bukan karena ketidaksetaraan gaji dengan tenaga kerja asing. Bukti mengenai isu tenaga kerja asing (TKA) yang disebutkan dalam dokumen lain terjadi di Bekasi pada tahun 2018 dan tidak terkait dengan mogok kerja di Morowali.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim yang menyatakan demonstrasi pekerja lokal PT IMIP Morowali disebabkan oleh ketidaksetaraan gaji dengan tenaga kerja asing telah dibantah oleh bukti yang menunjukkan bahwa demonstrasi tersebut sebenarnya disebabkan oleh kegagalan kesepakatan penetapan Upah Minimum Sektoral Kabupaten (UMSK), bukan isu TKA."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7ff47ab0-cb93-460d-8ae8-b550b70ab97a",
+            "43b26a2a-3f29-4d66-9181-32a9798dd6c8",
+            "45a29e85-ef80-4122-8274-05514c3b5a97",
+            "40d18f25-f874-445a-b3fd-79feb2b5936a"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tanggal 24 januari 2019, kontributor berita melaporkan bahwa buruh menuntut agar gubernur sulawesi tengah menetapkan upah minimum sektoral kabupaten (umsk) sektor pertambangan sebesar 20 persen dari upah minimum kabupaten (umk) 2019 yang sebelumnya telah direkomendasikan oleh bupati morowali. puluhan serikat pekerja, termasuk serikat buruh kawasan indonesia (sbki) morowali industrial park (imip) yang tergabung dalam front perjuangan buruh (fpb) morowali, termasuk di dalamnya spn kabupaten morowali, melakukan aksi mogok kerja pada 24 januari 2019. massa buruh mendesak pihak perusahaan dan gubernur sulawesi tengah untuk segera menetapkan umsk morowali 2019 sebesar 20 persen. aksi mogok kerja tersebut dimulai pada 24 januari 2019 dan direncanakan berlangsung hingga 27 januari 2019 di kompleks kantor pt imip, desa fatufia, kecamatan bahodopi, morowali. peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum.",
+            "peserta aksi melakukan orasi dan menyampaikan pendapat di depan umum. ribuan buruh menyerukan agar seluruh buruh di kawasan imip melakukan mogok kerja selama umsk sebesar 20 persen belum ditetapkan. ketua spn kabupaten morowali, katsaing, mengatakan bahwa aksi mogok kerja dilakukan dengan alasan gagalnya kesepakatan yang terbangun antara pihak perusahaan, serikat pekerja, dan dewan pengupahan kabupaten morowali. selain itu, terdapat surat dari dinas tenaga kerja provinsi sulawesi tengah no. 5610151 bit phi wanaker tentang hasil perundingan antara perusahaan dan apindo dengan serikat pekerja yang tidak mencapai kesepakatan. sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen.",
+            "sebelumnya, perundingan telah dilakukan sebanyak lima kali, namun kesepakatan antara apindo dan serikat pekerja tidak tercapai terkait penetapan umsk kabupaten morowali tahun 2019 sebesar 20 persen. sebelumnya, semua pihak telah menyepakati umsk 20 persen, namun pihak perusahaan melayangkan surat keberatan kepada gubernur sulawesi tengah setelah kesepakatan tersebut dituangkan dalam berita acara. selain itu, perusahaan harus segera membangun seluruh fasilitas yang layak sesuai dengan hak-hak karyawan dan menciptakan penegakan hukum dalam lingkup perusahaan yang adil dan beradab dengan mengedepankan harkat, martabat, dan harga diri karyawan. ratusan aparat keamanan dari tni, polri, serta sejumlah security pt imip melakukan pengamanan di sejumlah titik dan dipimpin langsung oleh kapolres morowali yang didampingi kasdim kodim 1311 morowali.",
+            "akibat aksi mogok kerja ini dan demonstrasi, jalan trans sulawesi kawasan imip macet dan jalan utama perusahaan diblokade oleh massa peserta aksi yang berhasil menduduki jalan utama pt imip sekitar pukul 06.00 pagi, hingga mengakibatkan angkutan material terhenti total."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "833_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 833
+            },
+            {
+                "picture2_path": [
+                    "833_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 833
+            },
+            {
+                "original_id": 833,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "833_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "833_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 833,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

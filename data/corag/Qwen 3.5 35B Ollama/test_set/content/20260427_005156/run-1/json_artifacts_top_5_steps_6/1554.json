@@ -1,0 +1,183 @@
+{
+    "id": 1554,
+    "date": "2020-07-07",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: erdogan mengatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\n\nKonten Klaim: jika joko widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan foto Presiden Turki Recep Tayyip Erdoğan dengan narasi klaim yang menyatakan bahwa jika Joko Widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya. Teks klaim tersebut ditampilkan secara mencolok di sebelah kiri gambar dengan latar belakang gelap untuk menarik perhatian. Kutipan utama yang tertera dalam gambar adalah: \"Jika Joko Widodo Tidak Terjun ke Politik, Maka Para Penjahatlah yang Akan Mengisinya\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim tersebut ditolak karena bukti secara eksplisit menyatakan bahwa Recep Tayyip Erdoğan tidak pernah membuat pernyataan tersebut, dan klaim ini merupakan modifikasi palsu dari kutipan aslinya yang mengganti 'orang baik' dengan nama spesifik 'Joko Widodo'.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?",
+            "answer": "Tidak, Recep Tayyip Erdoğan tidak pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik maka para penjahatlah yang akan mengisinya. Pernyataan tersebut adalah klaim palsu yang mengubah kutipan asli Erdoğan tentang \"orang baik\" menjadi nama spesifik \"Joko Widodo\"."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1554
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1554,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Okezone pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Judul artikel tersebut berbunyi \"Erdoğan: Turki Tidak Akan Tunduk pada Amerika\" dan menampilkan foto Presiden Turki Recep Tayyip Erdoğan. Bagian teks berita yang terlihat menyebutkan Ankara dan Washington serta merujuk pada pernyataan Erdoğan yang disampaikan pada Sabtu, 18/8/2018.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: jumat, 10 juli 2020, 12:17 wib. gambar berisi kutipan yang berbunyi, \"jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya,\" beredar di media sosial. di bawah kutipan tersebut terdapat tulisan recep tayyip erdogan serta foto erdogan. gambar tersebut dibagikan oleh akun bayes dika pada 3 juli 2020. hingga artikel ini dimuat, unggahan akun bayes dika di halaman dukung prabowo-sandiaga untuk presiden ri 2019-2024 telah dikomentari sebanyak 54 komentar. apakah benar erdogan mengatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya\"? untuk memverifikasi klaim di atas, tim cek fakta tempo mula-mula menelusuri jejak digital foto erdogan dalam gambar unggahan akun bayes dika tersebut dengan alat pencarian gambar terbalik, tineye dan google. hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014."
+                    },
+                    {
+                        "chunk_id": "1.5",
+                        "text": "kutipan itu bersumber dari pernyataan erdogan yang telah diubah. kutipan aslinya berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\""
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "salah satu di antaranya adalah presiden turki, recep tayyip erdogan. untuk memverifikasi informasi tersebut, tempo menelusuri pernyataan naumann itu dengan mesin pencarian google. hasilnya ditemukan bahwa kutipan tersebut memang berasal dari naumann. salah satu situs yang pernah menulis artikel tentang kutipan itu adalah situs resmi friedrich naumann foundation (fnf). artikel yang dimuat pada 8 november 2017 ini berjudul \"menjadi orang baik dan literasi dalam berpolitik.\" artikel tersebut diawali dengan sebuah kutipan dari naumann yang berbunyi, \"ketika orang-orang baik menjaga jarak dari politik, tak perlu heran jika politik menjadi tidak baik.\" kesimpulan berdasarkan pemeriksaan fakta tempo, klaim bahwa presiden turki recep tayyip erdogan menyatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya,\" keliru. kutipan itu bersumber dari pernyataan erdogan yang telah diubah."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014. situs lain yang pernah memuat foto itu adalah armedia, yakni pada 17 april 2017. adapun situs indonesia yang pernah memuat foto tersebut adalah okezone.com, yakni pada 23 desember 2019. foto ini merupakan foto milik kantor berita reuters. terkait kutipan dalam gambar unggahan akun bayes dika, kutipan tersebut berasal dari pernyataan erdogan yang telah diubah. pernyataan asli erdogan itu salah satunya pernah dimuat oleh situs rilis.id, tepatnya dalam rubrik nukilan pada 4 november 2018. pernyataan asli erdogan berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\" dalam pernyataannya itu, erdogan tidak menyinggung soal jokowi. kutipan erdogan tersebut juga ditemukan dalam unggahan halaman facebook sahabat erdogan pada 20 november 2017."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1554,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Okezone pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Judul artikel tersebut berbunyi \"Erdoğan: Turki Tidak Akan Tunduk pada Amerika\" dan menampilkan foto Presiden Turki Recep Tayyip Erdoğan. Bagian teks berita yang terlihat menyebutkan Ankara dan Washington serta merujuk pada pernyataan Erdoğan yang disampaikan pada Sabtu, 18/8/2018.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 7 juli 2020, dedy helsyanto mengklaim bahwa foto presiden turki recep tayyip erdogan disertai kutipan yang menyatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya. klaim tersebut tidak benar. foto presiden erdogan tersebut berasal dari reuters dan digunakan sebagai sampul pada artikel okezone.com dengan judul \"erdogan: turki tidak akan tunduk pada amerika\". selain itu, tidak ditemukan pemberitaan dari media daring dengan judul dan isi berita yang sesuai dengan klaim kutipan tersebut. kategori konten yang salah ini bersumber dari facebook, di mana narasi yang menyebutkan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya adalah kutipan dan foto dari presiden turki recep tayyip erdogan yang diunggah oleh akun facebook bayes dika pada jumat, 3 juli. akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: erdogan mengatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\n\nKonten Klaim: jika joko widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan foto Presiden Turki Recep Tayyip Erdoğan dengan narasi klaim yang menyatakan bahwa jika Joko Widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya. Teks klaim tersebut ditampilkan secara mencolok di sebelah kiri gambar dengan latar belakang gelap untuk menarik perhatian. Kutipan utama yang tertera dalam gambar adalah: \"Jika Joko Widodo Tidak Terjun ke Politik, Maka Para Penjahatlah yang Akan Mengisinya\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-07-07\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Okezone pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Judul artikel tersebut berbunyi \"Erdoğan: Turki Tidak Akan Tunduk pada Amerika\" dan menampilkan foto Presiden Turki Recep Tayyip Erdoğan. Bagian teks berita yang terlihat menyebutkan Ankara dan Washington serta merujuk pada pernyataan Erdoğan yang disampaikan pada Sabtu, 18/8/2018.\n  <text_chunks>\n    <chunk id='1.1'>passage: jumat, 10 juli 2020, 12:17 wib. gambar berisi kutipan yang berbunyi, \"jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya,\" beredar di media sosial. di bawah kutipan tersebut terdapat tulisan recep tayyip erdogan serta foto erdogan. gambar tersebut dibagikan oleh akun bayes dika pada 3 juli 2020. hingga artikel ini dimuat, unggahan akun bayes dika di halaman dukung prabowo-sandiaga untuk presiden ri 2019-2024 telah dikomentari sebanyak 54 komentar. apakah benar erdogan mengatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya\"? untuk memverifikasi klaim di atas, tim cek fakta tempo mula-mula menelusuri jejak digital foto erdogan dalam gambar unggahan akun bayes dika tersebut dengan alat pencarian gambar terbalik, tineye dan google. hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014.</chunk>\n    <chunk id='1.5'>kutipan itu bersumber dari pernyataan erdogan yang telah diubah. kutipan aslinya berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\"</chunk>\n    <chunk id='1.4'>salah satu di antaranya adalah presiden turki, recep tayyip erdogan. untuk memverifikasi informasi tersebut, tempo menelusuri pernyataan naumann itu dengan mesin pencarian google. hasilnya ditemukan bahwa kutipan tersebut memang berasal dari naumann. salah satu situs yang pernah menulis artikel tentang kutipan itu adalah situs resmi friedrich naumann foundation (fnf). artikel yang dimuat pada 8 november 2017 ini berjudul \"menjadi orang baik dan literasi dalam berpolitik.\" artikel tersebut diawali dengan sebuah kutipan dari naumann yang berbunyi, \"ketika orang-orang baik menjaga jarak dari politik, tak perlu heran jika politik menjadi tidak baik.\" kesimpulan berdasarkan pemeriksaan fakta tempo, klaim bahwa presiden turki recep tayyip erdogan menyatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya,\" keliru. kutipan itu bersumber dari pernyataan erdogan yang telah diubah.</chunk>\n    <chunk id='1.2'>hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014. situs lain yang pernah memuat foto itu adalah armedia, yakni pada 17 april 2017. adapun situs indonesia yang pernah memuat foto tersebut adalah okezone.com, yakni pada 23 desember 2019. foto ini merupakan foto milik kantor berita reuters. terkait kutipan dalam gambar unggahan akun bayes dika, kutipan tersebut berasal dari pernyataan erdogan yang telah diubah. pernyataan asli erdogan itu salah satunya pernah dimuat oleh situs rilis.id, tepatnya dalam rubrik nukilan pada 4 november 2018. pernyataan asli erdogan berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\" dalam pernyataannya itu, erdogan tidak menyinggung soal jokowi. kutipan erdogan tersebut juga ditemukan dalam unggahan halaman facebook sahabat erdogan pada 20 november 2017.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Okezone pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Judul artikel tersebut berbunyi \"Erdoğan: Turki Tidak Akan Tunduk pada Amerika\" dan menampilkan foto Presiden Turki Recep Tayyip Erdoğan. Bagian teks berita yang terlihat menyebutkan Ankara dan Washington serta merujuk pada pernyataan Erdoğan yang disampaikan pada Sabtu, 18/8/2018.\n  <text_chunks>\n    <chunk id='2.1'>passage: pada 7 juli 2020, dedy helsyanto mengklaim bahwa foto presiden turki recep tayyip erdogan disertai kutipan yang menyatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya. klaim tersebut tidak benar. foto presiden erdogan tersebut berasal dari reuters dan digunakan sebagai sampul pada artikel okezone.com dengan judul \"erdogan: turki tidak akan tunduk pada amerika\". selain itu, tidak ditemukan pemberitaan dari media daring dengan judul dan isi berita yang sesuai dengan klaim kutipan tersebut. kategori konten yang salah ini bersumber dari facebook, di mana narasi yang menyebutkan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya adalah kutipan dan foto dari presiden turki recep tayyip erdogan yang diunggah oleh akun facebook bayes dika pada jumat, 3 juli. akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, Recep Tayyip Erdoğan tidak pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik maka para penjahatlah yang akan mengisinya. Pernyataan tersebut adalah klaim palsu yang mengubah kutipan asli Erdoğan tentang \"orang baik\" menjadi nama spesifik \"Joko Widodo\"."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: erdogan mengatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\n\nKonten Klaim: jika joko widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan foto Presiden Turki Recep Tayyip Erdoğan dengan narasi klaim yang menyatakan bahwa jika Joko Widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya. Teks klaim tersebut ditampilkan secara mencolok di sebelah kiri gambar dengan latar belakang gelap untuk menarik perhatian. Kutipan utama yang tertera dalam gambar adalah: \"Jika Joko Widodo Tidak Terjun ke Politik, Maka Para Penjahatlah yang Akan Mengisinya\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?', 'Tidak, Recep Tayyip Erdoğan tidak pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik maka para penjahatlah yang akan mengisinya. Pernyataan tersebut adalah klaim palsu yang mengubah kutipan asli Erdoğan tentang \"orang baik\" menjadi nama spesifik \"Joko Widodo\".')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-07-07\n\n\n<claim>\nKlaim Teks: erdogan mengatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\n\nKonten Klaim: jika joko widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan foto Presiden Turki Recep Tayyip Erdoğan dengan narasi klaim yang menyatakan bahwa jika Joko Widodo tidak terjun ke dunia politik, maka para penjahatlah yang akan mengisinya. Teks klaim tersebut ditampilkan secara mencolok di sebelah kiri gambar dengan latar belakang gelap untuk menarik perhatian. Kutipan utama yang tertera dalam gambar adalah: \"Jika Joko Widodo Tidak Terjun ke Politik, Maka Para Penjahatlah yang Akan Mengisinya\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Recep Tayyip Erdoğan pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya?\nAnswer 1: Tidak, Recep Tayyip Erdoğan tidak pernah menyatakan bahwa jika Joko Widodo tidak terjun ke politik maka para penjahatlah yang akan mengisinya. Pernyataan tersebut adalah klaim palsu yang mengubah kutipan asli Erdoğan tentang \"orang baik\" menjadi nama spesifik \"Joko Widodo\".\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim tersebut ditolak karena bukti secara eksplisit menyatakan bahwa Recep Tayyip Erdoğan tidak pernah membuat pernyataan tersebut, dan klaim ini merupakan modifikasi palsu dari kutipan aslinya yang mengganti 'orang baik' dengan nama spesifik 'Joko Widodo'."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "dd6d16b6-0c33-4725-abb6-777ffb49afac",
+            "f2b3d8ba-f84e-47f3-a86e-1a276d5ea09e",
+            "2e0f4aa8-85ff-45ee-a433-85980e8538f8",
+            "107ee092-0b7f-49dd-bdba-3cbe079ab290",
+            "3cf61399-fdf7-4748-84ab-e3cd685d98bc",
+            "63036d4b-b54d-4cc7-86a8-3bb1b16035df",
+            "c88f07bf-13e6-488e-9850-a3b7b683f826"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 7 juli 2020, dedy helsyanto mengklaim bahwa foto presiden turki recep tayyip erdogan disertai kutipan yang menyatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya. klaim tersebut tidak benar. foto presiden erdogan tersebut berasal dari reuters dan digunakan sebagai sampul pada artikel okezone.com dengan judul \"erdogan: turki tidak akan tunduk pada amerika\". selain itu, tidak ditemukan pemberitaan dari media daring dengan judul dan isi berita yang sesuai dengan klaim kutipan tersebut. kategori konten yang salah ini bersumber dari facebook, di mana narasi yang menyebutkan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya adalah kutipan dan foto dari presiden turki recep tayyip erdogan yang diunggah oleh akun facebook bayes dika pada jumat, 3 juli. akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan.",
+            "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.",
+            "passage: jumat, 10 juli 2020, 12:17 wib. gambar berisi kutipan yang berbunyi, \"jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya,\" beredar di media sosial. di bawah kutipan tersebut terdapat tulisan recep tayyip erdogan serta foto erdogan. gambar tersebut dibagikan oleh akun bayes dika pada 3 juli 2020. hingga artikel ini dimuat, unggahan akun bayes dika di halaman dukung prabowo-sandiaga untuk presiden ri 2019-2024 telah dikomentari sebanyak 54 komentar. apakah benar erdogan mengatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya\"? untuk memverifikasi klaim di atas, tim cek fakta tempo mula-mula menelusuri jejak digital foto erdogan dalam gambar unggahan akun bayes dika tersebut dengan alat pencarian gambar terbalik, tineye dan google. hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014.",
+            "hasilnya ditemukan bahwa foto itu telah beredar di internet sejak 2014. foto erdogan tersebut pernah dimuat oleh situs yunani, kathimerini, pada 12 desember 2014. situs lain yang pernah memuat foto itu adalah armedia, yakni pada 17 april 2017. adapun situs indonesia yang pernah memuat foto tersebut adalah okezone.com, yakni pada 23 desember 2019. foto ini merupakan foto milik kantor berita reuters. terkait kutipan dalam gambar unggahan akun bayes dika, kutipan tersebut berasal dari pernyataan erdogan yang telah diubah. pernyataan asli erdogan itu salah satunya pernah dimuat oleh situs rilis.id, tepatnya dalam rubrik nukilan pada 4 november 2018. pernyataan asli erdogan berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\" dalam pernyataannya itu, erdogan tidak menyinggung soal jokowi. kutipan erdogan tersebut juga ditemukan dalam unggahan halaman facebook sahabat erdogan pada 20 november 2017.",
+            "kutipan erdogan tersebut juga ditemukan dalam unggahan halaman facebook sahabat erdogan pada 20 november 2017. kutipan ini terdapat dalam gambar dengan foto erdogan yang sama dengan foto dalam gambar unggahan akun bayes dika. gambar unggahan halaman sahabat erdogan itu pun pernah dimuat oleh situs kabar serasan dalam artikel di rubrik editorialnya pada 6 juli 2018. artikel tersebut berjudul \"orang baik sebaiknya berpolitik.\" menurut artikel itu, penggalan kalimat tersebut berasal dari pelopor politik asal jerman, friedrich naumann. naumann pernah mengatakan, \"ketika orang-orang baik menjaga jarak dari politik, tak perlu heran jika politik menjadi tidak baik.\" kutipan itu pun melegenda dan sering dikutip oleh para politikus dunia untuk mengajak orang-orang baik terjun ke dunia politik, bukan malah menjauhinya. salah satu di antaranya adalah presiden turki, recep tayyip erdogan.",
+            "salah satu di antaranya adalah presiden turki, recep tayyip erdogan. untuk memverifikasi informasi tersebut, tempo menelusuri pernyataan naumann itu dengan mesin pencarian google. hasilnya ditemukan bahwa kutipan tersebut memang berasal dari naumann. salah satu situs yang pernah menulis artikel tentang kutipan itu adalah situs resmi friedrich naumann foundation (fnf). artikel yang dimuat pada 8 november 2017 ini berjudul \"menjadi orang baik dan literasi dalam berpolitik.\" artikel tersebut diawali dengan sebuah kutipan dari naumann yang berbunyi, \"ketika orang-orang baik menjaga jarak dari politik, tak perlu heran jika politik menjadi tidak baik.\" kesimpulan berdasarkan pemeriksaan fakta tempo, klaim bahwa presiden turki recep tayyip erdogan menyatakan, \"jika jokowi tidak terjun ke politik, maka penjahatlah yang akan mengisinya,\" keliru. kutipan itu bersumber dari pernyataan erdogan yang telah diubah.",
+            "kutipan itu bersumber dari pernyataan erdogan yang telah diubah. kutipan aslinya berbunyi, \"jika orang baik tidak terjun ke politik, maka para penjahatlah yang akan mengisinya.\""
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1554,
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ],
+                "original_id": 1554,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1554,
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ],
+                "original_id": 1554,
+                "evidence_id": 2,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "original_id": 1554,
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 1554,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "original_id": 1554,
+                "evidence_id": 2,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "1554_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

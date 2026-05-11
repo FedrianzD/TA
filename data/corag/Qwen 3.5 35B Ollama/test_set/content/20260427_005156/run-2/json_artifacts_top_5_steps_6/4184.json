@@ -1,0 +1,184 @@
+{
+    "id": 4184,
+    "date": "2023-05-13",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video jokowi kembali kirim ribuan pasukan ke eropa\n\nKonten Klaim: indonesia tidak main-main, jokowi kembali mengirim ribuan pasukan ke eropa.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang membandingkan sebuah video Facebook dengan artikel berita, keduanya menggunakan gambar latar belakang yang sama berupa konvoi tank dan kendaraan militer. Klaim utama disajikan melalui teks overlay berwarna putih dan oranye yang menyatakan bahwa \"INDONESIA TAK MAIN - MAIN\" dan \"JOKOWI KEMBALI KIRIM RIBUAN PASUKAN KE EROPA\". Teks tambahan di bawahnya mengutip pernyataan \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", yang secara visual mendukung narasi bahwa Indonesia sedang mengirimkan pasukan militer ke Eropa.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa telah dibantah oleh bukti yang menyatakan bahwa informasi tersebut tidak akurat, merupakan hasil manipulasi video yang menggabungkan footage kunjungan Jokowi di Indonesia dengan berita tentang rencana Amerika Serikat, dan tidak mencerminkan fakta pengiriman pasukan militer Indonesia ke Eropa.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Jokowi mengirim ribuan pasukan ke Eropa?",
+            "answer": "Tidak, klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa adalah tidak akurat dan merupakan informasi menyesatkan. Video yang beredar merupakan hasil suntingan yang menggabungkan potongan video Jokowi mengunjungi markas TNI di Indonesia dengan artikel berita tentang rencana Amerika Serikat mengerahkan pasukan ke Eropa Timur. Konten tersebut sengaja dimanipulasi untuk menciptakan kesan palsu bahwa terjadi konflik antara Indonesia dan Uni Eropa."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4184,
+            1927
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4184,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4184_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar media sosial yang memuat video Presiden Joko Widodo (Jokowi) sedang berpidato di depan pasukan militer. Screenshot di sebelah kiri berasal dari akun Facebook \"Pecinta Tuhan\" dengan judul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", sementara screenshot di sebelah kanan berasal dari kanal YouTube \"BeritaSatu\" dengan judul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 November 2016.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com. pada 13 november 2014, menteri pertahanan ukraina, stepan poltorak, memberi sinyal bahwa negaranya mempersiapkan perang menghadapi dugaan peningkatan aktivitas pasukan militer rusia dan pemberontak pro-rusia di timur ukraina. 2. potongan video yang identik dapat ditemukan di berita satu di youtube pada 16 november 2016. presiden joko widodo menegaskan bahwa kunjungannya ke markas-markas pasukan elite tni-polri bukan didasari kekhawatiran atas kondisi keamanan, melainkan untuk memberikan rasa aman kepada masyarakat. 3. sumber artikel yang dibaca dalam video berasal dari sindonews pada 29 januari 2022. washington, amerika serikat, berencana untuk mengerahkan banyak pasukan militer di negara-negara eropa timur atau di depan pintu rusia. tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4. referensi lainnya yang berkaitan adalah dari interfax ukraina pada 23 november 2015, yang menyebutkan bahwa sekitar selusin tank rusia telah mendekati garis kontak antara crimea dan daratan ukraina, dan kementerian dalam negeri ukraina telah meningkatkan patroli di wilayah kherson. 5. hasil pencarian google untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 6. hasil pencarian google news untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 7. referensi dari firstdraftnews.org memahami gangguan informasi. jpnn.com melaporkan bahwa aktivitas militer rusia meningkat, ukraina siap perang. youtube.com menampilkan kunjungan kostrad jokowi. sindonews.com melaporkan bahwa as bakal nekat mengerahkan banyak pasukan militer di depan pintu rusia, dan interfax.com menyebutkan selusin tank rusia mendekati perbatasan antara crimea dan daratan ukraina."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1927,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1927_picture2.png",
+                "image_caption": "Gambar ini menampilkan potongan halaman dari situs web faktual yang memverifikasi sebuah klaim berita pada Jumat, 6 Maret 2020 pukul 12:58 WIB. Judul artikel yang tertera adalah \"[Fakta atau Hoaks] Benarkah Erdogan Kirim Pasukan ke India Karena Muslim Dianiaya?\". Bagian verifikasi menyertakan label status \"KELIRU\" dengan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat\", serta logo \"IFCN SIGNATORY\" yang menandakan keanggotaan dalam jaringan pengecekan fakta internasional.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: jumat, 6 maret 2020, pukul 12:58 wib, video dengan narasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india beredar di youtube. pengiriman pasukan tersebut diklaim sebagai respons erdogan atas penganiayaan yang dialami oleh kaum muslim di india. pada 23 februari 2020, memang terjadi bentrokan antara kelompok yang pro dan kontra terhadap pemberlakuan amandemen undang-undang kewarganegaraan india. undang-undang kewarganegaraan ini memudahkan non-muslim dari negara tetangga untuk mendapatkan status kewarganegaraan dari pemerintah india. mereka yang menolak menyatakan bahwa undang-undang ini bias terhadap muslim. salah satu kanal youtube yang membagikan video berdurasi 3 menit 11 detik itu adalah kanal daftar fakta. video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: video jokowi kembali kirim ribuan pasukan ke eropa\n\nKonten Klaim: indonesia tidak main-main, jokowi kembali mengirim ribuan pasukan ke eropa.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang membandingkan sebuah video Facebook dengan artikel berita, keduanya menggunakan gambar latar belakang yang sama berupa konvoi tank dan kendaraan militer. Klaim utama disajikan melalui teks overlay berwarna putih dan oranye yang menyatakan bahwa \"INDONESIA TAK MAIN - MAIN\" dan \"JOKOWI KEMBALI KIRIM RIBUAN PASUKAN KE EROPA\". Teks tambahan di bawahnya mengutip pernyataan \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", yang secara visual mendukung narasi bahwa Indonesia sedang mengirimkan pasukan militer ke Eropa.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-13\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Jokowi mengirim ribuan pasukan ke Eropa?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Jokowi mengirim ribuan pasukan ke Eropa?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Jokowi mengirim ribuan pasukan ke Eropa?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar media sosial yang memuat video Presiden Joko Widodo (Jokowi) sedang berpidato di depan pasukan militer. Screenshot di sebelah kiri berasal dari akun Facebook \"Pecinta Tuhan\" dengan judul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", sementara screenshot di sebelah kanan berasal dari kanal YouTube \"BeritaSatu\" dengan judul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 November 2016.\nPotongan Teks Bukti 1:\n[1.2] 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com. pada 13 november 2014, menteri pertahanan ukraina, stepan poltorak, memberi sinyal bahwa negaranya mempersiapkan perang menghadapi dugaan peningkatan aktivitas pasukan militer rusia dan pemberontak pro-rusia di timur ukraina. 2. potongan video yang identik dapat ditemukan di berita satu di youtube pada 16 november 2016. presiden joko widodo menegaskan bahwa kunjungannya ke markas-markas pasukan elite tni-polri bukan didasari kekhawatiran atas kondisi keamanan, melainkan untuk memberikan rasa aman kepada masyarakat. 3. sumber artikel yang dibaca dalam video berasal dari sindonews pada 29 januari 2022. washington, amerika serikat, berencana untuk mengerahkan banyak pasukan militer di negara-negara eropa timur atau di depan pintu rusia. tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4.\n[1.1] passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com.\n[1.3] tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4. referensi lainnya yang berkaitan adalah dari interfax ukraina pada 23 november 2015, yang menyebutkan bahwa sekitar selusin tank rusia telah mendekati garis kontak antara crimea dan daratan ukraina, dan kementerian dalam negeri ukraina telah meningkatkan patroli di wilayah kherson. 5. hasil pencarian google untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 6. hasil pencarian google news untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 7. referensi dari firstdraftnews.org memahami gangguan informasi. jpnn.com melaporkan bahwa aktivitas militer rusia meningkat, ukraina siap perang. youtube.com menampilkan kunjungan kostrad jokowi. sindonews.com melaporkan bahwa as bakal nekat mengerahkan banyak pasukan militer di depan pintu rusia, dan interfax.com menyebutkan selusin tank rusia mendekati perbatasan antara crimea dan daratan ukraina.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan potongan halaman dari situs web faktual yang memverifikasi sebuah klaim berita pada Jumat, 6 Maret 2020 pukul 12:58 WIB. Judul artikel yang tertera adalah \"[Fakta atau Hoaks] Benarkah Erdogan Kirim Pasukan ke India Karena Muslim Dianiaya?\". Bagian verifikasi menyertakan label status \"KELIRU\" dengan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat\", serta logo \"IFCN SIGNATORY\" yang menandakan keanggotaan dalam jaringan pengecekan fakta internasional.\nPotongan Teks Bukti 2:\n[2.1] passage: jumat, 6 maret 2020, pukul 12:58 wib, video dengan narasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india beredar di youtube. pengiriman pasukan tersebut diklaim sebagai respons erdogan atas penganiayaan yang dialami oleh kaum muslim di india. pada 23 februari 2020, memang terjadi bentrokan antara kelompok yang pro dan kontra terhadap pemberlakuan amandemen undang-undang kewarganegaraan india. undang-undang kewarganegaraan ini memudahkan non-muslim dari negara tetangga untuk mendapatkan status kewarganegaraan dari pemerintah india. mereka yang menolak menyatakan bahwa undang-undang ini bias terhadap muslim. salah satu kanal youtube yang membagikan video berdurasi 3 menit 11 detik itu adalah kanal daftar fakta. video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki.\n[2.2] video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa adalah tidak akurat dan merupakan informasi menyesatkan. Video yang beredar merupakan hasil suntingan yang menggabungkan potongan video Jokowi mengunjungi markas TNI di Indonesia dengan artikel berita tentang rencana Amerika Serikat mengerahkan pasukan ke Eropa Timur. Konten tersebut sengaja dimanipulasi untuk menciptakan kesan palsu bahwa terjadi konflik antara Indonesia dan Uni Eropa."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: video jokowi kembali kirim ribuan pasukan ke eropa\n\nKonten Klaim: indonesia tidak main-main, jokowi kembali mengirim ribuan pasukan ke eropa.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang membandingkan sebuah video Facebook dengan artikel berita, keduanya menggunakan gambar latar belakang yang sama berupa konvoi tank dan kendaraan militer. Klaim utama disajikan melalui teks overlay berwarna putih dan oranye yang menyatakan bahwa \"INDONESIA TAK MAIN - MAIN\" dan \"JOKOWI KEMBALI KIRIM RIBUAN PASUKAN KE EROPA\". Teks tambahan di bawahnya mengutip pernyataan \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", yang secara visual mendukung narasi bahwa Indonesia sedang mengirimkan pasukan militer ke Eropa.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Jokowi mengirim ribuan pasukan ke Eropa?', 'Tidak, klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa adalah tidak akurat dan merupakan informasi menyesatkan. Video yang beredar merupakan hasil suntingan yang menggabungkan potongan video Jokowi mengunjungi markas TNI di Indonesia dengan artikel berita tentang rencana Amerika Serikat mengerahkan pasukan ke Eropa Timur. Konten tersebut sengaja dimanipulasi untuk menciptakan kesan palsu bahwa terjadi konflik antara Indonesia dan Uni Eropa.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-13\n\n\n<claim>\nKlaim Teks: video jokowi kembali kirim ribuan pasukan ke eropa\n\nKonten Klaim: indonesia tidak main-main, jokowi kembali mengirim ribuan pasukan ke eropa.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar yang membandingkan sebuah video Facebook dengan artikel berita, keduanya menggunakan gambar latar belakang yang sama berupa konvoi tank dan kendaraan militer. Klaim utama disajikan melalui teks overlay berwarna putih dan oranye yang menyatakan bahwa \"INDONESIA TAK MAIN - MAIN\" dan \"JOKOWI KEMBALI KIRIM RIBUAN PASUKAN KE EROPA\". Teks tambahan di bawahnya mengutip pernyataan \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\", yang secara visual mendukung narasi bahwa Indonesia sedang mengirimkan pasukan militer ke Eropa.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Jokowi mengirim ribuan pasukan ke Eropa?\nAnswer 1: Tidak, klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa adalah tidak akurat dan merupakan informasi menyesatkan. Video yang beredar merupakan hasil suntingan yang menggabungkan potongan video Jokowi mengunjungi markas TNI di Indonesia dengan artikel berita tentang rencana Amerika Serikat mengerahkan pasukan ke Eropa Timur. Konten tersebut sengaja dimanipulasi untuk menciptakan kesan palsu bahwa terjadi konflik antara Indonesia dan Uni Eropa.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Jokowi mengirim ribuan pasukan ke Eropa telah dibantah oleh bukti yang menyatakan bahwa informasi tersebut tidak akurat, merupakan hasil manipulasi video yang menggabungkan footage kunjungan Jokowi di Indonesia dengan berita tentang rencana Amerika Serikat, dan tidak mencerminkan fakta pengiriman pasukan militer Indonesia ke Eropa."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "83a297b1-a51e-4edf-a3da-bbefb1f70b92",
+            "245dc41c-b2d9-43fd-b5d5-3e934a532ab4",
+            "d5661781-224a-4dea-848a-0adb1817c136",
+            "27dd1813-3652-4836-b7b9-712287ac1b51",
+            "72fe4187-02ee-4502-9592-0bb2b8aa43e1",
+            "8727e96e-c618-4fb9-9da0-dde215307e02",
+            "2d69c55b-6bc5-4e3d-aa78-08596c9750f0"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menteri pertahanan ukraina, stepan poltorak, memberi sinyal bahwa negaranya mempersiapkan perang menghadapi dugaan peningkatan aktivitas pasukan militer rusia dan pemberontak pro-rusia di timur ukraina. pernyataan itu semakin memperparah kekhawatiran bahwa ukraina bagian timur akan segera jatuh ke dalam pertempuran besar, meskipun kesepakatan gencatan senjata sudah ditandatangani pada bulan september lalu. \"tugas utama saya adalah untuk mempersiapkan operasi tempur kami. kami melakukan ini dengan menyiapkan cadangan kami,\" kata poltorak, dikutip dari al jazeera, rabu, 12 november. di sela sidang kabinet ukraina, poltorak melaporkan bahwa separatis pro-rusia telah mendapat bantuan. \"kami mengamati gerakan mereka, kami tahu di mana mereka berada, dan kami berharap tindakan tak terduga dari mereka,\" ancam poltorak.",
+            "\"kami mengamati gerakan mereka, kami tahu di mana mereka berada, dan kami berharap tindakan tak terduga dari mereka,\" ancam poltorak. sementara itu, panglima tertinggi nato, jenderal philip breedlove, mengamini laporan organization for security and cooperation in europe (osce) yang dirilis pekan lalu, yang mengatakan tank-tank rusia memasuki ukraina. \"yang paling mengkhawatirkan saya adalah bahwa kita memiliki situasi sekarang di mana perbatasan antara ukraina dan rusia benar-benar keropos. militer, uang, dan senjata terbuka mengalir bolak-balik melintasi perbatasan,\" jelas breedlove. al jazeera melaporkan dari moskow bahwa komentar komandan tertinggi nato itu bisa menyebabkan situasi yang lebih serius, sementara rusia telah berulang kali membantah tuduhan bahwa pasukannya bergerak melintasi perbatasan ke kawasan timur ukraina yang dikuasai separatis.",
+            "passage: sekitar selusin tank rusia telah mendekati garis kontak antara crimea dan daratan ukraina. kementerian dalam negeri ukraina telah meningkatkan patroli di wilayah kherson, menurut illia kiva, kepala departemen antinarkotika kementerian tersebut. peningkatan patroli dilakukan setelah terjadi ledakan dan jatuhnya menara transmisi listrik ke crimea pada malam minggu, di mana pasukan rusia datang mendekati garis kontak dengan membawa peluncur roket grad. dilaporkan bahwa pada pagi hari 20 november, orang yang tidak dikenal meledakkan dua menara transmisi yang memasok listrik dari distrik henichesk dan chaplynsky di wilayah kherson ke crimea. sebuah penyelidikan telah diluncurkan terkait insiden ini, dan polisi serta personel batalion kherson telah mengepung area berbahaya di sekitar lokasi. pada pagi 21 november, anggota korps sukarelawan sektor kanan dan anggota mejlis rakyat tatar crimea serta aktivis sipil mengawasi menara transmisi yang rusak untuk mencegah perbaikan.",
+            "pada pagi 21 november, anggota korps sukarelawan sektor kanan dan anggota mejlis rakyat tatar crimea serta aktivis sipil mengawasi menara transmisi yang rusak untuk mencegah perbaikan. setelah terjadi ketegangan dengan aparat penegak hukum, para aktivis mundur dan mengizinkan pekerjaan perbaikan dimulai. kiva melaporkan bahwa perbaikan jalur listrik bertegangan tinggi yang rusak di wilayah chaplynka telah diselesaikan. namun, pada awal 22 november, menara-menara yang rusak kembali diledakkan.",
+            "passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com.",
+            "1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com. pada 13 november 2014, menteri pertahanan ukraina, stepan poltorak, memberi sinyal bahwa negaranya mempersiapkan perang menghadapi dugaan peningkatan aktivitas pasukan militer rusia dan pemberontak pro-rusia di timur ukraina. 2. potongan video yang identik dapat ditemukan di berita satu di youtube pada 16 november 2016. presiden joko widodo menegaskan bahwa kunjungannya ke markas-markas pasukan elite tni-polri bukan didasari kekhawatiran atas kondisi keamanan, melainkan untuk memberikan rasa aman kepada masyarakat. 3. sumber artikel yang dibaca dalam video berasal dari sindonews pada 29 januari 2022. washington, amerika serikat, berencana untuk mengerahkan banyak pasukan militer di negara-negara eropa timur atau di depan pintu rusia. tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4.",
+            "tindakan ini mengabaikan kemarahan moskow yang sejak awal menentang ekspansi militer nato ke wilayah timur. 4. referensi lainnya yang berkaitan adalah dari interfax ukraina pada 23 november 2015, yang menyebutkan bahwa sekitar selusin tank rusia telah mendekati garis kontak antara crimea dan daratan ukraina, dan kementerian dalam negeri ukraina telah meningkatkan patroli di wilayah kherson. 5. hasil pencarian google untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 6. hasil pencarian google news untuk kata kunci \"jokowi kunjungi kostrad\" 2016. 7. referensi dari firstdraftnews.org memahami gangguan informasi. jpnn.com melaporkan bahwa aktivitas militer rusia meningkat, ukraina siap perang. youtube.com menampilkan kunjungan kostrad jokowi. sindonews.com melaporkan bahwa as bakal nekat mengerahkan banyak pasukan militer di depan pintu rusia, dan interfax.com menyebutkan selusin tank rusia mendekati perbatasan antara crimea dan daratan ukraina."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "original_id": 4184
+            },
+            {
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "original_id": 4184,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "original_id": 4184,
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "original_id": 4184,
+                "picture2_path": [
+                    "4184_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 4184,
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4184
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "4184_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 4184
+            }
+        ]
+    },
+    "reasoning": null
+}

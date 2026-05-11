@@ -1,0 +1,151 @@
+{
+    "id": 1763,
+    "date": "2020-05-07",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: indonesia akan mengadakan program satu suami dua istri.\n\nKonten Klaim: beredar postingan dengan tautan berjudul \"indonesia akan adakan program 1 suami 2 istri\". dalam postingan tersebut terdapat kutipan narasi yang menanyakan apakah para istri setuju atau tidak.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyertakan video berisi tiga orang, yang mengindikasikan narasi mengenai sebuah program baru. Unggahan tersebut dilengkapi dengan teks provokatif \"Setuju tidak...???\" dan logo verifikasi \"TURN BACK HOAX\" yang menandakan adanya klaim yang perlu diverifikasi. Teks utama yang menjadi fokus klaim adalah judul artikel yang dikutip, yaitu \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa pemerintah Indonesia akan mengadakan program satu suami dua istri telah dibantah oleh bukti yang menyatakan bahwa hal tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel tentang kasus poligami di Malaysia, bukan kebijakan pemerintah Indonesia.",
+    "QA_pairs": [
+        {
+            "question": "Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?",
+            "answer": "Pemerintah Indonesia tidak akan mengadakan program satu suami dua istri; klaim tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel yang sebenarnya membahas kasus poligami di Malaysia."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            585,
+            1763,
+            820,
+            623
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1763,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah artikel berita yang dipublikasikan di platform MediaNesia dengan judul \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\". Di dalam konten visual artikel tersebut, terdapat gambar seorang pria yang duduk di antara dua wanita berhijab, yang di atasnya terdapat teks watermark \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri. dalam artikel style.tribunnews.com berjudul \"obrolan program 1 suami 2 istri di malaysia yang menghebohkan dunia maya,\" disebutkan sumber video yang dibahas, yakni dari video berjudul \"program 1 suami 2 istri sudah mulai di malaysia, di indonesia kapan?\" yang diunggah oleh akun youtube tki channel pada 8 oktober 2016. dari penelusuran diketahui bahwa video tersebut sudah dihapus, namun video serupa yang berisi wawancara pelaku poligami asal malaysia juga ditemukan pada kanal batam news dengan judul \"heboh program 1 suami 2 istri di malaysia\" yang tayang pada 11 oktober 2016. berdasarkan penjelasan tersebut, indonesia tidak mewacanakan program satu suami dua istri seperti pada judul tautan yang dibagikan dalam postingan tersebut. isi artikel dalam tautan tersebut tidak mewakili isi artikelnya."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: pada 7 mei 2020, muhammad khairil membagikan tautan dengan judul yang tidak sesuai dengan isinya. tautan tersebut merupakan penulisan ulang wawancara video pelaku poligami asal malaysia dan termasuk dalam kategori koneksi yang salah. sumbernya berasal dari facebook. narasi yang disampaikan tidak disertai tautan dengan judul \"indonesia akan adakan program 1 suami 2 istri, setuju tidak para istri?\" melalui hasil penelusuran, diketahui bahwa konten tautan yang dibagikan tersebut tidak membahas indonesia akan mengadakan program satu suami dua istri. isi artikel tersebut lebih membahas wawancara pelaku poligami bersama dua istrinya yang berasal dari malaysia. topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 820,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari sumber berita online, termasuk Facebook, Tempo.co, dan Republika.co.id, yang membahas isu kewarganegaraan ganda. Artikel dari Tempo.co berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\" dan Republika.co.id berjudul \"Kemenkumham akan Luncurkan Aplikasi Kewarganegaraan...\" menyebutkan rencana pemerintah untuk mempermudah proses kewarganegaraan bagi warga negara asing. Teks dalam gambar merujuk pada \"UU Dwi Kewarga Negaraan RI\" dan rencana peluncuran aplikasi online pada pertengahan Maret 2017.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "\"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya. ia menuturkan bahwa pergerakan manusia, termasuk warga indonesia, semakin dinamis, sehingga memungkinkan persoalan kewarganegaraan menjadi semakin kompleks, seperti perkawinan campur dan status anak yang dilahirkan dari perkawinan campur. menyikapi dinamika tersebut, maka direktorat jenderal ahu, khususnya direktorat tata negara, memprogramkan kegiatan temu wicara setiap tahunnya ke beberapa negara untuk mengetahui kasus-kasus kewarganegaraan yang selama ini jarang terungkap. hal ini penting karena masih banyak wni yang belum mengetahui tentang kewarganegaraan, termasuk yang berada di luar negeri dan melakukan kawin campur. rinto menambahkan, pihaknya telah mengumpulkan beberapa kasus kewarganegaraan dari diaspora indonesia di amerika, eropa, dan asia, terutama terkait dwi kewarganegaraan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 623,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari dua postingan Twitter yang dipublikasikan oleh akun bernama \"tengkuzulkarnain\" (@ustadtengkuzul) pada tanggal 30 April 2019. Konten visual utama adalah teks yang menyatakan \"73 Tahun Merdeka 7 Presiden Memerintah NKRI Belum Pernah Film Homo Lulus Sensor\" dan mengkritik pernyataan Menteri Agama mengenai \"Omong Kosong Homo Tdk Dilegalkan\". Informasi tambahan yang terlihat mencakup jumlah retweet dan like pada kedua postingan tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: pada 1 mei 2019, aribowo sasmito mengungkapkan bahwa konteks dari pernyataan menteri agama adalah mengajak untuk kembali ke jalan yang benar dan menegaskan bahwa tidak ada legalisasi terhadap homoseksualitas, seperti yang diklaim oleh sumber akun twitter tengku zulkarnain. informasi ini telah dibagikan sebanyak 34 ribu kali. dalam narasi tersebut disebutkan bahwa setelah 73 tahun merdeka dan tujuh presiden memerintah nkri, belum pernah ada film homoseksual yang lulus sensor. pernyataan ini mengundang perhatian, terutama saat pemilu kemarin, di mana para ulama yang lurus turun gunung. menurut menteri agama, tidak ada legalisasi terhadap homoseksualitas, dan ia menekankan pentingnya merangkul mereka. \"rusaknya zaman ini,\" ujarnya. menteri agama lukman hakim saifuddin berharap masyarakat tidak mengucilkan para pelaku tindakan lesbian, gay, biseksual, dan transgender (lgbt), tetapi merangkul dan mengajak mereka kembali ke jalan yang benar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 585,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama Aji Pangestu yang membagikan artikel dari situs berita IDTODAY.CO. Artikel tersebut, yang dipublikasikan pada 3 Juni 2019, memiliki judul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\". Isi berita di dalam gambar menjelaskan bahwa pendaftaran kewarganegaraan bagi warga negara asing (WNA) kini dapat dilakukan secara online.",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni. perempuan wni yang ingin mempertahankan kewarganegaraannya dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia kepada pejabat atau perwakilan republik indonesia yang berwenang di tempat tinggal suami wna. surat pernyataan tersebut diajukan oleh perempuan wni setelah tiga tahun sejak tanggal perkawinan berlangsung, sesuai pasal 26 ayat 4 uu kewarganegaraan. perlu diperhatikan bahwa pengajuan tersebut tidak boleh mengakibatkan wni menjadi berkewarganegaraan ganda (bipatride). wni tersebut harus melepaskan status kewarganegaraan yang didapatkan dari perkawinan campuran tersebut, barulah kemudian wni dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia. kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: indonesia akan mengadakan program satu suami dua istri.\n\nKonten Klaim: beredar postingan dengan tautan berjudul \"indonesia akan adakan program 1 suami 2 istri\". dalam postingan tersebut terdapat kutipan narasi yang menanyakan apakah para istri setuju atau tidak.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyertakan video berisi tiga orang, yang mengindikasikan narasi mengenai sebuah program baru. Unggahan tersebut dilengkapi dengan teks provokatif \"Setuju tidak...???\" dan logo verifikasi \"TURN BACK HOAX\" yang menandakan adanya klaim yang perlu diverifikasi. Teks utama yang menjadi fokus klaim adalah judul artikel yang dikutip, yaitu \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-05-07\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah artikel berita yang dipublikasikan di platform MediaNesia dengan judul \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\". Di dalam konten visual artikel tersebut, terdapat gambar seorang pria yang duduk di antara dua wanita berhijab, yang di atasnya terdapat teks watermark \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 1:\n[1.2] topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri. dalam artikel style.tribunnews.com berjudul \"obrolan program 1 suami 2 istri di malaysia yang menghebohkan dunia maya,\" disebutkan sumber video yang dibahas, yakni dari video berjudul \"program 1 suami 2 istri sudah mulai di malaysia, di indonesia kapan?\" yang diunggah oleh akun youtube tki channel pada 8 oktober 2016. dari penelusuran diketahui bahwa video tersebut sudah dihapus, namun video serupa yang berisi wawancara pelaku poligami asal malaysia juga ditemukan pada kanal batam news dengan judul \"heboh program 1 suami 2 istri di malaysia\" yang tayang pada 11 oktober 2016. berdasarkan penjelasan tersebut, indonesia tidak mewacanakan program satu suami dua istri seperti pada judul tautan yang dibagikan dalam postingan tersebut. isi artikel dalam tautan tersebut tidak mewakili isi artikelnya.\n[1.1] passage: pada 7 mei 2020, muhammad khairil membagikan tautan dengan judul yang tidak sesuai dengan isinya. tautan tersebut merupakan penulisan ulang wawancara video pelaku poligami asal malaysia dan termasuk dalam kategori koneksi yang salah. sumbernya berasal dari facebook. narasi yang disampaikan tidak disertai tautan dengan judul \"indonesia akan adakan program 1 suami 2 istri, setuju tidak para istri?\" melalui hasil penelusuran, diketahui bahwa konten tautan yang dibagikan tersebut tidak membahas indonesia akan mengadakan program satu suami dua istri. isi artikel tersebut lebih membahas wawancara pelaku poligami bersama dua istrinya yang berasal dari malaysia. topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tiga tangkapan layar dari sumber berita online, termasuk Facebook, Tempo.co, dan Republika.co.id, yang membahas isu kewarganegaraan ganda. Artikel dari Tempo.co berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\" dan Republika.co.id berjudul \"Kemenkumham akan Luncurkan Aplikasi Kewarganegaraan...\" menyebutkan rencana pemerintah untuk mempermudah proses kewarganegaraan bagi warga negara asing. Teks dalam gambar merujuk pada \"UU Dwi Kewarga Negaraan RI\" dan rencana peluncuran aplikasi online pada pertengahan Maret 2017.\nPotongan Teks Bukti 2:\n[2.2] \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya. ia menuturkan bahwa pergerakan manusia, termasuk warga indonesia, semakin dinamis, sehingga memungkinkan persoalan kewarganegaraan menjadi semakin kompleks, seperti perkawinan campur dan status anak yang dilahirkan dari perkawinan campur. menyikapi dinamika tersebut, maka direktorat jenderal ahu, khususnya direktorat tata negara, memprogramkan kegiatan temu wicara setiap tahunnya ke beberapa negara untuk mengetahui kasus-kasus kewarganegaraan yang selama ini jarang terungkap. hal ini penting karena masih banyak wni yang belum mengetahui tentang kewarganegaraan, termasuk yang berada di luar negeri dan melakukan kawin campur. rinto menambahkan, pihaknya telah mengumpulkan beberapa kasus kewarganegaraan dari diaspora indonesia di amerika, eropa, dan asia, terutama terkait dwi kewarganegaraan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari dua postingan Twitter yang dipublikasikan oleh akun bernama \"tengkuzulkarnain\" (@ustadtengkuzul) pada tanggal 30 April 2019. Konten visual utama adalah teks yang menyatakan \"73 Tahun Merdeka 7 Presiden Memerintah NKRI Belum Pernah Film Homo Lulus Sensor\" dan mengkritik pernyataan Menteri Agama mengenai \"Omong Kosong Homo Tdk Dilegalkan\". Informasi tambahan yang terlihat mencakup jumlah retweet dan like pada kedua postingan tersebut.\nPotongan Teks Bukti 3:\n[3.1] passage: pada 1 mei 2019, aribowo sasmito mengungkapkan bahwa konteks dari pernyataan menteri agama adalah mengajak untuk kembali ke jalan yang benar dan menegaskan bahwa tidak ada legalisasi terhadap homoseksualitas, seperti yang diklaim oleh sumber akun twitter tengku zulkarnain. informasi ini telah dibagikan sebanyak 34 ribu kali. dalam narasi tersebut disebutkan bahwa setelah 73 tahun merdeka dan tujuh presiden memerintah nkri, belum pernah ada film homoseksual yang lulus sensor. pernyataan ini mengundang perhatian, terutama saat pemilu kemarin, di mana para ulama yang lurus turun gunung. menurut menteri agama, tidak ada legalisasi terhadap homoseksualitas, dan ia menekankan pentingnya merangkul mereka. \"rusaknya zaman ini,\" ujarnya. menteri agama lukman hakim saifuddin berharap masyarakat tidak mengucilkan para pelaku tindakan lesbian, gay, biseksual, dan transgender (lgbt), tetapi merangkul dan mengajak mereka kembali ke jalan yang benar.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama Aji Pangestu yang membagikan artikel dari situs berita IDTODAY.CO. Artikel tersebut, yang dipublikasikan pada 3 Juni 2019, memiliki judul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\". Isi berita di dalam gambar menjelaskan bahwa pendaftaran kewarganegaraan bagi warga negara asing (WNA) kini dapat dilakukan secara online.\nPotongan Teks Bukti 4:\n[4.5] 26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni. perempuan wni yang ingin mempertahankan kewarganegaraannya dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia kepada pejabat atau perwakilan republik indonesia yang berwenang di tempat tinggal suami wna. surat pernyataan tersebut diajukan oleh perempuan wni setelah tiga tahun sejak tanggal perkawinan berlangsung, sesuai pasal 26 ayat 4 uu kewarganegaraan. perlu diperhatikan bahwa pengajuan tersebut tidak boleh mengakibatkan wni menjadi berkewarganegaraan ganda (bipatride). wni tersebut harus melepaskan status kewarganegaraan yang didapatkan dari perkawinan campuran tersebut, barulah kemudian wni dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia. kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Pemerintah Indonesia tidak akan mengadakan program satu suami dua istri; klaim tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel yang sebenarnya membahas kasus poligami di Malaysia."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: indonesia akan mengadakan program satu suami dua istri.\n\nKonten Klaim: beredar postingan dengan tautan berjudul \"indonesia akan adakan program 1 suami 2 istri\". dalam postingan tersebut terdapat kutipan narasi yang menanyakan apakah para istri setuju atau tidak.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyertakan video berisi tiga orang, yang mengindikasikan narasi mengenai sebuah program baru. Unggahan tersebut dilengkapi dengan teks provokatif \"Setuju tidak...???\" dan logo verifikasi \"TURN BACK HOAX\" yang menandakan adanya klaim yang perlu diverifikasi. Teks utama yang menjadi fokus klaim adalah judul artikel yang dikutip, yaitu \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?', 'Pemerintah Indonesia tidak akan mengadakan program satu suami dua istri; klaim tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel yang sebenarnya membahas kasus poligami di Malaysia.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-05-07\n\n\n<claim>\nKlaim Teks: indonesia akan mengadakan program satu suami dua istri.\n\nKonten Klaim: beredar postingan dengan tautan berjudul \"indonesia akan adakan program 1 suami 2 istri\". dalam postingan tersebut terdapat kutipan narasi yang menanyakan apakah para istri setuju atau tidak.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyertakan video berisi tiga orang, yang mengindikasikan narasi mengenai sebuah program baru. Unggahan tersebut dilengkapi dengan teks provokatif \"Setuju tidak...???\" dan logo verifikasi \"TURN BACK HOAX\" yang menandakan adanya klaim yang perlu diverifikasi. Teks utama yang menjadi fokus klaim adalah judul artikel yang dikutip, yaitu \"Indonesia Akan Adakan Program 1 Suami 2 Istri Setuju Tidak Para Istri?\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah pemerintah Indonesia akan mengadakan program satu suami dua istri?\nAnswer 1: Pemerintah Indonesia tidak akan mengadakan program satu suami dua istri; klaim tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel yang sebenarnya membahas kasus poligami di Malaysia.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa pemerintah Indonesia akan mengadakan program satu suami dua istri telah dibantah oleh bukti yang menyatakan bahwa hal tersebut adalah hoaks yang berasal dari penyalahgunaan judul artikel tentang kasus poligami di Malaysia, bukan kebijakan pemerintah Indonesia."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "109bc0f7-74e8-40bb-9d6d-e6d6d84d1e50",
+            "799d48cf-265a-4297-9bb7-fdabd7f1d910",
+            "5bbb1201-5b63-458a-a407-c34a1a5d4e4e"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 7 mei 2020, muhammad khairil membagikan tautan dengan judul yang tidak sesuai dengan isinya. tautan tersebut merupakan penulisan ulang wawancara video pelaku poligami asal malaysia dan termasuk dalam kategori koneksi yang salah. sumbernya berasal dari facebook. narasi yang disampaikan tidak disertai tautan dengan judul \"indonesia akan adakan program 1 suami 2 istri, setuju tidak para istri?\" melalui hasil penelusuran, diketahui bahwa konten tautan yang dibagikan tersebut tidak membahas indonesia akan mengadakan program satu suami dua istri. isi artikel tersebut lebih membahas wawancara pelaku poligami bersama dua istrinya yang berasal dari malaysia. topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri.",
+            "topik yang sama pernah dibahas oleh batamnews.co.id dan style.tribunnews.com, namun pada kedua media tersebut tidak menyatakan bahwa indonesia akan mengadakan program satu suami dua istri. dalam artikel style.tribunnews.com berjudul \"obrolan program 1 suami 2 istri di malaysia yang menghebohkan dunia maya,\" disebutkan sumber video yang dibahas, yakni dari video berjudul \"program 1 suami 2 istri sudah mulai di malaysia, di indonesia kapan?\" yang diunggah oleh akun youtube tki channel pada 8 oktober 2016. dari penelusuran diketahui bahwa video tersebut sudah dihapus, namun video serupa yang berisi wawancara pelaku poligami asal malaysia juga ditemukan pada kanal batam news dengan judul \"heboh program 1 suami 2 istri di malaysia\" yang tayang pada 11 oktober 2016. berdasarkan penjelasan tersebut, indonesia tidak mewacanakan program satu suami dua istri seperti pada judul tautan yang dibagikan dalam postingan tersebut. isi artikel dalam tautan tersebut tidak mewakili isi artikelnya.",
+            "isi artikel dalam tautan tersebut tidak mewakili isi artikelnya. oleh sebab itu, konten tersebut masuk ke dalam kategori koneksi yang salah."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1763
+            },
+            {
+                "original_id": 1763,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1763,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "reasoning": null
+}

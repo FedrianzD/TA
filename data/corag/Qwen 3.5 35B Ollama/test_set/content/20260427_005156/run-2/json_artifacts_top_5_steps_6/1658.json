@@ -1,0 +1,203 @@
+{
+    "id": 1658,
+    "date": "2020-06-03",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video selasa, 2 juni 2020, aksi mahasiswa di jakarta menuntut jokowi turun dari jabatan presiden.\n\nKonten Klaim: beredar video aksi unjuk rasa mahasiswa dengan narasi sebagai berikut: akun marta cpr sikumbang membagikan video dari kanal youtube suara mambruk yang diberi judul \"selasa, 2 juni 2020: aksi mahasiswa tuntut jokowi turun dari jabatan presiden.\"",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari halaman YouTube yang memuat video aksi demonstrasi mahasiswa di bawah jembatan layang. Narasi klaim disajikan melalui judul video yang tertulis \"selasa 2 Juni 2020 Aksi mahasiswa tuntut Jokowi turun dari presiden\" serta nama kanal \"Suara Mambruk\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim menyatakan bahwa aksi mahasiswa pada 2 Juni 2020 menuntut Jokowi turun dari jabatan, namun bukti yang tersedia menegaskan bahwa tidak ada aksi seperti itu yang terjadi pada tanggal tersebut, dan tuntutan yang pernah ada pada tahun 2015 maupun kritik pada 2024 tidak mencakup permintaan agar Jokowi mundur.",
+    "QA_pairs": [
+        {
+            "question": "Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?",
+            "answer": "Tidak, berdasarkan bukti yang tersedia, mahasiswa tidak melakukan aksi menuntut Jokowi turun dari jabatan presiden. Aksi demonstrasi pada 10 September 2015 yang dipimpin oleh BEM Jabodetabek-Banten hanya menuntut pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja, serta meminta pertemuan dengan presiden. Meskipun terdapat kritik dari kalangan akademisi dan mahasiswa pada tahun 2024 terkait \"darurat kenegarawanan\" dan pelanggaran etika, tuntutan tersebut tidak mencakup permintaan agar Jokowi mundur dari jabatannya."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            148,
+            55
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 55,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/55_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook dan artikel berita dari detikNews yang memuat foto aksi demonstrasi mahasiswa. Artikel berjudul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\" yang dipublikasikan pada Kamis, 10 September 2015, menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana. Teks berita juga menguraikan tuntutan para pendemo yang meliputi pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja lokal dari ancaman PHK.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: ratusan mahasiswa dari universitas indonesia, universitas negeri jakarta, dan mahasiswa dari badan eksekutif mahasiswa se-indonesia, regional jabodetabek dan banten, turun ke jalan dari patung kuda menuju istana. tuntutan mereka adalah mengendalikan harga pangan, memberantas mafia pangan, dan melindungi pekerja lokal dari ancaman pemutusan hubungan kerja (phk). aksi mereka dilakukan dengan long march dari patung kuda menuju monas yang menghadap istana jakarta pusat pada kamis, 10 september 2015. dalam aksinya, mereka membawa spanduk bertuliskan \"selamatkan perekonomian indonesia\" dan \"ekonomi lemah, siapa yang kuat\". mereka yang mengenakan baju almamater masing-masing kampus juga membawa bendera bem. latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 148,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04, dengan judul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\". Artikel tersebut memuat foto demonstrasi mahasiswa Universitas Indonesia (UI) yang mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\", yang diambil saat aksi di Salemba pada tahun 2015. Teks berita di bawah foto menegaskan bahwa Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, menyatakan lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.4",
+                        "text": "mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024. pernyataan sikap \"indonesia darurat kenegarawanan\" tersebut dipimpin oleh rektor uii, profesor fathul wahid. menurut mereka, terdapat setidaknya empat indikator gejala yang menunjukkan bahwa indonesia tengah menghadapi darurat kenegarawanan yang berpotensi merusak sistem hukum dan demokrasi. \"terdapat tanda-tanda bahwa sikap kenegarawanan presiden jokowi semakin pudar,\" ujar fathul yang didampingi oleh para guru besar, dosen, mahasiswa, dan alumni uii. 5. **universitas padjadjaran (unpad)** giliran unpad menyatakan kritik terhadap jokowi pada sabtu, 3 februari 2024. sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: sejumlah kampus di indonesia satu per satu menyampaikan sikap mengkritik presiden joko widodo atau jokowi. perwakilan kampus, seperti guru besar, dosen, dan mahasiswa, menilai bahwa pernyataan-pernyataan jokowi telah keluar dari nilai-nilai demokrasi. berikut adalah keprihatinan dari kalangan akademisi di kampus-kampus tersebut, apa yang mereka sesalkan dari jokowi, dan seruan mereka kepadanya: 1. **universitas indonesia (ui)** universitas indonesia (ui) menyampaikan kekhawatiran dan keprihatinan terhadap gejala keruntuhan tatanan hukum dan demokrasi menjelang pemilu 2024. pernyataan sikap yang mengkritik jokowi ini disampaikan oleh ketua dewan guru besar ui, harkristuti harkrisnowo, di pelataran gedung rektorat ui, depok, pada jumat, 2 januari 2024. prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 148,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04, dengan judul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\". Artikel tersebut memuat foto demonstrasi mahasiswa Universitas Indonesia (UI) yang mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\", yang diambil saat aksi di Salemba pada tahun 2015. Teks berita di bawah foto menegaskan bahwa Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, menyatakan lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.3",
+                        "text": "petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024. \"kami menyesalkan tindakan-tindakan menyimpang yang justru terjadi dalam masa pemerintahan presiden joko widodo, yang juga merupakan bagian dari keluarga besar universitas gadjah mada,\" ucap koentjoro, dikutip dari detikjogja, sabtu, 3 februari 2024. petisi \"seruan padjadaran\" disampaikan oleh para civitas akademika unpad di kampus unpad dipatiukur pada sabtu, 3 februari 2024. sama seperti kampus lainnya, petisi ini berisikan kritik atas pemerintahan presiden jokowi. seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: video selasa, 2 juni 2020, aksi mahasiswa di jakarta menuntut jokowi turun dari jabatan presiden.\n\nKonten Klaim: beredar video aksi unjuk rasa mahasiswa dengan narasi sebagai berikut: akun marta cpr sikumbang membagikan video dari kanal youtube suara mambruk yang diberi judul \"selasa, 2 juni 2020: aksi mahasiswa tuntut jokowi turun dari jabatan presiden.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari halaman YouTube yang memuat video aksi demonstrasi mahasiswa di bawah jembatan layang. Narasi klaim disajikan melalui judul video yang tertulis \"selasa 2 Juni 2020 Aksi mahasiswa tuntut Jokowi turun dari presiden\" serta nama kanal \"Suara Mambruk\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-06-03\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook dan artikel berita dari detikNews yang memuat foto aksi demonstrasi mahasiswa. Artikel berjudul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\" yang dipublikasikan pada Kamis, 10 September 2015, menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana. Teks berita juga menguraikan tuntutan para pendemo yang meliputi pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja lokal dari ancaman PHK.\nPotongan Teks Bukti 1:\n[1.2] latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi.\n[1.1] passage: ratusan mahasiswa dari universitas indonesia, universitas negeri jakarta, dan mahasiswa dari badan eksekutif mahasiswa se-indonesia, regional jabodetabek dan banten, turun ke jalan dari patung kuda menuju istana. tuntutan mereka adalah mengendalikan harga pangan, memberantas mafia pangan, dan melindungi pekerja lokal dari ancaman pemutusan hubungan kerja (phk). aksi mereka dilakukan dengan long march dari patung kuda menuju monas yang menghadap istana jakarta pusat pada kamis, 10 september 2015. dalam aksinya, mereka membawa spanduk bertuliskan \"selamatkan perekonomian indonesia\" dan \"ekonomi lemah, siapa yang kuat\". mereka yang mengenakan baju almamater masing-masing kampus juga membawa bendera bem. latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel berita dari Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04, dengan judul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\". Artikel tersebut memuat foto demonstrasi mahasiswa Universitas Indonesia (UI) yang mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\", yang diambil saat aksi di Salemba pada tahun 2015. Teks berita di bawah foto menegaskan bahwa Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, menyatakan lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.\nPotongan Teks Bukti 2:\n[2.4] mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024. pernyataan sikap \"indonesia darurat kenegarawanan\" tersebut dipimpin oleh rektor uii, profesor fathul wahid. menurut mereka, terdapat setidaknya empat indikator gejala yang menunjukkan bahwa indonesia tengah menghadapi darurat kenegarawanan yang berpotensi merusak sistem hukum dan demokrasi. \"terdapat tanda-tanda bahwa sikap kenegarawanan presiden jokowi semakin pudar,\" ujar fathul yang didampingi oleh para guru besar, dosen, mahasiswa, dan alumni uii. 5. **universitas padjadjaran (unpad)** giliran unpad menyatakan kritik terhadap jokowi pada sabtu, 3 februari 2024. sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya.\n[2.1] passage: sejumlah kampus di indonesia satu per satu menyampaikan sikap mengkritik presiden joko widodo atau jokowi. perwakilan kampus, seperti guru besar, dosen, dan mahasiswa, menilai bahwa pernyataan-pernyataan jokowi telah keluar dari nilai-nilai demokrasi. berikut adalah keprihatinan dari kalangan akademisi di kampus-kampus tersebut, apa yang mereka sesalkan dari jokowi, dan seruan mereka kepadanya: 1. **universitas indonesia (ui)** universitas indonesia (ui) menyampaikan kekhawatiran dan keprihatinan terhadap gejala keruntuhan tatanan hukum dan demokrasi menjelang pemilu 2024. pernyataan sikap yang mengkritik jokowi ini disampaikan oleh ketua dewan guru besar ui, harkristuti harkrisnowo, di pelataran gedung rektorat ui, depok, pada jumat, 2 januari 2024. prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar artikel berita dari Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04, dengan judul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\". Artikel tersebut memuat foto demonstrasi mahasiswa Universitas Indonesia (UI) yang mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\", yang diambil saat aksi di Salemba pada tahun 2015. Teks berita di bawah foto menegaskan bahwa Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, menyatakan lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.\nPotongan Teks Bukti 3:\n[3.3] petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024. \"kami menyesalkan tindakan-tindakan menyimpang yang justru terjadi dalam masa pemerintahan presiden joko widodo, yang juga merupakan bagian dari keluarga besar universitas gadjah mada,\" ucap koentjoro, dikutip dari detikjogja, sabtu, 3 februari 2024. petisi \"seruan padjadaran\" disampaikan oleh para civitas akademika unpad di kampus unpad dipatiukur pada sabtu, 3 februari 2024. sama seperti kampus lainnya, petisi ini berisikan kritik atas pemerintahan presiden jokowi. seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, berdasarkan bukti yang tersedia, mahasiswa tidak melakukan aksi menuntut Jokowi turun dari jabatan presiden. Aksi demonstrasi pada 10 September 2015 yang dipimpin oleh BEM Jabodetabek-Banten hanya menuntut pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja, serta meminta pertemuan dengan presiden. Meskipun terdapat kritik dari kalangan akademisi dan mahasiswa pada tahun 2024 terkait \"darurat kenegarawanan\" dan pelanggaran etika, tuntutan tersebut tidak mencakup permintaan agar Jokowi mundur dari jabatannya."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: video selasa, 2 juni 2020, aksi mahasiswa di jakarta menuntut jokowi turun dari jabatan presiden.\n\nKonten Klaim: beredar video aksi unjuk rasa mahasiswa dengan narasi sebagai berikut: akun marta cpr sikumbang membagikan video dari kanal youtube suara mambruk yang diberi judul \"selasa, 2 juni 2020: aksi mahasiswa tuntut jokowi turun dari jabatan presiden.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari halaman YouTube yang memuat video aksi demonstrasi mahasiswa di bawah jembatan layang. Narasi klaim disajikan melalui judul video yang tertulis \"selasa 2 Juni 2020 Aksi mahasiswa tuntut Jokowi turun dari presiden\" serta nama kanal \"Suara Mambruk\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?', 'Tidak, berdasarkan bukti yang tersedia, mahasiswa tidak melakukan aksi menuntut Jokowi turun dari jabatan presiden. Aksi demonstrasi pada 10 September 2015 yang dipimpin oleh BEM Jabodetabek-Banten hanya menuntut pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja, serta meminta pertemuan dengan presiden. Meskipun terdapat kritik dari kalangan akademisi dan mahasiswa pada tahun 2024 terkait \"darurat kenegarawanan\" dan pelanggaran etika, tuntutan tersebut tidak mencakup permintaan agar Jokowi mundur dari jabatannya.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-06-03\n\n\n<claim>\nKlaim Teks: video selasa, 2 juni 2020, aksi mahasiswa di jakarta menuntut jokowi turun dari jabatan presiden.\n\nKonten Klaim: beredar video aksi unjuk rasa mahasiswa dengan narasi sebagai berikut: akun marta cpr sikumbang membagikan video dari kanal youtube suara mambruk yang diberi judul \"selasa, 2 juni 2020: aksi mahasiswa tuntut jokowi turun dari jabatan presiden.\"\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari halaman YouTube yang memuat video aksi demonstrasi mahasiswa di bawah jembatan layang. Narasi klaim disajikan melalui judul video yang tertulis \"selasa 2 Juni 2020 Aksi mahasiswa tuntut Jokowi turun dari presiden\" serta nama kanal \"Suara Mambruk\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah mahasiswa melakukan aksi menuntut Jokowi turun dari jabatan presiden?\nAnswer 1: Tidak, berdasarkan bukti yang tersedia, mahasiswa tidak melakukan aksi menuntut Jokowi turun dari jabatan presiden. Aksi demonstrasi pada 10 September 2015 yang dipimpin oleh BEM Jabodetabek-Banten hanya menuntut pengendalian harga pangan, pemberantasan mafia pangan, dan perlindungan pekerja, serta meminta pertemuan dengan presiden. Meskipun terdapat kritik dari kalangan akademisi dan mahasiswa pada tahun 2024 terkait \"darurat kenegarawanan\" dan pelanggaran etika, tuntutan tersebut tidak mencakup permintaan agar Jokowi mundur dari jabatannya.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim menyatakan bahwa aksi mahasiswa pada 2 Juni 2020 menuntut Jokowi turun dari jabatan, namun bukti yang tersedia menegaskan bahwa tidak ada aksi seperti itu yang terjadi pada tanggal tersebut, dan tuntutan yang pernah ada pada tahun 2015 maupun kritik pada 2024 tidak mencakup permintaan agar Jokowi mundur."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "1d5c94b1-ede3-42a0-9a85-1a65208284fc",
+            "a8f546f5-af3a-4b1f-9ae4-e86bd204831c",
+            "9bc80079-33a4-4d60-abe1-a70700fbf0c0",
+            "1e910f2a-66f2-48dc-b5b0-8431149c4d28",
+            "1b9762e3-fe21-4852-b8c6-0c8aa8d6093d",
+            "11cd4d3a-7389-40ad-b012-c106a8b8ae7e",
+            "c4f4a64c-e0d1-48be-bfd1-d40925f1974c",
+            "d7ebba9d-b4ca-49b2-9dbf-f21396caf804"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: demo mahasiswa hari ini berlangsung di palembang, semarang, solo, jakarta, aceh, lampung, hingga medan. gelombang demo mahasiswa ini pecah di beberapa titik, seperti di palembang, semarang, solo, jakarta, lampung, hingga medan. mereka menuntut berbagai persoalan negara belakangan ini yang dinilai membuat demokrasi di indonesia semakin mundur. sebelumnya, tepatnya pada 23 september kemarin, ribuan mahasiswa dan masyarakat di sejumlah kota juga menggelar demo di jakarta, yogyakarta, purwokerto, malang, bandung, samarinda, dan balikpapan. tuntutan para mahasiswa pada selasa, 24 september 2019, adalah soal rancangan undang-undang (ruu) yang bermasalah, seperti revisi kitab undang-undang hukum pidana (rkuhp), ruu pertanahan, ruu minerba, ruu pemasyarakatan, uu kpk yang baru, dan ruu ketenagakerjaan. di palembang, ribuan mahasiswa dari berbagai perguruan tinggi mendatangi dprd sumatera selatan untuk menyampaikan aspirasi mereka.",
+            "di palembang, ribuan mahasiswa dari berbagai perguruan tinggi mendatangi dprd sumatera selatan untuk menyampaikan aspirasi mereka. sama dengan tuntutan di berbagai daerah, para mahasiswa palembang ini menolak revisi uu kpk, ruu kuhp, ruu agraria, ruu ketenagakerjaan, dan kriminalisasi aktivis. ribuan mahasiswa itu bahkan mendesak masuk ke halaman dprd sumatera selatan dengan mendorong pagar gedung dprd beberapa kali. massa memaksa masuk hingga pagarnya hampir roboh akibat dorongan massa. untuk menghalau massa mahasiswa, polisi mengerahkan mobil penyemprot air, kendaraan taktis barracuda, dan polisi bermotor trail. di semarang, mahasiswa dan masyarakat yang mengatasnamakan aliansi semarang raya menggelar demo di gedung dprd jawa tengah, jalan pahlawan, kota semarang pada selasa, 24 september 2019, sekitar pukul 12.00 wib. dalam aksi itu, massa sempat menjebol pagar kantor dprd jawa tengah dan berusaha masuk ke dalam gedung, namun dicegat oleh aparat kepolisian.",
+            "dalam aksi itu, massa sempat menjebol pagar kantor dprd jawa tengah dan berusaha masuk ke dalam gedung, namun dicegat oleh aparat kepolisian. sebelum pagar jebol, pendemo menaiki pagar yang terbuat dari besi ini sembari berorasi. para mahasiswa tersebut menuntut bertemu dengan gubernur jawa tengah, ganjar pranowo, untuk menyampaikan aspirasinya secara langsung. mereka menolak saat ditemui oleh pimpinan dprd provinsi jateng karena dianggap tidak memberikan solusi. koordinator aksi, kornelius gea, mengatakan usai pagar dijebol, kondisi berangsur reda karena gubernur, kapolrestabes semarang, dan perwakilan dprd jateng menemui perwakilan mahasiswa. gea menambahkan dalam demo ini, aliansi mahasiswa semarang menuntut peninjauan kembali atas uu kpk hasil revisi ke mahkamah konstitusi, dukungan terhadap kpk, dan menolak rencana pengesahan ruu kuhp. di solo, perlawanan terhadap sejumlah kebijakan pemerintah yang dinilai kontrademokrasi juga terjadi.",
+            "di solo, perlawanan terhadap sejumlah kebijakan pemerintah yang dinilai kontrademokrasi juga terjadi. undangan terbuka sudah tersebar di media sosial sejak kemarin dengan tagar #bengawanmelawan. aksi ini dimulai dari depan stadion manahan, kemudian mereka berjalan bersama menuju gedung dprd surakarta. pengawalan ketat dari aparat kepolisian juga disiagakan, seperti kawat berduri yang dipasang di depan kantor wakil rakyat. di medan, gelombang massa juga terjadi. para mahasiswa menggelar demonstrasi di depan gedung dprd sumatera utara. sebelumnya, mereka berkumpul di lapangan merdeka medan, kemudian berjalan ke kantor wakil rakyat. setibanya di depan gedung dprd, mahasiswa medan ini menyampaikan sejumlah aspirasinya, seperti menolak pengesahan ruu yang tidak berpihak pada rakyat dan demokrasi, termasuk uu kpk yang baru disahkan. selain itu, mereka juga turut menyuarakan masalah kebakaran hutan dan lahan karena menilai pemerintah lambat mengatasinya.",
+            "selain itu, mereka juga turut menyuarakan masalah kebakaran hutan dan lahan karena menilai pemerintah lambat mengatasinya. di lampung, ribuan mahasiswa dan masyarakat juga menggelar aksi di depan gedung dprd lampung. mereka menamakan diri sebagai aliansi lampung untuk indonesia. demonstrasi ini dimulai dari jalan wolter monginsidi, dan mereka kemudian langsung masuk ke halaman pemerintahan daerah setempat tanpa dihalangi oleh aparat keamanan. dalam aksinya, koordinator lapangan, tri doni saputra, menyampaikan tuntutan mereka, seperti menghentikan kriminalisasi terhadap petani dan menghentikan perampasan lahan. selain itu, pemerintah diminta mencabut uu kpk hasil revisi terbaru, menolak calon pemimpin kpk terpilih, dan menolak kebijakan yang tidak prorakyat, termasuk ruu pertanahan, rkuhp, revisi uu ketenagakerjaan, revisi uu pemasyarakatan, dan revisi uu minerba.",
+            "massa juga meminta gubernur lampung, arinal djunaidi, dan dprd provinsi lampung agar menyampaikan penolakan mereka atas calon pemimpin kpk dan uu kpk hasil revisi terbaru kepada dpr ri dan presiden jokowi. di aceh, ratusan mahasiswa berdemonstrasi di depan dewan perwakilan rakyat aceh (dpra) pada selasa, 24 september 2019. massa berunjuk rasa menolak pengesahan ruu pertanahan. beberapa mahasiswa terlihat membawa spanduk dengan beragam isi tulisan, mulai dari \"tolak ruu pertanahan\", \"tolak alih fungsi lahan\", hingga \"reformasi agraria harga mati\". dalam orasi, mahasiswa menyatakan warga aceh sedang dizalimi. uang yang dikelola pemerintahan aceh mencapai belasan triliun, namun tak mampu mengurangi kemiskinan petani. akibatnya, masyarakat aceh kini menjadi salah satu masyarakat termiskin di indonesia. \"ketika masyarakat aceh dizalimi, sumber daya alam dikuras, anggota dpr aceh hanya diam dan malah jalan-jalan ke luar negeri.",
+            "\"ketika masyarakat aceh dizalimi, sumber daya alam dikuras, anggota dpr aceh hanya diam dan malah jalan-jalan ke luar negeri. anggota dpr aceh dipilih oleh rakyat, bukan dipilih kapitalis,\" kata sidik, orator unjuk rasa. di makassar, ribuan mahasiswa dari berbagai kampus juga melakukan aksi di depan kantor dprd sulsel. mereka menuntut penolakan sejumlah kebijakan dpr. aksi yang tergabung dalam mahasiswa makassar bergerak ini mendesak pemerintah untuk membatalkan uu kpk, rkuhp, ruu pertanahan, dan pemasyarakatan minerba, serta meminta segera menetapkan ruu pks. awalnya, aksi ini berjalan lancar dan aman, namun saat sejumlah mahasiswa mendesak untuk bertemu anggota dprd, mereka merusak pagar kantor dewan dan berujung bentrokan dengan aparat keamanan. di jakarta, massa demo mahasiswa di depan dpr sempat berlangsung ricuh lantaran keinginan mereka bertemu pimpinan dpr ri tak dipenuhi aparat. aksi bentrokan antara massa mahasiswa dan polisi terjadi sekitar pukul 13.30 wib.",
+            "aksi bentrokan antara massa mahasiswa dan polisi terjadi sekitar pukul 13.30 wib. lemparan botol datang dari arah mahasiswa menuju aparat yang berjaga di depan gerbang dpr. mahasiswa meminta agar mereka bisa bertemu dengan pimpinan dpr. \"kami di sini meminta bertemu pimpinan dpr, bukan hanya orang komisi seperti kemarin. kami juga minta pasukan mundur dari depan gerbang dpr,\" kata salah satu mahasiswa yang terlihat menggunakan almamater universitas negeri jakarta (unj). \"kalau memang mereka pimpinan dpr, wakil rakyat, wakil kami, silakan datangi kami ke sini, dan saya minta bapak harry tarik mundur pasukan,\" lanjutnya. hingga saat ini, gelombang massa di depan dpr terus berdatangan, dan massa sudah mulai menutupi jalur transjakarta."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 1658,
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 1658,
+                "picture2_path": [
+                    "1658_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "original_id": 1658
+            },
+            {
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "original_id": 1658,
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "original_id": 1658
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "chunk_id": 6,
+                "original_id": 1658
+            },
+            {
+                "chunk_id": 7,
+                "picture2_path": [
+                    "1658_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1658
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 8,
+                "original_id": 1658,
+                "picture2_path": [
+                    "1658_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

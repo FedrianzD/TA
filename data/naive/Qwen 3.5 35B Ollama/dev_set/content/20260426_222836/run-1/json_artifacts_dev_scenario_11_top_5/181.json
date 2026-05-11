@@ -1,0 +1,129 @@
+{
+    "id": 181,
+    "date": "2018-07-21",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: mobil milik mbak neno dibakar.\n\nKonten Klaim: mobil milik mbak neno dibakar pada kamis tengah malam. mobil tersebut diledakkan oleh entah siapa. tetangga melihat api sudah membesar lalu memanggil satpam. kemudian, orang rumah bangun dan berhasil memadamkan api yang ganas. mereka pikir bisa menakut-nakuti, tetapi tidak demikian. wakil ketua dpr ri, bang fadli zon, sangat marah setelah mengetahui hal ini.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Zeng Wei Jian yang mengklaim bahwa mobil milik Mbak Neno dibakar pada Kamis tengah malam. Unggahan tersebut menyertakan foto sebuah mobil yang hangus terbakar dan menggunakan narasi emosional untuk menggambarkan kejadian tersebut sebagai tindakan \"ganas\" dan \"beringas\" yang dilakukan oleh pihak yang tidak dikenal. Judul utama dalam unggahan tersebut berbunyi \"MOBIL MBA NENO DIBAKAR\", yang diikuti oleh narasi panjang yang menyebutkan keterlibatan Wakil Ketua DPR RI, Bang Fadli Zon, yang marah setelah mengetahui kejadian tersebut.\n",
+    "explanation": "Klaim menyatakan mobil dibakar oleh pihak tak dikenal, namun bukti dari kepolisian dan laporan saksi secara jelas menyatakan bahwa mobil tersebut hangus akibat korsleting listrik (aki), bukan dibakar, sehingga inti klaim mengenai penyebab kebakaran dan pelaku dibantah oleh fakta yang tersedia.",
+    "retrieved_original_ids": [
+        181
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 181,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/181_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web detikNews yang dipublikasikan pada Sabtu, 21 Juli 2018. Judul artikel tersebut berbunyi \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan ditulis oleh Sahaya Anisa. Foto yang disertakan menampilkan mobil hitam yang rusak parah akibat kebakaran, dengan teks di bawahnya yang menyebutkan lokasi kejadian di Cimanggis, Depok, Jawa Barat.",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno. \"setelah parkir, sopir istirahat, dan setelah itu sudah mencium bau hangus,\" ujarnya. setelah mengetahui mobil neno terbakar, asisten rumah tangga neno pun langsung keluar rumah dan memadamkan api tersebut, dengan bantuan warga di sekitar rumah. sebelumnya, mobil neno warisman terbakar sekitar pukul 00.00, rabu, 18 januari, atau kamis, 19 januari dini hari. mobil diduga dibakar oleh orang tak dikenal. \"iya, memang mobil itu terbakar pukul 12.10. itu diparkir oleh sopir. beliau itu teliti orangnya, dia merawat dengan baik. nah, sekitar jam 12, tetangga itu melihat, mendengar, dan mencium. saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: lebih cepat paham, rangkuman informasi berbasis ai: polisi memastikan bahwa mobil neno warisman bukan dibakar, tetapi mengalami korsleting. merdekacom melaporkan sekitar enam tahun yang lalu, kabid humas polda metro jaya kombes raden prabowo argo yuwono memastikan penyebab terbakarnya mobil neno warisman adalah korsleting listrik. hal ini diketahui setelah tim puslabfor dan inafis polri melakukan olah tempat kejadian perkara (tkp) dan memeriksa mobil tersebut. \"kami cek mobil, hasil identifikasi menunjukkan bahwa kebakaran dipicu oleh aki yang korslet, kabel yang positif menempel di bodi mobil,\" kata argo saat dikonfirmasi di jakarta, sabtu, 21 januari. setelah mengetahui penyebab terbakarnya mobil neno, pihaknya melakukan pemeriksaan terhadap sejumlah saksi yang berada di lokasi saat mobil neno terbakar. menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang. tetangga yang melihat peristiwa itu kemudian langsung ke satpam perumahan dan mengajaknya untuk membantu memadamkan api. \"akhirnya orang rumah saya bangun, kerja sama lah,\" jelasnya. mobil tersebut tidak diparkir di garasi, tetapi di jalan perumahan di kawasan cimanggis, depok, jawa barat, karena garasi sedang direnovasi. saat kejadian, neno mengaku tengah bersama wakil gubernur dki sandiaga uno di daerah matraman, jakarta. kejadian ini, kata neno, telah dilaporkan warga ke polisi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 181,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/181_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web detikNews yang dipublikasikan pada Sabtu, 21 Juli 2018. Judul artikel tersebut berbunyi \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan ditulis oleh Sahaya Anisa. Foto yang disertakan menampilkan mobil hitam yang rusak parah akibat kebakaran, dengan teks di bawahnya yang menyebutkan lokasi kejadian di Cimanggis, Depok, Jawa Barat.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: mobil neno warisman terbakar di depan rumahnya di daerah cimanggis, depok, jawa barat. polisi menyatakan bahwa mobil inisiator 2019 ganti presiden itu terbakar akibat korsleting. hasil identifikasi dari bengkel menyebutkan bahwa kebakaran dipicu oleh aki yang korslet, di mana kabel aki positif menempel di bodi. kata kabid humas polda metro jaya, kombes argo yuwono, di kantornya pada sabtu, 21 juli 2018, penyidik telah melakukan olah tempat kejadian perkara (tkp) bersama laboratorium forensik. mobil tersebut sudah berada di bengkel langganan neno di depok sebelum terbakar. bau hangus sudah muncul dari mobil neno, kemudian pembantu neno yang ada di lantai dua mencium bau hangus dan berusaha memadamkan api. sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar. argo mengatakan ledakan berasal dari ban mobil yang terbakar, sehingga bannya meledak karena terbakar. neno sendiri enggan mengaitkan peristiwa mobilnya yang terbakar di depan rumah dengan aksi politik. hingga kini, neno belum membuat laporan polisi terkait kejadian itu. \"saya tidak mau berasumsi ini terkait politik atau bukan,\" kata neno saat dihubungi pada sabtu, 21 juli. \"bukan dibakar, tapi terbakar di depan rumah pukul 24.00 wib, kamis malam,\" imbuhnya."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "90fc2b43-2abb-4eb7-ab11-a9b340c3fc6a",
+            "1b4f9eb9-525c-45f1-92b2-449c896cd891",
+            "ba650187-227c-4696-a78e-e6edb10398ee",
+            "f77669a9-cea2-4730-acde-37e65f48ef5e",
+            "d0c2b398-012a-403a-85a4-40678799c08d",
+            "edc1a913-5c74-4afa-816e-8aa6f84e3e0d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: mobil neno warisman terbakar di depan rumahnya di daerah cimanggis, depok, jawa barat. polisi menyatakan bahwa mobil inisiator 2019 ganti presiden itu terbakar akibat korsleting. hasil identifikasi dari bengkel menyebutkan bahwa kebakaran dipicu oleh aki yang korslet, di mana kabel aki positif menempel di bodi. kata kabid humas polda metro jaya, kombes argo yuwono, di kantornya pada sabtu, 21 juli 2018, penyidik telah melakukan olah tempat kejadian perkara (tkp) bersama laboratorium forensik. mobil tersebut sudah berada di bengkel langganan neno di depok sebelum terbakar. bau hangus sudah muncul dari mobil neno, kemudian pembantu neno yang ada di lantai dua mencium bau hangus dan berusaha memadamkan api. sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar.",
+            "sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar. argo mengatakan ledakan berasal dari ban mobil yang terbakar, sehingga bannya meledak karena terbakar. neno sendiri enggan mengaitkan peristiwa mobilnya yang terbakar di depan rumah dengan aksi politik. hingga kini, neno belum membuat laporan polisi terkait kejadian itu. \"saya tidak mau berasumsi ini terkait politik atau bukan,\" kata neno saat dihubungi pada sabtu, 21 juli. \"bukan dibakar, tapi terbakar di depan rumah pukul 24.00 wib, kamis malam,\" imbuhnya.",
+            "passage: lebih cepat paham, rangkuman informasi berbasis ai: polisi memastikan bahwa mobil neno warisman bukan dibakar, tetapi mengalami korsleting. merdekacom melaporkan sekitar enam tahun yang lalu, kabid humas polda metro jaya kombes raden prabowo argo yuwono memastikan penyebab terbakarnya mobil neno warisman adalah korsleting listrik. hal ini diketahui setelah tim puslabfor dan inafis polri melakukan olah tempat kejadian perkara (tkp) dan memeriksa mobil tersebut. \"kami cek mobil, hasil identifikasi menunjukkan bahwa kebakaran dipicu oleh aki yang korslet, kabel yang positif menempel di bodi mobil,\" kata argo saat dikonfirmasi di jakarta, sabtu, 21 januari. setelah mengetahui penyebab terbakarnya mobil neno, pihaknya melakukan pemeriksaan terhadap sejumlah saksi yang berada di lokasi saat mobil neno terbakar. menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno.",
+            "menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno. \"setelah parkir, sopir istirahat, dan setelah itu sudah mencium bau hangus,\" ujarnya. setelah mengetahui mobil neno terbakar, asisten rumah tangga neno pun langsung keluar rumah dan memadamkan api tersebut, dengan bantuan warga di sekitar rumah. sebelumnya, mobil neno warisman terbakar sekitar pukul 00.00, rabu, 18 januari, atau kamis, 19 januari dini hari. mobil diduga dibakar oleh orang tak dikenal. \"iya, memang mobil itu terbakar pukul 12.10. itu diparkir oleh sopir. beliau itu teliti orangnya, dia merawat dengan baik. nah, sekitar jam 12, tetangga itu melihat, mendengar, dan mencium. saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang.",
+            "saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang. tetangga yang melihat peristiwa itu kemudian langsung ke satpam perumahan dan mengajaknya untuk membantu memadamkan api. \"akhirnya orang rumah saya bangun, kerja sama lah,\" jelasnya. mobil tersebut tidak diparkir di garasi, tetapi di jalan perumahan di kawasan cimanggis, depok, jawa barat, karena garasi sedang direnovasi. saat kejadian, neno mengaku tengah bersama wakil gubernur dki sandiaga uno di daerah matraman, jakarta. kejadian ini, kata neno, telah dilaporkan warga ke polisi.",
+            "passage: neno menjelaskan bahwa saat kejadian ia tidak berada di rumah dan hingga saat ini pun ia masih belum sempat melihat keadaan mobil xenia hitam miliknya yang terbakar di bagian depannya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 181,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "181_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "181_picture2.png"
+                ],
+                "original_id": 181,
+                "evidence_id": 1,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 181,
+                "picture2_path": [
+                    "181_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "181_picture2.png"
+                ],
+                "original_id": 181,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 181,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "181_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "original_id": 181,
+                "picture2_path": [
+                    "181_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-21\n\n\n<claim>\nKlaim Teks: mobil milik mbak neno dibakar.\n\nKonten Klaim: mobil milik mbak neno dibakar pada kamis tengah malam. mobil tersebut diledakkan oleh entah siapa. tetangga melihat api sudah membesar lalu memanggil satpam. kemudian, orang rumah bangun dan berhasil memadamkan api yang ganas. mereka pikir bisa menakut-nakuti, tetapi tidak demikian. wakil ketua dpr ri, bang fadli zon, sangat marah setelah mengetahui hal ini.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Zeng Wei Jian yang mengklaim bahwa mobil milik Mbak Neno dibakar pada Kamis tengah malam. Unggahan tersebut menyertakan foto sebuah mobil yang hangus terbakar dan menggunakan narasi emosional untuk menggambarkan kejadian tersebut sebagai tindakan \"ganas\" dan \"beringas\" yang dilakukan oleh pihak yang tidak dikenal. Judul utama dalam unggahan tersebut berbunyi \"MOBIL MBA NENO DIBAKAR\", yang diikuti oleh narasi panjang yang menyebutkan keterlibatan Wakil Ketua DPR RI, Bang Fadli Zon, yang marah setelah mengetahui kejadian tersebut.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar artikel berita dari situs web detikNews yang dipublikasikan pada Sabtu, 21 Juli 2018. Judul artikel tersebut berbunyi \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan ditulis oleh Sahaya Anisa. Foto yang disertakan menampilkan mobil hitam yang rusak parah akibat kebakaran, dengan teks di bawahnya yang menyebutkan lokasi kejadian di Cimanggis, Depok, Jawa Barat.\nPotongan Teks Bukti 1:\n    <chunk id='1.2'>menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno. \"setelah parkir, sopir istirahat, dan setelah itu sudah mencium bau hangus,\" ujarnya. setelah mengetahui mobil neno terbakar, asisten rumah tangga neno pun langsung keluar rumah dan memadamkan api tersebut, dengan bantuan warga di sekitar rumah. sebelumnya, mobil neno warisman terbakar sekitar pukul 00.00, rabu, 18 januari, atau kamis, 19 januari dini hari. mobil diduga dibakar oleh orang tak dikenal. \"iya, memang mobil itu terbakar pukul 12.10. itu diparkir oleh sopir. beliau itu teliti orangnya, dia merawat dengan baik. nah, sekitar jam 12, tetangga itu melihat, mendengar, dan mencium. saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang.</chunk>\n    <chunk id='1.1'>passage: lebih cepat paham, rangkuman informasi berbasis ai: polisi memastikan bahwa mobil neno warisman bukan dibakar, tetapi mengalami korsleting. merdekacom melaporkan sekitar enam tahun yang lalu, kabid humas polda metro jaya kombes raden prabowo argo yuwono memastikan penyebab terbakarnya mobil neno warisman adalah korsleting listrik. hal ini diketahui setelah tim puslabfor dan inafis polri melakukan olah tempat kejadian perkara (tkp) dan memeriksa mobil tersebut. \"kami cek mobil, hasil identifikasi menunjukkan bahwa kebakaran dipicu oleh aki yang korslet, kabel yang positif menempel di bodi mobil,\" kata argo saat dikonfirmasi di jakarta, sabtu, 21 januari. setelah mengetahui penyebab terbakarnya mobil neno, pihaknya melakukan pemeriksaan terhadap sejumlah saksi yang berada di lokasi saat mobil neno terbakar. menurut salah seorang saksi yang merupakan sopir neno, ia sudah mencium bau hangus dari bagian depan mobil setelah mobilnya diparkir di depan rumah neno.</chunk>\n    <chunk id='1.3'>saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang. tetangga yang melihat peristiwa itu kemudian langsung ke satpam perumahan dan mengajaknya untuk membantu memadamkan api. \"akhirnya orang rumah saya bangun, kerja sama lah,\" jelasnya. mobil tersebut tidak diparkir di garasi, tetapi di jalan perumahan di kawasan cimanggis, depok, jawa barat, karena garasi sedang direnovasi. saat kejadian, neno mengaku tengah bersama wakil gubernur dki sandiaga uno di daerah matraman, jakarta. kejadian ini, kata neno, telah dilaporkan warga ke polisi.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel berita dari situs web detikNews yang dipublikasikan pada Sabtu, 21 Juli 2018. Judul artikel tersebut berbunyi \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan ditulis oleh Sahaya Anisa. Foto yang disertakan menampilkan mobil hitam yang rusak parah akibat kebakaran, dengan teks di bawahnya yang menyebutkan lokasi kejadian di Cimanggis, Depok, Jawa Barat.\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: mobil neno warisman terbakar di depan rumahnya di daerah cimanggis, depok, jawa barat. polisi menyatakan bahwa mobil inisiator 2019 ganti presiden itu terbakar akibat korsleting. hasil identifikasi dari bengkel menyebutkan bahwa kebakaran dipicu oleh aki yang korslet, di mana kabel aki positif menempel di bodi. kata kabid humas polda metro jaya, kombes argo yuwono, di kantornya pada sabtu, 21 juli 2018, penyidik telah melakukan olah tempat kejadian perkara (tkp) bersama laboratorium forensik. mobil tersebut sudah berada di bengkel langganan neno di depok sebelum terbakar. bau hangus sudah muncul dari mobil neno, kemudian pembantu neno yang ada di lantai dua mencium bau hangus dan berusaha memadamkan api. sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar.</chunk>\n    <chunk id='2.2'>sopir yang setelah parkir juga mencium bau hangus. setelah diparkir, sopir beristirahat dan mencium ada bau hangus, ujar argo. suara ledakan sempat terjadi saat mobil neno terbakar. argo mengatakan ledakan berasal dari ban mobil yang terbakar, sehingga bannya meledak karena terbakar. neno sendiri enggan mengaitkan peristiwa mobilnya yang terbakar di depan rumah dengan aksi politik. hingga kini, neno belum membuat laporan polisi terkait kejadian itu. \"saya tidak mau berasumsi ini terkait politik atau bukan,\" kata neno saat dihubungi pada sabtu, 21 juli. \"bukan dibakar, tapi terbakar di depan rumah pukul 24.00 wib, kamis malam,\" imbuhnya.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

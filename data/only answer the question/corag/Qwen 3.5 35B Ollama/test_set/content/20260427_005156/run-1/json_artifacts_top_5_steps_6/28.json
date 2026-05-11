@@ -1,0 +1,160 @@
+{
+    "id": 28,
+    "date": "2018-09-30",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: rumah sudah terbakar, tetapi malah disuruh untuk menjarah.\n\nKonten Klaim: ajaranmu, pak, rumah sudah terbakar, kok malah disuruh menjarah?",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Liza Kusuma yang menyertakan video berisi kerumunan orang yang tampak kacau. Unggahan tersebut memuat narasi provokatif yang menyatakan bahwa meskipun rumah sedang terbakar, para warga malah disuruh untuk melakukan penjarahan. Teks utama dalam unggahan tersebut berbunyi: \"Duh.... ajaran mu Pak!!!! Rumah sudah terbakar kog malah disuruh jarah\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim yang menyatakan warga secara langsung disuruh menjarah rumah yang terbakar adalah tidak akurat karena bukti menunjukkan bahwa frasa tersebut hanyalah metafora strategi militer yang dikutip oleh tokoh politik, bukan perintah langsung kepada warga untuk melakukan penjarahan.",
+    "QA_pairs": [
+        {
+            "question": "Apakah warga disuruh menjarah rumah yang sedang terbakar?",
+            "answer": "Tidak ada bukti bahwa warga disuruh menjarah rumah yang sedang terbakar; bukti yang tersedia hanya menunjukkan bahwa seorang tokoh politik mengutip strategi militer \"menjarah rumah yang terbakar\" sebagai metafora untuk mengambil keuntungan dari kekacauan, bukan sebagai perintah langsung kepada warga."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4269,
+            532,
+            181,
+            28,
+            830
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 28,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar halaman Wikipedia berbahasa Indonesia yang berjudul \"Tiga puluh Enam Stratagems\". Bagian teks yang disorot berwarna biru berisi kutipan strategi militer yang berbunyi: \"Menjarah rumah yang terbakar [sunting] ... hancurkan sepenuhnya untuk mencegah masalah di masa depan.\" Teks tersebut menjelaskan strategi untuk mengambil keuntungan dari situasi yang sedang kacau atau hancur.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. \"strategi kelima bunyinya, loot a burning house, rampoklah rumah yang sedang terbakar. arti dari strategi ini, penjelasan aslinya adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya,\" tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 830,
+                "evidence_id": 3,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari halaman Wikipedia berjudul \"Thirty-Six Stratagems\" yang diterjemahkan menggunakan Google Translate ke dalam Bahasa Indonesia. Bagian yang ditekankan pada gambar adalah strategi nomor satu, yang berjudul \"Loot a burning house\" dan diterjemahkan sebagai \"Menjarah rumah yang terbakar\". Teks dalam gambar menjelaskan strategi ini sebagai tindakan menyerang musuh saat mereka sedang dilanda konflik internal atau bencana, dengan kutipan verbatim: \"When a country is beset by internal conflicts, when disease and famine ravage the population... then it will be unable to deal with an outside threat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan berwarna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, nanti kalau insya allah saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 181,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Sabtu, 21 Juli 2018. Judul artikel menyatakan \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan memuat foto sebuah mobil hitam yang rusak terbakar di depan rumah di daerah Cimanggis, Depok. Teks berita di bawah foto mengonfirmasi bahwa mobil inisiator #2019GantiPresiden tersebut terbakar akibat korsleting.",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang. tetangga yang melihat peristiwa itu kemudian langsung ke satpam perumahan dan mengajaknya untuk membantu memadamkan api. \"akhirnya orang rumah saya bangun, kerja sama lah,\" jelasnya. mobil tersebut tidak diparkir di garasi, tetapi di jalan perumahan di kawasan cimanggis, depok, jawa barat, karena garasi sedang direnovasi. saat kejadian, neno mengaku tengah bersama wakil gubernur dki sandiaga uno di daerah matraman, jakarta. kejadian ini, kata neno, telah dilaporkan warga ke polisi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 4269,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks di bawah gambar ilustrasi seismograf menyatakan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dan Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa tidak berpotensi tsunami.",
+                "chunks": [
+                    {
+                        "chunk_id": 7,
+                        "text": "bnpb juga menerima laporan dari bpbd lumajang yang menginformasikan ada titik pengungsian di desa kali uling, kecamatan tempursari. bpbd lumajang masih mendata jumlah pengungsi dan mengidentifikasi kerusakan rumah dan bangunan yang tersebar di daerah berikut: kecamatan tempursari, desa kali uling, tempursari, dan pundungsari; kecamatan pronojiwo, desa tamanayu, sidomulyo, supiturang, dan oro oro ombo; kecamatan pasrujambe, desa pasrujambe; kecamatan senduro, desa argosari dan wonocempoko; kecamatan yosowilangun, desa kebonsari; dan kecamatan tekung, desa tukum. bpbd kabupaten malang melaporkan sementara 97 unit rumah rusak, sebagian besar rumah rusak pada kategori sedang. adapun bpbd blitar melaporkan rumah rusak berat 6 unit, rusak sedang 85 rumah, dan 111 rumah rusak ringan. kerusakan juga terjadi di 1 rs, 5 sekolah, 3 kantor, dan 2 rumah ibadah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 532,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah postingan Facebook oleh akun \"Ackhmad Al Khatiri\" yang memuat artikel dari situs web wartaplus.com. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan mengutip pernyataan Kapolda Papua Barat Irjen Pol Harry Rudolf Nahak mengenai insiden yang terjadi pada 17 Agustus 2019. Teks dalam gambar menyebutkan bahwa \"ribuan massa ini secara spontan turun jalan dan lakukan aksi hingga harus berhadapan dengan gabungan aparat kepolisian Manokwari, Polda Papua Barat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: rumah sudah terbakar, tetapi malah disuruh untuk menjarah.\n\nKonten Klaim: ajaranmu, pak, rumah sudah terbakar, kok malah disuruh menjarah?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Liza Kusuma yang menyertakan video berisi kerumunan orang yang tampak kacau. Unggahan tersebut memuat narasi provokatif yang menyatakan bahwa meskipun rumah sedang terbakar, para warga malah disuruh untuk melakukan penjarahan. Teks utama dalam unggahan tersebut berbunyi: \"Duh.... ajaran mu Pak!!!! Rumah sudah terbakar kog malah disuruh jarah\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-30\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah warga disuruh menjarah rumah yang sedang terbakar?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah warga disuruh menjarah rumah yang sedang terbakar?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah warga disuruh menjarah rumah yang sedang terbakar?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar halaman Wikipedia berbahasa Indonesia yang berjudul \"Tiga puluh Enam Stratagems\". Bagian teks yang disorot berwarna biru berisi kutipan strategi militer yang berbunyi: \"Menjarah rumah yang terbakar [sunting] ... hancurkan sepenuhnya untuk mencegah masalah di masa depan.\" Teks tersebut menjelaskan strategi untuk mengambil keuntungan dari situasi yang sedang kacau atau hancur.\nPotongan Teks Bukti 1:\n[1.2] kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. \"strategi kelima bunyinya, loot a burning house, rampoklah rumah yang sedang terbakar. arti dari strategi ini, penjelasan aslinya adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya,\" tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari halaman Wikipedia berjudul \"Thirty-Six Stratagems\" yang diterjemahkan menggunakan Google Translate ke dalam Bahasa Indonesia. Bagian yang ditekankan pada gambar adalah strategi nomor satu, yang berjudul \"Loot a burning house\" dan diterjemahkan sebagai \"Menjarah rumah yang terbakar\". Teks dalam gambar menjelaskan strategi ini sebagai tindakan menyerang musuh saat mereka sedang dilanda konflik internal atau bencana, dengan kutipan verbatim: \"When a country is beset by internal conflicts, when disease and famine ravage the population... then it will be unable to deal with an outside threat.\"\nPotongan Teks Bukti 2:\n[2.2] namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan berwarna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, nanti kalau insya allah saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Sabtu, 21 Juli 2018. Judul artikel menyatakan \"Bukan Dibakar Orang, Mobil Neno Warisman Hangus karena Korsleting\" dan memuat foto sebuah mobil hitam yang rusak terbakar di depan rumah di daerah Cimanggis, Depok. Teks berita di bawah foto mengonfirmasi bahwa mobil inisiator #2019GantiPresiden tersebut terbakar akibat korsleting.\nPotongan Teks Bukti 3:\n[3.3] saksi bilang apinya itu langsung dia lihat, apinya sudah besar,\" ujar neno. neno menceritakan bahwa mobilnya terbakar saat sang sopir sudah pulang. tetangga yang melihat peristiwa itu kemudian langsung ke satpam perumahan dan mengajaknya untuk membantu memadamkan api. \"akhirnya orang rumah saya bangun, kerja sama lah,\" jelasnya. mobil tersebut tidak diparkir di garasi, tetapi di jalan perumahan di kawasan cimanggis, depok, jawa barat, karena garasi sedang direnovasi. saat kejadian, neno mengaku tengah bersama wakil gubernur dki sandiaga uno di daerah matraman, jakarta. kejadian ini, kata neno, telah dilaporkan warga ke polisi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks di bawah gambar ilustrasi seismograf menyatakan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dan Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa tidak berpotensi tsunami.\nPotongan Teks Bukti 4:\n[4.7] bnpb juga menerima laporan dari bpbd lumajang yang menginformasikan ada titik pengungsian di desa kali uling, kecamatan tempursari. bpbd lumajang masih mendata jumlah pengungsi dan mengidentifikasi kerusakan rumah dan bangunan yang tersebar di daerah berikut: kecamatan tempursari, desa kali uling, tempursari, dan pundungsari; kecamatan pronojiwo, desa tamanayu, sidomulyo, supiturang, dan oro oro ombo; kecamatan pasrujambe, desa pasrujambe; kecamatan senduro, desa argosari dan wonocempoko; kecamatan yosowilangun, desa kebonsari; dan kecamatan tekung, desa tukum. bpbd kabupaten malang melaporkan sementara 97 unit rumah rusak, sebagian besar rumah rusak pada kategori sedang. adapun bpbd blitar melaporkan rumah rusak berat 6 unit, rusak sedang 85 rumah, dan 111 rumah rusak ringan. kerusakan juga terjadi di 1 rs, 5 sekolah, 3 kantor, dan 2 rumah ibadah.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini merupakan tangkapan layar dari sebuah postingan Facebook oleh akun \"Ackhmad Al Khatiri\" yang memuat artikel dari situs web wartaplus.com. Artikel tersebut berjudul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan mengutip pernyataan Kapolda Papua Barat Irjen Pol Harry Rudolf Nahak mengenai insiden yang terjadi pada 17 Agustus 2019. Teks dalam gambar menyebutkan bahwa \"ribuan massa ini secara spontan turun jalan dan lakukan aksi hingga harus berhadapan dengan gabungan aparat kepolisian Manokwari, Polda Papua Barat.\"\nPotongan Teks Bukti 5:\n[5.5] namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti bahwa warga disuruh menjarah rumah yang sedang terbakar; bukti yang tersedia hanya menunjukkan bahwa seorang tokoh politik mengutip strategi militer \"menjarah rumah yang terbakar\" sebagai metafora untuk mengambil keuntungan dari kekacauan, bukan sebagai perintah langsung kepada warga."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: rumah sudah terbakar, tetapi malah disuruh untuk menjarah.\n\nKonten Klaim: ajaranmu, pak, rumah sudah terbakar, kok malah disuruh menjarah?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Liza Kusuma yang menyertakan video berisi kerumunan orang yang tampak kacau. Unggahan tersebut memuat narasi provokatif yang menyatakan bahwa meskipun rumah sedang terbakar, para warga malah disuruh untuk melakukan penjarahan. Teks utama dalam unggahan tersebut berbunyi: \"Duh.... ajaran mu Pak!!!! Rumah sudah terbakar kog malah disuruh jarah\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah warga disuruh menjarah rumah yang sedang terbakar?', 'Tidak ada bukti bahwa warga disuruh menjarah rumah yang sedang terbakar; bukti yang tersedia hanya menunjukkan bahwa seorang tokoh politik mengutip strategi militer \"menjarah rumah yang terbakar\" sebagai metafora untuk mengambil keuntungan dari kekacauan, bukan sebagai perintah langsung kepada warga.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-30\n\n\n<claim>\nKlaim Teks: rumah sudah terbakar, tetapi malah disuruh untuk menjarah.\n\nKonten Klaim: ajaranmu, pak, rumah sudah terbakar, kok malah disuruh menjarah?\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Liza Kusuma yang menyertakan video berisi kerumunan orang yang tampak kacau. Unggahan tersebut memuat narasi provokatif yang menyatakan bahwa meskipun rumah sedang terbakar, para warga malah disuruh untuk melakukan penjarahan. Teks utama dalam unggahan tersebut berbunyi: \"Duh.... ajaran mu Pak!!!! Rumah sudah terbakar kog malah disuruh jarah\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah warga disuruh menjarah rumah yang sedang terbakar?\nAnswer 1: Tidak ada bukti bahwa warga disuruh menjarah rumah yang sedang terbakar; bukti yang tersedia hanya menunjukkan bahwa seorang tokoh politik mengutip strategi militer \"menjarah rumah yang terbakar\" sebagai metafora untuk mengambil keuntungan dari kekacauan, bukan sebagai perintah langsung kepada warga.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim yang menyatakan warga secara langsung disuruh menjarah rumah yang terbakar adalah tidak akurat karena bukti menunjukkan bahwa frasa tersebut hanyalah metafora strategi militer yang dikutip oleh tokoh politik, bukan perintah langsung kepada warga untuk melakukan penjarahan."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "961a3d33-fbdd-464b-9d7f-31077ad627cb",
+            "b5b67df5-4230-4f1f-b0da-870b8794ebaf",
+            "aeeb54f6-6500-4653-a00f-1acd3ca2a1ad"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: lebih cepat paham, rangkuman informasi berbasis ai. video prabowo subianto kembali menjadi sorotan menjelang pilpres 9 juli mendatang. kali ini, video pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru, muncul di youtube dengan durasi 2 menit 17 detik. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini diunggah oleh abdul haris dengan judul \"cara menjarah santun ala prabowo\". video tersebut heboh lantaran mantan danjen kopassus itu mengungkap sebuah strategi \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak, ibu, kita kalau mengajarkan anak belajar yang baik, jadi orang yang baik. kalau besar, jadi orang baik, membantu orang, membantu tetangga. kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut.",
+            "kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. \"strategi kelima bunyinya, loot a burning house, rampoklah rumah yang sedang terbakar. arti dari strategi ini, penjelasan aslinya adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya,\" tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004.",
+            "di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, saya nanti, kalau insya allah saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan. meski demikian, sejumlah pihak menyesalkan video ini karena tidak disampaikan secara utuh, sehingga dikhawatirkan lepas dari konteks yang disampaikan prabowo. video tersebut hanya menggambarkan prabowo mengungkap strategi kelima tanpa ada strategi sebelumnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 28,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 28,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 28,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "reasoning": null
+}

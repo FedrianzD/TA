@@ -1,0 +1,144 @@
+{
+    "id": 1905,
+    "date": "2020-03-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: destinasi wisata di yogyakarta tutup dari tanggal 16 hingga 31 maret.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah daftar yang mengklaim penutupan berbagai destinasi wisata di Yogyakarta. Teks utama pada gambar menyatakan bahwa lokasi-lokasi tersebut \"tertutup dari tanggal 16 hingga 31 maret\". Daftar tersebut mencakup nama-nama tempat seperti Kraton Ngayogjoharto, Benteng Vredereburgh, dan Candi Borobudur.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa destinasi wisata di Yogyakarta ditutup dari 16 hingga 31 Maret 2020 telah dibantah secara resmi oleh Kepala Dinas Pariwisata DIY yang menyatakan informasi tersebut adalah hoaks dan tidak ada keputusan penutupan, sehingga bukti yang tersedia secara langsung bertentangan dengan klaim tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?",
+            "answer": "Tidak, destinasi wisata di Yogyakarta tidak ditutup pada periode 16 hingga 31 Maret 2020 karena informasi tersebut adalah hoaks. Kepala Dinas Pariwisata DIY, Singgih Raharjo, secara resmi menyatakan bahwa klaim penutupan tersebut tidak benar dan belum ada keputusan resmi dari pemerintah untuk menutup tempat wisata. Pada periode tersebut, kegiatan pariwisata seperti kunjungan ke Malioboro dan tempat wisata lainnya masih berjalan seperti biasa."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1609,
+            1905,
+            1882,
+            1896
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1905,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15 Maret 2020. Judul artikel tersebut berbunyi \"[HOAKS] Malioboro dan Tempat Wisata di Yogyakarta Tutup 16-31 Maret 2020\". Di dalam artikel, terdapat gambar dokumen yang mencantumkan daftar destinasi wisata seperti \"Kraton Ngayogjakarto\", \"Benteng Vredereburgh\", dan \"Mall\" yang diklaim tertutup mulai tanggal 16 hingga 31 Maret.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: pada 16 maret 2020, sebuah akun twitter membagikan informasi berupa tangkapan layar yang disertai narasi bahwa destinasi wisata di yogyakarta tutup mulai hari ini, tanggal 16 hingga 31 maret. setelah dilakukan penelusuran lebih lanjut, dinas pariwisata diy pun melakukan klarifikasi. selengkapnya terdapat dalam penjelasan kategori false context. sumber media sosial twitter menyebutkan bahwa destinasi wisata yogyakarta tertutup dari tanggal 16 hingga 31 maret, termasuk kraton ngayogyakarta, benteng vredeburgh, taman pintar, mall, candi borobudur, candi prambanan, candi boko, tebing breksi, haton puro, menara tugu yogyakarta, kawasan malioboro, serta seluruh pantai di gunungkidul dan bantul. informasi tersebut dibagikan oleh akun twitter elite intelligent pada 15 maret 2020. menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara. melansir dari kompas.com, kepala dinas pariwisata diy, singgih raharjo, menyatakan bahwa informasi yang disebar oleh akun twitter mengenai penutupan destinasi wisata yogyakarta adalah tidak benar. saat ini, dinas pariwisata belum mengeluarkan keputusan apa pun untuk penutupan tempat wisata. jelas singgih, ia menambahkan bahwa malioboro masih bisa dikunjungi, demikian pula dengan tempat-tempat wisata lainnya. kegiatan pariwisata, kunjungan, atau sejenisnya masih berjalan seperti biasanya. seperti yang diketahui, hingga saat ini, pemerintah provinsi diy belum mengeluarkan status kejadian luar biasa (klb) terkait dengan adanya virus corona yang masuk ke indonesia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1609,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita di situs web Medcom.id yang diterbitkan pada 4 Juni 2020 oleh Mulkan Abidin. Artikel tersebut berjudul \"Anies Kembali Izinkan Diskotik dan Pantai Pijat Buka Di Jakarta\" dan menyertakan foto yang diberi label \"Tangkapan layar berita palsu. Foto: Facebook\". Di bawahnya terdapat judul verifikasi fakta yang ditulis oleh Whisnu Mardiansyah pada 11 Juni 2020 dengan judul \"[Cek Fakta] Anies Izinkan Diskotek dan Panti Pijat Kembali Beroperasi? Ini Faktanya\".",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "dinas pariwisata dan ekonomi kreatif (parekraf) dki jakarta masih menyiapkan protokol kesehatan pencegahan covid-19 di tempat hiburan malam (thm) seperti diskotek dan panti pijat. tempat hiburan menjadi sarana yang terakhir dibuka saat pemerintah menerapkan konsep new normal, sebab tempat hiburan menjadi lokasi yang paling sulit untuk menerapkan kebijakan jaga jarak fisik dan sosial. \"kami memang sedang membahasnya karena tidak mudah membuka tempat hiburan seperti diskotek, tempat karaoke, dan lainnya,\" kata kepala dinas pariwisata dan ekonomi kreatif dki jakarta, cucu ahmad kurnia, seperti dilansir dari merdekacom. ia menyatakan terdapat sejumlah tempat wisata yang diperbolehkan beroperasi saat pelaksanaan pembatasan sosial berskala besar (psbb) masa transisi mulai 8 juni 2020 sampai 15 juni 2020. usaha makanan dan minuman yang berdiri sendiri dan yang menjadi fasilitas hotel, kecuali bar, diperbolehkan melayani pengunjung untuk makan dan minum di tempat serta pesan antar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1882,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel \"Cek Fakta\" yang diterbitkan oleh situs web resmi Presiden Republik Indonesia. Artikel tersebut memuat klaim yang disebarkan melalui pesan berantai yang menyatakan Presiden Joko Widodo melakukan \"karantina parsial terbatas\" terhadap aktivitas publik di sepuluh wilayah, yaitu DKI Jakarta, Bekasi, Depok, Bogor, Bandung, Surabaya, Banten, Tangerang, Semarang, dan Bali. Klaim tersebut ditandai dengan stempel merah besar bertuliskan \"HOAX\" dan dinyatakan sebagai narasi yang tidak bersumber dari pernyataan resmi Presiden.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: berita yang beredar di layanan pesan instan dan media sosial menginformasikan bahwa presiden joko widodo (jokowi) memberlakukan karantina terbatas terhadap aktivitas publik di beberapa wilayah di indonesia. wilayah yang dimaksud antara lain dki jakarta, bekasi, depok, bogor, bandung dan sekitarnya, surabaya dan sekitarnya, banten, tangerang, semarang, dan bali. narasi tersebut juga disertai 16 poin pernyataan yang mengatasnamakan presiden jokowi terkait pembatasan aktivitas warga. biro pers, media, dan informasi sekretariat presiden memastikan bahwa narasi tersebut tidak bersumber dari pernyataan presiden jokowi maupun sumber lainnya. dalam keterangan persnya pada senin, 16 maret 2020, di istana kepresidenan bogor, presiden menyampaikan sejumlah arahan yang justru tidak sesuai dengan narasi yang beredar tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1896,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dua halaman web yang menampilkan berita dan unggahan media sosial mengenai sebuah insiden di jalan raya. Halaman kiri adalah artikel berita dari situs **Kompas.com** dengan judul \"Bawa Satu Keluarga Piknik Naik Mobil Pikap Terbuka, Sopir Ditilang Polisi\" yang dipublikasikan pada **27/06/2017**. Halaman kanan adalah unggahan Facebook dari pengguna bernama **Yukhe Prameswari** yang berisi foto serupa dan teks yang menyatakan \"Entah kenapa gemas... Di suruh diam di rumah 14 hari malah sibuk jalan2...\".",
+                "chunks": [
+                    {
+                        "chunk_id": 4,
+                        "text": "sumber: kompas.com. 3. foto ini adalah foto warga yang memadati pantai tanjung datuk, sekupang, batam, pada 1 januari 2017. saat itu, pengunjung di pantai tersebut membludak karena libur tahun baru 2017 yang bertepatan dengan libur semester sekolah. sumber: tribunnews.com. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa tiga foto di atas adalah foto warga yang jalan-jalan di tengah kebijakan libur sekolah karena virus corona (covid-19) menyesatkan. tiga foto itu diambil pada rentang 2017 dan 2018, jauh sebelum dikeluarkannya kebijakan libur sekolah oleh sejumlah pemerintah daerah menyusul semakin merebaknya virus corona (covid-19) di indonesia."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: destinasi wisata di yogyakarta tutup dari tanggal 16 hingga 31 maret.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah daftar yang mengklaim penutupan berbagai destinasi wisata di Yogyakarta. Teks utama pada gambar menyatakan bahwa lokasi-lokasi tersebut \"tertutup dari tanggal 16 hingga 31 maret\". Daftar tersebut mencakup nama-nama tempat seperti Kraton Ngayogjoharto, Benteng Vredereburgh, dan Candi Borobudur.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-03-17\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15 Maret 2020. Judul artikel tersebut berbunyi \"[HOAKS] Malioboro dan Tempat Wisata di Yogyakarta Tutup 16-31 Maret 2020\". Di dalam artikel, terdapat gambar dokumen yang mencantumkan daftar destinasi wisata seperti \"Kraton Ngayogjakarto\", \"Benteng Vredereburgh\", dan \"Mall\" yang diklaim tertutup mulai tanggal 16 hingga 31 Maret.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 16 maret 2020, sebuah akun twitter membagikan informasi berupa tangkapan layar yang disertai narasi bahwa destinasi wisata di yogyakarta tutup mulai hari ini, tanggal 16 hingga 31 maret. setelah dilakukan penelusuran lebih lanjut, dinas pariwisata diy pun melakukan klarifikasi. selengkapnya terdapat dalam penjelasan kategori false context. sumber media sosial twitter menyebutkan bahwa destinasi wisata yogyakarta tertutup dari tanggal 16 hingga 31 maret, termasuk kraton ngayogyakarta, benteng vredeburgh, taman pintar, mall, candi borobudur, candi prambanan, candi boko, tebing breksi, haton puro, menara tugu yogyakarta, kawasan malioboro, serta seluruh pantai di gunungkidul dan bantul. informasi tersebut dibagikan oleh akun twitter elite intelligent pada 15 maret 2020. menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara.\n[1.2] menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara. melansir dari kompas.com, kepala dinas pariwisata diy, singgih raharjo, menyatakan bahwa informasi yang disebar oleh akun twitter mengenai penutupan destinasi wisata yogyakarta adalah tidak benar. saat ini, dinas pariwisata belum mengeluarkan keputusan apa pun untuk penutupan tempat wisata. jelas singgih, ia menambahkan bahwa malioboro masih bisa dikunjungi, demikian pula dengan tempat-tempat wisata lainnya. kegiatan pariwisata, kunjungan, atau sejenisnya masih berjalan seperti biasanya. seperti yang diketahui, hingga saat ini, pemerintah provinsi diy belum mengeluarkan status kejadian luar biasa (klb) terkait dengan adanya virus corona yang masuk ke indonesia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari artikel berita di situs web Medcom.id yang diterbitkan pada 4 Juni 2020 oleh Mulkan Abidin. Artikel tersebut berjudul \"Anies Kembali Izinkan Diskotik dan Pantai Pijat Buka Di Jakarta\" dan menyertakan foto yang diberi label \"Tangkapan layar berita palsu. Foto: Facebook\". Di bawahnya terdapat judul verifikasi fakta yang ditulis oleh Whisnu Mardiansyah pada 11 Juni 2020 dengan judul \"[Cek Fakta] Anies Izinkan Diskotek dan Panti Pijat Kembali Beroperasi? Ini Faktanya\".\nPotongan Teks Bukti 2:\n[2.2] dinas pariwisata dan ekonomi kreatif (parekraf) dki jakarta masih menyiapkan protokol kesehatan pencegahan covid-19 di tempat hiburan malam (thm) seperti diskotek dan panti pijat. tempat hiburan menjadi sarana yang terakhir dibuka saat pemerintah menerapkan konsep new normal, sebab tempat hiburan menjadi lokasi yang paling sulit untuk menerapkan kebijakan jaga jarak fisik dan sosial. \"kami memang sedang membahasnya karena tidak mudah membuka tempat hiburan seperti diskotek, tempat karaoke, dan lainnya,\" kata kepala dinas pariwisata dan ekonomi kreatif dki jakarta, cucu ahmad kurnia, seperti dilansir dari merdekacom. ia menyatakan terdapat sejumlah tempat wisata yang diperbolehkan beroperasi saat pelaksanaan pembatasan sosial berskala besar (psbb) masa transisi mulai 8 juni 2020 sampai 15 juni 2020. usaha makanan dan minuman yang berdiri sendiri dan yang menjadi fasilitas hotel, kecuali bar, diperbolehkan melayani pengunjung untuk makan dan minum di tempat serta pesan antar.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari artikel \"Cek Fakta\" yang diterbitkan oleh situs web resmi Presiden Republik Indonesia. Artikel tersebut memuat klaim yang disebarkan melalui pesan berantai yang menyatakan Presiden Joko Widodo melakukan \"karantina parsial terbatas\" terhadap aktivitas publik di sepuluh wilayah, yaitu DKI Jakarta, Bekasi, Depok, Bogor, Bandung, Surabaya, Banten, Tangerang, Semarang, dan Bali. Klaim tersebut ditandai dengan stempel merah besar bertuliskan \"HOAX\" dan dinyatakan sebagai narasi yang tidak bersumber dari pernyataan resmi Presiden.\nPotongan Teks Bukti 3:\n[3.1] passage: berita yang beredar di layanan pesan instan dan media sosial menginformasikan bahwa presiden joko widodo (jokowi) memberlakukan karantina terbatas terhadap aktivitas publik di beberapa wilayah di indonesia. wilayah yang dimaksud antara lain dki jakarta, bekasi, depok, bogor, bandung dan sekitarnya, surabaya dan sekitarnya, banten, tangerang, semarang, dan bali. narasi tersebut juga disertai 16 poin pernyataan yang mengatasnamakan presiden jokowi terkait pembatasan aktivitas warga. biro pers, media, dan informasi sekretariat presiden memastikan bahwa narasi tersebut tidak bersumber dari pernyataan presiden jokowi maupun sumber lainnya. dalam keterangan persnya pada senin, 16 maret 2020, di istana kepresidenan bogor, presiden menyampaikan sejumlah arahan yang justru tidak sesuai dengan narasi yang beredar tersebut.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dua halaman web yang menampilkan berita dan unggahan media sosial mengenai sebuah insiden di jalan raya. Halaman kiri adalah artikel berita dari situs **Kompas.com** dengan judul \"Bawa Satu Keluarga Piknik Naik Mobil Pikap Terbuka, Sopir Ditilang Polisi\" yang dipublikasikan pada **27/06/2017**. Halaman kanan adalah unggahan Facebook dari pengguna bernama **Yukhe Prameswari** yang berisi foto serupa dan teks yang menyatakan \"Entah kenapa gemas... Di suruh diam di rumah 14 hari malah sibuk jalan2...\".\nPotongan Teks Bukti 4:\n[4.4] sumber: kompas.com. 3. foto ini adalah foto warga yang memadati pantai tanjung datuk, sekupang, batam, pada 1 januari 2017. saat itu, pengunjung di pantai tersebut membludak karena libur tahun baru 2017 yang bertepatan dengan libur semester sekolah. sumber: tribunnews.com. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa tiga foto di atas adalah foto warga yang jalan-jalan di tengah kebijakan libur sekolah karena virus corona (covid-19) menyesatkan. tiga foto itu diambil pada rentang 2017 dan 2018, jauh sebelum dikeluarkannya kebijakan libur sekolah oleh sejumlah pemerintah daerah menyusul semakin merebaknya virus corona (covid-19) di indonesia.\n\nInstructions:\n1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n2. Answer the question directly using relevant evidence.\n3. Expose more information from the evidence that is relevant to the question.\n4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\nAnswer:",
+            "response": "Tidak, destinasi wisata di Yogyakarta tidak ditutup pada periode 16 hingga 31 Maret 2020 karena informasi tersebut adalah hoaks. Kepala Dinas Pariwisata DIY, Singgih Raharjo, secara resmi menyatakan bahwa klaim penutupan tersebut tidak benar dan belum ada keputusan resmi dari pemerintah untuk menutup tempat wisata. Pada periode tersebut, kegiatan pariwisata seperti kunjungan ke Malioboro dan tempat wisata lainnya masih berjalan seperti biasa."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: destinasi wisata di yogyakarta tutup dari tanggal 16 hingga 31 maret.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah daftar yang mengklaim penutupan berbagai destinasi wisata di Yogyakarta. Teks utama pada gambar menyatakan bahwa lokasi-lokasi tersebut \"tertutup dari tanggal 16 hingga 31 maret\". Daftar tersebut mencakup nama-nama tempat seperti Kraton Ngayogjoharto, Benteng Vredereburgh, dan Candi Borobudur.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?', 'Tidak, destinasi wisata di Yogyakarta tidak ditutup pada periode 16 hingga 31 Maret 2020 karena informasi tersebut adalah hoaks. Kepala Dinas Pariwisata DIY, Singgih Raharjo, secara resmi menyatakan bahwa klaim penutupan tersebut tidak benar dan belum ada keputusan resmi dari pemerintah untuk menutup tempat wisata. Pada periode tersebut, kegiatan pariwisata seperti kunjungan ke Malioboro dan tempat wisata lainnya masih berjalan seperti biasa.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-17\n\n\n<claim>\nKlaim Teks: destinasi wisata di yogyakarta tutup dari tanggal 16 hingga 31 maret.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah daftar yang mengklaim penutupan berbagai destinasi wisata di Yogyakarta. Teks utama pada gambar menyatakan bahwa lokasi-lokasi tersebut \"tertutup dari tanggal 16 hingga 31 maret\". Daftar tersebut mencakup nama-nama tempat seperti Kraton Ngayogjoharto, Benteng Vredereburgh, dan Candi Borobudur.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah destinasi wisata di Yogyakarta ditutup pada periode tersebut?\nAnswer 1: Tidak, destinasi wisata di Yogyakarta tidak ditutup pada periode 16 hingga 31 Maret 2020 karena informasi tersebut adalah hoaks. Kepala Dinas Pariwisata DIY, Singgih Raharjo, secara resmi menyatakan bahwa klaim penutupan tersebut tidak benar dan belum ada keputusan resmi dari pemerintah untuk menutup tempat wisata. Pada periode tersebut, kegiatan pariwisata seperti kunjungan ke Malioboro dan tempat wisata lainnya masih berjalan seperti biasa.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa destinasi wisata di Yogyakarta ditutup dari 16 hingga 31 Maret 2020 telah dibantah secara resmi oleh Kepala Dinas Pariwisata DIY yang menyatakan informasi tersebut adalah hoaks dan tidak ada keputusan penutupan, sehingga bukti yang tersedia secara langsung bertentangan dengan klaim tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "68d2acc2-f283-45f2-a2a2-26e00fa3d5b3",
+            "9f2f1608-add6-45f6-ac40-2c6250b30c0d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 16 maret 2020, sebuah akun twitter membagikan informasi berupa tangkapan layar yang disertai narasi bahwa destinasi wisata di yogyakarta tutup mulai hari ini, tanggal 16 hingga 31 maret. setelah dilakukan penelusuran lebih lanjut, dinas pariwisata diy pun melakukan klarifikasi. selengkapnya terdapat dalam penjelasan kategori false context. sumber media sosial twitter menyebutkan bahwa destinasi wisata yogyakarta tertutup dari tanggal 16 hingga 31 maret, termasuk kraton ngayogyakarta, benteng vredeburgh, taman pintar, mall, candi borobudur, candi prambanan, candi boko, tebing breksi, haton puro, menara tugu yogyakarta, kawasan malioboro, serta seluruh pantai di gunungkidul dan bantul. informasi tersebut dibagikan oleh akun twitter elite intelligent pada 15 maret 2020. menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara.",
+            "menanggapi informasi yang tidak sesuai dengan fakta, pihak terkait, yakni dinas pariwisata yogyakarta, pun angkat bicara. melansir dari kompas.com, kepala dinas pariwisata diy, singgih raharjo, menyatakan bahwa informasi yang disebar oleh akun twitter mengenai penutupan destinasi wisata yogyakarta adalah tidak benar. saat ini, dinas pariwisata belum mengeluarkan keputusan apa pun untuk penutupan tempat wisata. jelas singgih, ia menambahkan bahwa malioboro masih bisa dikunjungi, demikian pula dengan tempat-tempat wisata lainnya. kegiatan pariwisata, kunjungan, atau sejenisnya masih berjalan seperti biasanya. seperti yang diketahui, hingga saat ini, pemerintah provinsi diy belum mengeluarkan status kejadian luar biasa (klb) terkait dengan adanya virus corona yang masuk ke indonesia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 1905,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1905,
+                "evidence_id": 1,
+                "chunk_id": 2
+            }
+        ]
+    },
+    "reasoning": null
+}

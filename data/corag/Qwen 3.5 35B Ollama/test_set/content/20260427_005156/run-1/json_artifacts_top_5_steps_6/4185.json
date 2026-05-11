@@ -1,0 +1,154 @@
+{
+    "id": 4185,
+    "date": "2023-05-13",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: foto jokowi dan ahok melayat ke kediaman yusuf kalla.\n\nKonten Klaim: kediaman yusuf kalla diselimuti tangis histeris keluarga. kondisinya tidak tertolong.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyajikan klaim mengenai suasana duka di kediaman Yusuf Kalla. Visual tersebut didominasi oleh teks headline besar yang menyatakan \"KEDIAMAN YUSUP KALLA BERDUKA\" dan sub-judul provokatif \"TANGIS KELUARGA PECAH, BERGINI PESAN TERAKHIR NYA\". Di bagian bawah, terdapat keterangan tambahan yang mengklaim bahwa \"kediaman yusup Kalla diselimuti tangis histeris keluarga, kodiinya tak tertolong\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa foto tersebut menampilkan Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah palsu karena bukti menunjukkan foto tersebut merupakan hasil editan dari suasana rumah duka komedian Idan Separo, bukan kejadian yang sebenarnya terjadi.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?",
+            "answer": "Tidak, klaim bahwa Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah konten yang dimanipulasi; foto tersebut sebenarnya adalah hasil editan dari suasana rumah duka komedian Idan Separo yang meninggal pada 2 September 2020."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4185,
+            179,
+            716,
+            1
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4185,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4185_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020. Judul artikel tersebut adalah \"6 Foto Suasana Rumah Duka Idan Separo\" dan ditulis oleh Daaris Nurrachmah. Di bagian bawah gambar, terdapat keterangan tambahan yang menyebutkan lokasi kejadian di Jakarta dan mengonfirmasi bahwa foto-foto tersebut adalah potret rumah duka Idan Separo.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 179,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/179_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari halaman file pada platform Wikimedia Commons yang menampilkan foto berjudul \"File:WTC Mangga Dua Ciliwung.JPG\". Foto tersebut menggambarkan pemandangan WTC Mangga Dua di tepi Sungai Ciliwung, Jalan Gunung Sahari, Jakarta, Indonesia, dengan keterangan tanggal pengambilan gambar adalah 29 Agustus 2011, pukul 14:30:31.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "terakhir, pak joko widodo bersama pak basuki akan memasuki ruang kerja mereka, kata eko saat dihubungi pada minggu malam. berikut adalah rangkaian acara pelantikan joko widodo dan basuki tjahaja purnama: - pukul 10.00 wib: undangan sudah memasuki dan menempati ruang rapat paripurna. - pukul 10.00-10.05 wib: mendagri, pimpinan dewan, serta pasangan gubernur dan wakil gubernur terpilih tiba di lobi gedung dprd. - pukul 10.05-10.10 wib: tarian selamat datang. - pukul 10.10-10.15 wib: mendagri, pimpinan dewan, serta pasangan gubernur dan wakil gubernur terpilih memasuki ruang rapat paripurna. - pukul 10.15-10.18 wib: pengantar acara. - pukul 10.18-10.25 wib: lagu kebangsaan \"indonesia raya\" dinyanyikan. - pukul 10.25-10.40 wib: pembukaan rapat paripurna istimewa dprd provinsi dki jakarta oleh ketua dprd. - pukul 10.40-10.45 wib: pembacaan keputusan presiden oleh sekretaris dprd dki."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: inilah rangkaian acara pelantikan joko widodo dan basuki tjahaja purnama. pasangan joko widodo dan basuki tjahaja purnama akan dilantik menjadi gubernur dan wakil gubernur dki jakarta periode 2012-2017 pada senin, 15 oktober 2012. prosesi pelantikan akan dilaksanakan di ruang paripurna gedung dewan perwakilan rakyat daerah (dprd) dki jakarta di jalan kebon sirih, jakarta pusat. kepala bidang informasi publik dinas komunikasi, informatika, dan kehumasan provinsi dki jakarta, eko hariadi, mengatakan rangkaian acara pelantikan joko widodo (jokowi) dan basuki tjahaja purnama (ahok) dimulai pukul 10.00 hingga 12.55 wib. pelantikan diperkirakan akan dimulai sekitar pukul 10.00 pagi dan berakhir sekitar pukul 12.55 siang. terakhir, pak joko widodo bersama pak basuki akan memasuki ruang kerja mereka, kata eko saat dihubungi pada minggu malam."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 716,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"org ini sholat dgn cara yg tdk lazim dan salah\" serta mengkritik posisi tangan saat shalat, yang ditandai dengan lingkaran hijau pada foto seorang pria berbaju putih. Di bagian bawah gambar, terlihat data interaksi yang menunjukkan postingan tersebut telah dibagikan sebanyak 5,379 kali dan menerima 988 reaksi.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.5",
+                        "text": "seperti aksi bela islam sebelumnya pada 4 november 2016 yang membuat massa kecewa karena presiden justru memberikan mandat kepada orang lain untuk menemui massa aksi. namun, berbeda dengan aksi bela islam ketiga ini, pemandangan indah nampak terjadi kala secara tiba-tiba presiden jokowi datang ke lokasi di bawah guyuran hujan. presiden joko widodo nampak berjalan kaki sembari membawa sebuah payung berwarna biru. di dekatnya berdiri sejumlah petinggi negara lainnya seperti wakil presiden jusuf kalla, panglima tni gatot nurmantyo, menkopolhukam wiranto, dan lainnya. senyum mengembang pun terukir jelas dari bibir jokowi yang nampak samar karena guyuran air hujan. kehadiran jokowi ini pun membawa angin segar bagi sejumlah massa. ada kelegaan yang tersirat dari massa yang berada di monas. bahkan, presiden jokowi juga mengikuti salat jumat bersama di tempat itu. setelahnya, jokowi pun sempat menyampaikan beberapa patah kata di panggung."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh akun @CakKhum yang berisi tautan ke artikel berita dari situs Liputan6.com. Artikel tersebut berjudul \"Presiden Jokowi Bagi-bagi Amplop di Ngawi\" dan dipublikasikan pada 08 Mar 2015 oleh Muhamad Nuramdani. Unggahan Twitter tersebut, yang diposting pada 25 Des 2018, menyertakan kutipan teks \"Jangan Pilih Pemimpin Karena Suap Rp 100 Ribu\" dan hashtag \"#2019GantiPresiden\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: presiden joko widodo (jokowi) berjabat tangan dengan warga yang menantinya di pinggir jalan setelah santap siang di sebuah rumah makan di desa karangasri, ngawi, jawa timur. dalam pertemuan tersebut, warga berebut untuk menjabat tangan presiden. namun, jabat tangan tersebut bukanlah jabat tangan biasa, karena mereka juga menerima amplop berisi uang rp 100 ribu. akibatnya, semakin banyak warga yang berdesak-desakan untuk bisa bersalaman dengan presiden. pembagian amplop ini dilakukan oleh presiden jokowi setelah mengakhiri rangkaian kunjungan kerja di jawa timur, termasuk panen raya di ponorogo dan meninjau industri kereta api pt inka di madiun, sebelum bertolak ke jakarta melalui lanud iswahyudi."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: foto jokowi dan ahok melayat ke kediaman yusuf kalla.\n\nKonten Klaim: kediaman yusuf kalla diselimuti tangis histeris keluarga. kondisinya tidak tertolong.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyajikan klaim mengenai suasana duka di kediaman Yusuf Kalla. Visual tersebut didominasi oleh teks headline besar yang menyatakan \"KEDIAMAN YUSUP KALLA BERDUKA\" dan sub-judul provokatif \"TANGIS KELUARGA PECAH, BERGINI PESAN TERAKHIR NYA\". Di bagian bawah, terdapat keterangan tambahan yang mengklaim bahwa \"kediaman yusup Kalla diselimuti tangis histeris keluarga, kodiinya tak tertolong\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-13\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020. Judul artikel tersebut adalah \"6 Foto Suasana Rumah Duka Idan Separo\" dan ditulis oleh Daaris Nurrachmah. Di bagian bawah gambar, terdapat keterangan tambahan yang menyebutkan lokasi kejadian di Jakarta dan mengonfirmasi bahwa foto-foto tersebut adalah potret rumah duka Idan Separo.\n  <text_chunks>\n    <chunk id='1.1'>passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari halaman file pada platform Wikimedia Commons yang menampilkan foto berjudul \"File:WTC Mangga Dua Ciliwung.JPG\". Foto tersebut menggambarkan pemandangan WTC Mangga Dua di tepi Sungai Ciliwung, Jalan Gunung Sahari, Jakarta, Indonesia, dengan keterangan tanggal pengambilan gambar adalah 29 Agustus 2011, pukul 14:30:31.\n  <text_chunks>\n    <chunk id='2.2'>terakhir, pak joko widodo bersama pak basuki akan memasuki ruang kerja mereka, kata eko saat dihubungi pada minggu malam. berikut adalah rangkaian acara pelantikan joko widodo dan basuki tjahaja purnama: - pukul 10.00 wib: undangan sudah memasuki dan menempati ruang rapat paripurna. - pukul 10.00-10.05 wib: mendagri, pimpinan dewan, serta pasangan gubernur dan wakil gubernur terpilih tiba di lobi gedung dprd. - pukul 10.05-10.10 wib: tarian selamat datang. - pukul 10.10-10.15 wib: mendagri, pimpinan dewan, serta pasangan gubernur dan wakil gubernur terpilih memasuki ruang rapat paripurna. - pukul 10.15-10.18 wib: pengantar acara. - pukul 10.18-10.25 wib: lagu kebangsaan \"indonesia raya\" dinyanyikan. - pukul 10.25-10.40 wib: pembukaan rapat paripurna istimewa dprd provinsi dki jakarta oleh ketua dprd. - pukul 10.40-10.45 wib: pembacaan keputusan presiden oleh sekretaris dprd dki.</chunk>\n    <chunk id='2.1'>passage: inilah rangkaian acara pelantikan joko widodo dan basuki tjahaja purnama. pasangan joko widodo dan basuki tjahaja purnama akan dilantik menjadi gubernur dan wakil gubernur dki jakarta periode 2012-2017 pada senin, 15 oktober 2012. prosesi pelantikan akan dilaksanakan di ruang paripurna gedung dewan perwakilan rakyat daerah (dprd) dki jakarta di jalan kebon sirih, jakarta pusat. kepala bidang informasi publik dinas komunikasi, informatika, dan kehumasan provinsi dki jakarta, eko hariadi, mengatakan rangkaian acara pelantikan joko widodo (jokowi) dan basuki tjahaja purnama (ahok) dimulai pukul 10.00 hingga 12.55 wib. pelantikan diperkirakan akan dimulai sekitar pukul 10.00 pagi dan berakhir sekitar pukul 12.55 siang. terakhir, pak joko widodo bersama pak basuki akan memasuki ruang kerja mereka, kata eko saat dihubungi pada minggu malam.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"org ini sholat dgn cara yg tdk lazim dan salah\" serta mengkritik posisi tangan saat shalat, yang ditandai dengan lingkaran hijau pada foto seorang pria berbaju putih. Di bagian bawah gambar, terlihat data interaksi yang menunjukkan postingan tersebut telah dibagikan sebanyak 5,379 kali dan menerima 988 reaksi.\n  <text_chunks>\n    <chunk id='3.5'>seperti aksi bela islam sebelumnya pada 4 november 2016 yang membuat massa kecewa karena presiden justru memberikan mandat kepada orang lain untuk menemui massa aksi. namun, berbeda dengan aksi bela islam ketiga ini, pemandangan indah nampak terjadi kala secara tiba-tiba presiden jokowi datang ke lokasi di bawah guyuran hujan. presiden joko widodo nampak berjalan kaki sembari membawa sebuah payung berwarna biru. di dekatnya berdiri sejumlah petinggi negara lainnya seperti wakil presiden jusuf kalla, panglima tni gatot nurmantyo, menkopolhukam wiranto, dan lainnya. senyum mengembang pun terukir jelas dari bibir jokowi yang nampak samar karena guyuran air hujan. kehadiran jokowi ini pun membawa angin segar bagi sejumlah massa. ada kelegaan yang tersirat dari massa yang berada di monas. bahkan, presiden jokowi juga mengikuti salat jumat bersama di tempat itu. setelahnya, jokowi pun sempat menyampaikan beberapa patah kata di panggung.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh akun @CakKhum yang berisi tautan ke artikel berita dari situs Liputan6.com. Artikel tersebut berjudul \"Presiden Jokowi Bagi-bagi Amplop di Ngawi\" dan dipublikasikan pada 08 Mar 2015 oleh Muhamad Nuramdani. Unggahan Twitter tersebut, yang diposting pada 25 Des 2018, menyertakan kutipan teks \"Jangan Pilih Pemimpin Karena Suap Rp 100 Ribu\" dan hashtag \"#2019GantiPresiden\".\n  <text_chunks>\n    <chunk id='4.1'>passage: presiden joko widodo (jokowi) berjabat tangan dengan warga yang menantinya di pinggir jalan setelah santap siang di sebuah rumah makan di desa karangasri, ngawi, jawa timur. dalam pertemuan tersebut, warga berebut untuk menjabat tangan presiden. namun, jabat tangan tersebut bukanlah jabat tangan biasa, karena mereka juga menerima amplop berisi uang rp 100 ribu. akibatnya, semakin banyak warga yang berdesak-desakan untuk bisa bersalaman dengan presiden. pembagian amplop ini dilakukan oleh presiden jokowi setelah mengakhiri rangkaian kunjungan kerja di jawa timur, termasuk panen raya di ponorogo dan meninjau industri kereta api pt inka di madiun, sebelum bertolak ke jakarta melalui lanud iswahyudi.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, klaim bahwa Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah konten yang dimanipulasi; foto tersebut sebenarnya adalah hasil editan dari suasana rumah duka komedian Idan Separo yang meninggal pada 2 September 2020."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: foto jokowi dan ahok melayat ke kediaman yusuf kalla.\n\nKonten Klaim: kediaman yusuf kalla diselimuti tangis histeris keluarga. kondisinya tidak tertolong.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyajikan klaim mengenai suasana duka di kediaman Yusuf Kalla. Visual tersebut didominasi oleh teks headline besar yang menyatakan \"KEDIAMAN YUSUP KALLA BERDUKA\" dan sub-judul provokatif \"TANGIS KELUARGA PECAH, BERGINI PESAN TERAKHIR NYA\". Di bagian bawah, terdapat keterangan tambahan yang mengklaim bahwa \"kediaman yusup Kalla diselimuti tangis histeris keluarga, kodiinya tak tertolong\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?', 'Tidak, klaim bahwa Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah konten yang dimanipulasi; foto tersebut sebenarnya adalah hasil editan dari suasana rumah duka komedian Idan Separo yang meninggal pada 2 September 2020.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-13\n\n\n<claim>\nKlaim Teks: foto jokowi dan ahok melayat ke kediaman yusuf kalla.\n\nKonten Klaim: kediaman yusuf kalla diselimuti tangis histeris keluarga. kondisinya tidak tertolong.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang menyajikan klaim mengenai suasana duka di kediaman Yusuf Kalla. Visual tersebut didominasi oleh teks headline besar yang menyatakan \"KEDIAMAN YUSUP KALLA BERDUKA\" dan sub-judul provokatif \"TANGIS KELUARGA PECAH, BERGINI PESAN TERAKHIR NYA\". Di bagian bawah, terdapat keterangan tambahan yang mengklaim bahwa \"kediaman yusup Kalla diselimuti tangis histeris keluarga, kodiinya tak tertolong\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla?\nAnswer 1: Tidak, klaim bahwa Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah konten yang dimanipulasi; foto tersebut sebenarnya adalah hasil editan dari suasana rumah duka komedian Idan Separo yang meninggal pada 2 September 2020.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa foto tersebut menampilkan Joko Widodo dan Basuki Tjahaja Purnama melayat ke kediaman Yusuf Kalla adalah palsu karena bukti menunjukkan foto tersebut merupakan hasil editan dari suasana rumah duka komedian Idan Separo, bukan kejadian yang sebenarnya terjadi."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "0dff53a2-ad17-4419-80e0-8d9f9c1f26d0",
+            "4715a18c-396f-493c-a709-cb2a55b4356d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023.",
+            "salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023. dilansir dari cnn indonesia, komedian achmad sahidan yang dikenal dengan nama panggung idan separo meninggal dunia pada rabu, 2 september 2020 sore karena diabetes."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "4185_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 4185,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 4185,
+                "picture2_path": [
+                    "4185_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

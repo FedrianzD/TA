@@ -1,0 +1,183 @@
+{
+    "id": 34,
+    "date": "2018-09-27",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa pelaku adalah keturunan Tionghoa ditolak oleh bukti yang menyatakan bahwa pelaku adalah warga sipil lokal bernama Jhoni, bukan keturunan Tionghoa.",
+    "QA_pairs": [
+        {
+            "question": "Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?",
+            "answer": "Seorang anggota TNI AU, Pelda Muhammad Chalil, memang mengalami penganiayaan di Medan oleh pemilik rental PlayStation bernama Jhoni, namun pelaku tersebut bukanlah keturunan Tionghoa melainkan warga sipil lokal yang kemudian meminta maaf dan berdamai dengan korban."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            34,
+            826,
+            349
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 34,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut, yang ditandai dengan label \"VIRUS\" dan \"VIRAL\", memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" serta judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang tampak terluka parah dan video yang menampilkan adegan perkelahian di lokasi yang tidak teridentifikasi secara spesifik sebagai Medan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: rental playstation tempat anggota tni au dipukuli seorang anggota tni au di medan dianiaya oleh pemilik rental playstation. hal ini terjadi karena playstation milik anaknya tidak diperbaiki, namun tetap ditagih biayanya. pada akhirnya, pemilik rental meminta maaf. peristiwa itu berawal ketika anak anggota tni au bernama pelda chalik memperbaiki ps di rental milik pria berinisial joni di jalan brigjen abdul hamid, medan. saat ps belum bisa diperbaiki, joni sudah menagih biaya rp 100 ribu kepada anak chalik. anak chalik kemudian menelepon sang ayah yang datang ke rental. perdebatan pun tidak terelakkan. saat chalik hendak pergi membawa ps milik anaknya, joni lalu memukuli chalik. saat itu terjadi cekcok, adu mulut, dan berantem. dalam keributan tersebut, pemilik rental, joni, mungkin secara refleks mengambil stik baseball berbahan besi dan mengeroyok chalik bersama satpamnya, kata danlanud soewondo kolonel pnb dirk poltjen lengkey di lanud soewondo, selasa, 25 september 2018."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 34,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut, yang ditandai dengan label \"VIRUS\" dan \"VIRAL\", memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" serta judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang tampak terluka parah dan video yang menampilkan adegan perkelahian di lokasi yang tidak teridentifikasi secara spesifik sebagai Medan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pemilik toko playstation yang menganiaya anggota tni di medan meminta maaf. pelaku penganiayaan anggota tni au lanud soewondo, jhoni, meminta maaf setelah melakukan penganiayaan terhadap pelda muhammad chalik (45) bersama petugas jaga parkir di toko playstation tomb raider miliknya di jalan brigjen hamid nomor 36, medan johor, sumatera utara, pada minggu, 23 september 2018. \"saya meminta maaf yang sebesar-besarnya kepada anggota tni au lanud soewondo dan kepada korban muhammad chalik,\" ujarnya pada selasa, 25 september 2018. danlanud kolonel pnb dirk poltje lengkey mengatakan, kejadian tersebut terjadi saat anak pelda muhammad chalik mengantarkan playstation untuk diservis di toko tersebut. setelah pulang ke rumah, pihak toko kembali menghubungi anak chalik dan mengatakan bahwa playstation tersebut tidak bisa diperbaiki. sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 826,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/826_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari platform digital yang berbeda: sebuah video YouTube dari saluran \"CTV NETWORK\" yang dipublikasikan pada 18 September, artikel berita dari \"detikNews\" berjudul \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\" yang diterbitkan pada Kamis, 17 September 2015, dan artikel dari \"KOMPAS.com\" yang memuat foto Presiden Joko Widodo. Konten visual dan teks dalam gambar tersebut berfokus pada operasi imigrasi terhadap Warga Negara Asing (WNA) di Jakarta Barat dan acara pelantikan gubernur, tanpa memuat informasi mengenai insiden penyiksaan atau penangkapan anggota TNI AU di Medan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "petugas yang ingin melakukan razia di kamar apartemen sempat dihalang-halangi oleh petugas keamanan apartemen, meski telah dilengkapi surat tugas. tidak hanya merazia di dalam kamar, petugas juga melakukan razia di facebook.\" narasi itu dibagikan oleh akun hilda surya ningrat pada selasa, 10 maret 2020. hingga artikel ini dimuat, video itu telah disukai lebih dari 400 kali, dikomentari lebih dari 100 kali, dan dibagikan sebanyak 42 kali. apakah benar video di atas adalah video wna asal cina di jakarta yang dipulangkan oleh anies baswedan? untuk memeriksa klaim tersebut, tim cek fakta tempo mula-mula mencari asal usul video itu dengan memasukkan kata kunci \"razia imigran cina di apartemen mediterania\" dalam kolom pencarian youtube. hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 349,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/349_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar dari artikel berita online dengan label \"Anti Hoax\" yang diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot unggahan Facebook dari akun yang tidak teridentifikasi pada 13 Desember pukul 10.39, yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\". Foto dalam unggahan tersebut menampilkan sekelompok pria, termasuk seorang yang mengenakan seragam militer, sedang berinteraksi di dalam ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "penjelasan unggahan tersebut tidak benar karena penyidik dari polres metro jakarta selatan sudah menangkap tersangka pelaku persekusi. pelaku mengaku bahwa motif persekusi adalah karena korban tidak mau minta maaf usai menyenggol kendaraan pelaku. berdasarkan keterangan pelaku, kejadian diawali ketika pelaku berpapasan dan bersenggolan dengan korban. kemudian, pelaku merasa kesal dan membuntuti hingga ke tempat kejadian perkara (tkp). pelaku melakukan intimidasi dan pengancaman, kata kapolres metro jakarta selatan kombes pol bastoni purnama di mapolres jakarta selatan pada kamis, 12 desember. usai kejadian tersebut, korban melapor kepada ketua banser nu jakarta selatan, dan mereka membuat laporan ke polres metro jakarta selatan. pada jumat, 13 desember, pelaku resmi ditetapkan sebagai tersangka persekusi. tersangka ditahan selama 20 hari dan diperpanjang hingga 40 hari ke depan."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-27\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut, yang ditandai dengan label \"VIRUS\" dan \"VIRAL\", memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" serta judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang tampak terluka parah dan video yang menampilkan adegan perkelahian di lokasi yang tidak teridentifikasi secara spesifik sebagai Medan.\n  <text_chunks>\n    <chunk id='1.2'>akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.</chunk>\n    <chunk id='1.1'>passage: rental playstation tempat anggota tni au dipukuli seorang anggota tni au di medan dianiaya oleh pemilik rental playstation. hal ini terjadi karena playstation milik anaknya tidak diperbaiki, namun tetap ditagih biayanya. pada akhirnya, pemilik rental meminta maaf. peristiwa itu berawal ketika anak anggota tni au bernama pelda chalik memperbaiki ps di rental milik pria berinisial joni di jalan brigjen abdul hamid, medan. saat ps belum bisa diperbaiki, joni sudah menagih biaya rp 100 ribu kepada anak chalik. anak chalik kemudian menelepon sang ayah yang datang ke rental. perdebatan pun tidak terelakkan. saat chalik hendak pergi membawa ps milik anaknya, joni lalu memukuli chalik. saat itu terjadi cekcok, adu mulut, dan berantem. dalam keributan tersebut, pemilik rental, joni, mungkin secara refleks mengambil stik baseball berbahan besi dan mengeroyok chalik bersama satpamnya, kata danlanud soewondo kolonel pnb dirk poltjen lengkey di lanud soewondo, selasa, 25 september 2018.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut, yang ditandai dengan label \"VIRUS\" dan \"VIRAL\", memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" serta judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang tampak terluka parah dan video yang menampilkan adegan perkelahian di lokasi yang tidak teridentifikasi secara spesifik sebagai Medan.\n  <text_chunks>\n    <chunk id='2.1'>passage: pemilik toko playstation yang menganiaya anggota tni di medan meminta maaf. pelaku penganiayaan anggota tni au lanud soewondo, jhoni, meminta maaf setelah melakukan penganiayaan terhadap pelda muhammad chalik (45) bersama petugas jaga parkir di toko playstation tomb raider miliknya di jalan brigjen hamid nomor 36, medan johor, sumatera utara, pada minggu, 23 september 2018. \"saya meminta maaf yang sebesar-besarnya kepada anggota tni au lanud soewondo dan kepada korban muhammad chalik,\" ujarnya pada selasa, 25 september 2018. danlanud kolonel pnb dirk poltje lengkey mengatakan, kejadian tersebut terjadi saat anak pelda muhammad chalik mengantarkan playstation untuk diservis di toko tersebut. setelah pulang ke rumah, pihak toko kembali menghubungi anak chalik dan mengatakan bahwa playstation tersebut tidak bisa diperbaiki. sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tiga tangkapan layar dari platform digital yang berbeda: sebuah video YouTube dari saluran \"CTV NETWORK\" yang dipublikasikan pada 18 September, artikel berita dari \"detikNews\" berjudul \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\" yang diterbitkan pada Kamis, 17 September 2015, dan artikel dari \"KOMPAS.com\" yang memuat foto Presiden Joko Widodo. Konten visual dan teks dalam gambar tersebut berfokus pada operasi imigrasi terhadap Warga Negara Asing (WNA) di Jakarta Barat dan acara pelantikan gubernur, tanpa memuat informasi mengenai insiden penyiksaan atau penangkapan anggota TNI AU di Medan.\n  <text_chunks>\n    <chunk id='3.2'>petugas yang ingin melakukan razia di kamar apartemen sempat dihalang-halangi oleh petugas keamanan apartemen, meski telah dilengkapi surat tugas. tidak hanya merazia di dalam kamar, petugas juga melakukan razia di facebook.\" narasi itu dibagikan oleh akun hilda surya ningrat pada selasa, 10 maret 2020. hingga artikel ini dimuat, video itu telah disukai lebih dari 400 kali, dikomentari lebih dari 100 kali, dan dibagikan sebanyak 42 kali. apakah benar video di atas adalah video wna asal cina di jakarta yang dipulangkan oleh anies baswedan? untuk memeriksa klaim tersebut, tim cek fakta tempo mula-mula mencari asal usul video itu dengan memasukkan kata kunci \"razia imigran cina di apartemen mediterania\" dalam kolom pencarian youtube. hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar dari artikel berita online dengan label \"Anti Hoax\" yang diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot unggahan Facebook dari akun yang tidak teridentifikasi pada 13 Desember pukul 10.39, yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\". Foto dalam unggahan tersebut menampilkan sekelompok pria, termasuk seorang yang mengenakan seragam militer, sedang berinteraksi di dalam ruangan.\n  <text_chunks>\n    <chunk id='4.2'>penjelasan unggahan tersebut tidak benar karena penyidik dari polres metro jakarta selatan sudah menangkap tersangka pelaku persekusi. pelaku mengaku bahwa motif persekusi adalah karena korban tidak mau minta maaf usai menyenggol kendaraan pelaku. berdasarkan keterangan pelaku, kejadian diawali ketika pelaku berpapasan dan bersenggolan dengan korban. kemudian, pelaku merasa kesal dan membuntuti hingga ke tempat kejadian perkara (tkp). pelaku melakukan intimidasi dan pengancaman, kata kapolres metro jakarta selatan kombes pol bastoni purnama di mapolres jakarta selatan pada kamis, 12 desember. usai kejadian tersebut, korban melapor kepada ketua banser nu jakarta selatan, dan mereka membuat laporan ke polres metro jakarta selatan. pada jumat, 13 desember, pelaku resmi ditetapkan sebagai tersangka persekusi. tersangka ditahan selama 20 hari dan diperpanjang hingga 40 hari ke depan.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Seorang anggota TNI AU, Pelda Muhammad Chalil, memang mengalami penganiayaan di Medan oleh pemilik rental PlayStation bernama Jhoni, namun pelaku tersebut bukanlah keturunan Tionghoa melainkan warga sipil lokal yang kemudian meminta maaf dan berdamai dengan korban."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?', 'Seorang anggota TNI AU, Pelda Muhammad Chalil, memang mengalami penganiayaan di Medan oleh pemilik rental PlayStation bernama Jhoni, namun pelaku tersebut bukanlah keturunan Tionghoa melainkan warga sipil lokal yang kemudian meminta maaf dan berdamai dengan korban.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-27\n\n\n<claim>\nKlaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah seorang anggota TNI AU disiksa oleh keturunan Tionghoa di Medan dan apakah pelakunya sudah tertangkap?\nAnswer 1: Seorang anggota TNI AU, Pelda Muhammad Chalil, memang mengalami penganiayaan di Medan oleh pemilik rental PlayStation bernama Jhoni, namun pelaku tersebut bukanlah keturunan Tionghoa melainkan warga sipil lokal yang kemudian meminta maaf dan berdamai dengan korban.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa pelaku adalah keturunan Tionghoa ditolak oleh bukti yang menyatakan bahwa pelaku adalah warga sipil lokal bernama Jhoni, bukan keturunan Tionghoa."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "12512589-c12b-4507-b8f8-2898d90e1768",
+            "0968bff3-14b0-4403-bd98-d99e41d7bd7e",
+            "c2cb3159-92bb-4c8f-9f81-136441ded935",
+            "a3d6c65c-f4a3-46a2-b0ab-56f2365bb299",
+            "18df12d0-35d4-47e3-b04b-9c05def382b4"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: rental playstation tempat anggota tni au dipukuli seorang anggota tni au di medan dianiaya oleh pemilik rental playstation. hal ini terjadi karena playstation milik anaknya tidak diperbaiki, namun tetap ditagih biayanya. pada akhirnya, pemilik rental meminta maaf. peristiwa itu berawal ketika anak anggota tni au bernama pelda chalik memperbaiki ps di rental milik pria berinisial joni di jalan brigjen abdul hamid, medan. saat ps belum bisa diperbaiki, joni sudah menagih biaya rp 100 ribu kepada anak chalik. anak chalik kemudian menelepon sang ayah yang datang ke rental. perdebatan pun tidak terelakkan. saat chalik hendak pergi membawa ps milik anaknya, joni lalu memukuli chalik. saat itu terjadi cekcok, adu mulut, dan berantem. dalam keributan tersebut, pemilik rental, joni, mungkin secara refleks mengambil stik baseball berbahan besi dan mengeroyok chalik bersama satpamnya, kata danlanud soewondo kolonel pnb dirk poltjen lengkey di lanud soewondo, selasa, 25 september 2018.",
+            "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.",
+            "usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya. harapannya untuk anggota agar menghindari masalah, apalagi dengan masyarakat sipil. kemarin saya ambil apel khusus, kalau ada masalah silakan lapor ke saya sebagai yang dituakan di sini. kita harus menyelesaikan masalah itu bersama, tutup lengkey.",
+            "passage: pemilik toko playstation yang menganiaya anggota tni di medan meminta maaf. pelaku penganiayaan anggota tni au lanud soewondo, jhoni, meminta maaf setelah melakukan penganiayaan terhadap pelda muhammad chalik (45) bersama petugas jaga parkir di toko playstation tomb raider miliknya di jalan brigjen hamid nomor 36, medan johor, sumatera utara, pada minggu, 23 september 2018. \"saya meminta maaf yang sebesar-besarnya kepada anggota tni au lanud soewondo dan kepada korban muhammad chalik,\" ujarnya pada selasa, 25 september 2018. danlanud kolonel pnb dirk poltje lengkey mengatakan, kejadian tersebut terjadi saat anak pelda muhammad chalik mengantarkan playstation untuk diservis di toko tersebut. setelah pulang ke rumah, pihak toko kembali menghubungi anak chalik dan mengatakan bahwa playstation tersebut tidak bisa diperbaiki. sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi.",
+            "sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 34,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            },
+            {
+                "original_id": 34,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "34_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "34_picture2.png"
+                ],
+                "original_id": 34
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 34,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            },
+            {
+                "original_id": 34,
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

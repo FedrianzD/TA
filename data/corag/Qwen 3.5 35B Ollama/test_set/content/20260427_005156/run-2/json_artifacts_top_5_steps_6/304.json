@@ -1,0 +1,162 @@
+{
+    "id": 304,
+    "date": "2018-05-14",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: polisi mengklarifikasi bahwa tidak ada bom di pasuruan.\n\nKonten Klaim: pasca terjadinya peristiwa bom di tiga gereja di surabaya, sempat muncul isu yang menyebutkan adanya bom di pasuruan, jawa timur. menanggapi isu tersebut, kapolres pasuruan, akbp raydian kokrosono, memastikan bahwa pasuruan masih aman dan tidak ada ledakan bom. \"semoga tidak ada bom di sini,\" kata kapolres.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs SURYA.co.id yang membahas situasi keamanan gereja di Pasuruan menyusul peristiwa bom di Surabaya. Narasi visual didukung oleh foto seorang perwira polisi yang sedang melakukan pengawalan di dalam sebuah gereja, yang mengindikasikan adanya tindakan pencegahan atau investigasi. Judul utama artikel tersebut berbunyi: \"Pasca Ledakan Bom di Tiga Gereja Surabaya, Seperti Ini Pengamanan Gereja di Pasuruan\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti secara eksplisit menyatakan bahwa tidak ada catatan mengenai Kapolres Pasuruan Akbp Raydian Kokrosono yang membuat pernyataan tersebut, sehingga klaim atribusi pernyataan kepada beliau adalah tidak akurat.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?",
+            "answer": "Tidak ada bukti dalam teks yang menyebutkan Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan. Bukti yang tersedia hanya mencatat pernyataan Kapolda Jawa Timur dan Kabid Humas Polda Jatim bahwa ledakan bom di Pasuruan adalah hoax akibat human error saat perakitannya. Nama Akbp Raydian Kokrosono tidak disebutkan dalam konteks pernyataan tersebut."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            304,
+            419,
+            740
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 304,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/304_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"WartaBromo\" pada Minggu, 13 Mei 2018 pukul 18:07. Judul utama artikel tersebut berbunyi \"Kabar ada Bom di Pasuruan Dipastikan Hoax\", yang mengindikasikan bahwa informasi mengenai bom di lokasi tersebut telah dinyatakan sebagai berita bohong. Foto yang menyertai artikel menampilkan sekelompok orang, termasuk seorang perwira polisi, sedang berada di dalam sebuah gereja.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: kepolisian daerah jawa timur menyatakan bahwa tidak ada peledakan bom di pasuruan. yang terjadi adalah bom di pasuruan meledak sendiri saat dirakit. kepala bidang humas polda jawa timur, komisaris besar frans barung mangera, menjelaskan bahwa bom tersebut adalah akibat human error yang meledak sendiri saat dirakit dan melukai anaknya, yang saat ini dirawat di rumah sakit bhayangkara polda jatim di surabaya pada jumat, 6 juli 2018. sebelumnya, terjadi tiga kali ledakan di kelurahan pogar, bangil, pasuruan pada kamis siang, 5 juli 2018, sekitar pukul 11.30 wib. sumber ledakan diduga berasal dari sebuah rumah kontrakan. berdasarkan keterangan saksi, ledakan pertama terjadi dari dalam rumah kontrakan milik warga berinisial a dan dr. saat ledakan pertama, saksi datang dan mengecek ke dalam rumah kontrakan tersebut, namun kemudian keluar karena mencium bau mesiu. dari hasil identifikasi yang dilakukan oleh tim laboratorium forensik polda jatim, bom tersebut bersifat low explosive."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 419,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+                "image_caption": "Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 14 november 2019, adi syafitrah melaporkan bahwa polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh seorang pria bernama rabbial muslim nasution. saat itu, rabbial mengenakan jaket pengemudi ojek online grab, meskipun ia sudah tidak menjadi mitra grab sejak 2018. akun helmi chikal di facebook mengunggah beberapa gambar dengan narasi bahwa tuduhannya benar, yaitu ada yang menaruh bom pada tukang ojek agar islam disudutkan dan dituduh sebagai teroris. salah satu gambar adalah tangkapan layar sebuah pesan whatsapp yang berisi bahwa bom yang meledak tersebut adalah pesanan pengantaran paket ke polrestabes medan yang diterima oleh pengemudi ojek online. narasinya menyebutkan bahwa informasi tersebut bukan bom bunuh diri, tetapi driver ojek mendapatkan orderan barang ke polrestabes, namun sampai di sana barang yang dibawa meledak. jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 419,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+                "image_caption": "Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: kepala biro penerangan masyarakat mabes polri, brigadir jenderal dedi prasetyo, mengatakan bahwa anggota yang berjaga di pos depan markas polrestabes medan sempat memeriksa pelaku bom bunuh diri. petugas menanyakan keperluan pelaku, dan pelaku mengaku akan membuat surat keterangan catatan kepolisian (skck). dedi menyampaikan hal ini di kantornya di jakarta selatan pada rabu, 13 november 2019. pelaku saat itu mengenakan atribut jaket ojek online. dedi mengatakan bahwa petugas juga menggeledah tas yang dibawa pelaku, tetapi hanya menemukan sebuah buku. lebih lanjut, pelaku juga diminta untuk melepas jaket, tetapi kemudian ia bergeser ke arah kerumunan masyarakat. bom tersebut meledak 30-40 meter dari pos pengamanan. pelaku belum sempat tiba di area pembuatan skck. dari kejadian itu, enam orang menjadi korban, yakni empat anggota polisi, satu warga sipil, dan satu pekerja harian lepas. selain itu, empat kendaraan rusak."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 740,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/740_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web \"detiknews\" yang dipublikasikan pada Selasa, 05 Maret 2019 pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan memuat foto Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri. Teks berita di bawah foto menyebutkan bahwa Polri menepis tuduhan mengenai pasukan buzzer yang mendukung Joko Widodo pada Pemilu 2019.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 419,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+                "image_caption": "Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: polisi membenarkan bahwa rumah terduga pelaku bom bunuh diri di markas polrestabes medan berada di jalan jangka nomor 98b, kelurahan sei putih barat, kecamatan medan petisah, kota medan, sumatera utara. polisi kemudian menggeledah rumah tersebut. kepala polsek medan baru, komisaris martuasah tobing, menyatakan bahwa ini adalah rumah terduga. adapun terduga pelaku bernama rabbial muslim nasution (rmn). menurut tetangga, rmn alias nas adalah orang yang tertutup. tetangga bernama maya mengatakan bahwa sehari-hari rmn berjualan bakso bakar keliling. nas juga aktif dalam kegiatan keagamaan dan sering pergi ke marelan, kecamatan marelan. namun, akhir-akhir ini dia jarang di rumah. dia juga aktif dalam kegiatan keagamaan, kata maya. pada rabu, 13 november 2019, ledakan keras terjadi di halaman dalam markas polrestabes medan di jalan hm said nomor 1, dekat ruangan urusan surat keterangan catatan kepolisian (skck), satuan intelijen keamanan, dan bagian operasi (bagop)."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: polisi mengklarifikasi bahwa tidak ada bom di pasuruan.\n\nKonten Klaim: pasca terjadinya peristiwa bom di tiga gereja di surabaya, sempat muncul isu yang menyebutkan adanya bom di pasuruan, jawa timur. menanggapi isu tersebut, kapolres pasuruan, akbp raydian kokrosono, memastikan bahwa pasuruan masih aman dan tidak ada ledakan bom. \"semoga tidak ada bom di sini,\" kata kapolres.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs SURYA.co.id yang membahas situasi keamanan gereja di Pasuruan menyusul peristiwa bom di Surabaya. Narasi visual didukung oleh foto seorang perwira polisi yang sedang melakukan pengawalan di dalam sebuah gereja, yang mengindikasikan adanya tindakan pencegahan atau investigasi. Judul utama artikel tersebut berbunyi: \"Pasca Ledakan Bom di Tiga Gereja Surabaya, Seperti Ini Pengamanan Gereja di Pasuruan\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-05-14\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"WartaBromo\" pada Minggu, 13 Mei 2018 pukul 18:07. Judul utama artikel tersebut berbunyi \"Kabar ada Bom di Pasuruan Dipastikan Hoax\", yang mengindikasikan bahwa informasi mengenai bom di lokasi tersebut telah dinyatakan sebagai berita bohong. Foto yang menyertai artikel menampilkan sekelompok orang, termasuk seorang perwira polisi, sedang berada di dalam sebuah gereja.\nPotongan Teks Bukti 1:\n[1.1] passage: kepolisian daerah jawa timur menyatakan bahwa tidak ada peledakan bom di pasuruan. yang terjadi adalah bom di pasuruan meledak sendiri saat dirakit. kepala bidang humas polda jawa timur, komisaris besar frans barung mangera, menjelaskan bahwa bom tersebut adalah akibat human error yang meledak sendiri saat dirakit dan melukai anaknya, yang saat ini dirawat di rumah sakit bhayangkara polda jatim di surabaya pada jumat, 6 juli 2018. sebelumnya, terjadi tiga kali ledakan di kelurahan pogar, bangil, pasuruan pada kamis siang, 5 juli 2018, sekitar pukul 11.30 wib. sumber ledakan diduga berasal dari sebuah rumah kontrakan. berdasarkan keterangan saksi, ledakan pertama terjadi dari dalam rumah kontrakan milik warga berinisial a dan dr. saat ledakan pertama, saksi datang dan mengecek ke dalam rumah kontrakan tersebut, namun kemudian keluar karena mencium bau mesiu. dari hasil identifikasi yang dilakukan oleh tim laboratorium forensik polda jatim, bom tersebut bersifat low explosive.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.1] passage: pada 14 november 2019, adi syafitrah melaporkan bahwa polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh seorang pria bernama rabbial muslim nasution. saat itu, rabbial mengenakan jaket pengemudi ojek online grab, meskipun ia sudah tidak menjadi mitra grab sejak 2018. akun helmi chikal di facebook mengunggah beberapa gambar dengan narasi bahwa tuduhannya benar, yaitu ada yang menaruh bom pada tukang ojek agar islam disudutkan dan dituduh sebagai teroris. salah satu gambar adalah tangkapan layar sebuah pesan whatsapp yang berisi bahwa bom yang meledak tersebut adalah pesanan pengantaran paket ke polrestabes medan yang diterima oleh pengemudi ojek online. narasinya menyebutkan bahwa informasi tersebut bukan bom bunuh diri, tetapi driver ojek mendapatkan orderan barang ke polrestabes, namun sampai di sana barang yang dibawa meledak. jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 3:\n[3.1] passage: kepala biro penerangan masyarakat mabes polri, brigadir jenderal dedi prasetyo, mengatakan bahwa anggota yang berjaga di pos depan markas polrestabes medan sempat memeriksa pelaku bom bunuh diri. petugas menanyakan keperluan pelaku, dan pelaku mengaku akan membuat surat keterangan catatan kepolisian (skck). dedi menyampaikan hal ini di kantornya di jakarta selatan pada rabu, 13 november 2019. pelaku saat itu mengenakan atribut jaket ojek online. dedi mengatakan bahwa petugas juga menggeledah tas yang dibawa pelaku, tetapi hanya menemukan sebuah buku. lebih lanjut, pelaku juga diminta untuk melepas jaket, tetapi kemudian ia bergeser ke arah kerumunan masyarakat. bom tersebut meledak 30-40 meter dari pos pengamanan. pelaku belum sempat tiba di area pembuatan skck. dari kejadian itu, enam orang menjadi korban, yakni empat anggota polisi, satu warga sipil, dan satu pekerja harian lepas. selain itu, empat kendaraan rusak.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar artikel berita dari situs web \"detiknews\" yang dipublikasikan pada Selasa, 05 Maret 2019 pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan memuat foto Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri. Teks berita di bawah foto menyebutkan bahwa Polri menepis tuduhan mengenai pasukan buzzer yang mendukung Joko Widodo pada Pemilu 2019.\nPotongan Teks Bukti 4:\n[4.2] menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan potongan artikel dari situs web faktual yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Judul artikel tersebut berbunyi \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bagian bawah, terdapat label verifikasi \"KELIRU\" dengan keterangan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 5:\n[5.1] passage: polisi membenarkan bahwa rumah terduga pelaku bom bunuh diri di markas polrestabes medan berada di jalan jangka nomor 98b, kelurahan sei putih barat, kecamatan medan petisah, kota medan, sumatera utara. polisi kemudian menggeledah rumah tersebut. kepala polsek medan baru, komisaris martuasah tobing, menyatakan bahwa ini adalah rumah terduga. adapun terduga pelaku bernama rabbial muslim nasution (rmn). menurut tetangga, rmn alias nas adalah orang yang tertutup. tetangga bernama maya mengatakan bahwa sehari-hari rmn berjualan bakso bakar keliling. nas juga aktif dalam kegiatan keagamaan dan sering pergi ke marelan, kecamatan marelan. namun, akhir-akhir ini dia jarang di rumah. dia juga aktif dalam kegiatan keagamaan, kata maya. pada rabu, 13 november 2019, ledakan keras terjadi di halaman dalam markas polrestabes medan di jalan hm said nomor 1, dekat ruangan urusan surat keterangan catatan kepolisian (skck), satuan intelijen keamanan, dan bagian operasi (bagop).\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyebutkan Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan. Bukti yang tersedia hanya mencatat pernyataan Kapolda Jawa Timur dan Kabid Humas Polda Jatim bahwa ledakan bom di Pasuruan adalah hoax akibat human error saat perakitannya. Nama Akbp Raydian Kokrosono tidak disebutkan dalam konteks pernyataan tersebut."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: polisi mengklarifikasi bahwa tidak ada bom di pasuruan.\n\nKonten Klaim: pasca terjadinya peristiwa bom di tiga gereja di surabaya, sempat muncul isu yang menyebutkan adanya bom di pasuruan, jawa timur. menanggapi isu tersebut, kapolres pasuruan, akbp raydian kokrosono, memastikan bahwa pasuruan masih aman dan tidak ada ledakan bom. \"semoga tidak ada bom di sini,\" kata kapolres.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs SURYA.co.id yang membahas situasi keamanan gereja di Pasuruan menyusul peristiwa bom di Surabaya. Narasi visual didukung oleh foto seorang perwira polisi yang sedang melakukan pengawalan di dalam sebuah gereja, yang mengindikasikan adanya tindakan pencegahan atau investigasi. Judul utama artikel tersebut berbunyi: \"Pasca Ledakan Bom di Tiga Gereja Surabaya, Seperti Ini Pengamanan Gereja di Pasuruan\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?', 'Tidak ada bukti dalam teks yang menyebutkan Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan. Bukti yang tersedia hanya mencatat pernyataan Kapolda Jawa Timur dan Kabid Humas Polda Jatim bahwa ledakan bom di Pasuruan adalah hoax akibat human error saat perakitannya. Nama Akbp Raydian Kokrosono tidak disebutkan dalam konteks pernyataan tersebut.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-05-14\n\n\n<claim>\nKlaim Teks: polisi mengklarifikasi bahwa tidak ada bom di pasuruan.\n\nKonten Klaim: pasca terjadinya peristiwa bom di tiga gereja di surabaya, sempat muncul isu yang menyebutkan adanya bom di pasuruan, jawa timur. menanggapi isu tersebut, kapolres pasuruan, akbp raydian kokrosono, memastikan bahwa pasuruan masih aman dan tidak ada ledakan bom. \"semoga tidak ada bom di sini,\" kata kapolres.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs SURYA.co.id yang membahas situasi keamanan gereja di Pasuruan menyusul peristiwa bom di Surabaya. Narasi visual didukung oleh foto seorang perwira polisi yang sedang melakukan pengawalan di dalam sebuah gereja, yang mengindikasikan adanya tindakan pencegahan atau investigasi. Judul utama artikel tersebut berbunyi: \"Pasca Ledakan Bom di Tiga Gereja Surabaya, Seperti Ini Pengamanan Gereja di Pasuruan\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan?\nAnswer 1: Tidak ada bukti dalam teks yang menyebutkan Kapolres Pasuruan Akbp Raydian Kokrosono menyatakan tidak ada bom di Pasuruan. Bukti yang tersedia hanya mencatat pernyataan Kapolda Jawa Timur dan Kabid Humas Polda Jatim bahwa ledakan bom di Pasuruan adalah hoax akibat human error saat perakitannya. Nama Akbp Raydian Kokrosono tidak disebutkan dalam konteks pernyataan tersebut.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Bukti secara eksplisit menyatakan bahwa tidak ada catatan mengenai Kapolres Pasuruan Akbp Raydian Kokrosono yang membuat pernyataan tersebut, sehingga klaim atribusi pernyataan kepada beliau adalah tidak akurat."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "84eed461-dc75-4b3a-8dde-7de29fbf4756",
+            "93428ade-86f6-465b-9a01-3e30142bf696"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kepolisian daerah jawa timur menyatakan bahwa tidak ada peledakan bom di pasuruan. yang terjadi adalah bom di pasuruan meledak sendiri saat dirakit. kepala bidang humas polda jawa timur, komisaris besar frans barung mangera, menjelaskan bahwa bom tersebut adalah akibat human error yang meledak sendiri saat dirakit dan melukai anaknya, yang saat ini dirawat di rumah sakit bhayangkara polda jatim di surabaya pada jumat, 6 juli 2018. sebelumnya, terjadi tiga kali ledakan di kelurahan pogar, bangil, pasuruan pada kamis siang, 5 juli 2018, sekitar pukul 11.30 wib. sumber ledakan diduga berasal dari sebuah rumah kontrakan. berdasarkan keterangan saksi, ledakan pertama terjadi dari dalam rumah kontrakan milik warga berinisial a dan dr. saat ledakan pertama, saksi datang dan mengecek ke dalam rumah kontrakan tersebut, namun kemudian keluar karena mencium bau mesiu. dari hasil identifikasi yang dilakukan oleh tim laboratorium forensik polda jatim, bom tersebut bersifat low explosive.",
+            "dari hasil identifikasi yang dilakukan oleh tim laboratorium forensik polda jatim, bom tersebut bersifat low explosive. bom itu berjenis bom ikan atau yang biasa disebut bondet. kepolisian juga sudah mengidentifikasi terduga pemilik bom tersebut, meskipun yang bersangkutan menggunakan tiga identitas yang berbeda. identitas pemilik bom sudah jelas dan terang benderang. tim sedang bekerja dan melakukan pengejaran, kata frans. tiga ledakan bom terjadi di pasuruan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "304_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 304
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "304_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 304
+            }
+        ]
+    },
+    "reasoning": null
+}

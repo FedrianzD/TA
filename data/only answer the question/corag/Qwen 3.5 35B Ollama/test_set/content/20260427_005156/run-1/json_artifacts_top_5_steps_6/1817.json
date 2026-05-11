@@ -1,0 +1,162 @@
+{
+    "id": 1817,
+    "date": "2020-04-06",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: lihatlah kebiadaban israel ini.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah tangkapan layar artikel berita yang menyajikan klaim kebiadaban Israel melalui serangkaian foto yang menampilkan orang-orang sedang mengupas bulu unggas di tanah berbatu. Narasi visual ini dibingkai secara emosional dengan teks judul \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebiadapan Israel Ini\" dan teks ajakan di bawahnya untuk menyebarkan informasi tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan stiker verifikasi \"TURN BACK HOAX\" yang menutupi sebagian gambar.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu telah dibantah oleh bukti yang menunjukkan bahwa foto tersebut sebenarnya menampilkan tradisi pemakaman langit di Tibet, bukan aktivitas di Palestina.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?",
+            "answer": "Tidak, klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu adalah salah. Foto yang beredar sebenarnya menunjukkan tradisi pemakaman langit (sky burial) di Tibet, bukan aktivitas di Palestina."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1817,
+            70
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1817,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari situs web fact-checking \"Perma.cc\" yang menampilkan rekaman halaman web dari situs \"panteidra.wordpress.com\" pada tanggal 4 April 2020. Konten visual utama adalah sebuah artikel berjudul \"Tibet Budistlerinde Gökyüzü Defni -Ölü Etinin Hayvanlara Sunumu\" yang memuat serangkaian foto kegiatan di area berbatu dengan teks penjelas dalam bahasa Turki di bawahnya. Terdapat watermark transparan \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" yang menutupi sebagian gambar, serta judul artikel bahasa Indonesia \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebidapan Israel Ini\" di panel sebelah kiri.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir. dalam rekaman harian, anda dapat melihat contoh aktivitas tiran pasukan israel di mana mereka mengubur anak-anak muslim hidup-hidup.\" sumber penjelasan berdasarkan hasil penelusuran menunjukkan bahwa klaim bahwa foto tersebut adalah foto kebiadaban israel adalah klaim yang salah. sebelumnya, foto ini juga pernah diklaim sebagai bukti adanya praktik kanibalisme di konflik rohingya myanmar, namun klaim ini juga jelas salah. foto yang diunggah ke internet sejak tahun 2009 itu adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. mayoritas warga tibet menganut agama buddha dan mereka menyambut kematian secara sukacita karena percaya pada reinkarnasi di alam selanjutnya. oleh karena itu, mereka memilih cara pemakaman langit atau yang disebut dengan ritual jhator."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: tanggal 4 april 2020, adi syafitrah mengklaim bahwa foto yang beredar adalah kebiadaban israel. foto tersebut, yang diunggah ke internet sejak tahun 2009, sebenarnya adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. sumber klaim dan tautan referensi memuat gambar yang mungkin mengganggu bagi sebagian orang, mohon untuk bersikap bijaksana. artikel berjudul \"kalau anda benar-benar umat muslim, mohon dibagikan\" dimuat di situs berita interdotnet pada bulan april 2020. berikut kutipan artikelnya: \"apa yang ada dalam benak hati anda setelah melihat foto di atas? apakah anda hanya diam saja, menutup mulut dan telinga, serta berpura-pura tidak paham? mari sebarluaskan informasi ini supaya semua orang di seluruh dunia tahu kebiadabannya. astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 70,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Minggu, 09/09/2018 pukul 21:56 WIB. Judul artikel tersebut adalah \"TNI Klarifikasi Tuduhan Pelanggaran Perbatasan RI-Timor Leste\" dan ditulis oleh Gloria Safira Taylor. Foto utama menampilkan seorang prajurit berseragam militer yang membawa bendera Indonesia dan senjata api di atas tanah berbatu.",
+                "chunks": [
+                    {
+                        "chunk_id": 4,
+                        "text": "mereka secara terencana melakukan penggarapan lahan di wilayah yang masih bersengketa tanpa ada larangan. bahkan, kondisi lahan tersebut sudah dipagari permanen dan siap untuk ditanami. sementara itu, masyarakat desa manusasi di zona i hanya baru membersihkan lahan tersebut dari rumput, dan itu pun karena aksi spontan disebabkan oleh kegiatan yang dilakukan masyarakat timor leste sebelumnya di zona iii, ucapnya. desa naktuka, dikatakan teguh, seharusnya steril dari aktivitas masyarakat, tetapi di wilayah itu justru terdapat warga rdtl yang tinggal dan berkebun serta berladang. pada april 2018, teguh mengatakan desa naktuka pernah menjadi salah satu lahan kampanye salah satu tokoh penting di rdtl. dalam kampanyenya, dia menyatakan jika menang, maka lahan itu milik rdtl, dan sebaliknya. hal ini sudah tidak dibenarkan secara hukum internasional, kata teguh."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "dari keterangan yang disampaikan david kepada media tersebut, dia mengatakan kejadian itu bermula saat warga kefamenanu masuk untuk membersihkan rumput di daerah setempat untuk berladang. padahal, mereka sudah melihat dan mengetahui tanda batas di daerah tersebut, tetapi justru tidak menghiraukannya. maka itu, david juga mengaku menyesali sikap warga kefamenanu tersebut. dia juga mengklaim tidak hanya itu saja yang dilanggar; warga indonesia juga disebutnya datang ke wilayah naktuka yang diketahui bertanah subur untuk berladang. menurut teguh, status lahan di perbatasan rdtl masih terdapat masalah yang belum diselesaikan oleh kedua negara, yaitu daerah unresolved segment atau daerah yang belum disepakati kedua negara, dan unsurveyed segment atau daerah yang belum terdata. teguh juga mengatakan pernyataan david tentang pelanggaran wilayah perbatasan di naktuka oleh masyarakat indonesia tidak bisa dibuktikan. justru pelanggaran tersebut secara jelas dilakukan oleh masyarakat rdtl."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 70,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Minggu, 09/09/2018 pukul 21:56 WIB. Judul artikel tersebut adalah \"TNI Klarifikasi Tuduhan Pelanggaran Perbatasan RI-Timor Leste\" dan ditulis oleh Gloria Safira Taylor. Foto utama menampilkan seorang prajurit berseragam militer yang membawa bendera Indonesia dan senjata api di atas tanah berbatu.",
+                "chunks": [
+                    {
+                        "chunk_id": 5,
+                        "text": "bahkan, kondisi lahan tersebut sudah dipagari permanen dan siap untuk ditanami oleh masyarakat timor leste. sementara itu, masyarakat desa manusasi di zona i hanya baru membersihkan lahan tersebut dari rumput, dan itu pun karena aksi spontan disebabkan oleh kegiatan yang dilakukan masyarakat timor leste sebelumnya di zona iii, jelas danrem brigjen teguh. oleh karena itu, menurutnya, pernyataan david diaz ximenes tentang pelanggaran wilayah perbatasan di naktuka oleh masyarakat indonesia tidak bisa dibuktikan, karena justru pelanggaran tersebut secara jelas dilakukan oleh masyarakat rdtl. hingga saat ini, desa naktuka yang luasnya sekitar 1.069 hektar merupakan wilayah sengketa dan berstatus quo. wilayah tersebut harus steril dari aktivitas, namun kenyataannya di sana terdapat masyarakat yang berkewarganegaraan rdtl yang tinggal dan berkebun serta berladang."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: lihatlah kebiadaban israel ini.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah tangkapan layar artikel berita yang menyajikan klaim kebiadaban Israel melalui serangkaian foto yang menampilkan orang-orang sedang mengupas bulu unggas di tanah berbatu. Narasi visual ini dibingkai secara emosional dengan teks judul \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebiadapan Israel Ini\" dan teks ajakan di bawahnya untuk menyebarkan informasi tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan stiker verifikasi \"TURN BACK HOAX\" yang menutupi sebagian gambar.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-04-06\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari situs web fact-checking \"Perma.cc\" yang menampilkan rekaman halaman web dari situs \"panteidra.wordpress.com\" pada tanggal 4 April 2020. Konten visual utama adalah sebuah artikel berjudul \"Tibet Budistlerinde Gökyüzü Defni -Ölü Etinin Hayvanlara Sunumu\" yang memuat serangkaian foto kegiatan di area berbatu dengan teks penjelas dalam bahasa Turki di bawahnya. Terdapat watermark transparan \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" yang menutupi sebagian gambar, serta judul artikel bahasa Indonesia \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebidapan Israel Ini\" di panel sebelah kiri.\nPotongan Teks Bukti 1:\n[1.2] astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir. dalam rekaman harian, anda dapat melihat contoh aktivitas tiran pasukan israel di mana mereka mengubur anak-anak muslim hidup-hidup.\" sumber penjelasan berdasarkan hasil penelusuran menunjukkan bahwa klaim bahwa foto tersebut adalah foto kebiadaban israel adalah klaim yang salah. sebelumnya, foto ini juga pernah diklaim sebagai bukti adanya praktik kanibalisme di konflik rohingya myanmar, namun klaim ini juga jelas salah. foto yang diunggah ke internet sejak tahun 2009 itu adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. mayoritas warga tibet menganut agama buddha dan mereka menyambut kematian secara sukacita karena percaya pada reinkarnasi di alam selanjutnya. oleh karena itu, mereka memilih cara pemakaman langit atau yang disebut dengan ritual jhator.\n[1.1] passage: tanggal 4 april 2020, adi syafitrah mengklaim bahwa foto yang beredar adalah kebiadaban israel. foto tersebut, yang diunggah ke internet sejak tahun 2009, sebenarnya adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. sumber klaim dan tautan referensi memuat gambar yang mungkin mengganggu bagi sebagian orang, mohon untuk bersikap bijaksana. artikel berjudul \"kalau anda benar-benar umat muslim, mohon dibagikan\" dimuat di situs berita interdotnet pada bulan april 2020. berikut kutipan artikelnya: \"apa yang ada dalam benak hati anda setelah melihat foto di atas? apakah anda hanya diam saja, menutup mulut dan telinga, serta berpura-pura tidak paham? mari sebarluaskan informasi ini supaya semua orang di seluruh dunia tahu kebiadabannya. astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Minggu, 09/09/2018 pukul 21:56 WIB. Judul artikel tersebut adalah \"TNI Klarifikasi Tuduhan Pelanggaran Perbatasan RI-Timor Leste\" dan ditulis oleh Gloria Safira Taylor. Foto utama menampilkan seorang prajurit berseragam militer yang membawa bendera Indonesia dan senjata api di atas tanah berbatu.\nPotongan Teks Bukti 2:\n[2.4] mereka secara terencana melakukan penggarapan lahan di wilayah yang masih bersengketa tanpa ada larangan. bahkan, kondisi lahan tersebut sudah dipagari permanen dan siap untuk ditanami. sementara itu, masyarakat desa manusasi di zona i hanya baru membersihkan lahan tersebut dari rumput, dan itu pun karena aksi spontan disebabkan oleh kegiatan yang dilakukan masyarakat timor leste sebelumnya di zona iii, ucapnya. desa naktuka, dikatakan teguh, seharusnya steril dari aktivitas masyarakat, tetapi di wilayah itu justru terdapat warga rdtl yang tinggal dan berkebun serta berladang. pada april 2018, teguh mengatakan desa naktuka pernah menjadi salah satu lahan kampanye salah satu tokoh penting di rdtl. dalam kampanyenya, dia menyatakan jika menang, maka lahan itu milik rdtl, dan sebaliknya. hal ini sudah tidak dibenarkan secara hukum internasional, kata teguh.\n[2.2] dari keterangan yang disampaikan david kepada media tersebut, dia mengatakan kejadian itu bermula saat warga kefamenanu masuk untuk membersihkan rumput di daerah setempat untuk berladang. padahal, mereka sudah melihat dan mengetahui tanda batas di daerah tersebut, tetapi justru tidak menghiraukannya. maka itu, david juga mengaku menyesali sikap warga kefamenanu tersebut. dia juga mengklaim tidak hanya itu saja yang dilanggar; warga indonesia juga disebutnya datang ke wilayah naktuka yang diketahui bertanah subur untuk berladang. menurut teguh, status lahan di perbatasan rdtl masih terdapat masalah yang belum diselesaikan oleh kedua negara, yaitu daerah unresolved segment atau daerah yang belum disepakati kedua negara, dan unsurveyed segment atau daerah yang belum terdata. teguh juga mengatakan pernyataan david tentang pelanggaran wilayah perbatasan di naktuka oleh masyarakat indonesia tidak bisa dibuktikan. justru pelanggaran tersebut secara jelas dilakukan oleh masyarakat rdtl.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Minggu, 09/09/2018 pukul 21:56 WIB. Judul artikel tersebut adalah \"TNI Klarifikasi Tuduhan Pelanggaran Perbatasan RI-Timor Leste\" dan ditulis oleh Gloria Safira Taylor. Foto utama menampilkan seorang prajurit berseragam militer yang membawa bendera Indonesia dan senjata api di atas tanah berbatu.\nPotongan Teks Bukti 3:\n[3.5] bahkan, kondisi lahan tersebut sudah dipagari permanen dan siap untuk ditanami oleh masyarakat timor leste. sementara itu, masyarakat desa manusasi di zona i hanya baru membersihkan lahan tersebut dari rumput, dan itu pun karena aksi spontan disebabkan oleh kegiatan yang dilakukan masyarakat timor leste sebelumnya di zona iii, jelas danrem brigjen teguh. oleh karena itu, menurutnya, pernyataan david diaz ximenes tentang pelanggaran wilayah perbatasan di naktuka oleh masyarakat indonesia tidak bisa dibuktikan, karena justru pelanggaran tersebut secara jelas dilakukan oleh masyarakat rdtl. hingga saat ini, desa naktuka yang luasnya sekitar 1.069 hektar merupakan wilayah sengketa dan berstatus quo. wilayah tersebut harus steril dari aktivitas, namun kenyataannya di sana terdapat masyarakat yang berkewarganegaraan rdtl yang tinggal dan berkebun serta berladang.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu adalah salah. Foto yang beredar sebenarnya menunjukkan tradisi pemakaman langit (sky burial) di Tibet, bukan aktivitas di Palestina."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: lihatlah kebiadaban israel ini.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah tangkapan layar artikel berita yang menyajikan klaim kebiadaban Israel melalui serangkaian foto yang menampilkan orang-orang sedang mengupas bulu unggas di tanah berbatu. Narasi visual ini dibingkai secara emosional dengan teks judul \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebiadapan Israel Ini\" dan teks ajakan di bawahnya untuk menyebarkan informasi tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan stiker verifikasi \"TURN BACK HOAX\" yang menutupi sebagian gambar.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?', 'Tidak, klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu adalah salah. Foto yang beredar sebenarnya menunjukkan tradisi pemakaman langit (sky burial) di Tibet, bukan aktivitas di Palestina.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-04-06\n\n\n<claim>\nKlaim Teks: lihatlah kebiadaban israel ini.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah tangkapan layar artikel berita yang menyajikan klaim kebiadaban Israel melalui serangkaian foto yang menampilkan orang-orang sedang mengupas bulu unggas di tanah berbatu. Narasi visual ini dibingkai secara emosional dengan teks judul \"Kalau Anda Benar,Benar Umat Muslim Mohon Di Bagikan,Lihatlah Kebiadapan Israel Ini\" dan teks ajakan di bawahnya untuk menyebarkan informasi tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan stiker verifikasi \"TURN BACK HOAX\" yang menutupi sebagian gambar.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu?\nAnswer 1: Tidak, klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu adalah salah. Foto yang beredar sebenarnya menunjukkan tradisi pemakaman langit (sky burial) di Tibet, bukan aktivitas di Palestina.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Israel melakukan kebiadaban dengan memaksa orang mengupas bulu unggas di tanah berbatu telah dibantah oleh bukti yang menunjukkan bahwa foto tersebut sebenarnya menampilkan tradisi pemakaman langit di Tibet, bukan aktivitas di Palestina."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "85cc960b-37a1-47ae-84be-796a3ec5c64b",
+            "1d877b59-c743-4884-b61a-bf27c9947c23",
+            "de07e21f-aecb-4cce-87de-6245f64a6a9e",
+            "33fcde85-9cb9-4292-95df-6d00c0690ede",
+            "f7dbd21a-6cc1-4724-b787-a65c82b83b03",
+            "03ae9996-2dc2-4cb5-ae78-c44da5ad39e7"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tanggal 4 april 2020, adi syafitrah mengklaim bahwa foto yang beredar adalah kebiadaban israel. foto tersebut, yang diunggah ke internet sejak tahun 2009, sebenarnya adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. sumber klaim dan tautan referensi memuat gambar yang mungkin mengganggu bagi sebagian orang, mohon untuk bersikap bijaksana. artikel berjudul \"kalau anda benar-benar umat muslim, mohon dibagikan\" dimuat di situs berita interdotnet pada bulan april 2020. berikut kutipan artikelnya: \"apa yang ada dalam benak hati anda setelah melihat foto di atas? apakah anda hanya diam saja, menutup mulut dan telinga, serta berpura-pura tidak paham? mari sebarluaskan informasi ini supaya semua orang di seluruh dunia tahu kebiadabannya. astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir.",
+            "astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir. dalam rekaman harian, anda dapat melihat contoh aktivitas tiran pasukan israel di mana mereka mengubur anak-anak muslim hidup-hidup.\" sumber penjelasan berdasarkan hasil penelusuran menunjukkan bahwa klaim bahwa foto tersebut adalah foto kebiadaban israel adalah klaim yang salah. sebelumnya, foto ini juga pernah diklaim sebagai bukti adanya praktik kanibalisme di konflik rohingya myanmar, namun klaim ini juga jelas salah. foto yang diunggah ke internet sejak tahun 2009 itu adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. mayoritas warga tibet menganut agama buddha dan mereka menyambut kematian secara sukacita karena percaya pada reinkarnasi di alam selanjutnya. oleh karena itu, mereka memilih cara pemakaman langit atau yang disebut dengan ritual jhator.",
+            "oleh karena itu, mereka memilih cara pemakaman langit atau yang disebut dengan ritual jhator. jhator berarti pemakaman di langit, dinamakan demikian karena ritual ini dilakukan di atas bukit atau gunung. tidak sembarang orang bisa dimakamkan dengan cara ini; jenazah tidak boleh di bawah 18 tahun, wanita hamil, atau mereka yang meninggal karena penyakit atau kecelakaan. dalam ritual jhator, jenazah tidak benar-benar dikubur karena tanah di tibet terlalu keras dan berbatu, dan tidak pula dibakar karena kelangkaan bahan bakar dan kayu. cara mereka adalah dengan memutilasi jenazah, memisahkan daging dan tulang untuk menjadi makanan burung nasar alias burung bangkai. burung nasar dalam bahasa tibet disebut dakini, yang berarti penari langit. warga tibet yakin dakini adalah reinkarnasi dari malaikat yang akan mengambil arwah jenazah dan mengantarnya ke surga, sebuah tempat menunggu reinkarnasi kehidupan selanjutnya. bagi orang tibet, ritual jhator juga sarat akan nilai religi.",
+            "bagi orang tibet, ritual jhator juga sarat akan nilai religi. daging manusia diumpankan pada burung nasar karena dianggap menyelamatkan hewan-hewan tersebut. mereka mencontoh salah satu buddha, yakni sakyamuni, yang konon pernah melakukan hal ini untuk menyelamatkan seekor merpati. sakyamuni memberi makan elang dengan dagingnya sendiri. proses ritualnya adalah sebagai berikut: setelah upacara kematian, jenazah akan dibiarkan begitu saja selama 3 hari. para biksu akan berdoa mengelilingi jenazah tersebut sebelum jhator dilakukan. jenazah lalu diposisikan seperti janin, sama seperti ketika dilahirkan. jhator biasanya dilakukan sebelum fajar. jenazah dibawa ke atas bukit, kemudian dilepas pakaiannya. mutilasi pun dimulai; pemotongan pertama dilakukan pada punggungnya. kapak dan parang digunakan karena daya potongnya cepat dan pasti. tulang, daging, dan organ dalam dipisahkan. tulang kemudian dihancurkan dan dicampur dengan tsampa atau tepung barley panggang.",
+            "kapak dan parang digunakan karena daya potongnya cepat dan pasti. tulang, daging, dan organ dalam dipisahkan. tulang kemudian dihancurkan dan dicampur dengan tsampa atau tepung barley panggang. setelah tubuh benar-benar terpotong seluruhnya, adonan tulang itu kemudian disebar ke tanah. dakini pun mulai datang. masyarakat percaya agar arwah terbawa sepenuhnya ke surga, seluruh bagian tubuh harus dimakan. setelah adonan tulang, bagian selanjutnya yang jadi persembahan adalah organ dalam, baru kemudian daging. bagi orang awam yang melihatnya, tradisi ini tentu terbilang cukup mengerikan. namun bagi warga tibet, ritual jhator menjadi bukti akan pandangan lain terhadap kematian. meski banyak pertanyaan yang muncul di benak traveler yang melihat prosesi jhator, haram hukumnya bagi mereka yang bukan keluarga untuk hadir di ritual tersebut. memotret juga haram hukumnya karena masyarakat percaya bisa menimbulkan efek negatif bagi arwah mendiang.",
+            "memotret juga haram hukumnya karena masyarakat percaya bisa menimbulkan efek negatif bagi arwah mendiang. traveler memang tidak diperbolehkan untuk melihat ritual jhator secara langsung, namun traveler bisa melihat lokasi ritual jhator di bukit setinggi 4.150 mdpl dekat kuil drigung."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 1817
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1817,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 1817
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "original_id": 1817
+            },
+            {
+                "chunk_id": 5,
+                "evidence_id": 1,
+                "original_id": 1817
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1817,
+                "chunk_id": 6
+            }
+        ]
+    },
+    "reasoning": null
+}

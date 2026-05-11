@@ -1,0 +1,191 @@
+{
+    "id": 197,
+    "date": "2018-07-14",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: menyusup ke berbagai bidang secara perlahan namun pasti.\n\nKonten Klaim: menyusup ke segala bidang, perlahan tapi pasti, terkuasai dan hilanglah harga diri.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Postingan Facebook dari akun Rasyid Ridho Sitorus menampilkan serangkaian foto yang dikaitkan dengan narasi klaim infiltrasi. Gambar tersebut menyertakan teks provokatif yang menyatakan bahwa pihak tertentu telah \"MENYUSUP KE SEGALA BIDANG PERLAHAN TAPI PASTI\" dan menyebabkan hilangnya harga diri. Selain itu, foto-foto pendukung mencakup sertifikat ucapan selamat dan gambar seorang pria yang diklaim sebagai tokoh kunci dalam narasi tersebut.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim menyatakan bahwa pihak tertentu telah menyusup ke segala bidang dan menghilangkan harga diri, namun bukti yang tersedia secara eksplisit menyatakan tidak ada bukti untuk klaim tersebut dan hanya membahas isu korupsi serta kebebasan beragama tanpa menyebutkan upaya menyusup sistematis.",
+    "QA_pairs": [
+        {
+            "question": "Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?",
+            "answer": "Tidak ada bukti dalam teks yang menyatakan bahwa pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri. Bukti yang tersedia hanya membahas korupsi pejabat, penjualan aset negara, dan isu kebebasan beragama tanpa menyebutkan upaya menyusup yang sistematis untuk menghilangkan harga diri."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1794,
+            503,
+            111
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1794,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah unggahan media sosial di platform X (Twitter) oleh akun bernama \"memelord\" (@memelord1) yang diposting pada 18 April 2020. Unggahan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria berpeci dengan teks \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN ANAK SAYA\" dan \"PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN BANGSAMU SENDIRI\". Teks tambahan \"PALSU\" dan \"ASLI\" ditambahkan secara digital pada gambar untuk membedakan kedua versi kutipan tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": 4,
+                        "text": "setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu. tidak cuma itu saja, kebanyakan dari kita masih memiliki mental penghujat, sulit memberikan kritik dengan tata cara yang baik dan memberikan kontribusi untuk membantu lancarnya pemerintahan dan pembangunan negeri ini. dulu, di masa penjajahan, seluruh rakyat bersatu karena mereka memiliki musuh yang sama, yaitu para penjajah. sekarang, kita harus berjuang melawan saudara sendiri untuk memajukan negara kita."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi. di awal kampanye, kita melihat sisi positif dan niat tulus mereka untuk memajukan lingkungan, tetapi siapa yang mengira bahwa mereka kemudian bisa memanfaatkan jabatan untuk kepentingan pribadi? itu masalah di tingkat pemerintahan. lalu, bagaimana dengan tingkat masyarakat yang lain? perjuangan yang dilakukan bukanlah untuk melawan masyarakat atau penduduk indonesia, tetapi untuk merangkul dan mengajak setiap pihak bekerja sama membangun negeri ini. meski begitu, perjuangan ini juga tidak sesederhana kelihatannya. masyarakat masih bisa dengan mudah termakan provokasi tanpa memeriksa lebih jauh fakta-fakta yang ada. setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur. namun, rupanya hal ini juga sama sekali tidak mudah, dan hal ini membuat kita kembali mengingat kata-kata soekarno yang mungkin memang ada benarnya. kemerdekaan melawan penjajah memang telah usai, tetapi keadilan belum sepenuhnya kita miliki. masih ada yang egois, memikirkan kepentingan diri sendiri di atas kepentingan masyarakat. lebih parah lagi, jika orang-orang yang hanya memandang diri sendiri di atas segalanya tersebut berada di kursi pemerintahan, maka bisa dibayangkan apa yang akan terjadi. perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 111,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari situs web berita politik RMOL.CO yang menampilkan artikel berjudul \"Akal Pendek Obral Aset Negara\" dari rubrik Suara Publik, yang diterbitkan pada Selasa, 14 November 2017 pukul 18:32:00 WIB. Artikel tersebut disertai foto seorang pejabat yang sedang berbicara di depan mikrofon dan memiliki 259 kali dibagikan. Di bagian atas halaman terdapat banner promosi untuk \"18th ASIAN GAMES Jakarta Palembang 2018\" dan \"DIRGAHAYU INDONESIA 73\".",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan. menteri perhubungan juga mewacanakan mengalihkan operasional sejumlah bandara dan pelabuhan penting ke pihak swasta. modus tersebut ditutupi dengan argumen untuk menciptakan pelabuhan mandiri dan tidak membebani apbn, sebagaimana argumen presiden jokowi. argumen menteri perhubungan juga selintas ada benarnya, namun setelah ditelusuri, ini hanya akal-akalan semata demi mendapatkan cash money, jelas nizar. logikanya, lanjut ketua dpp partai gerindra itu, hanya orang-orang yang terdesak saja yang akan melego asetnya kepada orang lain. sebaliknya, orang-orang yang memiliki uang cukup atau bahkan berlimpah akan berlomba-lomba memborong aset. namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 503,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari situs web DomainBigData yang memuat data registrasi domain \"Disway.id\". Informasi yang tervisualisasi mencakup nama pendaftar \"Jagat Production\" dan organisasi \"Jagat Pariwara Media Citra Pt\" yang berlokasi di Jakarta Selatan, Indonesia. Data teknis yang tertera meliputi tanggal pembuatan domain pada \"2018-01-24\", alamat IP \"139.162.40.152\", serta tanggal kedaluwarsa pada \"24-Jan-2019\".",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "selain itu, banyak pekerja yang menggantungkan hidupnya di pabrik rokok djarum. djarum identik dengan hartono, sang pendiri yang kini juga memiliki bca group. dia adalah orang terkaya di indonesia bersama orang kaya lainnya. dengan segala macam kiprahnya, sebagian besar dari mereka telah berbuat nyata untuk sesama dalam konteks kemanusiaan tanpa embel-embel rayuan surga. mereka menjalankan kewajiban kemanusiaan tanpa pamrih. namun, di tengah semua itu, ada keributan mengenai izin gereja dan pembubaran orang beribadah di halaman terbuka karena izin gereja yang tak kunjung tiba. indonesia memiliki pancasila, tetapi gereja dianggap monster yang menakutkan. kita mengaku beriman tetapi takut pada setan. teriakan sinis terus membanjiri kehidupan beragama kita, seolah kita lupa ada teladan yang harus dicontohkan. rasulullah pernah berbuat adil kepada pemeluk agama lain. kita bangga menceritakan rasulullah yang setiap jumat menyuapi seorang yahudi buta hingga wafat."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: menyusup ke berbagai bidang secara perlahan namun pasti.\n\nKonten Klaim: menyusup ke segala bidang, perlahan tapi pasti, terkuasai dan hilanglah harga diri.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Postingan Facebook dari akun Rasyid Ridho Sitorus menampilkan serangkaian foto yang dikaitkan dengan narasi klaim infiltrasi. Gambar tersebut menyertakan teks provokatif yang menyatakan bahwa pihak tertentu telah \"MENYUSUP KE SEGALA BIDANG PERLAHAN TAPI PASTI\" dan menyebabkan hilangnya harga diri. Selain itu, foto-foto pendukung mencakup sertifikat ucapan selamat dan gambar seorang pria yang diklaim sebagai tokoh kunci dalam narasi tersebut.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-07-14\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah unggahan media sosial di platform X (Twitter) oleh akun bernama \"memelord\" (@memelord1) yang diposting pada 18 April 2020. Unggahan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria berpeci dengan teks \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN ANAK SAYA\" dan \"PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN BANGSAMU SENDIRI\". Teks tambahan \"PALSU\" dan \"ASLI\" ditambahkan secara digital pada gambar untuk membedakan kedua versi kutipan tersebut.\nPotongan Teks Bukti 1:\n[1.4] setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu. tidak cuma itu saja, kebanyakan dari kita masih memiliki mental penghujat, sulit memberikan kritik dengan tata cara yang baik dan memberikan kontribusi untuk membantu lancarnya pemerintahan dan pembangunan negeri ini. dulu, di masa penjajahan, seluruh rakyat bersatu karena mereka memiliki musuh yang sama, yaitu para penjajah. sekarang, kita harus berjuang melawan saudara sendiri untuk memajukan negara kita.\n[1.3] perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi. di awal kampanye, kita melihat sisi positif dan niat tulus mereka untuk memajukan lingkungan, tetapi siapa yang mengira bahwa mereka kemudian bisa memanfaatkan jabatan untuk kepentingan pribadi? itu masalah di tingkat pemerintahan. lalu, bagaimana dengan tingkat masyarakat yang lain? perjuangan yang dilakukan bukanlah untuk melawan masyarakat atau penduduk indonesia, tetapi untuk merangkul dan mengajak setiap pihak bekerja sama membangun negeri ini. meski begitu, perjuangan ini juga tidak sesederhana kelihatannya. masyarakat masih bisa dengan mudah termakan provokasi tanpa memeriksa lebih jauh fakta-fakta yang ada. setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu.\n[1.2] ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur. namun, rupanya hal ini juga sama sekali tidak mudah, dan hal ini membuat kita kembali mengingat kata-kata soekarno yang mungkin memang ada benarnya. kemerdekaan melawan penjajah memang telah usai, tetapi keadilan belum sepenuhnya kita miliki. masih ada yang egois, memikirkan kepentingan diri sendiri di atas kepentingan masyarakat. lebih parah lagi, jika orang-orang yang hanya memandang diri sendiri di atas segalanya tersebut berada di kursi pemerintahan, maka bisa dibayangkan apa yang akan terjadi. perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari situs web berita politik RMOL.CO yang menampilkan artikel berjudul \"Akal Pendek Obral Aset Negara\" dari rubrik Suara Publik, yang diterbitkan pada Selasa, 14 November 2017 pukul 18:32:00 WIB. Artikel tersebut disertai foto seorang pejabat yang sedang berbicara di depan mikrofon dan memiliki 259 kali dibagikan. Di bagian atas halaman terdapat banner promosi untuk \"18th ASIAN GAMES Jakarta Palembang 2018\" dan \"DIRGAHAYU INDONESIA 73\".\nPotongan Teks Bukti 2:\n[2.2] perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan. menteri perhubungan juga mewacanakan mengalihkan operasional sejumlah bandara dan pelabuhan penting ke pihak swasta. modus tersebut ditutupi dengan argumen untuk menciptakan pelabuhan mandiri dan tidak membebani apbn, sebagaimana argumen presiden jokowi. argumen menteri perhubungan juga selintas ada benarnya, namun setelah ditelusuri, ini hanya akal-akalan semata demi mendapatkan cash money, jelas nizar. logikanya, lanjut ketua dpp partai gerindra itu, hanya orang-orang yang terdesak saja yang akan melego asetnya kepada orang lain. sebaliknya, orang-orang yang memiliki uang cukup atau bahkan berlimpah akan berlomba-lomba memborong aset. namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari situs web DomainBigData yang memuat data registrasi domain \"Disway.id\". Informasi yang tervisualisasi mencakup nama pendaftar \"Jagat Production\" dan organisasi \"Jagat Pariwara Media Citra Pt\" yang berlokasi di Jakarta Selatan, Indonesia. Data teknis yang tertera meliputi tanggal pembuatan domain pada \"2018-01-24\", alamat IP \"139.162.40.152\", serta tanggal kedaluwarsa pada \"24-Jan-2019\".\nPotongan Teks Bukti 3:\n[3.2] selain itu, banyak pekerja yang menggantungkan hidupnya di pabrik rokok djarum. djarum identik dengan hartono, sang pendiri yang kini juga memiliki bca group. dia adalah orang terkaya di indonesia bersama orang kaya lainnya. dengan segala macam kiprahnya, sebagian besar dari mereka telah berbuat nyata untuk sesama dalam konteks kemanusiaan tanpa embel-embel rayuan surga. mereka menjalankan kewajiban kemanusiaan tanpa pamrih. namun, di tengah semua itu, ada keributan mengenai izin gereja dan pembubaran orang beribadah di halaman terbuka karena izin gereja yang tak kunjung tiba. indonesia memiliki pancasila, tetapi gereja dianggap monster yang menakutkan. kita mengaku beriman tetapi takut pada setan. teriakan sinis terus membanjiri kehidupan beragama kita, seolah kita lupa ada teladan yang harus dicontohkan. rasulullah pernah berbuat adil kepada pemeluk agama lain. kita bangga menceritakan rasulullah yang setiap jumat menyuapi seorang yahudi buta hingga wafat.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyatakan bahwa pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri. Bukti yang tersedia hanya membahas korupsi pejabat, penjualan aset negara, dan isu kebebasan beragama tanpa menyebutkan upaya menyusup yang sistematis untuk menghilangkan harga diri."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: menyusup ke berbagai bidang secara perlahan namun pasti.\n\nKonten Klaim: menyusup ke segala bidang, perlahan tapi pasti, terkuasai dan hilanglah harga diri.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Postingan Facebook dari akun Rasyid Ridho Sitorus menampilkan serangkaian foto yang dikaitkan dengan narasi klaim infiltrasi. Gambar tersebut menyertakan teks provokatif yang menyatakan bahwa pihak tertentu telah \"MENYUSUP KE SEGALA BIDANG PERLAHAN TAPI PASTI\" dan menyebabkan hilangnya harga diri. Selain itu, foto-foto pendukung mencakup sertifikat ucapan selamat dan gambar seorang pria yang diklaim sebagai tokoh kunci dalam narasi tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?', 'Tidak ada bukti dalam teks yang menyatakan bahwa pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri. Bukti yang tersedia hanya membahas korupsi pejabat, penjualan aset negara, dan isu kebebasan beragama tanpa menyebutkan upaya menyusup yang sistematis untuk menghilangkan harga diri.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-14\n\n\n<claim>\nKlaim Teks: menyusup ke berbagai bidang secara perlahan namun pasti.\n\nKonten Klaim: menyusup ke segala bidang, perlahan tapi pasti, terkuasai dan hilanglah harga diri.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Postingan Facebook dari akun Rasyid Ridho Sitorus menampilkan serangkaian foto yang dikaitkan dengan narasi klaim infiltrasi. Gambar tersebut menyertakan teks provokatif yang menyatakan bahwa pihak tertentu telah \"MENYUSUP KE SEGALA BIDANG PERLAHAN TAPI PASTI\" dan menyebabkan hilangnya harga diri. Selain itu, foto-foto pendukung mencakup sertifikat ucapan selamat dan gambar seorang pria yang diklaim sebagai tokoh kunci dalam narasi tersebut.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri?\nAnswer 1: Tidak ada bukti dalam teks yang menyatakan bahwa pihak tertentu telah menyusup ke segala bidang secara perlahan namun pasti hingga menghilangkan harga diri. Bukti yang tersedia hanya membahas korupsi pejabat, penjualan aset negara, dan isu kebebasan beragama tanpa menyebutkan upaya menyusup yang sistematis untuk menghilangkan harga diri.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim menyatakan bahwa pihak tertentu telah menyusup ke segala bidang dan menghilangkan harga diri, namun bukti yang tersedia secara eksplisit menyatakan tidak ada bukti untuk klaim tersebut dan hanya membahas isu korupsi serta kebebasan beragama tanpa menyebutkan upaya menyusup sistematis."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "555a8354-9832-48de-9fd6-7701111b7b36",
+            "11c840f1-7fcd-43eb-886e-20da16d62744",
+            "e8958fda-4c04-4e2c-845a-83a5600a0746",
+            "8b75f5df-9c5e-4481-b994-d195b7710a12",
+            "efd28d54-ce8a-455d-a889-e39616b9ac15",
+            "2a15e099-29e8-4701-bd3b-71c3eaa36001",
+            "354db33a-7250-4091-bb71-7ab3337e053a",
+            "a92b964b-7c3d-4188-a221-b42e793bc085",
+            "bb4d0270-a500-4287-91aa-9618fdc4dc8a",
+            "b8d9a82f-cd08-4e3b-8976-f301d63f1895"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kapolres ketapang, ajun komisaris besar sunario, resmi diberhentikan dari jabatannya pada hari ini, 13 juli 2018. pencopotan tersebut tertuang dalam surat telegram kapolri nomor st 1726 vii kep 2018. apa yang dilakukan kapolres itu tidak sesuai dengan mekanisme yang ada di polri, di mana kerja sama dengan negara lain atau polisi negara lain merupakan kewenangan mabes polri, kata iqbal saat dikonfirmasi pada jumat, 13 juli 2018. sunario kini dimutasi sebagai perwira menengah (pamen) di polda kalimantan barat. pencopotan sunario dilakukan setelah beredarnya postingan foto yang menunjukkan plakat bertuliskan \"kantor polisi bersama\" antara polres ketapang dengan biro keamanan publik republik rakyat tiongkok provinsi jiangsu resor suzhou. foto tersebut ramai di media sosial. \"saya perlu menjelaskan semua kepada masyarakat supaya tidak terjadi kesalahpahaman tentang hal tersebut,\" kata sunario dalam video yang beredar hari ini.",
+            "foto tersebut ramai di media sosial. \"saya perlu menjelaskan semua kepada masyarakat supaya tidak terjadi kesalahpahaman tentang hal tersebut,\" kata sunario dalam video yang beredar hari ini. sunario menjelaskan bahwa plakat tersebut merupakan contoh yang dibawa oleh kepolisian suzhou saat berkunjung ke salah satu perusahaan di ketapang, kalimantan barat. plakat itu sebagai bukti terjalinnya kerja sama antara kepolisian. plakat tersebut, kata sunario, berada di polres ketapang karena belum adanya kesepakatan antara kedua belah pihak. ia pun menyayangkan foto plakat itu yang kini ramai beredar di media sosial, seolah-olah sudah menjadi viral dan dimonumenkan. \"plakat ini ada di polres ketapang. kami menolaknya, kami tidak membenarkan. maka plakat ini kami bawa ke polres ketapang dan kami amankan karena takut disalahartikan atau disalahgunakan oleh pihak-pihak yang tidak bertanggung jawab,\" ucap sunario.",
+            "passage: foto suasana di bekas markas ormas forum bhayangkara indonesia (fbi) dan rumah bekas sekretariat ormas tersebut. dalam dua hari terakhir, ormas fbi ramai diperbincangkan di dunia maya akibat pengangkatan warga asing sebagai penghubung. karena ramai itu, ormas ini sampai didatangi polisi. pembahasan mengenai ormas ini dimulai dari adanya foto-foto yang menyebar di facebook terkait pengangkatan seorang warga china sebagai liaison officer. informasi dan foto ini juga kemudian muncul di salah satu situs yang mengulas mengenai fbi. dalam foto yang menyebar itu disebutkan fbi telah mengangkat warga china bernama chen shu menjadi liaison officer. yang bikin heboh adalah disebutkan pula dalam tulisan itu bahwa tugas chen memiliki kewenangan dalam sosialisasi dan menghubungkan kerja sama antara ormas ke dpddpc fbi seluruh indonesia. surat pengangkatan tersebut tertanggal 5 mei 2016 dan tertuang pula tanda tangan ketua umum renny mursantio dan sekretaris jenderal joko winarto.",
+            "surat pengangkatan tersebut tertanggal 5 mei 2016 dan tertuang pula tanda tangan ketua umum renny mursantio dan sekretaris jenderal joko winarto. detikcom mendatangi alamat sekretariat yang tertera dalam surat itu, yakni di jl. mangga besar 4 i blok 2 nomor 14 pada rabu, 14 desember 2016. namun, tidak ada papan fbi, melainkan hanya stiker kecil di pintu masuk ke sebuah ruko. ternyata, sekretariat fbi sudah pindah ke karawaci. rumah di alamat tersebut digunakan kembali oleh rudiono tanoto, ketua dewan penasihat fbi. sekretariatnya memang sudah pindah di karawaci, tangerang, di rumah ketua umum renny mursantio, namun beliau sudah meninggal pada bulan september 2016, kata rudiono tanoto kepada detikcom. rudiono menjelaskan terkait adanya pengangkatan warga negara china yang ramai diperbincangkan itu. menurut rudi, panggilan akrab rudiono, memang ada rencana penunjukan liaison officer untuk menggaet investor china ke indonesia.",
+            "menurut rudi, panggilan akrab rudiono, memang ada rencana penunjukan liaison officer untuk menggaet investor china ke indonesia. \"kita tempatkan liaison officer di china untuk mencari investor. kita sendiri enggak tahu jalan di china, jadi pelajari itu. kita gelap terhadap china,\" ujar rudi. rudi enggan berkomentar banyak terkait surat pengangkatan chen shu sebagai penghubung tersebut, namun dia mengetahui surat tersebut sudah beredar luas. \"saya tahu juga dari grup wa, no comment untuk masalah itu,\" kata rudi. namun, sebagai ketua dewan penasihat sekaligus ketua dewan pengawas, rudi mengatakan tindakan ormas fbi memberikan sk liaison officer kepada chen shu adalah kesalahan. menurut rudi, seharusnya chen shu tidak diberi wewenang sebesar itu. rudi menjelaskan posisi ormas fbi sebagai penghubung investor china dengan indonesia. menurut rudi, fbi tidak menjalankan bisnis, melainkan hanya mencari partner investor china. \"dia ditunjuk untuk menghandle investor masuk, biasa saja.",
+            "menurut rudi, fbi tidak menjalankan bisnis, melainkan hanya mencari partner investor china. \"dia ditunjuk untuk menghandle investor masuk, biasa saja. kalau sampai sosialisasi keluar dari koridor, tapi saya enggak tahu latar belakangnya,\" kata rudi. menurut rudi, chen shu sudah bukan bagian dari fbi. dia dipecat pada bulan maret, tak lama setelah menerima surat pengangkatan sebagai liaison officer karena tidak ada prestasinya. \"wanprestasi,\" ucap rudi. rudi mengatakan fbi adalah ormas yang mencoba untuk membangun ekonomi. dia ingin memfasilitasi anggota ormas atau sebuah perusahaan dengan investor dari china. \"ada satu wadah bisnis yang memfasilitasi modal investor. anggota fbi menjadi prioritas. misalkan anggota fbi di bogor mau bikin rumah sakit, kita carikan investor bidang rumah sakit di china,\" ujarnya. \"kita ingin memperkuat ekonomi. fbi ingin kuatkan ekonomi kesejahteraan, kan dari ekonomi,\" sambungnya.",
+            "\"kita ingin memperkuat ekonomi. fbi ingin kuatkan ekonomi kesejahteraan, kan dari ekonomi,\" sambungnya. namun, dia menjelaskan ormas tersebut tidak ada sangkut pautnya dengan tuduhan-tuduhan konspiratif mengenai banyaknya pekerja china ke indonesia. pilihan terhadap china diambil karena logika ekonominya kan ke asia, bukan ke eropa. sekarang kan china ekonomi terkuat, suka enggak suka, senang enggak senang,\" jelasnya. rudi yang mengaku sudah berbisnis sejak tahun 80-an ini mengatakan mayoritas anggota fbi berasal dari berbagai suku. rudi menyebut ormas ini terbuka untuk siapapun. \"pendiri cuma saya yang keturunan. anggota fbi itu chinanya cuma satu atau dua,\" ujarnya. rudi mengatakan dia sudah hilang kontak dengan pengurus fbi dari bulan juni setelah renny meninggal. \"belum ada pengganti ketua umum, mungkin nanti setelah 100 hari meninggal,\" kata rudi. rudi menjelaskan kejadian lain selain heboh pengangkatan chen shu.",
+            "\"belum ada pengganti ketua umum, mungkin nanti setelah 100 hari meninggal,\" kata rudi. rudi menjelaskan kejadian lain selain heboh pengangkatan chen shu. alamat sekretariat yang jadi kantor dan kediamannya didatangi oleh aparat keamanan. aparat mendatangi rumahnya untuk minta kejelasan terkait nama bhayangkari. mereka keberatan nama bhayangkara dicatut sebagai identitas ormas. dalam kamus besar bahasa indonesia (kbbi) v tahun 2016 terbitan badan pengembangan dan pembinaan bahasa kemendikbud, istilah \"bayangkara\" bermakna pasukan pengawal. selama ini, istilah bhayangkara atau bhayangkari identik dengan polisi. \"sudah dua hari rumah saya ramai didatangi dari mana saja. kemarin dari au (tni angkatan udara) juga datang,\" ujar rudi. rudi mengatakan pengambilan nama bhayangkara karena mereka membawa semangat catur prasetya dari kepolisian. \"renny adalah budayawan yang menciptakan catur prasetya.",
+            "rudi mengatakan pengambilan nama bhayangkara karena mereka membawa semangat catur prasetya dari kepolisian. \"renny adalah budayawan yang menciptakan catur prasetya. kita punya pendirian yang sama, menghayati filosofi gajah mada, menata indonesia ke depan,\" kata rudi. namun, dia mengakui seharusnya ada komunikasi dengan pihak kepolisian. \"besok sepertinya harus ubah nama. saya juga mau mengundurkan diri, sudah capai, lelah,\" kata pria yang sudah berusia 62 tahun itu. rudi mengatakan fbi sudah mendapat surat pengesahan dari kementerian hukum dan ham. surat pengesahan itu tertanggal 15 oktober 2015.",
+            "passage: tulisan akun facebook arief cahyono mendadak viral dengan bahasa kasar. dia memprotes sebuah papan informasi proyek yang ditulis dengan huruf mandarin. ada juga keterangan singkat berbahasa inggris, tetapi tidak ada yang berbahasa indonesia. tampaknya, dia tersinggung karena tidak ada bahasa indonesia di papan itu. status yang diunggah pada 29 desember itu dilengkapi dengan sebuah foto lokasi proyek dan peralatan berat. tulisan berbahasa inggris di papan tersebut berbunyi \"toll road development of solokertosono project phase\". unggahan arief tersebut menyebar di media sosial dengan sangat cepat. mereka yang selama ini menyuarakan sentimen anti-china berlomba untuk membagikan ulang. hingga berita ini diturunkan, unggahan arief sudah dibagikan ulang hingga 1.537 kali. selain menyebar di facebook, foto papan proyek berbahasa mandarin tersebut juga banyak dibagikan di grup-grup whatsapp."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 197,
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 197,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 197
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 197,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 197,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 197,
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 5,
+                "original_id": 197
+            },
+            {
+                "chunk_id": 6,
+                "evidence_id": 2,
+                "original_id": 197
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 197,
+                "chunk_id": 7
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "original_id": 197
+            }
+        ]
+    },
+    "reasoning": null
+}

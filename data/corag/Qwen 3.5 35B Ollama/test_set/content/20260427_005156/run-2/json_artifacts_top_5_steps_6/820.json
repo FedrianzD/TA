@@ -1,0 +1,183 @@
+{
+    "id": 820,
+    "date": "2019-02-06",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: mengapa rakyat tidak berontak?\n\nKonten Klaim: mengapa rakyat tidak berontak? assalamu alaikum warrahmatullahi wabarakatuh. menanggapi beberapa pesan yang masuk ke ponsel kami, kami sampaikan sebagai berikut: undang-undang dwi kewarganegaraan republik indonesia masih dalam proses revisi di dpr. bapak jokowi menghendaki agar undang-undang tersebut segera direalisasikan. bahkan, kementerian hukum dan ham sudah siap dengan pendaftaran ktp online bagi penduduk republik rakyat cina. jokowi mempercepat undang-undang kewarganegaraan untuk pendatang dari cina.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"PILPRES 2019 'PRABOWO-SANDI'\" yang berisi narasi panjang mengenai kekhawatiran terhadap revisi Undang-Undang Dwi Kewarganegaraan. Unggahan tersebut memuat klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk RRC dan mempercepat proses kewarganegaraan bagi pendatang dari Tiongkok. Pesan ini dibingkai dengan narasi emosional yang menuduh Presiden Jokowi menghendaki realisasi undang-undang tersebut dan menggunakan judul provokatif \"KENAPA RAKYAT TAK BERONTAK ??! ...\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk RRC telah dibantah oleh bukti yang menyatakan tidak ada bukti resmi untuk hal tersebut dan bahwa rencana aplikasi kewarganegaraan online berbeda dari pendaftaran KTP.",
+    "QA_pairs": [
+        {
+            "question": "Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?",
+            "answer": "Tidak ada bukti bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk Republik Rakyat Tiongkok. Bukti yang tersedia hanya menyebutkan rencana peluncuran aplikasi kewarganegaraan online untuk memudahkan proses bagi warga negara asing, termasuk penduduk luar negeri, yang berbeda dari pendaftaran KTP. Pernyataan mengenai \"pendaftaran KTP online bagi penduduk RRC\" yang ditemukan dalam bukti merupakan kutipan dari postingan media sosial yang tidak didukung oleh fakta resmi dalam dokumen lain."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            585,
+            820,
+            141
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 820,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/820_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari sumber berita online dan media sosial yang membahas isu kewarganegaraan Indonesia. Screenshot pertama dari Facebook oleh akun \"Jaini Asep\" pada 26 Januari 2017 mengutip pernyataan bahwa \"UU Dwi KEWARGA NEGARAAN RI... sudah siap dengan pendaftaran KTP on line bagi penduduk RRC\". Screenshot kedua dari Tempo.co pada 25 Oktober 2015 berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\". Screenshot ketiga dari Republika.co.id pada 24 November 2016 melaporkan bahwa Kementerian Hukum dan HAM akan meluncurkan aplikasi \"kewarganegaraan online\" untuk memudahkan proses bagi penduduk luar negeri.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: kementerian hukum dan hak asasi manusia akan meluncurkan aplikasi pengajuan kewarganegaraan secara online untuk memudahkan siapa pun yang ingin mendapatkan kewarganegaraan indonesia, termasuk di luar negeri. hal ini disampaikan oleh sekretaris direktorat jenderal administrasi hukum umum, rinto hakim, usai temu wicara mengenai dinamika kewarganegaraan berdasarkan undang-undang no. 12 tahun 2006 tentang kewarganegaraan di beijing, cina, kamis malam, 24 november. ia menambahkan, dalam aplikasi online tersebut akan disampaikan pula persyaratan untuk menjadi warga negara indonesia dan ujian online untuk memastikan pemohon memahami indonesia. rinto mengemukakan bahwa proses peluncuran aplikasi kewarganegaraan secara online masih dibahas mendalam bersama kementerian terkait, seperti kementerian dalam negeri, kementerian luar negeri, kementerian keuangan, dan lainnya. \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 585,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/585_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama Aji Pangestu yang memuat artikel dari situs berita IDTODAY.CO. Artikel tersebut, yang dipublikasikan pada 3 Juni 2019, berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\". Teks dalam artikel menyatakan bahwa pendaftaran kewarganegaraan bagi warga negara asing (WNA) kini dapat dilakukan secara online.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "aplikasi ini memberikan kemudahan akses bagi pemohon dan memberikan kepastian pelayanan. dengan sistem online ini, pemohon akan mengetahui proses dan estimasi waktu penyelesaian dokumen, terutama terkait estimasi waktu pengurusan dokumen dan keberadaan dokumen. meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual. direktur tata negara ditjen ahu, tehna bana sitepu, mengatakan bahwa layanan kewarganegaraan berbasis online ini memiliki kelebihan yang tidak dimiliki oleh layanan secara manual. setidaknya, kata dia, ada lima keunggulan layanan kewarganegaraan berbasis online tersebut. pertama, pemohon dapat mengajukan permohonan melalui aplikasi yang tersedia kapan saja dan di mana saja. kedua, pemohon dapat mengetahui alur proses permohonan mendapatkan kewarganegaraan indonesia."
+                    },
+                    {
+                        "chunk_id": "2.4",
+                        "text": "layanan kewarganegaraan secara online ini berdasarkan peraturan menteri hukum dan ham no. 47 tahun 2016 tentang tata cara penyampaian permohonan kewarganegaraan republik indonesia secara elektronik. dalam peraturan tersebut diatur mengenai aplikasi penyampaian permohonan kewarganegaraan republik indonesia bagi anak berkewarganegaraan ganda, aplikasi penyampaian permohonan tetap sebagai wni, aplikasi laporan kehilangan kewarganegaraan republik indonesia, aplikasi permohonan kehilangan kewarganegaraan republik indonesia kepada presiden republik indonesia, dan aplikasi permohonan surat keterangan kehilangan kewarganegaraan indonesia, baik atas kemauan sendiri atau karena perkawinan. selain itu, terdapat juga aplikasi yang diperuntukkan bagi wna yang menikah sah dengan wni dan ingin menjadi wni, sebagaimana diatur dalam peraturan menteri hukum dan ham no. 26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 820,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/820_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari sumber berita online dan media sosial yang membahas isu kewarganegaraan Indonesia. Screenshot pertama dari Facebook oleh akun \"Jaini Asep\" pada 26 Januari 2017 mengutip pernyataan bahwa \"UU Dwi KEWARGA NEGARAAN RI... sudah siap dengan pendaftaran KTP on line bagi penduduk RRC\". Screenshot kedua dari Tempo.co pada 25 Oktober 2015 berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\". Screenshot ketiga dari Republika.co.id pada 24 November 2016 melaporkan bahwa Kementerian Hukum dan HAM akan meluncurkan aplikasi \"kewarganegaraan online\" untuk memudahkan proses bagi penduduk luar negeri.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: ada kabar gembira bagi warga negara asing (wna) atau anak hasil perkawinan campur yang ingin mendapatkan status warga negara indonesia (wni). pasalnya, direktorat jenderal administrasi hukum umum (ditjen ahu) kementerian hukum dan hak asasi manusia (kemenkumham) telah meluncurkan layanan kewarganegaraan secara online yang efektif dan efisien. direktur jenderal ahu kemenkumham, freddy harris, mengatakan bahwa layanan kewarganegaraan online merupakan program untuk masalah kewarganegaraan yang sudah final. \"kami tinggal melakukan pengembangan saja dan mengupgrade aplikasi yang sudah ada. hal ini akan lebih memudahkan masyarakat yang ingin mendapatkan pelayanan di ditjen ahu,\" tuturnya saat peresmian aplikasi online layanan kewarganegaraan di hotel bidakara, selasa, 23 mei. dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 141,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/141_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017 pukul 03:39 WIB. Judul artikel tersebut berbunyi \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Foto utama menampilkan seorang pria berkacamata mengenakan kemeja batik biru di tengah kerumunan orang dalam sebuah ruangan rapat.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo. jadi, meskipun e-ktp sudah melewati masa berlaku, tidak perlu lagi dilakukan aktivasi. pengambilan data untuk e-ktp dilakukan sekali ketika membuat e-ktp. pengumuman dan selebaran akan disebar ke seluruh masyarakat. ditjen dukcapil kemendagri akan menyiapkan edaran dan siaran pers untuk disampaikan agar hal ini tidak meluas dan merugikan masyarakat, tutup tjahjo."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: mengapa rakyat tidak berontak?\n\nKonten Klaim: mengapa rakyat tidak berontak? assalamu alaikum warrahmatullahi wabarakatuh. menanggapi beberapa pesan yang masuk ke ponsel kami, kami sampaikan sebagai berikut: undang-undang dwi kewarganegaraan republik indonesia masih dalam proses revisi di dpr. bapak jokowi menghendaki agar undang-undang tersebut segera direalisasikan. bahkan, kementerian hukum dan ham sudah siap dengan pendaftaran ktp online bagi penduduk republik rakyat cina. jokowi mempercepat undang-undang kewarganegaraan untuk pendatang dari cina.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"PILPRES 2019 'PRABOWO-SANDI'\" yang berisi narasi panjang mengenai kekhawatiran terhadap revisi Undang-Undang Dwi Kewarganegaraan. Unggahan tersebut memuat klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk RRC dan mempercepat proses kewarganegaraan bagi pendatang dari Tiongkok. Pesan ini dibingkai dengan narasi emosional yang menuduh Presiden Jokowi menghendaki realisasi undang-undang tersebut dan menggunakan judul provokatif \"KENAPA RAKYAT TAK BERONTAK ??! ...\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-02-06\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tiga tangkapan layar dari sumber berita online dan media sosial yang membahas isu kewarganegaraan Indonesia. Screenshot pertama dari Facebook oleh akun \"Jaini Asep\" pada 26 Januari 2017 mengutip pernyataan bahwa \"UU Dwi KEWARGA NEGARAAN RI... sudah siap dengan pendaftaran KTP on line bagi penduduk RRC\". Screenshot kedua dari Tempo.co pada 25 Oktober 2015 berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\". Screenshot ketiga dari Republika.co.id pada 24 November 2016 melaporkan bahwa Kementerian Hukum dan HAM akan meluncurkan aplikasi \"kewarganegaraan online\" untuk memudahkan proses bagi penduduk luar negeri.\nPotongan Teks Bukti 1:\n[1.1] passage: kementerian hukum dan hak asasi manusia akan meluncurkan aplikasi pengajuan kewarganegaraan secara online untuk memudahkan siapa pun yang ingin mendapatkan kewarganegaraan indonesia, termasuk di luar negeri. hal ini disampaikan oleh sekretaris direktorat jenderal administrasi hukum umum, rinto hakim, usai temu wicara mengenai dinamika kewarganegaraan berdasarkan undang-undang no. 12 tahun 2006 tentang kewarganegaraan di beijing, cina, kamis malam, 24 november. ia menambahkan, dalam aplikasi online tersebut akan disampaikan pula persyaratan untuk menjadi warga negara indonesia dan ujian online untuk memastikan pemohon memahami indonesia. rinto mengemukakan bahwa proses peluncuran aplikasi kewarganegaraan secara online masih dibahas mendalam bersama kementerian terkait, seperti kementerian dalam negeri, kementerian luar negeri, kementerian keuangan, dan lainnya. \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh pengguna bernama Aji Pangestu yang memuat artikel dari situs berita IDTODAY.CO. Artikel tersebut, yang dipublikasikan pada 3 Juni 2019, berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\". Teks dalam artikel menyatakan bahwa pendaftaran kewarganegaraan bagi warga negara asing (WNA) kini dapat dilakukan secara online.\nPotongan Teks Bukti 2:\n[2.2] aplikasi ini memberikan kemudahan akses bagi pemohon dan memberikan kepastian pelayanan. dengan sistem online ini, pemohon akan mengetahui proses dan estimasi waktu penyelesaian dokumen, terutama terkait estimasi waktu pengurusan dokumen dan keberadaan dokumen. meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual. direktur tata negara ditjen ahu, tehna bana sitepu, mengatakan bahwa layanan kewarganegaraan berbasis online ini memiliki kelebihan yang tidak dimiliki oleh layanan secara manual. setidaknya, kata dia, ada lima keunggulan layanan kewarganegaraan berbasis online tersebut. pertama, pemohon dapat mengajukan permohonan melalui aplikasi yang tersedia kapan saja dan di mana saja. kedua, pemohon dapat mengetahui alur proses permohonan mendapatkan kewarganegaraan indonesia.\n[2.4] layanan kewarganegaraan secara online ini berdasarkan peraturan menteri hukum dan ham no. 47 tahun 2016 tentang tata cara penyampaian permohonan kewarganegaraan republik indonesia secara elektronik. dalam peraturan tersebut diatur mengenai aplikasi penyampaian permohonan kewarganegaraan republik indonesia bagi anak berkewarganegaraan ganda, aplikasi penyampaian permohonan tetap sebagai wni, aplikasi laporan kehilangan kewarganegaraan republik indonesia, aplikasi permohonan kehilangan kewarganegaraan republik indonesia kepada presiden republik indonesia, dan aplikasi permohonan surat keterangan kehilangan kewarganegaraan indonesia, baik atas kemauan sendiri atau karena perkawinan. selain itu, terdapat juga aplikasi yang diperuntukkan bagi wna yang menikah sah dengan wni dan ingin menjadi wni, sebagaimana diatur dalam peraturan menteri hukum dan ham no. 26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tiga tangkapan layar dari sumber berita online dan media sosial yang membahas isu kewarganegaraan Indonesia. Screenshot pertama dari Facebook oleh akun \"Jaini Asep\" pada 26 Januari 2017 mengutip pernyataan bahwa \"UU Dwi KEWARGA NEGARAAN RI... sudah siap dengan pendaftaran KTP on line bagi penduduk RRC\". Screenshot kedua dari Tempo.co pada 25 Oktober 2015 berjudul \"Bertemu Diaspora di AS, Jokowi Akan Dorong RUU Dwikewarganegaraan\". Screenshot ketiga dari Republika.co.id pada 24 November 2016 melaporkan bahwa Kementerian Hukum dan HAM akan meluncurkan aplikasi \"kewarganegaraan online\" untuk memudahkan proses bagi penduduk luar negeri.\nPotongan Teks Bukti 3:\n[3.1] passage: ada kabar gembira bagi warga negara asing (wna) atau anak hasil perkawinan campur yang ingin mendapatkan status warga negara indonesia (wni). pasalnya, direktorat jenderal administrasi hukum umum (ditjen ahu) kementerian hukum dan hak asasi manusia (kemenkumham) telah meluncurkan layanan kewarganegaraan secara online yang efektif dan efisien. direktur jenderal ahu kemenkumham, freddy harris, mengatakan bahwa layanan kewarganegaraan online merupakan program untuk masalah kewarganegaraan yang sudah final. \"kami tinggal melakukan pengembangan saja dan mengupgrade aplikasi yang sudah ada. hal ini akan lebih memudahkan masyarakat yang ingin mendapatkan pelayanan di ditjen ahu,\" tuturnya saat peresmian aplikasi online layanan kewarganegaraan di hotel bidakara, selasa, 23 mei. dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017 pukul 03:39 WIB. Judul artikel tersebut berbunyi \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Foto utama menampilkan seorang pria berkacamata mengenakan kemeja batik biru di tengah kerumunan orang dalam sebuah ruangan rapat.\nPotongan Teks Bukti 4:\n[4.2] sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo. jadi, meskipun e-ktp sudah melewati masa berlaku, tidak perlu lagi dilakukan aktivasi. pengambilan data untuk e-ktp dilakukan sekali ketika membuat e-ktp. pengumuman dan selebaran akan disebar ke seluruh masyarakat. ditjen dukcapil kemendagri akan menyiapkan edaran dan siaran pers untuk disampaikan agar hal ini tidak meluas dan merugikan masyarakat, tutup tjahjo.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk Republik Rakyat Tiongkok. Bukti yang tersedia hanya menyebutkan rencana peluncuran aplikasi kewarganegaraan online untuk memudahkan proses bagi warga negara asing, termasuk penduduk luar negeri, yang berbeda dari pendaftaran KTP. Pernyataan mengenai \"pendaftaran KTP online bagi penduduk RRC\" yang ditemukan dalam bukti merupakan kutipan dari postingan media sosial yang tidak didukung oleh fakta resmi dalam dokumen lain."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: mengapa rakyat tidak berontak?\n\nKonten Klaim: mengapa rakyat tidak berontak? assalamu alaikum warrahmatullahi wabarakatuh. menanggapi beberapa pesan yang masuk ke ponsel kami, kami sampaikan sebagai berikut: undang-undang dwi kewarganegaraan republik indonesia masih dalam proses revisi di dpr. bapak jokowi menghendaki agar undang-undang tersebut segera direalisasikan. bahkan, kementerian hukum dan ham sudah siap dengan pendaftaran ktp online bagi penduduk republik rakyat cina. jokowi mempercepat undang-undang kewarganegaraan untuk pendatang dari cina.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"PILPRES 2019 'PRABOWO-SANDI'\" yang berisi narasi panjang mengenai kekhawatiran terhadap revisi Undang-Undang Dwi Kewarganegaraan. Unggahan tersebut memuat klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk RRC dan mempercepat proses kewarganegaraan bagi pendatang dari Tiongkok. Pesan ini dibingkai dengan narasi emosional yang menuduh Presiden Jokowi menghendaki realisasi undang-undang tersebut dan menggunakan judul provokatif \"KENAPA RAKYAT TAK BERONTAK ??! ...\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?', 'Tidak ada bukti bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk Republik Rakyat Tiongkok. Bukti yang tersedia hanya menyebutkan rencana peluncuran aplikasi kewarganegaraan online untuk memudahkan proses bagi warga negara asing, termasuk penduduk luar negeri, yang berbeda dari pendaftaran KTP. Pernyataan mengenai \"pendaftaran KTP online bagi penduduk RRC\" yang ditemukan dalam bukti merupakan kutipan dari postingan media sosial yang tidak didukung oleh fakta resmi dalam dokumen lain.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-02-06\n\n\n<claim>\nKlaim Teks: mengapa rakyat tidak berontak?\n\nKonten Klaim: mengapa rakyat tidak berontak? assalamu alaikum warrahmatullahi wabarakatuh. menanggapi beberapa pesan yang masuk ke ponsel kami, kami sampaikan sebagai berikut: undang-undang dwi kewarganegaraan republik indonesia masih dalam proses revisi di dpr. bapak jokowi menghendaki agar undang-undang tersebut segera direalisasikan. bahkan, kementerian hukum dan ham sudah siap dengan pendaftaran ktp online bagi penduduk republik rakyat cina. jokowi mempercepat undang-undang kewarganegaraan untuk pendatang dari cina.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"PILPRES 2019 'PRABOWO-SANDI'\" yang berisi narasi panjang mengenai kekhawatiran terhadap revisi Undang-Undang Dwi Kewarganegaraan. Unggahan tersebut memuat klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk RRC dan mempercepat proses kewarganegaraan bagi pendatang dari Tiongkok. Pesan ini dibingkai dengan narasi emosional yang menuduh Presiden Jokowi menghendaki realisasi undang-undang tersebut dan menggunakan judul provokatif \"KENAPA RAKYAT TAK BERONTAK ??! ...\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah pemerintah sedang mempersiapkan pendaftaran KTP online bagi penduduk Republik Rakyat Tiongkok?\nAnswer 1: Tidak ada bukti bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk Republik Rakyat Tiongkok. Bukti yang tersedia hanya menyebutkan rencana peluncuran aplikasi kewarganegaraan online untuk memudahkan proses bagi warga negara asing, termasuk penduduk luar negeri, yang berbeda dari pendaftaran KTP. Pernyataan mengenai \"pendaftaran KTP online bagi penduduk RRC\" yang ditemukan dalam bukti merupakan kutipan dari postingan media sosial yang tidak didukung oleh fakta resmi dalam dokumen lain.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa pemerintah sedang mempersiapkan pendaftaran KTP online khusus bagi penduduk RRC telah dibantah oleh bukti yang menyatakan tidak ada bukti resmi untuk hal tersebut dan bahwa rencana aplikasi kewarganegaraan online berbeda dari pendaftaran KTP."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "2db1da61-0e5c-4eb2-914f-0a278349e122",
+            "ed20b151-ef0b-42f6-aa60-d4659e84c31a",
+            "5d3af4b1-e502-482c-adba-63650aeafc34",
+            "1fc1a2d8-baca-4428-b676-d432f45e46d1",
+            "944e3c0b-a1a2-4ebb-bf3b-f854e6764015"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kementerian hukum dan hak asasi manusia akan meluncurkan aplikasi pengajuan kewarganegaraan secara online untuk memudahkan siapa pun yang ingin mendapatkan kewarganegaraan indonesia, termasuk di luar negeri. hal ini disampaikan oleh sekretaris direktorat jenderal administrasi hukum umum, rinto hakim, usai temu wicara mengenai dinamika kewarganegaraan berdasarkan undang-undang no. 12 tahun 2006 tentang kewarganegaraan di beijing, cina, kamis malam, 24 november. ia menambahkan, dalam aplikasi online tersebut akan disampaikan pula persyaratan untuk menjadi warga negara indonesia dan ujian online untuk memastikan pemohon memahami indonesia. rinto mengemukakan bahwa proses peluncuran aplikasi kewarganegaraan secara online masih dibahas mendalam bersama kementerian terkait, seperti kementerian dalam negeri, kementerian luar negeri, kementerian keuangan, dan lainnya. \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya.",
+            "\"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya. ia menuturkan bahwa pergerakan manusia, termasuk warga indonesia, semakin dinamis, sehingga memungkinkan persoalan kewarganegaraan menjadi semakin kompleks, seperti perkawinan campur dan status anak yang dilahirkan dari perkawinan campur. menyikapi dinamika tersebut, maka direktorat jenderal ahu, khususnya direktorat tata negara, memprogramkan kegiatan temu wicara setiap tahunnya ke beberapa negara untuk mengetahui kasus-kasus kewarganegaraan yang selama ini jarang terungkap. hal ini penting karena masih banyak wni yang belum mengetahui tentang kewarganegaraan, termasuk yang berada di luar negeri dan melakukan kawin campur. rinto menambahkan, pihaknya telah mengumpulkan beberapa kasus kewarganegaraan dari diaspora indonesia di amerika, eropa, dan asia, terutama terkait dwi kewarganegaraan.",
+            "rinto menambahkan, pihaknya telah mengumpulkan beberapa kasus kewarganegaraan dari diaspora indonesia di amerika, eropa, dan asia, terutama terkait dwi kewarganegaraan. \"bagi wni, sudah banyak negara yang menganut dwi kewarganegaraan, namun untuk indonesia belum, karena tidak mudah juga untuk mengubah undang-undang yang menyangkut undang-undang lainnya,\" ujarnya. lebih dari 70 peserta hadir pada acara temu wicara tersebut, yang mewakili berbagai unsur dan organisasi masyarakat indonesia yang ada di wilayah kerja kbri beijing.",
+            "passage: ada kabar gembira bagi warga negara asing (wna) atau anak hasil perkawinan campur yang ingin mendapatkan status warga negara indonesia (wni). pasalnya, direktorat jenderal administrasi hukum umum (ditjen ahu) kementerian hukum dan hak asasi manusia (kemenkumham) telah meluncurkan layanan kewarganegaraan secara online yang efektif dan efisien. direktur jenderal ahu kemenkumham, freddy harris, mengatakan bahwa layanan kewarganegaraan online merupakan program untuk masalah kewarganegaraan yang sudah final. \"kami tinggal melakukan pengembangan saja dan mengupgrade aplikasi yang sudah ada. hal ini akan lebih memudahkan masyarakat yang ingin mendapatkan pelayanan di ditjen ahu,\" tuturnya saat peresmian aplikasi online layanan kewarganegaraan di hotel bidakara, selasa, 23 mei. dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id.",
+            "dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id. \"beberapa hari sebelumnya, saya sudah membukanya di luar negeri, tepatnya di sydney, australia. saya juga sudah membuktikan sendiri bahwa aplikasi layanan kewarganegaraan online sangat mudah dan cepat,\" tuturnya. direktur tata negara ditjen ahu, tehna bana sitepu, menjelaskan bahwa peluncuran layanan kewarganegaraan secara online ini bertujuan untuk mempercepat dan mempermudah warga yang sempat kehilangan status wni untuk kembali memperoleh kewarganegaraan indonesia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 820,
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "820_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "820_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 820
+            },
+            {
+                "picture2_path": [
+                    "820_picture2.png"
+                ],
+                "original_id": 820,
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 820,
+                "picture2_path": [
+                    "820_picture2.png"
+                ]
+            },
+            {
+                "original_id": 820,
+                "picture2_path": [
+                    "820_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2
+            }
+        ]
+    },
+    "reasoning": null
+}

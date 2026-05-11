@@ -1,0 +1,138 @@
+{
+    "id": 139,
+    "date": "2018-08-12",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: satelit merah putih milik telkom indonesia resmi diluncurkan oleh spacex.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto sekelompok orang berseragam putih di dalam fasilitas industri, yang dikaitkan dengan peluncuran satelit. Narasi klaim disajikan melalui teks overlay berwarna merah yang mencolok dengan judul \"Menteri BUMN: Satelit Merah Putih siap diluncurkan\". Unggahan tersebut juga menyertakan teks tambahan di bawah foto yang menyatakan \"Lupaka satelit indosat.. Dan Ini yg baru\".\n",
+    "explanation": "Bukti 1 secara eksplisit menyatakan bahwa satelit Merah Putih milik Telkom Indonesia resmi diluncurkan oleh SpaceX menggunakan roket Falcon 9 dari Cape Canaveral pada 3 Agustus 2018, yang secara langsung mengonfirmasi klaim tersebut.",
+    "retrieved_original_ids": [
+        139
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 139,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/139_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: satelit merah putih milik telkom indonesia resmi diluncurkan oleh spacex. satelit merah putih milik pt telkom indonesia persero tbk telah meluncur ke orbit bersama falcon 9 dari cape canaveral air force station, florida, sekitar pukul 12.18 wib. satelit merah putih akan menempati slot orbit 108 derajat bujur timur (108 bt) dan direncanakan akan melayani wilayah telekomunikasi di indonesia dan internasional. satelit ini memiliki kapasitas 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani telekomunikasi di wilayah indonesia dan asia tenggara. sementara itu, 24 transponder c-band lainnya akan menjangkau wilayah asia tenggara. satelit ini menggunakan platform ssl 1300 buatan space systems loral yang didesain tahan selama 16 tahun. satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999. ini adalah satelit pertama yang diluncurkan dengan roket falcon 9 menggunakan pendorong block 5 setelah diperbarui. sebelumnya, falcon 9 mengirim satelit bangladesh pada 11 mei 2018. sejak saat itu, spacex terus melakukan pemeriksaan dan perbaikan untuk menekan biaya dan menghemat waktu penyelesaian misi. ceo spacex, elon musk, mengklaim falcon 9 dengan pendorong block 5 adalah roket paling andal yang pernah dibuatnya. misalnya, kami membuat sirip roket yang digunakan untuk mengarahkan roket kembali ke bumi dari titanium agar roket tidak terbakar dalam perjalanan pulang, terang musk kepada the verge. mesin juga memiliki pelindung panas baru yang menjaga roket dalam suhu tinggi selama terjun melalui atmosfer. selain itu, struktur yang menahan mesin ke bagian bawah roket sekarang menggunakan kunci, bukan dilas, agar lebih mudah saat memisahkan diri."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 139,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/139_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: menteri bumn ri, rini m. soemarno, dan direktur utama pt telkom indonesia (persero) tbk, alex j. sinaga, meninjau langsung satelit merah putih di spacex cape canaveral air force station, florida, pekan lalu, selasa, 24 juli. peninjauan tersebut dilakukan untuk memastikan bahwa satelit merah putih siap diluncurkan dalam waktu dekat. rini mengharapkan proses peluncuran satelit merah putih milik pt telkom indonesia (persero) tbk dapat berjalan lancar hingga menempati slot orbitnya di 108 derajat bujur timur (108 bt). spacex akan segera meluncurkan satelit merah putih. harapan saya, dan tentunya harapan kita semua, adalah agar roket falcon 9 dapat sukses membawa satelit tersebut ke slot orbit, sehingga satelit merah putih bisa menjalankan tugasnya dalam menopang kemajuan industri nasional, mendukung konektivitas bangsa indonesia, serta mempermudah dan memperluas akses komunikasi bagi seluruh rakyat indonesia."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "satelit merah putih membawa 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani wilayah asia tenggara, termasuk indonesia, serta 24 transponder c-band yang akan menjangkau kawasan asia selatan. satelit ini mengandalkan platform ssl 1300 dengan usia desain 16 tahun. pembangunan satelit merah putih melibatkan dua perusahaan amerika serikat, yakni ssl sebagai pabrikan pembuat satelit dan spacex sebagai perusahaan penyedia jasa peluncuran satelit. ssl adalah manufaktur satelit yang ternama dan berhasil menuntaskan pembangunan satelit merah putih lebih cepat dari jadwal. selanjutnya, satelit merah putih akan diluncurkan menuju slot orbitnya menggunakan roket falcon 9 milik spacex. saat ini, satelit merah putih telah berada di dalam fairing kendaraan peluncur falcon 9 dan dalam waktu dekat akan memasuki proses rolling out dari lokasi penyimpanan ke slc 40, tempat peluncuran dilaksanakan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 139,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/139_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: satelit merah putih lepas dari roket yang membawanya dari ketinggian 500 kilometer dengan kecepatan 33.920 kilometer per jam. peristiwa ini diperbarui pada 7 agustus 2018 pukul 17.15 wib dan diterbitkan pada hari yang sama."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "889f096f-946c-4223-b234-577c0f309856",
+            "c5737c43-676a-4d63-a6e1-3406f9a16184",
+            "2ed549bf-26d9-44ee-91f9-db275ae40465",
+            "10b42401-c035-486d-a41f-172095f636f2",
+            "ef28020a-97ba-44f8-9010-d96e5a38cb19",
+            "d2b39730-4057-4a4c-9cdf-164c95149aef"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menteri bumn ri, rini m. soemarno, dan direktur utama pt telkom indonesia (persero) tbk, alex j. sinaga, meninjau langsung satelit merah putih di spacex cape canaveral air force station, florida, pekan lalu, selasa, 24 juli. peninjauan tersebut dilakukan untuk memastikan bahwa satelit merah putih siap diluncurkan dalam waktu dekat. rini mengharapkan proses peluncuran satelit merah putih milik pt telkom indonesia (persero) tbk dapat berjalan lancar hingga menempati slot orbitnya di 108 derajat bujur timur (108 bt). spacex akan segera meluncurkan satelit merah putih. harapan saya, dan tentunya harapan kita semua, adalah agar roket falcon 9 dapat sukses membawa satelit tersebut ke slot orbit, sehingga satelit merah putih bisa menjalankan tugasnya dalam menopang kemajuan industri nasional, mendukung konektivitas bangsa indonesia, serta mempermudah dan memperluas akses komunikasi bagi seluruh rakyat indonesia.",
+            "satelit merah putih membawa 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani wilayah asia tenggara, termasuk indonesia, serta 24 transponder c-band yang akan menjangkau kawasan asia selatan. satelit ini mengandalkan platform ssl 1300 dengan usia desain 16 tahun. pembangunan satelit merah putih melibatkan dua perusahaan amerika serikat, yakni ssl sebagai pabrikan pembuat satelit dan spacex sebagai perusahaan penyedia jasa peluncuran satelit. ssl adalah manufaktur satelit yang ternama dan berhasil menuntaskan pembangunan satelit merah putih lebih cepat dari jadwal. selanjutnya, satelit merah putih akan diluncurkan menuju slot orbitnya menggunakan roket falcon 9 milik spacex. saat ini, satelit merah putih telah berada di dalam fairing kendaraan peluncur falcon 9 dan dalam waktu dekat akan memasuki proses rolling out dari lokasi penyimpanan ke slc 40, tempat peluncuran dilaksanakan.",
+            "menurut rini, kehadiran satelit merah putih merupakan sebuah kebanggaan dan pencapaian luar biasa untuk memperkuat posisi indonesia dalam kancah dunia digital di tingkat internasional. satelit ini tidak hanya akan memancarkan sinyal ke indonesia, tetapi juga ke kawasan asia selatan. ini artinya, badan usaha milik negara (bumn) semakin kencang go internasional, membawa nama indonesia.",
+            "passage: satelit merah putih milik telkom indonesia resmi diluncurkan oleh spacex. satelit merah putih milik pt telkom indonesia persero tbk telah meluncur ke orbit bersama falcon 9 dari cape canaveral air force station, florida, sekitar pukul 12.18 wib. satelit merah putih akan menempati slot orbit 108 derajat bujur timur (108 bt) dan direncanakan akan melayani wilayah telekomunikasi di indonesia dan internasional. satelit ini memiliki kapasitas 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani telekomunikasi di wilayah indonesia dan asia tenggara. sementara itu, 24 transponder c-band lainnya akan menjangkau wilayah asia tenggara. satelit ini menggunakan platform ssl 1300 buatan space systems loral yang didesain tahan selama 16 tahun. satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999.",
+            "satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999. ini adalah satelit pertama yang diluncurkan dengan roket falcon 9 menggunakan pendorong block 5 setelah diperbarui. sebelumnya, falcon 9 mengirim satelit bangladesh pada 11 mei 2018. sejak saat itu, spacex terus melakukan pemeriksaan dan perbaikan untuk menekan biaya dan menghemat waktu penyelesaian misi. ceo spacex, elon musk, mengklaim falcon 9 dengan pendorong block 5 adalah roket paling andal yang pernah dibuatnya. misalnya, kami membuat sirip roket yang digunakan untuk mengarahkan roket kembali ke bumi dari titanium agar roket tidak terbakar dalam perjalanan pulang, terang musk kepada the verge. mesin juga memiliki pelindung panas baru yang menjaga roket dalam suhu tinggi selama terjun melalui atmosfer. selain itu, struktur yang menahan mesin ke bagian bawah roket sekarang menggunakan kunci, bukan dilas, agar lebih mudah saat memisahkan diri.",
+            "passage: satelit merah putih lepas dari roket yang membawanya dari ketinggian 500 kilometer dengan kecepatan 33.920 kilometer per jam. peristiwa ini diperbarui pada 7 agustus 2018 pukul 17.15 wib dan diterbitkan pada hari yang sama."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "original_id": 139,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "original_id": 139,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "original_id": 139,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 139
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "original_id": 139,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "139_picture2.png"
+                ],
+                "original_id": 139,
+                "evidence_id": 3,
+                "chunk_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-08-12\n\n\n<claim>\nKlaim Teks: satelit merah putih milik telkom indonesia resmi diluncurkan oleh spacex.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto sekelompok orang berseragam putih di dalam fasilitas industri, yang dikaitkan dengan peluncuran satelit. Narasi klaim disajikan melalui teks overlay berwarna merah yang mencolok dengan judul \"Menteri BUMN: Satelit Merah Putih siap diluncurkan\". Unggahan tersebut juga menyertakan teks tambahan di bawah foto yang menyatakan \"Lupaka satelit indosat.. Dan Ini yg baru\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: satelit merah putih milik telkom indonesia resmi diluncurkan oleh spacex. satelit merah putih milik pt telkom indonesia persero tbk telah meluncur ke orbit bersama falcon 9 dari cape canaveral air force station, florida, sekitar pukul 12.18 wib. satelit merah putih akan menempati slot orbit 108 derajat bujur timur (108 bt) dan direncanakan akan melayani wilayah telekomunikasi di indonesia dan internasional. satelit ini memiliki kapasitas 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani telekomunikasi di wilayah indonesia dan asia tenggara. sementara itu, 24 transponder c-band lainnya akan menjangkau wilayah asia tenggara. satelit ini menggunakan platform ssl 1300 buatan space systems loral yang didesain tahan selama 16 tahun. satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999.</chunk>\n    <chunk id='1.2'>satelit merah putih akan menggantikan tugas satelit telkom 1 yang sudah mengorbit sejak 4 agustus 1999. ini adalah satelit pertama yang diluncurkan dengan roket falcon 9 menggunakan pendorong block 5 setelah diperbarui. sebelumnya, falcon 9 mengirim satelit bangladesh pada 11 mei 2018. sejak saat itu, spacex terus melakukan pemeriksaan dan perbaikan untuk menekan biaya dan menghemat waktu penyelesaian misi. ceo spacex, elon musk, mengklaim falcon 9 dengan pendorong block 5 adalah roket paling andal yang pernah dibuatnya. misalnya, kami membuat sirip roket yang digunakan untuk mengarahkan roket kembali ke bumi dari titanium agar roket tidak terbakar dalam perjalanan pulang, terang musk kepada the verge. mesin juga memiliki pelindung panas baru yang menjaga roket dalam suhu tinggi selama terjun melalui atmosfer. selain itu, struktur yang menahan mesin ke bagian bawah roket sekarang menggunakan kunci, bukan dilas, agar lebih mudah saat memisahkan diri.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: menteri bumn ri, rini m. soemarno, dan direktur utama pt telkom indonesia (persero) tbk, alex j. sinaga, meninjau langsung satelit merah putih di spacex cape canaveral air force station, florida, pekan lalu, selasa, 24 juli. peninjauan tersebut dilakukan untuk memastikan bahwa satelit merah putih siap diluncurkan dalam waktu dekat. rini mengharapkan proses peluncuran satelit merah putih milik pt telkom indonesia (persero) tbk dapat berjalan lancar hingga menempati slot orbitnya di 108 derajat bujur timur (108 bt). spacex akan segera meluncurkan satelit merah putih. harapan saya, dan tentunya harapan kita semua, adalah agar roket falcon 9 dapat sukses membawa satelit tersebut ke slot orbit, sehingga satelit merah putih bisa menjalankan tugasnya dalam menopang kemajuan industri nasional, mendukung konektivitas bangsa indonesia, serta mempermudah dan memperluas akses komunikasi bagi seluruh rakyat indonesia.</chunk>\n    <chunk id='2.2'>satelit merah putih membawa 60 transponder aktif yang terdiri dari 24 transponder c-band dan 12 transponder extended c-band yang akan melayani wilayah asia tenggara, termasuk indonesia, serta 24 transponder c-band yang akan menjangkau kawasan asia selatan. satelit ini mengandalkan platform ssl 1300 dengan usia desain 16 tahun. pembangunan satelit merah putih melibatkan dua perusahaan amerika serikat, yakni ssl sebagai pabrikan pembuat satelit dan spacex sebagai perusahaan penyedia jasa peluncuran satelit. ssl adalah manufaktur satelit yang ternama dan berhasil menuntaskan pembangunan satelit merah putih lebih cepat dari jadwal. selanjutnya, satelit merah putih akan diluncurkan menuju slot orbitnya menggunakan roket falcon 9 milik spacex. saat ini, satelit merah putih telah berada di dalam fairing kendaraan peluncur falcon 9 dan dalam waktu dekat akan memasuki proses rolling out dari lokasi penyimpanan ke slc 40, tempat peluncuran dilaksanakan.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform SELULAR.ID pada tanggal 3 Agustus 2018. Artikel tersebut berjudul \"Menteri BUMN Pastikan Satelit Merah Putih Siap Diluncurkan\" dan memuat foto sekelompok orang di dalam fasilitas yang diidentifikasi sebagai SpaceX, Cape Canaveral Air Force Station, Florida. Teks berita menyebutkan Menteri BUMN RI Rini M. Soemarno dan Direktur Utama PT Telkom Indonesia Alex J. Sinaga meninjau satelit tersebut untuk memastikan kesiapan peluncuran.\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: satelit merah putih lepas dari roket yang membawanya dari ketinggian 500 kilometer dengan kecepatan 33.920 kilometer per jam. peristiwa ini diperbarui pada 7 agustus 2018 pukul 17.15 wib dan diterbitkan pada hari yang sama.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

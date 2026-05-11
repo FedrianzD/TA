@@ -1,0 +1,240 @@
+{
+    "id": 24,
+    "date": "2018-10-03",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: kominfo menyebarkan informasi bahwa foto fpi yang membantu korban gempa palu adalah hoaks.\n\nKonten Klaim: kominfo menyebarkan hoaks bahwa foto fpi membantu gempa palu adalah hoaks. kyai slamet maarif memaparkan bukti, dan kominfo akhirnya bungkam. seolah-olah kominfo rezim mukidi ini tak henti-hentinya menebar berita hoaks.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari akun Facebook Kominfo yang memuat klaim bahwa foto-foto bantuan FPI untuk korban gempa Palu adalah hoaks. Narasi tersebut didukung oleh kutipan pernyataan Kyai Slamet Maarif yang menyatakan bahwa FPI tidak berada di lokasi bencana, serta menyertakan foto profil Kyai Slamet dengan teks provokatif \"Oknum Kristen Penebar Hoaks\". Judul utama yang ditampilkan secara mencolok dalam gambar adalah \"Oknum Kristen Penebar Hoaks Bahwa Foto-Foto FPI Membantu Korban Gempa di Palu Adalah Hoax\".\n",
+    "explanation": "Bukti yang disediakan membahas berbagai hoaks lain (seperti foto Idan Separo, video Jokowi, dan hoaks Corona) tetapi tidak memuat informasi apa pun mengenai pernyataan Kominfo terkait foto FPI membantu korban gempa Palu atau peran Kyai Slamet Maarif dalam peristiwa tersebut.",
+    "retrieved_original_ids": [
+        1872,
+        1554,
+        4184,
+        4185,
+        602
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4185,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4185_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020. Artikel tersebut berjudul \"6 Foto Suasana Rumah Duka Idan Separo\" dan memuat foto-foto suasana pemakaman yang menampilkan jenazah yang diselimuti kain batik di tengah kerumunan orang. Di bagian bawah gambar, terdapat baris teks keterangan \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo.\"",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 4184,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4184_picture2.png",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, yaitu Facebook Watch dan YouTube, yang memuat video dengan narasi terkait Presiden Joko Widodo. Pada tangkapan layar Facebook di sebelah kiri, judul video yang diposting oleh akun \"Pecinta Tuhan\" pada 20 Januari pukul 12:00 adalah \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\". Sementara itu, tangkapan layar YouTube di sebelah kanan menampilkan video dari saluran \"BeritaSatu\" yang diunggah pada 16 November 2016 dengan judul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\". Kedua video tersebut menampilkan rekaman Presiden Jokowi sedang berbicara di hadapan personel militer.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 602,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/602_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar dari postingan Facebook pada akun \"Jokowi Bapak Pembangunan\" yang diposting oleh Nurhayati Diamond di Taipei, Taiwan, pada pukul 11:42 AM. Teks dalam postingan tersebut mengklaim bahwa \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak Mereka Antusias Berbondong2 Untuk Melawan FPI Yang Akan Bikin Rusuh NKRI Tercinta\". Postingan ini menyertakan foto sekelompok orang yang mengenakan pakaian merah dan aksesoris tradisional, serta menunjukkan lokasi \"National Yang-Ming University\" dan jumlah interaksi sebesar 4.3K reaksi serta 1,760 Shares.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar berita dengan judul \"Di Tanya soal virus Corona KORLAP FPI: Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Visual dalam gambar menampilkan dua individu yang berbeda, yaitu seorang pria yang diidentifikasi sebagai Korlap FPI dan Presiden Joko Widodo, yang keduanya duduk di meja dengan plakat bertuliskan \"KORLAP FPI\" dan \"PRESIDEN\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"okezone.com\" yang diterbitkan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan memuat foto Presiden Turki Recep Tayyip Erdogan. Teks di bawah foto menyebutkan Ankara sebagai lokasi berita dan mengutip pernyataan Presiden Erdogan terkait perselisihan dengan Washington.",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "45183b8b-d71b-4852-9a73-1e9b4e40483d",
+            "53a04b10-337c-4b19-b675-f4e8d327a662",
+            "39da940d-edf2-4c01-823f-ae78eb6a9ccd",
+            "cf257fe8-88d5-4843-826b-355b1af2e892",
+            "4efc6acb-9530-457b-bc5e-b991b5682ed6",
+            "1f608ce5-3b5c-4bd7-a16e-fd4f9e27e104",
+            "73180f30-91e5-4f1a-baac-32e482f62830",
+            "94184fe9-5a63-4b74-8fcb-a3c5e9df1ada",
+            "51de7f0e-c7f0-48d9-ab26-c068c735f48c",
+            "b2d371de-f0f4-4fd4-80b4-6267e15631b1",
+            "182a4d2b-0d7d-4435-9efd-ee229859259f",
+            "db620a6b-08eb-4e58-a76c-dc2c2b534211",
+            "5b5737ec-3e88-4226-9275-06ffb0d433a2",
+            "422d61d1-c9c8-45cc-81ee-de6a139a2eb3"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada pukul 10.30 pagi tanggal 26 desember, listrik di toko mati sekali lagi. ini bukan kejadian yang jarang, jadi tidak ada kejutan sejauh ini. andrea baru saja masuk ke toko ketika kami mulai menyadari bahwa ada sesuatu yang tidak normal. orang-orang thailand berlarian panik di jalan, saling berteriak. saya dapat menerjemahkan beberapa ucapan mereka sebagai \"air datang,\" meskipun saya tidak mengerti maksud mereka. kemudian, manajer saya, paod, muncul dengan cepat mengemudikan jeep setelah mengantar pacarnya pulang untuk berganti baju kerja setelah natal. mereka baru saja dari pesta semalaman. ia mengerem mendadak dan memberi tahu kami bahwa air telah membanjiri jalan utama dan semuanya sudah hilang. kami masih tidak paham apa yang dia bicarakan. dia terus melihat ke jalan seolah-olah sedang dikejar. dalam waktu lima menit, para turis mulai berjalan di jalan yang basah kuyup, dan tubuh mereka penuh luka. mereka tampak benar-benar bingung.",
+            "dia terus melihat ke jalan seolah-olah sedang dikejar. dalam waktu lima menit, para turis mulai berjalan di jalan yang basah kuyup, dan tubuh mereka penuh luka. mereka tampak benar-benar bingung. kami semua naik ke dalam mobil dan pergi ke arah jalan untuk melihat apa yang terjadi. tidak sampai 100 meter dari situ, di kota bang niang, kami melihat danau yang menutupi jalan utama dari bangkok ke phuket. itu sangat tidak bisa dipercaya. ada puing-puing bangunan, pepohonan, serta mobil dan sepeda motor di mana-mana. aod, teman thailand saya, bilang dia harus pulang untuk melihat apakah pacarnya baik-baik saja. saya bilang, \"baik, kamu berjalan melintasi danau. saya akan kembali ke toko dan menelepon seseorang untuk membantu.\" saat kami kembali, para pejalan kaki yang berjalan di jalan kini hampir dua kali lipat dari sebelumnya, dan beberapa di antara mereka terluka parah. luka-luka mereka tampak sangat serius.",
+            "luka-luka mereka tampak sangat serius. kami masuk ke toko dan mengeluarkan kotak p3k yang sangat minim, lebih sering digunakan untuk luka kecil dan luka bakar. kami mulai merawat cedera seiring kedatangan orang-orang, dan dalam waktu setengah jam, kami sudah merawat sekitar 50 orang yang terluka. mereka bermacam-macam, dari luka gores besar hingga luka dalam. kemudian, mobil pickup mulai tiba, dipenuhi orang-orang dengan cedera tak terbayangkan. satu pria memiliki lengan yang patah, tulang-tulangnya tertonjol keluar pada sudut yang aneh, dan tampak seperti satu-satunya yang menyatukan lengannya adalah kulit. seorang gadis benar-benar menghancurkan lututnya. satu nenek mendekati saya dan berkata telinganya sakit. ketika saya melihatnya, telinganya terlepas, masih menempel pada dagunya. sementara itu, beberapa orang bertanya, \"di mana ibuku? di mana gadisku? aku kehilangan keluarga.\" saya melihat ibuku tersapu pergi dan lainnya.",
+            "sementara itu, beberapa orang bertanya, \"di mana ibuku? di mana gadisku? aku kehilangan keluarga.\" saya melihat ibuku tersapu pergi dan lainnya. di tengah semua itu, semua orang terus berkata bahwa gelombang lain sedang datang, jadi kami harus memindahkan semua orang ini ke belakang bangunan dan ke dalam pepohonan, ke tanah yang lebih tinggi. sebelumnya, kami juga sudah kehabisan perlengkapan p3k. pemilik toko lokal menutup toko mereka, sehingga kami tidak bisa mendapatkan lebih banyak perlengkapan p3k, dan semua orang sudah dipenuhi lumpur dari kepala hingga kaki. luka-luka mereka sedalam itu juga penuh dengan lumpur, dan jumlah pasir serta lumpur sungguh tak terkira. sementara itu, pickup terus mengantarkan lebih banyak orang. orang-orang yang kami pindahkan ke pohon tetap di sana, sementara kedatangan baru dibawa ke restoran terdekat.",
+            "sementara itu, pickup terus mengantarkan lebih banyak orang. orang-orang yang kami pindahkan ke pohon tetap di sana, sementara kedatangan baru dibawa ke restoran terdekat. cedera mereka serupa, dan beberapa di antaranya juga mengalami patah tulang, cedera kepala parah, dan kini beberapa yang baru tiba juga langsung dibawa turun dari pickup dan benar-benar sekarat di pelukan kami saat kami berusaha menurunkan mereka dari truk. saya tidak mengerti di mana bantuan semua ini, di mana ambulans. saya masuk ke jeep dan mencoba keluar dari kota karena telepon tidak berfungsi. kemudian saya menyadari mengapa kami tidak mendapatkan bantuan; kami benar-benar terjebak. meskipun danau telah surut, jalan-jalan dipenuhi puing-puing, tiang listrik, bagian bangunan, pepohonan, mobil, dan kini juga mayat. di kedua ujung jalan mengalami kehancuran yang sama. kami tidak bisa melakukan apa-apa. saat saya kembali ke dua pos p3k, satu-satunya dokter di kota telah tiba dan dapat membuka praktiknya.",
+            "di kedua ujung jalan mengalami kehancuran yang sama. kami tidak bisa melakukan apa-apa. saat saya kembali ke dua pos p3k, satu-satunya dokter di kota telah tiba dan dapat membuka praktiknya. saya tidak bisa menggerakkan orang-orang yang kami rawat di pepohonan atau di restoran karena kini praktiknya juga sudah penuh. dalam radius 50 meter, mungkin ada 300-400 orang terluka dari berbagai usia dan kebangsaan, mengerang, berteriak, dan menangis. kami benar-benar tidak dapat berbuat apa-apa, dan pickup terus datang dengan lebih banyak cedera dan lebih banyak mayat. hal terburuk yang saya lihat hari itu adalah seorang ibu yang tertimpa pohon di sisi kiri tubuhnya. dia berjalan berkeliling mencari anak-anaknya dan akhirnya dia menemukannya. cedera yang dia alami sangat parah. saya tidak tahu bagaimana dia bisa berdiri. ketika akhirnya dia menggendong anaknya, mereka berpelukan, dan kemudian dia jatuh mati.",
+            "cedera yang dia alami sangat parah. saya tidak tahu bagaimana dia bisa berdiri. ketika akhirnya dia menggendong anaknya, mereka berpelukan, dan kemudian dia jatuh mati. pada titik ini, saya melihat ke sekeliling dan menyadari berapa banyak orang mati yang mengelilingi kami. seseorang mulai mengumpulkan kantong plastik dan kemudian hanya menaruhnya di wajah orang-orang yang sudah meninggal supaya petugas p3k tidak membuang waktu pada mereka. ini berlangsung hingga sekitar pukul 3 sore sampai kami mulai melihat gerakan dari orang-orang yang kami kira sudah mati dan memiliki kantong plastik di kepala mereka. ketika saya mulai memikirkan tentang semua staf dan rekan kerja saya, saya berpikir yang terburuk. paod kembali dengan pacarnya yang mengalami cedera parah di tulang belakangnya. tulang belakangnya bengkok, tapi dia bisa berjalan, dan dia juga mematahkan setiap jari di tangannya. kemudian orang-orang mulai muncul dari bang niang, termasuk teman saya, klaus.",
+            "tulang belakangnya bengkok, tapi dia bisa berjalan, dan dia juga mematahkan setiap jari di tangannya. kemudian orang-orang mulai muncul dari bang niang, termasuk teman saya, klaus. dia memberi tahu saya tentang orang-orang yang kami kenal yang masih hidup dan mereka yang tidak. kami naik sepeda motor dan jeep dan pergi ke bang niang untuk mencari teman-teman kami. bang niang, di mana saya tinggal, di mana andrea pergi tepat lima menit sebelum gelombang datang, di mana semua teman kami tinggal, hilang. tidak ada yang tersisa kecuali lumpur, pepohonan, fondasi, dan mayat. rumah saya masih berdiri, meskipun dinding depan dan belakang telah hilang, dan tingkat air telah naik hingga balkon lantai dua. saya melangkah hati-hati masuk untuk menyelamatkan apa yang bisa saya ambil. saya mengambil beberapa pakaian, beberapa foto, serta kamera saya yang tidak rusak, dan keluar lagi untuk mencari klaus. dia telah masuk ke sebuah hotel di sini.",
+            "saya mengambil beberapa pakaian, beberapa foto, serta kamera saya yang tidak rusak, dan keluar lagi untuk mencari klaus. dia telah masuk ke sebuah hotel di sini. katanya terdapat sekitar 50 orang, tidak ada yang bertanggung jawab, hanya orang mati dan sekarat. dia membawa enam orang keluar dari hotel dan meninggalkan yang lainnya di sana. tidak ada yang bisa dia lakukan untuk mereka. jika mereka belum mati, mereka memiliki waktu kurang dari 30 menit untuk hidup. beberapa orang datang untuk membantu klaus, dan dia melanjutkan pencarian teman-teman kami yang hilang. pantai yang kami lihat menyerupai awal film \"saving private ryan.\" terdapat lebih dari 100 mayat di sana, beberapa tua, beberapa muda, semuanya mati. kami yakin telah kehilangan semua orang. tidak ada yang bisa kami lakukan. kami kembali ke toko, dan untungnya selama kami pergi, beberapa teman kami berhasil sampai di toko.",
+            "kami yakin telah kehilangan semua orang. tidak ada yang bisa kami lakukan. kami kembali ke toko, dan untungnya selama kami pergi, beberapa teman kami berhasil sampai di toko. saat itu, kami hanya kehilangan dua staf dan satu teman klaus dari jerman yang datang untuk liburan natal. saya tinggal, dan klaus mengambil jeep dan pergi mencari temannya, paul. salah satu pria yang baru saja kami temui memberi tahu kami bagaimana dia terdampar hampir 1000 meter dari pantai. mungkin anda telah melihat perahu polisi yang terdampar di hutan. itu adalah bang niang, di situlah gelombang menghantam dengan kekuatan penuh. saat itu sekitar pukul 5 sore, kami masih sendirian tanpa bantuan dari luar, tanpa listrik, tanpa obat darurat, dan orang-orang masih sekarat di seluruh tempat. secara bertahap, kami mulai mendengar tentang titik kumpul di dataran tinggi tempat orang berkumpul.",
+            "secara bertahap, kami mulai mendengar tentang titik kumpul di dataran tinggi tempat orang berkumpul. kami memutuskan untuk membawa semua orang ke sana karena orang-orang masih berbicara tentang gelombang kedua, dan itu tampaknya menjadi pilihan terbaik. kami membawa orang-orang ke sana. apa yang kami hadapi sebelumnya kini dalam skala yang jauh lebih besar. sekarang ada ribuan cedera parah, tetapi tidak ada mayat di sini. kami menemukan semua teman kami kecuali teman klaus, harry. saat malam tiba, kami menghadapi masalah tanpa cahaya dan tidak ada tempat untuk berbaring. saya memutuskan untuk membawa beberapa dari kami kembali ke toko, dan kami membuat markas di lantai atas. kami masih menunggu klaus. akhirnya, sekitar pukul 11 malam, dia kembali. dia belum menemukan temannya. saya yakin dia sudah mati. salah satu restoran mengisi generatornya, dan kami dapat menonton cnn. semua yang mereka katakan adalah seberapa parah phuket terkena dampak. tidak ada penyebutan tentang khao lak.",
+            "salah satu restoran mengisi generatornya, dan kami dapat menonton cnn. semua yang mereka katakan adalah seberapa parah phuket terkena dampak. tidak ada penyebutan tentang khao lak. dalam retrospeksi, bagaimana mereka bisa tahu kami terputus? mereka juga menyebutkan sri lanka dan gempa bumi di indonesia. saya berpikir, \"wow, ini benar-benar besar secara global.\" tsunami ini sedang menuju ke eropa sekarang. betapa mengerikannya mengetahui apa yang baru saja membunuh ribuan orang sekarang sedang menuju eropa. butuh waktu lama sampai kami mendapatkan bantuan. tidak ada yang tidur malam itu. nyamuk cukup meresahkan. malam itu juga, saat fajar tiba, kami memulai pencarian lagi. kali ini kami melalui area di mana orang-orang thailand mulai mengumpulkan mayat. kami melihat wajah-wajah orang yang sudah mati untuk melihat apakah teman klaus ada di antara mereka. masih tidak ada. hari itu sangat panjang. jalan-jalan kini telah sebagian dibuka setidaknya, dan khao lak kini terlihat semakin sepi.",
+            "masih tidak ada. hari itu sangat panjang. jalan-jalan kini telah sebagian dibuka setidaknya, dan khao lak kini terlihat semakin sepi. tetapi kami semua memutuskan untuk tetap bersama sampai kami tahu tentang harry. saya tidak benar-benar tahu apa yang terjadi sepanjang hari itu. saya ingat berpikir betapa acuhnya saya melihat orang mati. saya ingat baunya yang sangat menyengat dan melihat udang dan ikan di genangan air. saya ingat berpikir saya harus menghubungi keluarga saya untuk memberi tahu bahwa saya baik-baik saja, dan saya ingat berpikir kami perlu mendapatkan bensin entah bagaimana. saya mengirim pesan pulang, dan kami mulai menyedot bensin dari sepeda motor dan mobil yang hancur. saya tidak ingat kami makan apa pun hari itu. saya tidak ingat. kemudian, luar biasa, sekitar pukul 10 malam, klaus kembali dengan temannya. dia telah dibawa ke rumah sakit thailand dengan cedera parah di kakinya. kami mengatur mobil, dan kemudian klaus mengemudikan temannya ke rumah sakit phuket.",
+            "dia telah dibawa ke rumah sakit thailand dengan cedera parah di kakinya. kami mengatur mobil, dan kemudian klaus mengemudikan temannya ke rumah sakit phuket. itulah yang terakhir saya lihat dari mereka, tapi saya mendengar klaus menyelamatkan kaki temannya dari amputasi. sekarang kami dapat berpikir tentang pergi, dan pada pukul 10 pagi keesokan harinya, kami sudah dalam perjalanan keluar dari zona bencana khao lak."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 24
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "original_id": 24
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "original_id": 24,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 24,
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "chunk_id": 5,
+                "original_id": 24,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 6,
+                "original_id": 24,
+                "picture2_path": [
+                    "24_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "chunk_id": 7,
+                "original_id": 24
+            },
+            {
+                "original_id": 24,
+                "chunk_id": 8,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ]
+            },
+            {
+                "original_id": 24,
+                "chunk_id": 9,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "24_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 10,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "original_id": 24,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 24,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "chunk_id": 11
+            },
+            {
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 12,
+                "original_id": 24
+            },
+            {
+                "original_id": 24,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 13
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 14,
+                "picture2_path": [
+                    "24_picture2.png"
+                ],
+                "original_id": 24
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-10-03\n\n\n<claim>\nKlaim Teks: kominfo menyebarkan informasi bahwa foto fpi yang membantu korban gempa palu adalah hoaks.\n\nKonten Klaim: kominfo menyebarkan hoaks bahwa foto fpi membantu gempa palu adalah hoaks. kyai slamet maarif memaparkan bukti, dan kominfo akhirnya bungkam. seolah-olah kominfo rezim mukidi ini tak henti-hentinya menebar berita hoaks.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari akun Facebook Kominfo yang memuat klaim bahwa foto-foto bantuan FPI untuk korban gempa Palu adalah hoaks. Narasi tersebut didukung oleh kutipan pernyataan Kyai Slamet Maarif yang menyatakan bahwa FPI tidak berada di lokasi bencana, serta menyertakan foto profil Kyai Slamet dengan teks provokatif \"Oknum Kristen Penebar Hoaks\". Judul utama yang ditampilkan secara mencolok dalam gambar adalah \"Oknum Kristen Penebar Hoaks Bahwa Foto-Foto FPI Membantu Korban Gempa di Palu Adalah Hoax\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020. Artikel tersebut berjudul \"6 Foto Suasana Rumah Duka Idan Separo\" dan memuat foto-foto suasana pemakaman yang menampilkan jenazah yang diselimuti kain batik di tengah kerumunan orang. Di bagian bawah gambar, terdapat baris teks keterangan \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo.\"\nPotongan Teks Bukti 1:\n[1.1] passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan dua tangkapan layar dari platform media sosial, yaitu Facebook Watch dan YouTube, yang memuat video dengan narasi terkait Presiden Joko Widodo. Pada tangkapan layar Facebook di sebelah kiri, judul video yang diposting oleh akun \"Pecinta Tuhan\" pada 20 Januari pukul 12:00 adalah \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\". Sementara itu, tangkapan layar YouTube di sebelah kanan menampilkan video dari saluran \"BeritaSatu\" yang diunggah pada 16 November 2016 dengan judul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\". Kedua video tersebut menampilkan rekaman Presiden Jokowi sedang berbicara di hadapan personel militer.\nPotongan Teks Bukti 2:\n[2.1] passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari postingan Facebook pada akun \"Jokowi Bapak Pembangunan\" yang diposting oleh Nurhayati Diamond di Taipei, Taiwan, pada pukul 11:42 AM. Teks dalam postingan tersebut mengklaim bahwa \"Para Dayak Berbondong2 Ke Jakarta\" dan \"Puluhan Ribu Suku Dayak Mereka Antusias Berbondong2 Untuk Melawan FPI Yang Akan Bikin Rusuh NKRI Tercinta\". Postingan ini menyertakan foto sekelompok orang yang mengenakan pakaian merah dan aksesoris tradisional, serta menunjukkan lokasi \"National Yang-Ming University\" dan jumlah interaksi sebesar 4.3K reaksi serta 1,760 Shares.\nPotongan Teks Bukti 3:\n[3.1] passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar berita dengan judul \"Di Tanya soal virus Corona KORLAP FPI: Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Visual dalam gambar menampilkan dua individu yang berbeda, yaitu seorang pria yang diidentifikasi sebagai Korlap FPI dan Presiden Joko Widodo, yang keduanya duduk di meja dengan plakat bertuliskan \"KORLAP FPI\" dan \"PRESIDEN\".\nPotongan Teks Bukti 4:\n[4.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"okezone.com\" yang diterbitkan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan memuat foto Presiden Turki Recep Tayyip Erdogan. Teks di bawah foto menyebutkan Ankara sebagai lokasi berita dan mengutip pernyataan Presiden Erdogan terkait perselisihan dengan Washington.\nPotongan Teks Bukti 5:\n[5.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

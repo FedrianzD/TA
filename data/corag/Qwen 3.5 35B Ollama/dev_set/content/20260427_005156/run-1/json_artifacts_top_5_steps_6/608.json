@@ -1,0 +1,174 @@
+{
+    "id": 608,
+    "date": "2019-05-14",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: bangunkan saudaraku, rakyat tahu bahwa ini adalah kecurangan.\n\nKonten Klaim: mahasiswa trisakti dan jayabaya sudah mulai berjalan tadi malam, namun tidak diliput oleh televisi. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu. rakyat tahu, kali ini curang.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar artikel berita dari detikNews yang membahas isu terkait mahasiswa Universitas Trisakti. Artikel di sebelah kanan berjudul \"Viral Video 'Mahasiswa Trisakti Bergerak', Ini Fakta di Baliknya\" memuat teks yang menyatakan bahwa mahasiswa menggelar aksi dan menyatakan sumpah \"berbahasa satu, bahasa tanpa kebohongan\". Sementara itu, artikel di sebelah kiri berjudul \"Trisakti Tepis Isu Politis 'Malam Gelora'\" menjelaskan bahwa peringatan Tragedi Trisakti diwarnai isu miring di media sosial dan mahasiswa menepis tuduhan tersebut.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan yang tidak diliput televisi karena kecurangan telah dibantah oleh bukti yang menyatakan bahwa kegiatan tersebut adalah 'Malam Gelora' yang bersifat non-politis dan tuduhan kecurangan serta penyembunyian liputan adalah keliru.",
+    "QA_pairs": [
+        {
+            "question": "Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?",
+            "answer": "Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi adalah keliru karena kegiatan tersebut merupakan \"Malam Gelora\" untuk mendoakan korban tragedi Trisakti yang tidak memiliki unsur politis, bukan aksi demonstrasi politik yang disembunyikan dari liputan televisi."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            608,
+            480,
+            56
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 608,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/608_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1) yang berisi unggahan tanggal 11 Mei 2019 pada pukul 04:25 AM. Unggahan tersebut memuat teks klaim: \"Mahasiswa trisakti dan jayabaya sudah mulai jalan td malam..tdk diliput oleh tv\" serta hashtag \"#RakyatTahuKalianCurang\". Profil tersebut menunjukkan pengguna bergabung pada Maret 2019 dengan 5.707 pengikut dan memiliki status akun yang dilindungi (protected).",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 14 mei 2019. aribowo sasmito mengungkapkan bahwa video yang dibagikan tidak terkait dengan pemilu presiden bem universitas trisakti. video tersebut merupakan bagian dari malam gelora untuk mendoakan korban tragedi trisakti. sumber akun twitter @drtaufan1 telah membagikan video tersebut sebanyak 4.171 kali. tangkapan layar dibuat dalam versi arsip, namun tautan asli di pos ini sudah tidak bisa diakses karena akun tersebut berubah menjadi protected. arsip dibuat ketika akun masih terbuka. narasi 1: \"mahasiswa trisakti dan jayabaya sudah mulai bergerak tadi malam, tidak diliput oleh tv. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu, rakyat tahu kali ini curang.\" narasi 2: \"ayo adinda, mahasiswa bergerak! jangan hanya di sekitar grogol, bergerak ke dpr, bawaslu, komnas ham. kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis. awalnya, di media sosial beredar video mahasiswa trisakti berkumpul malam-malam dan menyatakan sumpah berbahasa satu tanpa kebohongan. beberapa video di youtube menuliskan keterangan \"mahasiswa trisakti bergerak.\" salah satu yang mengunggah video itu adalah akun twitter @putrabanten80. fakta di balik video itu akhirnya terungkap. kegiatan mahasiswa tersebut tidak terkait politik. presiden bem universitas trisakti, dinno ardiansyah, menjelaskan bahwa kegiatan mahasiswa di video tersebut adalah bagian dari malam gelora yang bertujuan untuk mendoakan korban tragedi trisakti. \"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "\"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno. ia menegaskan bahwa malam gelora merupakan rangkaian peringatan tragedi trisakti 12 mei 1998. dinno menyebut aksi itu digelar tiap tahun dan tidak ada unsur politis. \"jika ada isu miring tentang kegiatan ini, itu diklaim oleh pihak-pihak tertentu. itu adalah oknum karena ini adalah pergerakan secara alamiah yang dilakukan setiap tahun,\" jelasnya. \"ini memang kegiatan trisakti, tidak ada unsur politis dan itu resmi. kami sudah berkoordinasi dengan pihak kepolisian di sekitar jakarta barat,\" tegas dinno. hal senada disampaikan pejabat sementara (pjs) rektor universitas trisakti, ali ghufron mukti. ia mengatakan malam gelora merupakan cara mahasiswa universitas trisakti untuk senantiasa mengingat perjuangan reformasi. \"apalagi di situasi kebatinan yang seperti sekarang ini, lebih baik hati-hati."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 56,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/56_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan berlokasi di Kota Bandung. Teks dalam artikel menyebutkan bahwa para ketua organisasi internal Universitas Islam Bandung (Unisba) menyatakan penolakan atas diberlakukannya perkuliahan kelas malam.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: bandung, kabarkampus - lebih dari 500 mahasiswa universitas islam bandung (unisba) memblokir jalan taman sari di kawasan kampus unisba bandung pada jumat, 14 september 2018. aksi mahasiswa ini dipicu oleh rencana rektorat unisba untuk memberlakukan kelas malam bagi mahasiswa reguler. aksi ini diawali dengan berkumpul di kampus 1 taman sari unisba, kemudian massa langsung memblokir jalan yang berada tepat di depan gedung rektorat unisba. lutfi norman, koordinator lapangan aksi, mengatakan bahwa rencana diberlakukannya kelas malam oleh rektorat unisba adalah keputusan sepihak yang sama sekali tidak melibatkan mahasiswa. padahal, jika kelas malam tersebut diberlakukan, tentu akan membahayakan mahasiswa mengingat situasi kota bandung saat ini sedang rawan begal. dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 480,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/480_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Di bagian tengah, terdapat label status \"KELIRU\" yang disertai penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\" Artikel ini juga menyoroti narasi viral yang beredar di Facebook pada Sabtu, 21 September 2019, yang telah dibagikan lebih dari 16 ribu kali.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "artikel ini akan memeriksa dua hal: pemeriksaan fakta mengenai demonstrasi mahasiswa di televisi dan kolase foto aksi mahasiswa yang diunggah oleh akun aninta. tidak ada foto-foto tersebut yang muncul dalam pencarian melalui alat reverse image. tim cek fakta tempo kemudian memasukkan kata kunci \"demo mahasiswa\" di sejumlah situs milik televisi indonesia. karena tidak disebutkan terkait aksi apa yang dilakukan oleh para mahasiswa dalam foto-foto tersebut, tempo juga mengkhususkan pencarian pada unjuk rasa mahasiswa yang hangat terjadi dalam sepekan ini. pada 19 september 2019, mahasiswa dari berbagai universitas berunjuk rasa di depan gedung dpr untuk menolak revisi undang-undang nomor 30 tahun 2002 tentang komisi pemberantasan tindak pidana korupsi (kpk). tempo memilih sampel empat televisi, yakni kompas tv, cnn indonesia, tvone, dan metro tv, yang memiliki program pemberitaan lebih banyak dibandingkan televisi lain."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: bangunkan saudaraku, rakyat tahu bahwa ini adalah kecurangan.\n\nKonten Klaim: mahasiswa trisakti dan jayabaya sudah mulai berjalan tadi malam, namun tidak diliput oleh televisi. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu. rakyat tahu, kali ini curang.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar artikel berita dari detikNews yang membahas isu terkait mahasiswa Universitas Trisakti. Artikel di sebelah kanan berjudul \"Viral Video 'Mahasiswa Trisakti Bergerak', Ini Fakta di Baliknya\" memuat teks yang menyatakan bahwa mahasiswa menggelar aksi dan menyatakan sumpah \"berbahasa satu, bahasa tanpa kebohongan\". Sementara itu, artikel di sebelah kiri berjudul \"Trisakti Tepis Isu Politis 'Malam Gelora'\" menjelaskan bahwa peringatan Tragedi Trisakti diwarnai isu miring di media sosial dan mahasiswa menepis tuduhan tersebut.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-05-14\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1) yang berisi unggahan tanggal 11 Mei 2019 pada pukul 04:25 AM. Unggahan tersebut memuat teks klaim: \"Mahasiswa trisakti dan jayabaya sudah mulai jalan td malam..tdk diliput oleh tv\" serta hashtag \"#RakyatTahuKalianCurang\". Profil tersebut menunjukkan pengguna bergabung pada Maret 2019 dengan 5.707 pengikut dan memiliki status akun yang dilindungi (protected).\n  <text_chunks>\n    <chunk id='1.1'>passage: 14 mei 2019. aribowo sasmito mengungkapkan bahwa video yang dibagikan tidak terkait dengan pemilu presiden bem universitas trisakti. video tersebut merupakan bagian dari malam gelora untuk mendoakan korban tragedi trisakti. sumber akun twitter @drtaufan1 telah membagikan video tersebut sebanyak 4.171 kali. tangkapan layar dibuat dalam versi arsip, namun tautan asli di pos ini sudah tidak bisa diakses karena akun tersebut berubah menjadi protected. arsip dibuat ketika akun masih terbuka. narasi 1: \"mahasiswa trisakti dan jayabaya sudah mulai bergerak tadi malam, tidak diliput oleh tv. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu, rakyat tahu kali ini curang.\" narasi 2: \"ayo adinda, mahasiswa bergerak! jangan hanya di sekitar grogol, bergerak ke dpr, bawaslu, komnas ham. kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah.</chunk>\n    <chunk id='1.3'>peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis. awalnya, di media sosial beredar video mahasiswa trisakti berkumpul malam-malam dan menyatakan sumpah berbahasa satu tanpa kebohongan. beberapa video di youtube menuliskan keterangan \"mahasiswa trisakti bergerak.\" salah satu yang mengunggah video itu adalah akun twitter @putrabanten80. fakta di balik video itu akhirnya terungkap. kegiatan mahasiswa tersebut tidak terkait politik. presiden bem universitas trisakti, dinno ardiansyah, menjelaskan bahwa kegiatan mahasiswa di video tersebut adalah bagian dari malam gelora yang bertujuan untuk mendoakan korban tragedi trisakti. \"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno.</chunk>\n    <chunk id='1.4'>\"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno. ia menegaskan bahwa malam gelora merupakan rangkaian peringatan tragedi trisakti 12 mei 1998. dinno menyebut aksi itu digelar tiap tahun dan tidak ada unsur politis. \"jika ada isu miring tentang kegiatan ini, itu diklaim oleh pihak-pihak tertentu. itu adalah oknum karena ini adalah pergerakan secara alamiah yang dilakukan setiap tahun,\" jelasnya. \"ini memang kegiatan trisakti, tidak ada unsur politis dan itu resmi. kami sudah berkoordinasi dengan pihak kepolisian di sekitar jakarta barat,\" tegas dinno. hal senada disampaikan pejabat sementara (pjs) rektor universitas trisakti, ali ghufron mukti. ia mengatakan malam gelora merupakan cara mahasiswa universitas trisakti untuk senantiasa mengingat perjuangan reformasi. \"apalagi di situasi kebatinan yang seperti sekarang ini, lebih baik hati-hati.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan berlokasi di Kota Bandung. Teks dalam artikel menyebutkan bahwa para ketua organisasi internal Universitas Islam Bandung (Unisba) menyatakan penolakan atas diberlakukannya perkuliahan kelas malam.\n  <text_chunks>\n    <chunk id='2.1'>passage: bandung, kabarkampus - lebih dari 500 mahasiswa universitas islam bandung (unisba) memblokir jalan taman sari di kawasan kampus unisba bandung pada jumat, 14 september 2018. aksi mahasiswa ini dipicu oleh rencana rektorat unisba untuk memberlakukan kelas malam bagi mahasiswa reguler. aksi ini diawali dengan berkumpul di kampus 1 taman sari unisba, kemudian massa langsung memblokir jalan yang berada tepat di depan gedung rektorat unisba. lutfi norman, koordinator lapangan aksi, mengatakan bahwa rencana diberlakukannya kelas malam oleh rektorat unisba adalah keputusan sepihak yang sama sekali tidak melibatkan mahasiswa. padahal, jika kelas malam tersebut diberlakukan, tentu akan membahayakan mahasiswa mengingat situasi kota bandung saat ini sedang rawan begal. dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar artikel dari situs web TEMPO.CO yang diterbitkan pada Senin, 23 September 2019 pukul 16:11 WIB. Artikel tersebut merupakan hasil verifikasi dengan judul \"[Fakta atau Hoaks] Benarkah Demo Mahasiswa Tidak Disiarkan karena Televisi Indonesia Sudah Dikuasai Cina dan PKI?\". Di bagian tengah, terdapat label status \"KELIRU\" yang disertai penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\" Artikel ini juga menyoroti narasi viral yang beredar di Facebook pada Sabtu, 21 September 2019, yang telah dibagikan lebih dari 16 ribu kali.\n  <text_chunks>\n    <chunk id='3.2'>artikel ini akan memeriksa dua hal: pemeriksaan fakta mengenai demonstrasi mahasiswa di televisi dan kolase foto aksi mahasiswa yang diunggah oleh akun aninta. tidak ada foto-foto tersebut yang muncul dalam pencarian melalui alat reverse image. tim cek fakta tempo kemudian memasukkan kata kunci \"demo mahasiswa\" di sejumlah situs milik televisi indonesia. karena tidak disebutkan terkait aksi apa yang dilakukan oleh para mahasiswa dalam foto-foto tersebut, tempo juga mengkhususkan pencarian pada unjuk rasa mahasiswa yang hangat terjadi dalam sepekan ini. pada 19 september 2019, mahasiswa dari berbagai universitas berunjuk rasa di depan gedung dpr untuk menolak revisi undang-undang nomor 30 tahun 2002 tentang komisi pemberantasan tindak pidana korupsi (kpk). tempo memilih sampel empat televisi, yakni kompas tv, cnn indonesia, tvone, dan metro tv, yang memiliki program pemberitaan lebih banyak dibandingkan televisi lain.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi adalah keliru karena kegiatan tersebut merupakan \"Malam Gelora\" untuk mendoakan korban tragedi Trisakti yang tidak memiliki unsur politis, bukan aksi demonstrasi politik yang disembunyikan dari liputan televisi."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: bangunkan saudaraku, rakyat tahu bahwa ini adalah kecurangan.\n\nKonten Klaim: mahasiswa trisakti dan jayabaya sudah mulai berjalan tadi malam, namun tidak diliput oleh televisi. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu. rakyat tahu, kali ini curang.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar artikel berita dari detikNews yang membahas isu terkait mahasiswa Universitas Trisakti. Artikel di sebelah kanan berjudul \"Viral Video 'Mahasiswa Trisakti Bergerak', Ini Fakta di Baliknya\" memuat teks yang menyatakan bahwa mahasiswa menggelar aksi dan menyatakan sumpah \"berbahasa satu, bahasa tanpa kebohongan\". Sementara itu, artikel di sebelah kiri berjudul \"Trisakti Tepis Isu Politis 'Malam Gelora'\" menjelaskan bahwa peringatan Tragedi Trisakti diwarnai isu miring di media sosial dan mahasiswa menepis tuduhan tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?', 'Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi adalah keliru karena kegiatan tersebut merupakan \"Malam Gelora\" untuk mendoakan korban tragedi Trisakti yang tidak memiliki unsur politis, bukan aksi demonstrasi politik yang disembunyikan dari liputan televisi.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-05-14\n\n\n<claim>\nKlaim Teks: bangunkan saudaraku, rakyat tahu bahwa ini adalah kecurangan.\n\nKonten Klaim: mahasiswa trisakti dan jayabaya sudah mulai berjalan tadi malam, namun tidak diliput oleh televisi. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu. rakyat tahu, kali ini curang.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar artikel berita dari detikNews yang membahas isu terkait mahasiswa Universitas Trisakti. Artikel di sebelah kanan berjudul \"Viral Video 'Mahasiswa Trisakti Bergerak', Ini Fakta di Baliknya\" memuat teks yang menyatakan bahwa mahasiswa menggelar aksi dan menyatakan sumpah \"berbahasa satu, bahasa tanpa kebohongan\". Sementara itu, artikel di sebelah kiri berjudul \"Trisakti Tepis Isu Politis 'Malam Gelora'\" menjelaskan bahwa peringatan Tragedi Trisakti diwarnai isu miring di media sosial dan mahasiswa menepis tuduhan tersebut.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi?\nAnswer 1: Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan pada malam hari yang tidak diliput televisi adalah keliru karena kegiatan tersebut merupakan \"Malam Gelora\" untuk mendoakan korban tragedi Trisakti yang tidak memiliki unsur politis, bukan aksi demonstrasi politik yang disembunyikan dari liputan televisi.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa mahasiswa Trisakti dan Jayabaya menggelar aksi berjalan yang tidak diliput televisi karena kecurangan telah dibantah oleh bukti yang menyatakan bahwa kegiatan tersebut adalah 'Malam Gelora' yang bersifat non-politis dan tuduhan kecurangan serta penyembunyian liputan adalah keliru."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "eaea588b-d01a-4096-935e-187caf0cecb7",
+            "35ba1578-d69d-4b0b-bc7d-5e705e846229",
+            "95db0a7f-f64d-496d-a418-402f1d864425",
+            "a90c0d2c-fd14-4cb6-a20a-c8b04ce13308",
+            "671dafe1-0031-444f-b8cc-c8df2d892d69"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 14 mei 2019. aribowo sasmito mengungkapkan bahwa video yang dibagikan tidak terkait dengan pemilu presiden bem universitas trisakti. video tersebut merupakan bagian dari malam gelora untuk mendoakan korban tragedi trisakti. sumber akun twitter @drtaufan1 telah membagikan video tersebut sebanyak 4.171 kali. tangkapan layar dibuat dalam versi arsip, namun tautan asli di pos ini sudah tidak bisa diakses karena akun tersebut berubah menjadi protected. arsip dibuat ketika akun masih terbuka. narasi 1: \"mahasiswa trisakti dan jayabaya sudah mulai bergerak tadi malam, tidak diliput oleh tv. alhamdulillah, adinda sudah bangun dari tidur. bangunkan saudara-saudaramu, rakyat tahu kali ini curang.\" narasi 2: \"ayo adinda, mahasiswa bergerak! jangan hanya di sekitar grogol, bergerak ke dpr, bawaslu, komnas ham. kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah.",
+            "kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. beberapa artikel yang berkaitan dengan malam gelora menjelaskan bahwa kegiatan tersebut adalah berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah. di situ juga terdapat harapan bahwa pemerintah memiliki fokus dan keseriusan untuk menyelesaikan permasalahan ini, kata dinno di universitas trisakti, tomang, jakarta barat, pada minggu, 12 mei 2019. salah satu sumber lain yang ikut menyebarkan informasi adalah artikel berjudul \"roundup: trisakti tepiskan isu politis malam gelora\" oleh farih maulana sidik di detiknews. peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis.",
+            "peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis. awalnya, di media sosial beredar video mahasiswa trisakti berkumpul malam-malam dan menyatakan sumpah berbahasa satu tanpa kebohongan. beberapa video di youtube menuliskan keterangan \"mahasiswa trisakti bergerak.\" salah satu yang mengunggah video itu adalah akun twitter @putrabanten80. fakta di balik video itu akhirnya terungkap. kegiatan mahasiswa tersebut tidak terkait politik. presiden bem universitas trisakti, dinno ardiansyah, menjelaskan bahwa kegiatan mahasiswa di video tersebut adalah bagian dari malam gelora yang bertujuan untuk mendoakan korban tragedi trisakti. \"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno.",
+            "\"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno. ia menegaskan bahwa malam gelora merupakan rangkaian peringatan tragedi trisakti 12 mei 1998. dinno menyebut aksi itu digelar tiap tahun dan tidak ada unsur politis. \"jika ada isu miring tentang kegiatan ini, itu diklaim oleh pihak-pihak tertentu. itu adalah oknum karena ini adalah pergerakan secara alamiah yang dilakukan setiap tahun,\" jelasnya. \"ini memang kegiatan trisakti, tidak ada unsur politis dan itu resmi. kami sudah berkoordinasi dengan pihak kepolisian di sekitar jakarta barat,\" tegas dinno. hal senada disampaikan pejabat sementara (pjs) rektor universitas trisakti, ali ghufron mukti. ia mengatakan malam gelora merupakan cara mahasiswa universitas trisakti untuk senantiasa mengingat perjuangan reformasi. \"apalagi di situasi kebatinan yang seperti sekarang ini, lebih baik hati-hati.",
+            "\"apalagi di situasi kebatinan yang seperti sekarang ini, lebih baik hati-hati. namun, prinsip perjuangan dan nilai-nilai reformasi tidak boleh kita tenggelamkan, tetapi harus terus bisa berkobar,\" kata ali. universitas trisakti sendiri menggelar peringatan tragedi 12 mei 1998. jajaran rektorat dan para mahasiswa mengenakan pakaian serba hitam dan menabur bunga sebagai bentuk napak tilas gelapnya pengungkapan tragedi trisakti. dalam pidatonya, ali ghufron mukti menyampaikan bahwa dalam peristiwa 12 mei 1998, empat nyawa melayang akibat peluru panas yang ditembakkan. namun, sampai kini, pemerintah yang juga bertanggung jawab atas kematian mahasiswa trisakti belum menemukan titik terang siapa pelaku yang harus benar-benar bertanggung jawab, walau tim investigasi sudah dibentuk. titik terang peristiwa 12 mei 1998 belum ditemukan hingga kini."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 608,
+                "picture2_path": [
+                    "608_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 608,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "608_picture2.png"
+                ]
+            },
+            {
+                "original_id": 608,
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "608_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "original_id": 608,
+                "picture2_path": [
+                    "608_picture2.png"
+                ]
+            },
+            {
+                "original_id": 608,
+                "picture2_path": [
+                    "608_picture2.png"
+                ],
+                "chunk_id": 5,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

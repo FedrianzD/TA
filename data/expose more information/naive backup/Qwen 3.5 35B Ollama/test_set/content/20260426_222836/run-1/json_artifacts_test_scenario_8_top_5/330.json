@@ -1,0 +1,212 @@
+{
+    "id": 330,
+    "date": "2019-12-30",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"",
+    "claim_image_caption": "",
+    "explanation": "Bukti 1 dan 2 secara jelas menyatakan bahwa narasi video tersebut tidak benar karena tidak ada pernyataan dari Susilo Bambang Yudhoyono (SBY) yang mengungkap pelaku korupsi Jiwasraya, dan video tersebut hanya menggunakan potongan berita lama atau judul yang menyesatkan tanpa konten yang sesuai.",
+    "retrieved_original_ids": [
+        4010,
+        330,
+        18
+    ],
+    "evidences": {
+        "330": [
+            "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.",
+            "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook."
+        ],
+        "18": [
+            "di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).",
+            "passage: rabu, 8 mei 2019, pukul 17.32 wib, sebuah video berisi pernyataan ketua progres 98, faisal assegaf, yang menyatakan bahwa joko widodo dan istrinya, iriana widodo, memiliki 32 rekening gendut di luar negeri beredar di dunia maya. dalam video berdurasi 1 menit 41 detik itu terdapat logo aktual tv di bagian pojok kiri atas. isinya menampilkan faisal assegaf saat melakukan siaran pers. dia mengatakan bahwa 32 rekening jokowi itu berisi uang senilai 8 juta dolar amerika serikat. ia pun mempertanyakan mengapa kpk tidak memverifikasi keberadaan rekening-rekening itu saat pencalonan jokowi sebagai calon presiden. video ini adalah peristiwa lama pada 2014 yang isinya sudah dibantah oleh komisi pemberantasan korupsi. di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali."
+        ],
+        "4010": [
+            "pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul."
+        ]
+    },
+    "gold_evidence": {
+        "ids": [
+            "335b5b2c-30bb-43fd-a36a-d5ebd74848c2",
+            "0067f553-869d-429f-8b8e-3da11c63125e",
+            "540dd4da-60ca-4120-8b20-a7622ecd2d16",
+            "5fc606af-9c00-4bb7-b151-af3bdde5ed66",
+            "3e418f25-26a1-4508-955a-e990bed4f1cb",
+            "75ef8af9-444f-46ff-8d3c-3d80d7584440",
+            "fdf8dc4c-1058-4b23-aef7-506966bacd36",
+            "81281f0d-e7ba-4775-996f-d5f5a8f9a8cc",
+            "a0cd33c4-1a97-4c4d-bd9e-872b124c4c67",
+            "68271164-85c2-452d-84db-dd228dac1fda",
+            "28338d9a-7961-4fce-a9fb-d88540e2434c",
+            "8b742a67-fab2-49a4-9573-cd0a9cf0e288",
+            "b274c16e-b40b-46c9-af61-a90d3a2637c0",
+            "adcf9bdc-a9f2-4b71-b934-1031b2bd413d",
+            "e9e2d269-6140-4ec6-ac73-165e96edbbac",
+            "c9d48150-df46-4410-b572-afe7ab055b6f",
+            "1b396d4b-60c2-4325-ab7a-4960c549f18e",
+            "f39c5545-adde-4f6c-b5f3-d5388facc13e",
+            "1be91647-0bc8-4009-866b-de63d8cfa967",
+            "25def2dc-62ce-465b-a36c-784be0860c8d",
+            "a3366552-7208-4a98-9267-256d65e271a7",
+            "343f8662-86ea-4562-9ec6-705da22f2bc7",
+            "6763e64f-0bd3-4402-932c-94fb0a8507d1",
+            "55cc216e-462b-40bf-ad8e-329940fe4edd"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: penyelidikan kejaksaan agung terhadap kasus dugaan korupsi pt persero menyebutkan adanya pelanggaran prinsip kehati-hatian dalam berinvestasi. jaksa agung st burhanuddin bahkan mengatakan bahwa jiwasraya banyak menempatkan dana pada aset-aset berisiko. di antaranya, menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi, sebanyak 95 persen dari dana kelolaan ditempatkan pada pilihan saham-saham buruk, sementara hanya 5 persen yang ditaruh di saham dengan kinerja baik. ujarnya pada rabu, 18 desember. tidak hanya itu, ia melanjutkan, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan-perusahaan manajer investasi dengan kinerja buruk. hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. akibatnya, sambung burhanuddin, potensi kerugian negara paling sedikit rp137 triliun dari penempatan investasi jiwasraya.",
+            "akibatnya, sambung burhanuddin, potensi kerugian negara paling sedikit rp137 triliun dari penempatan investasi jiwasraya. angka ini merupakan perkiraan awal dan diduga akan lebih dari itu, terang dia. jaksa agung muda bidang pidana khusus adi toegarisman menegaskan terdapat calon tersangka dugaan korupsi dalam kasus likuiditas seret jiwasraya. namun, kami sampaikan ada sop ketika fakta dan alat bukti sudah ada kepastian dan kami tentukan siapa yang bertanggung jawab. pasti nanti, imbuhnya. sekadar mengingatkan, jiwasraya gagal membayarkan klaim nasabahnya untuk produk saving plan yang dijual melalui jalur kerja sama dengan bank mitra. ini melibatkan tujuh bank, yakni bri, btn, bank dbs indonesia, keb hana bank indonesia, bank qnb indonesia, standard chartered bank indonesia, dan bank victoria. pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas.",
+            "pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya.",
+            "passage: permasalahan pt asuransi jiwasraya (persero) menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perusahaan ini menunggak pembayaran klaim polis jatuh tempo hingga rp124 triliun untuk periode oktober-desember 2019. tunggakan tersebut disebabkan oleh tekanan likuiditas yang dialami perusahaan asuransi jiwa pertama di indonesia ini. usut punya usut, tekanan likuiditas ternyata terjadi karena manajemen jiwasraya terdahulu menempatkan investasi pada portofolio saham dan reksa dana saham dengan underlying saham yang buruk. dalam perkembangannya, instrumen tersebut ditengarai sebagai saham gorengan. hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi.",
+            "hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi. antara lain, 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham yang buruk, sementara hanya 5 persen yang ditaruh di saham dengan kinerja baik, ujar jaksa agung st burhanuddin beberapa waktu lalu. tidak hanya itu, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan manajer investasi dengan kinerja buruk. sisanya hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. imbasnya, ekuitas perseroan tercatat negatif rp239,2 triliun per september 2019. jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk based capital (rbc) 120 persen.",
+            "jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk based capital (rbc) 120 persen. pendiri lbp institute, lucky bayu purnomo, menuturkan bahwa saham gorengan merepresentasikan perusahaan yang belum memiliki fundamental kuat. tak ayal, saham tersebut rentan mengalami penurunan sehingga merugikan investor yang menempatkan portofolio di saham tersebut. \"kalau definisi bahasa umumnya, gorengan itu cepat panas tetapi cepat juga dinginnya,\" katanya kepada cnn indonesia. ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba. apalagi, lanjut dia, jika saham tersebut memiliki riwayat cenderung stagnan dalam kurun tiga tahun terakhir. investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan.",
+            "investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan. tercatat, saham gorengan itu memberikan kejutan atau syok tiba-tiba, kencang naik, terus turun, lalu tidak naik lagi karena fundamentalnya tidak bagus, ucapnya. ia menuturkan bahwa kenaikan harga saham ditengarai disebabkan pihak-pihak tertentu yang ingin mendapatkan cuan dengan jalan pintas. ketika harga saham naik, mereka mengantongi untung, lantas mereka menjual kembali saham tersebut sehingga harganya merosot. karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading. berkaitan dengan kasus jiwasraya, badan pemeriksa keuangan (bpk) dalam laporan hasil pemeriksaan jiwasraya tahun 2016 menemukan bahwa manajemen jiwasraya menempatkan investasi pada beberapa saham dengan kinerja buruk. mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun.",
+            "mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun. berdasarkan laporan keuangan per 31 desember 2015, dari 47 saham tersebut terdapat tiga saham dengan persentase mayoritas, yakni 67,77 persen dari total investasi di saham atau setara rp88,58 miliar. tiga saham tersebut meliputi pt sugih energy tbk (sugi), pt trikomsel oke tbk (trio), dan pt eureka prima jakarta tbk (lcgp). sayangnya, bpk menyatakan penempatan investasi pada ketiga saham tersebut tidak didukung oleh informasi dan data akurat. ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi. jiwasraya memborong saham sugih energy di level rp470 per saham. saat ini, saham perusahaan bidang perdagangan, jasa, industri, dan pertambangan itu terpantau mengalami suspensi, mandek di posisi rp50 per saham. dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. lebih lanjut, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham.",
+            "dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. lebih lanjut, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham. senasib, saham perusahaan penyedia produk dan layanan telekomunikasi seluler itu terpantau mengalami suspensi, mandek di posisi rp426 per saham. dalam lima tahun terakhir, saham trikomsel oke merosot 73,12 persen. terakhir, jiwasraya membeli saham eureka prima jakarta seharga rp620 per saham. saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi, mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen. bpk juga menyebut investasi jiwasraya di instrumen reksa dana tak jauh berbeda. jiwasraya membeli produk reksa dana dengan underlying saham kinerja buruk. salah satu saham yang menjadi sorotan bpk adalah saham pt inti agri resources tbk (iikp). saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham.",
+            "saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham. dalam lima tahun terakhir, sahamnya turun 58,33 persen. terkait laju saham, bursa efek indonesia (bei) merupakan regulator yang memiliki kewenangan mengawasi gerak saham sebagai wasit di pasar modal. bursa berhak mengeluarkan peringatan jika suatu saham terindikasi unusual market activity (uma). uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu. namun, bursa tidak mengungkapkan berapa besar persentase pergerakan harga suatu saham sehingga dapat dinyatakan uma. bagi perusahaan, pengumuman uma tidak serta merta menunjukkan pelanggaran. selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar.",
+            "selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar. suspensi juga dikeluarkan jika perusahaan bersangkutan tersangkut masalah berkepanjangan, misalnya terbelit utang dan pelanggaran good corporate governance (gcg) yang mengganggu operasional perusahaan. bursa juga dapat menghentikan perdagangan saham sementara jika mendapati perusahaan yang melakukan aksi korporasi namun tidak diungkapkan kepada publik. saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public exposure). senada, direktur investasi saran mandiri, hans kwee, mengatakan pelaku pasar harus memahami fundamental perusahaan sebelum membeli saham. fundamental perusahaan secara sederhana dapat dipelajari dari bisnis perusahaan. ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya.",
+            "ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya. lebih lanjut, fundamental perusahaan dapat ditelaah melalui laporan keuangan yang dipublikasikan perusahaan secara rutin tiap kuartal melalui laman bei. dalam laporan keuangan itu, investor harus memperhatikan setidaknya tiga hal, yaitu laba, pendapatan, dan pertumbuhan aset. melalui angka tersebut, investor dapat menilai kinerja perusahaan. setelah memahami laporan keuangan, kita harus memahami valuasi saham perusahaan, apakah wajar dibandingkan perusahaan sejenis lainnya maupun dibandingkan industri. salah satu alat ukur yang biasa digunakan untuk melihat tinggi rendahnya valuasi saham adalah price earning ratio (per). perhitungan per didapat dari harga saham saat ini dibagi dengan keuntungan tahunan per saham atau earning per share (eps). semakin tinggi per, maka semakin mahal valuasi saham (overvalue).",
+            "perhitungan per didapat dari harga saham saat ini dibagi dengan keuntungan tahunan per saham atau earning per share (eps). semakin tinggi per, maka semakin mahal valuasi saham (overvalue). sebaliknya, semakin rendah per, maka semakin murah valuasi saham (undervalue). sebagai perbandingan tinggi rendahnya per, pelaku pasar bisa melihat per industri. dengan kejadian ini, ia mengimbau investor untuk lebih berhati-hati dalam menempatkan investasi. bagi investor, khususnya pemula yang bingung sekaligus waswas dalam menaruh investasi, ia menyarankan untuk merujuk kepada saham-saham yang masuk dalam indeks saham resmi di bursa. beberapa contoh indeks saham tersebut adalah indeks lq45, jakarta islamic index (jii), indeks bisnis27, indeks idx30, indeks kompas100, dan lainnya. saham-saham yang masuk dalam daftar tersebut merupakan saham yang memiliki fundamental sehat dan likuiditas baik.",
+            "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.",
+            "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.",
+            "pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019. tunggakan tersebut disebabkan oleh tekanan likuiditas yang dialami perusahaan asuransi jiwa pertama di indonesia tersebut. usut punya usut, tekanan likuiditas ternyata terjadi karena manajemen jiwasraya terdahulu menempatkan investasi pada portofolio saham dan reksa dana saham dengan underlying saham buruk. dalam perkembangannya, instrumen tersebut ditengarai sebagai saham gorengan. hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi. antara lain, 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham buruk, hanya 5 persen saja yang ditaruh di saham dengan kinerja baik, ujar jaksa agung st burhanuddin beberapa waktu lalu.",
+            "tidak hanya itu, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan manajer investasi dengan kinerja buruk. sisanya hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. imbasnya, ekuitas perseroan tercatat negatif rp239,2 triliun per september 2019. jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk-based capital (rbc) 120 persen. pendiri lbp institute, lucky bayu purnomo, menuturkan bahwa saham gorengan merepresentasikan perusahaan yang belum memiliki fundamental kuat. tak ayal, saham tersebut rentan mengalami penurunan sehingga merugikan investor yang menempatkan portofolio di saham tersebut. \"kalau definisi bahasa umumnya, gorengan itu cepat panas tetapi cepat juga dinginnya,\" katanya kepada cnnindonesia.com. ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba.",
+            "ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba. apalagi, lanjut dia, jika saham tersebut memiliki riwayat cenderung stagnan dalam kurun tiga tahun terakhir. investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan. tercatat, saham gorengan itu memberikan kejutan atau syok tiba-tiba, kencang naik terus turun, lalu tidak naik-naik lagi karena fundamentalnya tidak bagus. ia menuturkan bahwa kenaikan harga saham ditengarai disebabkan pihak-pihak tertentu yang ingin mendapatkan cuan dengan jalan pintas. ketika harga saham naik, mereka mengantongi untung, lantas mereka menjual kembali saham tersebut sehingga harganya merosot. karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading.",
+            "karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading. berkaitan dengan kasus jiwasraya, badan pemeriksa keuangan (bpk) dalam laporan hasil pemeriksaan jiwasraya tahun 2016 menemukan bahwa manajemen jiwasraya menempatkan investasi pada beberapa saham dengan kinerja buruk. mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun. berdasarkan laporan keuangan per 31 desember 2015, dari 47 saham tersebut terdapat tiga saham dengan persentase mayoritas, yakni 67,77 persen dari total investasi di saham atau setara rp88,58 miliar. ketiga saham tersebut meliputi pt sugih energy tbk (sugi), pt trikomsel oke tbk (trio), dan pt eureka prima jakarta tbk (lcgp). sayangnya, bpk menyatakan penempatan investasi pada ketiga saham tersebut tidak didukung oleh informasi dan data akurat. ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi.",
+            "ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi. jiwasraya memborong saham sugih energy di level rp470 per saham. saat ini, saham perusahaan bidang perdagangan, jasa, industri, dan pertambangan itu terpantau mengalami suspensi mandek di posisi rp50 per saham. dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. selanjutnya, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham. senasib, saham perusahaan penyedia produk dan layanan telekomunikasi seluler itu terpantau mengalami suspensi mandek di posisi rp426 per saham. dalam lima tahun terakhir, saham trikomsel oke merosot 73,12 persen. terakhir, jiwasraya membeli saham eureka prima jakarta seharga rp620 per saham. saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen.",
+            "saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen. bpk juga menyebut investasi jiwasraya di instrumen reksa dana tak jauh berbeda. jiwasraya membeli produk reksa dana dengan underlying saham kinerja buruk. salah satu saham yang menjadi sorotan bpk adalah saham pt inti agri resources tbk (iikp). saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham. dalam lima tahun terakhir, sahamnya turun 58,33 persen. terkait laju saham, bursa efek indonesia (bei) merupakan regulator yang memiliki kewenangan mengawasi gerak saham sebagai wasit di pasar modal. bursa berhak mengeluarkan peringatan jika suatu saham terindikasi unusual market activity (uma). uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu.",
+            "uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu. namun, bursa tak mengungkapkan berapa besar persentase pergerakan harga suatu saham sehingga dapat dinyatakan uma. bagi perusahaan, pengumuman uma tidak serta merta menunjukkan pelanggaran. selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar. suspensi juga dikeluarkan jika perusahaan bersangkutan tersangkut masalah berkepanjangan, misalnya terbelit utang dan pelanggaran good corporate governance (gcg) yang mengganggu operasional perusahaan. bursa juga dapat menghentikan perdagangan saham sementara jika mendapati perusahaan yang melakukan aksi korporasi namun tidak diungkapkan kepada publik. saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public expose).",
+            "saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public expose). senada, direktur investasi saran mandiri, hans kwee, mengatakan pelaku pasar harus memahami fundamental perusahaan sebelum membeli saham. fundamental perusahaan secara sederhana dapat dipelajari dari bisnis perusahaan. ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya. cuplikan berita \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" yang tayang pada tanggal 13 desember 2019 menyebutkan bahwa untuk mengejar keuntungan tinggi, antara lain 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham buruk, hanya 5 persen saja yang ditaruh di saham dengan kinerja baik, ujarnya pada rabu, 18 desember.",
+            "tidak hanya itu, ia melanjutkan, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan-perusahaan manajer investasi dengan kinerja buruk, hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. sedangkan untuk cuplikan video presiden joko widodo, menteri bumn erick thohir, dan menteri keuangan sri mulyani yang tayang di awal video diambil dari beberapa pemberitaan, yakni saat konferensi pers perihal kasus jiwasraya yang dilakukan oleh presiden jokowi dan menteri erick serta komentar menteri sri mengenai kasus jiwasraya. berdasarkan hal tersebut, maka konten video yang tersebar di youtube tersebut masuk ke dalam kategori konten yang menyesatkan, sebab informasi di dalamnya tidak ada pernyataan dari presiden ri keenam sby dan di dalamnya hanya menarasikan pemberitaan dari cnnindonesia.com."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 330,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 330
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 330,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 330
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 2,
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 5,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 330,
+                "chunk_id": 6
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 2,
+                "chunk_id": 7
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 8,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 9,
+                "original_id": 330
+            },
+            {
+                "chunk_id": 10,
+                "evidence_id": 2,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 330,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 330,
+                "evidence_id": 3
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 3,
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 6,
+                "evidence_id": 3,
+                "original_id": 330
+            },
+            {
+                "chunk_id": 7,
+                "original_id": 330,
+                "evidence_id": 3
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 3,
+                "chunk_id": 8
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 330,
+                "chunk_id": 9
+            },
+            {
+                "chunk_id": 10,
+                "evidence_id": 3,
+                "original_id": 330
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 11,
+                "evidence_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-12-30\n\n\n<claim>\nKlaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.\n[1.2] passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).\n[2.2] passage: rabu, 8 mei 2019, pukul 17.32 wib, sebuah video berisi pernyataan ketua progres 98, faisal assegaf, yang menyatakan bahwa joko widodo dan istrinya, iriana widodo, memiliki 32 rekening gendut di luar negeri beredar di dunia maya. dalam video berdurasi 1 menit 41 detik itu terdapat logo aktual tv di bagian pojok kiri atas. isinya menampilkan faisal assegaf saat melakukan siaran pers. dia mengatakan bahwa 32 rekening jokowi itu berisi uang senilai 8 juta dolar amerika serikat. ia pun mempertanyakan mengapa kpk tidak memverifikasi keberadaan rekening-rekening itu saat pencalonan jokowi sebagai calon presiden. video ini adalah peristiwa lama pada 2014 yang isinya sudah dibantah oleh komisi pemberantasan korupsi. di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

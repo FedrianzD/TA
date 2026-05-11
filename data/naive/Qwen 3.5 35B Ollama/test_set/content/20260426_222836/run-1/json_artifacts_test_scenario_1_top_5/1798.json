@@ -1,0 +1,150 @@
+{
+    "id": 1798,
+    "date": "2020-04-16",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: ini adalah kiriman video mengenai betapa dahsyatnya wabah covid-19 di amerika.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Nesya Zahra yang memuat klaim mengenai keparahan wabah COVID-19 di Amerika Serikat. Unggahan tersebut menyertakan narasi emosional yang mendeskripsikan kondisi jenazah Muslim yang menumpuk di Brooklyn dan menyerukan agar masyarakat tidak menganggap enteng virus tersebut. Teks utama dalam unggahan tersebut berbunyi: \"Ini kiriman video betapa dahsyatnya wabah covid 19 di Amerika.\"\n",
+    "explanation": "Bukti 1 secara eksplisit mengonfirmasi bahwa unggahan Facebook oleh Nesya Zahra berisi narasi 'kiriman video betapa dahsyatnya wabah covid-19 di Amerika' dan memverifikasi bahwa video tersebut memang merekam kondisi jenazah di Brooklyn, New York, yang kewalahan menangani kematian akibat COVID-19 pada April 2020.",
+    "retrieved_original_ids": [
+        1964,
+        1581,
+        1798
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1798,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1798_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari artikel berita yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Judul artikel yang tertera adalah \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bagian bawah, terdapat label verifikasi \"SEBAGIAN BENAR\" dengan keterangan bahwa berdasarkan sumber publik yang dapat diakses, sebagian pernyataan tersebut benar.",
+            "chunks": [
+                {
+                    "chunk_id": "1.7",
+                    "text_content": "\"maaf, kami tidak dapat mengomentari video itu. itu diambil tanpa persetujuan kami dan kami menghargai privasi saudara-saudari muslim kami,\" katanya. pada 13 april 2020, dilansir dari bloomberg, new york menjadi pusat yang terdampak parah dari wabah covid-19 di amerika. departemen kesehatan setempat menjelaskan bahwa hari minggu kemarin, 12 april 2020, merupakan hari keenam berturut-turut di mana kematian mencapai lebih dari 700 orang. hingga kini, total kematian di new york telah mencapai 9.385 orang dengan jumlah yang terinfeksi mencapai 188.694 orang, dikutip dari ny daily news. tingginya kematian akibat covid-19 memang menyebabkan rumah duka kewalahan melayani permintaan untuk pemakaman dan pembakaran jenazah. \"setiap lingkungan, kelompok etnis, kelompok agama, mereka semua dibanjiri jenazah,\" kata john darienzo, pengelola rumah duka brooklyn dan presiden asosiasi direktur pemakaman metropolitan di new york. \"ini yang terburuk yang pernah kulihat.\""
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "dalam artikelnya, youm7.com menjelaskan bahwa video itu direkam oleh bakr mansour, warga yordania, yang memantau jumlah kematian akibat covid-19 pada kalangan muslim di amerika. saat video itu diambil, salah satu staf biro pemakaman mengatakan bahwa kantornya menerima 55 jenazah kasus covid-19, sepuluh jenazah di antaranya telah dimakamkan. situs ini juga menjelaskan bahwa 90 persen kematian yang diterima oleh islamic international funeral services adalah karena virus corona. setelah video ini menyebar di media sosial, petugas islamic international funeral services yang berada dalam video itu kemudian membuat klarifikasi. tempo mendapatkan video klarifikasi tersebut yang diunggah oleh kanal abu ammar di youtube pada 7 april 2020."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 15 april 2020, adi syafitrah mengungkapkan bahwa video yang beredar mengenai jenazah tidak menunjukkan bahwa mereka meninggal karena terinfeksi virus corona covid-19, melainkan karena sebab lain. jenazah kasus covid-19 di sana akan dimasukkan ke dalam peti tertutup dan dimakamkan langsung oleh rumah sakit. akun facebook nesya zahra mengunggah sebuah video dengan narasi sebagai berikut: \"kiriman video betapa dahsyatnya wabah covid-19 di amerika. video ini dari murid saya yang tinggal di amerika, yang diliput di brooklyn, untuk mengingatkan semua agar tidak menganggap enteng virus covid-19 ini. mayat-mayat muslim diserahkan ke komunitas arab untuk dimakamkan karena pemerintah setempat sudah kewalahan. komunitas ini menerima mayat puluhan orang per hari, kurang lebih 55 orang. jenazah-jenazah itu digeletakkan begitu saja di ruang kantor, menunggu antre untuk dimakamkan. jadi, tolong sahabat-sahabat di tanah air, jangan anggap enteng virus covid-19 ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1581,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1581_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Facebook yang diunggah oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks klaim mengenai \"demo di Amerika\" di masa pandemi COVID-19 dan menyertakan tagar #ChinaVirusKonspirasi. Di bagian bawah video terdapat stiker verifikasi dari MAFINDO bertuliskan \"TURN BACK HOAX\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 28 juni 2020. adi syafitrah. video yang beredar bukanlah demonstrasi di amerika serikat. video tersebut adalah rekaman ribuan orang di iran yang menghadiri prosesi pemakaman pemimpin militer qasem soleimani pada bulan januari 2020. akun alexandra di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"demonstrasi di amerika saat ini di masa pandemi covid-19. jika dalam satu minggu mayat bergelimpangan di amerika, berarti benar virus corona itu ganas dan nyata. tapi apabila tidak terjadi apa-apa, berarti silakan pikirkan sendiri.\" sumber penjelasan berdasarkan hasil penelusuran tim periksa fakta afp menyatakan bahwa klaim bahwa video pemandangan udara orang-orang berkumpul di jalanan yang diunggah sebagai demonstrasi di amerika serikat adalah klaim yang salah. peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1964,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1964_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari artikel berita daring yang diterbitkan pada Jumat, 7 Februari 2020 pukul 14:37 WIB, dengan judul \"[Fakta atau Hoaks] Benarkah Ini Foto Penemuan Kontainer Biohazard di Konsulat Jenderal Amerika di Wuhan?\". Artikel tersebut menyertakan label verifikasi dari International Fact-Checking Network (IFCN) dan menampilkan hasil pemeriksaan fakta dengan status \"KELIRU\", yang menyatakan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: jumat, 7 februari 2020, 14:37 wib. foto yang diklaim sebagai foto kontainer biohazard yang ditemukan terkubur di konsulat jenderal amerika serikat di wuhan, cina, beredar di media sosial. foto ini menyebar di tengah mewabahnya virus corona baru bernama 2019-ncov yang pertama kali dilaporkan di wuhan pada desember 2019. di facebook, foto tersebut dibagikan oleh akun petrus pada 6 februari 2020. foto itu terdapat dalam gambar tangkapan layar yang menyerupai sebuah berita berbahasa inggris dengan narasi bahwa cina menuntut penjelasan amerika soal temuan kontainer biohazard di konsulat jenderal mereka di wuhan. berita mengenai kontainer berlabel biohazard tersebut diklaim berasal dari kantor berita cina, xinhua. kotak-kotak itu disebut terbungkus dua lapisan terpal dan dikubur di halaman belakang konsulat jenderal amerika di wuhan. saat ini, isinya sedang dipelajari oleh ahli biologi militer cina."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "962b7432-7ba6-40bc-b9d4-493a5c56f538",
+            "f8226d96-7632-42b0-81a6-519ec151a7a2",
+            "64947d7a-e928-4d6d-a15b-83f6ce620cc1",
+            "62def93f-09d5-41e3-8395-6b5f3fdcd6f2",
+            "51e7fcac-c15b-420d-ab4b-435c18575b73",
+            "119d9988-cc2b-4d5f-b464-7ce9b8a06876",
+            "678e6b03-9eee-4eae-be14-f35da9463290"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 15 april 2020, adi syafitrah mengungkapkan bahwa video yang beredar mengenai jenazah tidak menunjukkan bahwa mereka meninggal karena terinfeksi virus corona covid-19, melainkan karena sebab lain. jenazah kasus covid-19 di sana akan dimasukkan ke dalam peti tertutup dan dimakamkan langsung oleh rumah sakit. akun facebook nesya zahra mengunggah sebuah video dengan narasi sebagai berikut: \"kiriman video betapa dahsyatnya wabah covid-19 di amerika. video ini dari murid saya yang tinggal di amerika, yang diliput di brooklyn, untuk mengingatkan semua agar tidak menganggap enteng virus covid-19 ini. mayat-mayat muslim diserahkan ke komunitas arab untuk dimakamkan karena pemerintah setempat sudah kewalahan. komunitas ini menerima mayat puluhan orang per hari, kurang lebih 55 orang. jenazah-jenazah itu digeletakkan begitu saja di ruang kantor, menunggu antre untuk dimakamkan. jadi, tolong sahabat-sahabat di tanah air, jangan anggap enteng virus covid-19 ini.",
+            "jenazah-jenazah itu digeletakkan begitu saja di ruang kantor, menunggu antre untuk dimakamkan. jadi, tolong sahabat-sahabat di tanah air, jangan anggap enteng virus covid-19 ini. tetap pakai masker, seringlah cuci tangan, dan setiap habis dari luar rumah segera mandi. jangan pernah lupa berdoa kepada allah swt agar kita senantiasa berada dalam lindungannya. aamiin ya rabbal alamin.\" sumber penjelasan berdasarkan hasil penelusuran tim cek fakta tempo menyatakan bahwa klaim bahwa jenazah-jenazah dalam video itu adalah jenazah yang meninggal karena terinfeksi virus corona covid-19 adalah klaim yang keliru. jenazah-jenazah dalam video tersebut meninggal bukan karena terinfeksi virus corona, melainkan karena sebab lain. jenazah kasus covid-19 di sana akan dimasukkan ke dalam peti tertutup dan dimakamkan langsung oleh rumah sakit. tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto.",
+            "tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto. foto-foto itu kemudian ditelusuri dengan alat pencarian gambar terbalik. dengan cara ini, tempo memperoleh video dalam versi lengkap yang berdurasi 5 menit 15 detik. video itu adalah milik akun facebook sherif khorsheid yang dipublikasikan oleh youm7.com, sebuah situs berita berbahasa arab yang berbasis di mesir pada 7 april 2020. video tersebut diunggah dengan keterangan tentang jumlah mayat muslim yang menjadi korban corona sebelum pemakaman mereka di new york. lewat video itu, tempo memperoleh petunjuk pada menit awal ketika dua pria yang bercakap-cakap dalam bahasa arab hendak masuk ke sebuah kantor. di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google.",
+            "di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google. berdasarkan informasi dari situs direktori bisnis, nomor telepon itu adalah milik islamic international funeral services atau layanan pemakaman islam internasional yang beralamat di pat marmo 4123, 4th avenue, brooklyn, new york. melalui penelusuran dengan google maps, tempo mendapati bahwa kantor itu adalah benar kantor islamic international funeral services. hal ini terlihat dari kesamaan tulisan nomor telepon yang tertera pada kaca jendela kantor serta bangunan yang berada di seberang jalan. dalam artikelnya, youm7.com menjelaskan bahwa video itu direkam oleh bakr mansour, warga yordania, yang memantau jumlah kematian akibat covid-19 pada kalangan muslim di amerika.",
+            "dalam artikelnya, youm7.com menjelaskan bahwa video itu direkam oleh bakr mansour, warga yordania, yang memantau jumlah kematian akibat covid-19 pada kalangan muslim di amerika. saat video itu diambil, salah satu staf biro pemakaman mengatakan bahwa kantornya menerima 55 jenazah kasus covid-19, sepuluh jenazah di antaranya telah dimakamkan. situs ini juga menjelaskan bahwa 90 persen kematian yang diterima oleh islamic international funeral services adalah karena virus corona. setelah video ini menyebar di media sosial, petugas islamic international funeral services yang berada dalam video itu kemudian membuat klarifikasi. tempo mendapatkan video klarifikasi tersebut yang diunggah oleh kanal abu ammar di youtube pada 7 april 2020.",
+            "tempo mendapatkan video klarifikasi tersebut yang diunggah oleh kanal abu ammar di youtube pada 7 april 2020. melalui bantuan direktur tempo institute, qaris tajudin, yang merupakan lulusan universitas al-azhar mesir dan bisa berbahasa arab, diketahui bahwa pria dalam video itu menjelaskan bahwa jenazah-jenazah tersebut meninggal bukan karena covid-19, tetapi karena sebab lain. menurut pria itu, pasien yang meninggal karena covid-19 diletakkan dalam peti tertutup dan dikuburkan langsung oleh rumah sakit tanpa melalui islamic international funeral services. jenazah diurus di rumah sakit, dilakukan tayamum, lalu langsung ke pemakaman. tempo pun sempat mengirimkan pesan ke islamic international funeral services lewat facebook. salah satu admin menjawab bahwa video yang viral itu diambil dan diedarkan ke media sosial tanpa kesepakatan. \"maaf, kami tidak dapat mengomentari video itu. itu diambil tanpa persetujuan kami dan kami menghargai privasi saudara-saudari muslim kami,\" katanya.",
+            "\"maaf, kami tidak dapat mengomentari video itu. itu diambil tanpa persetujuan kami dan kami menghargai privasi saudara-saudari muslim kami,\" katanya. pada 13 april 2020, dilansir dari bloomberg, new york menjadi pusat yang terdampak parah dari wabah covid-19 di amerika. departemen kesehatan setempat menjelaskan bahwa hari minggu kemarin, 12 april 2020, merupakan hari keenam berturut-turut di mana kematian mencapai lebih dari 700 orang. hingga kini, total kematian di new york telah mencapai 9.385 orang dengan jumlah yang terinfeksi mencapai 188.694 orang, dikutip dari ny daily news. tingginya kematian akibat covid-19 memang menyebabkan rumah duka kewalahan melayani permintaan untuk pemakaman dan pembakaran jenazah. \"setiap lingkungan, kelompok etnis, kelompok agama, mereka semua dibanjiri jenazah,\" kata john darienzo, pengelola rumah duka brooklyn dan presiden asosiasi direktur pemakaman metropolitan di new york. \"ini yang terburuk yang pernah kulihat.\""
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "original_id": 1798,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 1798
+            },
+            {
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 1798,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "original_id": 1798
+            },
+            {
+                "original_id": 1798,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 6,
+                "original_id": 1798,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 7,
+                "picture2_path": [
+                    "1798_picture2.png"
+                ],
+                "original_id": 1798,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-04-16\n\n\n<claim>\nKlaim Teks: ini adalah kiriman video mengenai betapa dahsyatnya wabah covid-19 di amerika.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Nesya Zahra yang memuat klaim mengenai keparahan wabah COVID-19 di Amerika Serikat. Unggahan tersebut menyertakan narasi emosional yang mendeskripsikan kondisi jenazah Muslim yang menumpuk di Brooklyn dan menyerukan agar masyarakat tidak menganggap enteng virus tersebut. Teks utama dalam unggahan tersebut berbunyi: \"Ini kiriman video betapa dahsyatnya wabah covid 19 di Amerika.\"\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari artikel berita yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Judul artikel yang tertera adalah \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bagian bawah, terdapat label verifikasi \"SEBAGIAN BENAR\" dengan keterangan bahwa berdasarkan sumber publik yang dapat diakses, sebagian pernyataan tersebut benar.\nPotongan Teks Bukti 1:\n    <chunk id='1.7'>\"maaf, kami tidak dapat mengomentari video itu. itu diambil tanpa persetujuan kami dan kami menghargai privasi saudara-saudari muslim kami,\" katanya. pada 13 april 2020, dilansir dari bloomberg, new york menjadi pusat yang terdampak parah dari wabah covid-19 di amerika. departemen kesehatan setempat menjelaskan bahwa hari minggu kemarin, 12 april 2020, merupakan hari keenam berturut-turut di mana kematian mencapai lebih dari 700 orang. hingga kini, total kematian di new york telah mencapai 9.385 orang dengan jumlah yang terinfeksi mencapai 188.694 orang, dikutip dari ny daily news. tingginya kematian akibat covid-19 memang menyebabkan rumah duka kewalahan melayani permintaan untuk pemakaman dan pembakaran jenazah. \"setiap lingkungan, kelompok etnis, kelompok agama, mereka semua dibanjiri jenazah,\" kata john darienzo, pengelola rumah duka brooklyn dan presiden asosiasi direktur pemakaman metropolitan di new york. \"ini yang terburuk yang pernah kulihat.\"</chunk>\n    <chunk id='1.5'>dalam artikelnya, youm7.com menjelaskan bahwa video itu direkam oleh bakr mansour, warga yordania, yang memantau jumlah kematian akibat covid-19 pada kalangan muslim di amerika. saat video itu diambil, salah satu staf biro pemakaman mengatakan bahwa kantornya menerima 55 jenazah kasus covid-19, sepuluh jenazah di antaranya telah dimakamkan. situs ini juga menjelaskan bahwa 90 persen kematian yang diterima oleh islamic international funeral services adalah karena virus corona. setelah video ini menyebar di media sosial, petugas islamic international funeral services yang berada dalam video itu kemudian membuat klarifikasi. tempo mendapatkan video klarifikasi tersebut yang diunggah oleh kanal abu ammar di youtube pada 7 april 2020.</chunk>\n    <chunk id='1.1'>passage: pada 15 april 2020, adi syafitrah mengungkapkan bahwa video yang beredar mengenai jenazah tidak menunjukkan bahwa mereka meninggal karena terinfeksi virus corona covid-19, melainkan karena sebab lain. jenazah kasus covid-19 di sana akan dimasukkan ke dalam peti tertutup dan dimakamkan langsung oleh rumah sakit. akun facebook nesya zahra mengunggah sebuah video dengan narasi sebagai berikut: \"kiriman video betapa dahsyatnya wabah covid-19 di amerika. video ini dari murid saya yang tinggal di amerika, yang diliput di brooklyn, untuk mengingatkan semua agar tidak menganggap enteng virus covid-19 ini. mayat-mayat muslim diserahkan ke komunitas arab untuk dimakamkan karena pemerintah setempat sudah kewalahan. komunitas ini menerima mayat puluhan orang per hari, kurang lebih 55 orang. jenazah-jenazah itu digeletakkan begitu saja di ruang kantor, menunggu antre untuk dimakamkan. jadi, tolong sahabat-sahabat di tanah air, jangan anggap enteng virus covid-19 ini.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan video di platform media sosial Facebook yang diunggah oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks klaim mengenai \"demo di Amerika\" di masa pandemi COVID-19 dan menyertakan tagar #ChinaVirusKonspirasi. Di bagian bawah video terdapat stiker verifikasi dari MAFINDO bertuliskan \"TURN BACK HOAX\".\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: 28 juni 2020. adi syafitrah. video yang beredar bukanlah demonstrasi di amerika serikat. video tersebut adalah rekaman ribuan orang di iran yang menghadiri prosesi pemakaman pemimpin militer qasem soleimani pada bulan januari 2020. akun alexandra di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"demonstrasi di amerika saat ini di masa pandemi covid-19. jika dalam satu minggu mayat bergelimpangan di amerika, berarti benar virus corona itu ganas dan nyata. tapi apabila tidak terjadi apa-apa, berarti silakan pikirkan sendiri.\" sumber penjelasan berdasarkan hasil penelusuran tim periksa fakta afp menyatakan bahwa klaim bahwa video pemandangan udara orang-orang berkumpul di jalanan yang diunggah sebagai demonstrasi di amerika serikat adalah klaim yang salah. peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar dari artikel berita daring yang diterbitkan pada Jumat, 7 Februari 2020 pukul 14:37 WIB, dengan judul \"[Fakta atau Hoaks] Benarkah Ini Foto Penemuan Kontainer Biohazard di Konsulat Jenderal Amerika di Wuhan?\". Artikel tersebut menyertakan label verifikasi dari International Fact-Checking Network (IFCN) dan menampilkan hasil pemeriksaan fakta dengan status \"KELIRU\", yang menyatakan bahwa \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: jumat, 7 februari 2020, 14:37 wib. foto yang diklaim sebagai foto kontainer biohazard yang ditemukan terkubur di konsulat jenderal amerika serikat di wuhan, cina, beredar di media sosial. foto ini menyebar di tengah mewabahnya virus corona baru bernama 2019-ncov yang pertama kali dilaporkan di wuhan pada desember 2019. di facebook, foto tersebut dibagikan oleh akun petrus pada 6 februari 2020. foto itu terdapat dalam gambar tangkapan layar yang menyerupai sebuah berita berbahasa inggris dengan narasi bahwa cina menuntut penjelasan amerika soal temuan kontainer biohazard di konsulat jenderal mereka di wuhan. berita mengenai kontainer berlabel biohazard tersebut diklaim berasal dari kantor berita cina, xinhua. kotak-kotak itu disebut terbungkus dua lapisan terpal dan dikubur di halaman belakang konsulat jenderal amerika di wuhan. saat ini, isinya sedang dipelajari oleh ahli biologi militer cina.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

@@ -1,0 +1,169 @@
+{
+    "id": 407,
+    "date": "2019-11-22",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: jokowi menilai positif usulan jabatan presiden tiga periode sebagai hal yang sangat baik.\n\nKonten Klaim: laman daring merdeka indonesia menayangkan artikel berjudul \"jokowi: nilai positif jabatan presiden diusulkan tiga periode sangat bagus\". judul artikel tersebut menunjukkan bahwa ada komentar dari presiden republik indonesia joko widodo terhadap wacana penambahan periode kepemimpinan jabatan presiden indonesia.",
+    "claim_image_caption": "",
+    "explanation": "Klaim yang menyatakan bahwa Presiden Joko Widodo menilai positif usulan tiga periode adalah tidak benar karena bukti menunjukkan bahwa pernyataan tersebut sebenarnya berasal dari pengamat Suhendra Hadikuntono, bukan dari Presiden Jokowi, dan artikel yang dijadikan rujukan telah memelintir sumber asli dengan mengaitkan komentar Suhendra kepada Jokowi.",
+    "retrieved_original_ids": [
+        407
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 407,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 22 november 2019, muhammad khairil menyatakan bahwa tidak ada pernyataan presiden ri joko widodo dalam artikel yang dimuat di merdekaind.blogspot.com. artikel tersebut menyadur dari pemberitaan lain yang memuat pernyataan pengamat intelijen, suhendra hadikuntono, terkait wacana amandemen undang-undang dasar (uud) 1945. sumber dari laman daring archive menunjukkan narasi artikel di merdekaind.blogspot.com dengan judul \"jokowi nilai positif jabatan presiden diusulkan tiga periode\". judul artikel itu menunjukkan bahwa ada komentar presiden ri joko widodo terhadap wacana penambahan periode kepemimpinan jabatan presiden indonesia. berdasarkan hasil penelusuran, diketahui bahwa artikel tersebut menyadur pemberitaan mengenai komentar suhendra hadikuntono terkait wacana amandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn)."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "suhendra dalam artikel tersebut memang memberikan masukan kepada majelis permusyawaratan rakyat (mpr) untuk sekalian mengamandemen pasal 7 uud 1945 agar presiden dan wakil presiden bisa menjabat tiga periode. berikut kutipan pemberitaannya yang tayang di media daring detik.com dan rri.co.id: \"suhendra usulkan jabatan presiden tiga periode di tengah wacana mpr hendak mengamandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn). tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr sekalian mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode. tanpa kesinambungan kepemimpinan, presiden jokowi lima tahun lagi setelah 2024, saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana."
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "\"usulan saya ini sudah saya perhitungkan dengan cermat, dengan analisis intelijen dan pertimbangan strategis lain demi kepentingan yang lebih besar untuk bangsa dan negara ini. saya meyakini sosok jokowi merupakan figur pemersatu yang mampu merekatkan keberagaman indonesia dalam sabuk nusantara,\" kata suhendra yang juga pendiri dan ceo hadikuntono institute, sebuah lembaga kajian tentang intelijen militer dan spiritual. usulan dari tokoh nasional ini sangat menarik untuk disimak dan ditindaklanjuti oleh semua pemangku kepentingan di negeri ini dengan pertimbangan demi kepentingan rakyat. tidak ada salahnya usulan tersebut dilaksanakan. isi artikel tersebut jelas sekali langsung disadur ke dalam laman merdekaind.blogspot.com tanpa ada perubahan pada artikel aslinya. tidak ada pernyataan dari presiden joko widodo. oleh sebab itu, judul pada laman merdekaind.blogspot.com telah memelintir artikel asli dengan mengubah judulnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 407,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode. \"saya meyakini usulan saya ini akan didukung oleh mayoritas rakyat indonesia. kalau rakyat menghendaki, apa salahnya mpr sebagai pemegang amanah rakyat mengimplementasikan kehendak rakyat?\" tanyanya. selain alasan implementasi visi, misi, dan program kerja, usulan agar presiden dan wakil presiden dapat menjabat tiga periode menurut suhendra juga dilatari meningkatnya usia harapan hidup manusia indonesia. \"kalau ada presiden dan wakil presiden yang kinerjanya bagus dan masih dipercaya masyarakat, alangkah sayangnya bila harus pensiun muda,\" paparnya. suhendra juga membantah bahwa usulannya itu akan mematikan demokrasi dan regenerasi. \"kalau ada pemimpin yang bagus, kenapa tidak diberi kesempatan? toh yang akan memilih juga rakyat. kalau memang tidak bagus, jangan dipilih lagi. ini cukup demokratis,\" tukasnya."
+                },
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: **hoegeng awards 2025: usulkan polisi teladan di sekitarmu** di tengah wacana mpr yang hendak mengamandemen undang-undang dasar (uud) 1945 untuk memasukkan garis-garis besar haluan negara (gbhn), tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr juga mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode tanpa kesinambungan kepemimpinan. \"presiden jokowi akan menjabat lima tahun lagi setelah 2024. saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana. jadi, saya mengusulkan agar mpr mempertimbangkan untuk mengamandemen uud 1945, khususnya agar presiden bisa menjabat tiga periode,\" jelas suhendra, yang juga penggagas sabuk nusantara, dalam keterangan tertulis pada selasa, 12 november 2019. suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "c8cca10a-e429-4ee7-99f2-df71b8680ed6",
+            "d269ab28-da0d-4bd1-8bb4-2f71dd121b56",
+            "9df500cf-3485-41f1-b864-b0321cc7d2f7",
+            "ed48cab0-454c-4647-bd85-38f2a9292657",
+            "b3ac3bfb-f83e-4297-8ebb-7b3940a14b38",
+            "c7529298-37ed-408d-8fb2-73886c66e83c",
+            "5fc1aee9-0ef6-4b3f-b7ae-a77d4dcfffa6",
+            "d1441793-9fbf-477a-8b31-8eac44960c77",
+            "fa5a3ff6-791e-40b0-a293-0a905be76f7e",
+            "ad838192-4414-4a36-a624-54442511847d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: **hoegeng awards 2025: usulkan polisi teladan di sekitarmu** di tengah wacana mpr yang hendak mengamandemen undang-undang dasar (uud) 1945 untuk memasukkan garis-garis besar haluan negara (gbhn), tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr juga mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode tanpa kesinambungan kepemimpinan. \"presiden jokowi akan menjabat lima tahun lagi setelah 2024. saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana. jadi, saya mengusulkan agar mpr mempertimbangkan untuk mengamandemen uud 1945, khususnya agar presiden bisa menjabat tiga periode,\" jelas suhendra, yang juga penggagas sabuk nusantara, dalam keterangan tertulis pada selasa, 12 november 2019. suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode.",
+            "suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode. \"saya meyakini usulan saya ini akan didukung oleh mayoritas rakyat indonesia. kalau rakyat menghendaki, apa salahnya mpr sebagai pemegang amanah rakyat mengimplementasikan kehendak rakyat?\" tanyanya. selain alasan implementasi visi, misi, dan program kerja, usulan agar presiden dan wakil presiden dapat menjabat tiga periode menurut suhendra juga dilatari meningkatnya usia harapan hidup manusia indonesia. \"kalau ada presiden dan wakil presiden yang kinerjanya bagus dan masih dipercaya masyarakat, alangkah sayangnya bila harus pensiun muda,\" paparnya. suhendra juga membantah bahwa usulannya itu akan mematikan demokrasi dan regenerasi. \"kalau ada pemimpin yang bagus, kenapa tidak diberi kesempatan? toh yang akan memilih juga rakyat. kalau memang tidak bagus, jangan dipilih lagi. ini cukup demokratis,\" tukasnya.",
+            "\"kalau ada pemimpin yang bagus, kenapa tidak diberi kesempatan? toh yang akan memilih juga rakyat. kalau memang tidak bagus, jangan dipilih lagi. ini cukup demokratis,\" tukasnya. setelah pasal 7 uud 1945 selesai diamandemen, lanjut suhendra, dewan perwakilan rakyat (dpr) perlu merevisi pasal 169 huruf n uu no. 7 tahun 2017 tentang pemilu. pasal tersebut menyatakan syarat menjadi presiden dan wakil presiden adalah belum pernah menjabat di posisi itu selama dua kali masa jabatan untuk jabatan yang sama. \"usulan saya ini sudah saya perhitungkan dengan cermat, dengan analisis intelijen dan pertimbangan strategis lain demi kepentingan yang lebih besar untuk bangsa dan negara ini. saya meyakini sosok jokowi merupakan figur pemersatu yang mampu merekatkan keberagaman indonesia dalam sabuk nusantara,\" kata suhendra, yang juga pendiri dan ceo hadikuntonos institute, sebuah lembaga kajian tentang intelijen, militer, dan spiritual.",
+            "usulan dari tokoh nasional ini sangat menarik untuk disimak dan ditindaklanjuti oleh semua pemangku kepentingan di negeri ini dengan pertimbangan demi kepentingan rakyat. tidak ada salahnya usulan tersebut dilaksanakan.",
+            "passage: pada 22 november 2019, muhammad khairil menyatakan bahwa tidak ada pernyataan presiden ri joko widodo dalam artikel yang dimuat di merdekaind.blogspot.com. artikel tersebut menyadur dari pemberitaan lain yang memuat pernyataan pengamat intelijen, suhendra hadikuntono, terkait wacana amandemen undang-undang dasar (uud) 1945. sumber dari laman daring archive menunjukkan narasi artikel di merdekaind.blogspot.com dengan judul \"jokowi nilai positif jabatan presiden diusulkan tiga periode\". judul artikel itu menunjukkan bahwa ada komentar presiden ri joko widodo terhadap wacana penambahan periode kepemimpinan jabatan presiden indonesia. berdasarkan hasil penelusuran, diketahui bahwa artikel tersebut menyadur pemberitaan mengenai komentar suhendra hadikuntono terkait wacana amandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn).",
+            "suhendra dalam artikel tersebut memang memberikan masukan kepada majelis permusyawaratan rakyat (mpr) untuk sekalian mengamandemen pasal 7 uud 1945 agar presiden dan wakil presiden bisa menjabat tiga periode. berikut kutipan pemberitaannya yang tayang di media daring detik.com dan rri.co.id: \"suhendra usulkan jabatan presiden tiga periode di tengah wacana mpr hendak mengamandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn). tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr sekalian mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode. tanpa kesinambungan kepemimpinan, presiden jokowi lima tahun lagi setelah 2024, saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana.",
+            "jadi, saya mengusulkan agar mpr mempertimbangkan untuk mengamandemen uud 1945, khususnya agar presiden bisa menjabat tiga periode,\" jelas suhendra yang juga penggagas sabuk nusantara dalam keterangan tertulis pada selasa, 12 november 2019. senyampang mpr sedang mewacanakan amandemen konstitusi untuk memasukkan gbhn, suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode. \"saya meyakini usulan saya ini akan didukung oleh mayoritas rakyat indonesia. kalau rakyat menghendaki, apa salahnya mpr sebagai pemegang amanah rakyat mengimplementasikan kehendak rakyat?\" tanya suhendra. selain alasan implementasi visi, misi, dan program kerja, usulan agar presiden dan wakil presiden dapat menjabat tiga periode menurut suhendra juga dilatari meningkatnya usia harapan hidup manusia indonesia.",
+            "\"kalau ada presiden dan wakil presiden yang kinerjanya bagus dan masih dipercaya masyarakat, alangkah sayangnya bila harus pensiun muda,\" paparnya. suhendra juga membantah bahwa usulannya itu akan mematikan demokrasi dan regenerasi. \"kalau ada pemimpin bagus, kenapa tidak diberi kesempatan? toh yang akan memilih juga rakyat. kalau memang tidak bagus, jangan dipilih lagi. ini cukup demokratis,\" tukasnya. setelah pasal 7 uud 1945 selesai diamandemen, lanjut suhendra, dewan perwakilan rakyat (dpr) perlu merevisi pasal 169 huruf n uu no. 7 tahun 2017 tentang pemilu. pasal tersebut menyatakan syarat menjadi presiden dan wakil presiden adalah belum pernah menjabat di posisi itu selama dua kali masa jabatan untuk jabatan yang sama. \"usulan saya ini sudah saya perhitungkan dengan cermat, dengan analisis intelijen dan pertimbangan strategis lain demi kepentingan yang lebih besar untuk bangsa dan negara ini.",
+            "\"usulan saya ini sudah saya perhitungkan dengan cermat, dengan analisis intelijen dan pertimbangan strategis lain demi kepentingan yang lebih besar untuk bangsa dan negara ini. saya meyakini sosok jokowi merupakan figur pemersatu yang mampu merekatkan keberagaman indonesia dalam sabuk nusantara,\" kata suhendra yang juga pendiri dan ceo hadikuntono institute, sebuah lembaga kajian tentang intelijen militer dan spiritual. usulan dari tokoh nasional ini sangat menarik untuk disimak dan ditindaklanjuti oleh semua pemangku kepentingan di negeri ini dengan pertimbangan demi kepentingan rakyat. tidak ada salahnya usulan tersebut dilaksanakan. isi artikel tersebut jelas sekali langsung disadur ke dalam laman merdekaind.blogspot.com tanpa ada perubahan pada artikel aslinya. tidak ada pernyataan dari presiden joko widodo. oleh sebab itu, judul pada laman merdekaind.blogspot.com telah memelintir artikel asli dengan mengubah judulnya.",
+            "tidak ada pernyataan dari presiden joko widodo. oleh sebab itu, judul pada laman merdekaind.blogspot.com telah memelintir artikel asli dengan mengubah judulnya. judul yang telah dipelintir tersebut menunjukkan seolah-olah presiden jokowi memberikan pernyataan. berdasarkan hal tersebut, dapat disimpulkan bahwa konten laman merdekaind.blogspot.com merupakan hasil pelintiran atau penyesatan yang terdapat pada judulnya. konten tersebut masuk ke dalam kategori misleading content atau konten yang menyesatkan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 407,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "original_id": 407,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 407,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "original_id": 407,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "original_id": 407
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 407,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "original_id": 407,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "original_id": 407
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 407,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 407,
+                "chunk_id": 6,
+                "picture2_path": [
+                    "407_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-11-22\n\n\n<claim>\nKlaim Teks: jokowi menilai positif usulan jabatan presiden tiga periode sebagai hal yang sangat baik.\n\nKonten Klaim: laman daring merdeka indonesia menayangkan artikel berjudul \"jokowi: nilai positif jabatan presiden diusulkan tiga periode sangat bagus\". judul artikel tersebut menunjukkan bahwa ada komentar dari presiden republik indonesia joko widodo terhadap wacana penambahan periode kepemimpinan jabatan presiden indonesia.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: pada 22 november 2019, muhammad khairil menyatakan bahwa tidak ada pernyataan presiden ri joko widodo dalam artikel yang dimuat di merdekaind.blogspot.com. artikel tersebut menyadur dari pemberitaan lain yang memuat pernyataan pengamat intelijen, suhendra hadikuntono, terkait wacana amandemen undang-undang dasar (uud) 1945. sumber dari laman daring archive menunjukkan narasi artikel di merdekaind.blogspot.com dengan judul \"jokowi nilai positif jabatan presiden diusulkan tiga periode\". judul artikel itu menunjukkan bahwa ada komentar presiden ri joko widodo terhadap wacana penambahan periode kepemimpinan jabatan presiden indonesia. berdasarkan hasil penelusuran, diketahui bahwa artikel tersebut menyadur pemberitaan mengenai komentar suhendra hadikuntono terkait wacana amandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn).\n[1.2] suhendra dalam artikel tersebut memang memberikan masukan kepada majelis permusyawaratan rakyat (mpr) untuk sekalian mengamandemen pasal 7 uud 1945 agar presiden dan wakil presiden bisa menjabat tiga periode. berikut kutipan pemberitaannya yang tayang di media daring detik.com dan rri.co.id: \"suhendra usulkan jabatan presiden tiga periode di tengah wacana mpr hendak mengamandemen uud 1945 untuk memasukkan garis-garis besar haluan negara (gbhn). tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr sekalian mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode. tanpa kesinambungan kepemimpinan, presiden jokowi lima tahun lagi setelah 2024, saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana.\n[1.5] \"usulan saya ini sudah saya perhitungkan dengan cermat, dengan analisis intelijen dan pertimbangan strategis lain demi kepentingan yang lebih besar untuk bangsa dan negara ini. saya meyakini sosok jokowi merupakan figur pemersatu yang mampu merekatkan keberagaman indonesia dalam sabuk nusantara,\" kata suhendra yang juga pendiri dan ceo hadikuntono institute, sebuah lembaga kajian tentang intelijen militer dan spiritual. usulan dari tokoh nasional ini sangat menarik untuk disimak dan ditindaklanjuti oleh semua pemangku kepentingan di negeri ini dengan pertimbangan demi kepentingan rakyat. tidak ada salahnya usulan tersebut dilaksanakan. isi artikel tersebut jelas sekali langsung disadur ke dalam laman merdekaind.blogspot.com tanpa ada perubahan pada artikel aslinya. tidak ada pernyataan dari presiden joko widodo. oleh sebab itu, judul pada laman merdekaind.blogspot.com telah memelintir artikel asli dengan mengubah judulnya.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.2] suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode. \"saya meyakini usulan saya ini akan didukung oleh mayoritas rakyat indonesia. kalau rakyat menghendaki, apa salahnya mpr sebagai pemegang amanah rakyat mengimplementasikan kehendak rakyat?\" tanyanya. selain alasan implementasi visi, misi, dan program kerja, usulan agar presiden dan wakil presiden dapat menjabat tiga periode menurut suhendra juga dilatari meningkatnya usia harapan hidup manusia indonesia. \"kalau ada presiden dan wakil presiden yang kinerjanya bagus dan masih dipercaya masyarakat, alangkah sayangnya bila harus pensiun muda,\" paparnya. suhendra juga membantah bahwa usulannya itu akan mematikan demokrasi dan regenerasi. \"kalau ada pemimpin yang bagus, kenapa tidak diberi kesempatan? toh yang akan memilih juga rakyat. kalau memang tidak bagus, jangan dipilih lagi. ini cukup demokratis,\" tukasnya.\n[2.1] passage: **hoegeng awards 2025: usulkan polisi teladan di sekitarmu** di tengah wacana mpr yang hendak mengamandemen undang-undang dasar (uud) 1945 untuk memasukkan garis-garis besar haluan negara (gbhn), tokoh nasional yang juga pengamat intelijen, suhendra hadikuntono, mengusulkan agar mpr juga mengamandemen pasal 7 uud 1945 supaya presiden dan wakil presiden bisa menjabat tiga periode tanpa kesinambungan kepemimpinan. \"presiden jokowi akan menjabat lima tahun lagi setelah 2024. saya khawatir berbagai proyek strategis nasional, salah satunya pemindahan ibu kota negara, tidak akan berjalan sesuai rencana. jadi, saya mengusulkan agar mpr mempertimbangkan untuk mengamandemen uud 1945, khususnya agar presiden bisa menjabat tiga periode,\" jelas suhendra, yang juga penggagas sabuk nusantara, dalam keterangan tertulis pada selasa, 12 november 2019. suhendra mengusulkan agar pasal 7 uud 1945 juga diamandemen agar presiden dan wakil presiden bisa menjabat tiga periode.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

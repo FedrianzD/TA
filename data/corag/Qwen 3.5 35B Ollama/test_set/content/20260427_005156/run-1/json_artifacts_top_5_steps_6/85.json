@@ -1,0 +1,134 @@
+{
+    "id": 85,
+    "date": "2018-09-01",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: pendidikan agama akan dihapus.\n\nKonten Klaim: selamat tinggal sejarah islam yang megah. meskipun pendidikan agama masih ada, banyak pelajar yang tingkah lakunya sudah melampaui batas. apalagi jika pendidikan agama dihapus, akan jadi apa anak-anak kita nanti?",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Sugianto Jaya yang memuat teks panjang berisi kekhawatiran mengenai pendidikan agama di sekolah. Unggahan tersebut menyertakan gambar poster merah dengan teks putih yang menyatakan bahwa umat Islam mengutuk keras rencana penghapusan pendidikan agama. Teks utama pada poster tersebut berbunyi: \"KAMI UMMAT ISLAM, MENGUTUK SEKERA S KERASNYA, AKAN DI HAPUS KANNYA PENDIDIKAN AGAMA,\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa pendidikan agama akan dihapus telah dibantah secara langsung oleh bukti yang menyatakan bahwa tidak ada rencana resmi untuk menghapusnya dan klaim tersebut adalah hoax yang telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan.",
+    "QA_pairs": [
+        {
+            "question": "Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?",
+            "answer": "Tidak ada rencana resmi untuk menghapuskan pendidikan agama di sekolah; klaim tersebut adalah hoax yang tidak benar dan telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan sebagai kesalahpahaman terhadap Permendikbud Nomor 23 Tahun 2017 yang justru memungkinkan pembelajaran agama di luar kelas."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            52,
+            85
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 52,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/52_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web PWMU.CO pada tanggal 14 September 2017. Judul artikel tersebut menyatakan \"Viral SMAN 1 Maumere Larang Siswi Berjilbab, Kemdikbud: Keliru Tafsirkan Permendikbud Seragam Sekolah\". Isi teks di bawah judul mengutip pernyataan bahwa SMA Negeri 1 Maumere, Kabupaten Sikka, Nusa Tenggara Timur (NTT) melarang siswi kelas X, Fatimah Azzahra, untuk mengenakan jilbab.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: belum selesai pro dan kontra kebijakan sekolah selama lima hari dalam sepekan, kini muncul wacana baru dari kementerian pendidikan dan kebudayaan. wacana tersebut adalah tentang penghapusan mata pelajaran pendidikan agama. kabar tersebut sudah menjadi bahan perbincangan di masyarakat. kementerian yang dipimpin oleh muhadjir effendy tersebut langsung memberikan konfirmasi kepada republika. muhadjir effendy menegaskan bahwa wacana penghapusan pelajaran pendidikan agama itu tidaklah tepat. yang terjadi sebenarnya, kata dia, adalah tentang teknis pembelajaran pendidikan agama di luar dan di dalam kelas. artinya, sekolah boleh mengajak siswa untuk belajar agama di rumah ibadah atau mendatangkan guru madrasah ke sekolah. dengan kata lain, apabila siswa sudah memperoleh pelajaran agama di luar kelas, pelajaran tersebut nantinya secara otomatis akan dikonversi di dalam kelas untuk melengkapi ilmu yang sudah ada."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "dengan kata lain, apabila siswa sudah memperoleh pelajaran agama di luar kelas, pelajaran tersebut nantinya secara otomatis akan dikonversi di dalam kelas untuk melengkapi ilmu yang sudah ada. menurut dia, teknis pembelajaran di luar kelas juga akan disesuaikan dengan kurikulum yang ada. kebijakan pendidikan agama di luar kelas ini sebenarnya sejalan dengan regulasi baru tentang sekolah lima hari sepekan. kemendikbud sebenarnya ingin menekankan bahwa penerapan kebijakan sekolah lima hari sepekan atau delapan jam per hari nantinya akan berisikan pembelajaran di dalam dan di luar sekolah. jadi, murid tidak hanya belajar di kelas, namun untuk pendidikan agama, mereka bisa belajar di madrasah diniyah, masjid, pura, atau gereja."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "jadi, murid tidak hanya belajar di kelas, namun untuk pendidikan agama, mereka bisa belajar di madrasah diniyah, masjid, pura, atau gereja. konteks pernyataan mendikbud muhadjir effendy ini merujuk pada peraturan menteri pendidikan dan kebudayaan (permendikbud) nomor 23 tahun 2017 yang isinya menyatakan bahwa sekolah bisa bekerja sama dengan lembaga pendidikan yang menyelenggarakan pendidikan karakter yang sesuai dengan nilai karakter utama religiusitas atau keagamaan siswanya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 85,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/85_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada tanggal 14 Juni 2017 pukul 11:11 WIB. Judul artikel tersebut adalah \"Hoaxbuster: Tidak Benar Mata Pelajaran Agama Dihapus\", yang disertai dengan label peringatan \"HOAX! TIDAK BENAR PELAJARAN AGAMA DIHAPUS\" di samping gambar sampul buku pelajaran. Isi teks di bawah judul mengutip kabar yang beredar di media sosial mengenai kebijakan Kemendikbud yang menghapus mata pelajaran agama.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: konteks pernyataan mendikbud muhadjir effendy mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017 yang diperbarui pada 14 juni 2017. kementerian pendidikan dan kebudayaan mengklarifikasi pemberitaan mengenai adanya rencana penghapusan pendidikan agama seiring dengan diterapkannya kebijakan sekolah selama 8 jam sehari dan lima hari dalam sepekan. judul pemberitaan tersebut tidak tepat karena ada konteks yang terlepas dari pernyataan mendikbud usai rapat kerja dengan komisi x, kata kepala biro komunikasi dan layanan masyarakat kemendikbud, ari santoso, seperti dikutip dari antara, rabu, 14 juni 2017. ia mengatakan bahwa upaya meniadakan pendidikan agama tidak ada dalam agenda reformasi sekolah sesuai dengan arahan menteri pendidikan dan kebudayaan muhadjir effendy. menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017. permendikbud tersebut mengamanatkan bahwa sekolah dapat bekerja sama dengan lembaga pendidikan yang menyelenggarakan pendidikan karakter yang sesuai dengan nilai-nilai karakter utama, yaitu religiusitas atau keagamaan."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: pendidikan agama akan dihapus.\n\nKonten Klaim: selamat tinggal sejarah islam yang megah. meskipun pendidikan agama masih ada, banyak pelajar yang tingkah lakunya sudah melampaui batas. apalagi jika pendidikan agama dihapus, akan jadi apa anak-anak kita nanti?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Sugianto Jaya yang memuat teks panjang berisi kekhawatiran mengenai pendidikan agama di sekolah. Unggahan tersebut menyertakan gambar poster merah dengan teks putih yang menyatakan bahwa umat Islam mengutuk keras rencana penghapusan pendidikan agama. Teks utama pada poster tersebut berbunyi: \"KAMI UMMAT ISLAM, MENGUTUK SEKERA S KERASNYA, AKAN DI HAPUS KANNYA PENDIDIKAN AGAMA,\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-01\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web PWMU.CO pada tanggal 14 September 2017. Judul artikel tersebut menyatakan \"Viral SMAN 1 Maumere Larang Siswi Berjilbab, Kemdikbud: Keliru Tafsirkan Permendikbud Seragam Sekolah\". Isi teks di bawah judul mengutip pernyataan bahwa SMA Negeri 1 Maumere, Kabupaten Sikka, Nusa Tenggara Timur (NTT) melarang siswi kelas X, Fatimah Azzahra, untuk mengenakan jilbab.\n  <text_chunks>\n    <chunk id='1.1'>passage: belum selesai pro dan kontra kebijakan sekolah selama lima hari dalam sepekan, kini muncul wacana baru dari kementerian pendidikan dan kebudayaan. wacana tersebut adalah tentang penghapusan mata pelajaran pendidikan agama. kabar tersebut sudah menjadi bahan perbincangan di masyarakat. kementerian yang dipimpin oleh muhadjir effendy tersebut langsung memberikan konfirmasi kepada republika. muhadjir effendy menegaskan bahwa wacana penghapusan pelajaran pendidikan agama itu tidaklah tepat. yang terjadi sebenarnya, kata dia, adalah tentang teknis pembelajaran pendidikan agama di luar dan di dalam kelas. artinya, sekolah boleh mengajak siswa untuk belajar agama di rumah ibadah atau mendatangkan guru madrasah ke sekolah. dengan kata lain, apabila siswa sudah memperoleh pelajaran agama di luar kelas, pelajaran tersebut nantinya secara otomatis akan dikonversi di dalam kelas untuk melengkapi ilmu yang sudah ada.</chunk>\n    <chunk id='1.2'>dengan kata lain, apabila siswa sudah memperoleh pelajaran agama di luar kelas, pelajaran tersebut nantinya secara otomatis akan dikonversi di dalam kelas untuk melengkapi ilmu yang sudah ada. menurut dia, teknis pembelajaran di luar kelas juga akan disesuaikan dengan kurikulum yang ada. kebijakan pendidikan agama di luar kelas ini sebenarnya sejalan dengan regulasi baru tentang sekolah lima hari sepekan. kemendikbud sebenarnya ingin menekankan bahwa penerapan kebijakan sekolah lima hari sepekan atau delapan jam per hari nantinya akan berisikan pembelajaran di dalam dan di luar sekolah. jadi, murid tidak hanya belajar di kelas, namun untuk pendidikan agama, mereka bisa belajar di madrasah diniyah, masjid, pura, atau gereja.</chunk>\n    <chunk id='1.3'>jadi, murid tidak hanya belajar di kelas, namun untuk pendidikan agama, mereka bisa belajar di madrasah diniyah, masjid, pura, atau gereja. konteks pernyataan mendikbud muhadjir effendy ini merujuk pada peraturan menteri pendidikan dan kebudayaan (permendikbud) nomor 23 tahun 2017 yang isinya menyatakan bahwa sekolah bisa bekerja sama dengan lembaga pendidikan yang menyelenggarakan pendidikan karakter yang sesuai dengan nilai karakter utama religiusitas atau keagamaan siswanya.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada tanggal 14 Juni 2017 pukul 11:11 WIB. Judul artikel tersebut adalah \"Hoaxbuster: Tidak Benar Mata Pelajaran Agama Dihapus\", yang disertai dengan label peringatan \"HOAX! TIDAK BENAR PELAJARAN AGAMA DIHAPUS\" di samping gambar sampul buku pelajaran. Isi teks di bawah judul mengutip kabar yang beredar di media sosial mengenai kebijakan Kemendikbud yang menghapus mata pelajaran agama.\n  <text_chunks>\n    <chunk id='2.1'>passage: konteks pernyataan mendikbud muhadjir effendy mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017 yang diperbarui pada 14 juni 2017. kementerian pendidikan dan kebudayaan mengklarifikasi pemberitaan mengenai adanya rencana penghapusan pendidikan agama seiring dengan diterapkannya kebijakan sekolah selama 8 jam sehari dan lima hari dalam sepekan. judul pemberitaan tersebut tidak tepat karena ada konteks yang terlepas dari pernyataan mendikbud usai rapat kerja dengan komisi x, kata kepala biro komunikasi dan layanan masyarakat kemendikbud, ari santoso, seperti dikutip dari antara, rabu, 14 juni 2017. ia mengatakan bahwa upaya meniadakan pendidikan agama tidak ada dalam agenda reformasi sekolah sesuai dengan arahan menteri pendidikan dan kebudayaan muhadjir effendy. menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017.</chunk>\n    <chunk id='2.2'>menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017. permendikbud tersebut mengamanatkan bahwa sekolah dapat bekerja sama dengan lembaga pendidikan yang menyelenggarakan pendidikan karakter yang sesuai dengan nilai-nilai karakter utama, yaitu religiusitas atau keagamaan.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak ada rencana resmi untuk menghapuskan pendidikan agama di sekolah; klaim tersebut adalah hoax yang tidak benar dan telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan sebagai kesalahpahaman terhadap Permendikbud Nomor 23 Tahun 2017 yang justru memungkinkan pembelajaran agama di luar kelas."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: pendidikan agama akan dihapus.\n\nKonten Klaim: selamat tinggal sejarah islam yang megah. meskipun pendidikan agama masih ada, banyak pelajar yang tingkah lakunya sudah melampaui batas. apalagi jika pendidikan agama dihapus, akan jadi apa anak-anak kita nanti?\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Sugianto Jaya yang memuat teks panjang berisi kekhawatiran mengenai pendidikan agama di sekolah. Unggahan tersebut menyertakan gambar poster merah dengan teks putih yang menyatakan bahwa umat Islam mengutuk keras rencana penghapusan pendidikan agama. Teks utama pada poster tersebut berbunyi: \"KAMI UMMAT ISLAM, MENGUTUK SEKERA S KERASNYA, AKAN DI HAPUS KANNYA PENDIDIKAN AGAMA,\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?', 'Tidak ada rencana resmi untuk menghapuskan pendidikan agama di sekolah; klaim tersebut adalah hoax yang tidak benar dan telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan sebagai kesalahpahaman terhadap Permendikbud Nomor 23 Tahun 2017 yang justru memungkinkan pembelajaran agama di luar kelas.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-01\n\n\n<claim>\nKlaim Teks: pendidikan agama akan dihapus.\n\nKonten Klaim: selamat tinggal sejarah islam yang megah. meskipun pendidikan agama masih ada, banyak pelajar yang tingkah lakunya sudah melampaui batas. apalagi jika pendidikan agama dihapus, akan jadi apa anak-anak kita nanti?\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Sugianto Jaya yang memuat teks panjang berisi kekhawatiran mengenai pendidikan agama di sekolah. Unggahan tersebut menyertakan gambar poster merah dengan teks putih yang menyatakan bahwa umat Islam mengutuk keras rencana penghapusan pendidikan agama. Teks utama pada poster tersebut berbunyi: \"KAMI UMMAT ISLAM, MENGUTUK SEKERA S KERASNYA, AKAN DI HAPUS KANNYA PENDIDIKAN AGAMA,\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ada rencana resmi untuk menghapuskan pendidikan agama di sekolah?\nAnswer 1: Tidak ada rencana resmi untuk menghapuskan pendidikan agama di sekolah; klaim tersebut adalah hoax yang tidak benar dan telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan sebagai kesalahpahaman terhadap Permendikbud Nomor 23 Tahun 2017 yang justru memungkinkan pembelajaran agama di luar kelas.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa pendidikan agama akan dihapus telah dibantah secara langsung oleh bukti yang menyatakan bahwa tidak ada rencana resmi untuk menghapusnya dan klaim tersebut adalah hoax yang telah diklarifikasi oleh Kementerian Pendidikan dan Kebudayaan."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "9083d784-a1cb-4643-ba39-2aecf65af948",
+            "c3dbc0c3-bcd4-4076-9c25-2cc96aab3aa1"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: konteks pernyataan mendikbud muhadjir effendy mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017 yang diperbarui pada 14 juni 2017. kementerian pendidikan dan kebudayaan mengklarifikasi pemberitaan mengenai adanya rencana penghapusan pendidikan agama seiring dengan diterapkannya kebijakan sekolah selama 8 jam sehari dan lima hari dalam sepekan. judul pemberitaan tersebut tidak tepat karena ada konteks yang terlepas dari pernyataan mendikbud usai rapat kerja dengan komisi x, kata kepala biro komunikasi dan layanan masyarakat kemendikbud, ari santoso, seperti dikutip dari antara, rabu, 14 juni 2017. ia mengatakan bahwa upaya meniadakan pendidikan agama tidak ada dalam agenda reformasi sekolah sesuai dengan arahan menteri pendidikan dan kebudayaan muhadjir effendy. menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017.",
+            "menurutnya, konteks pernyataan mendikbud kepada wartawan mengenai pendidikan agama merujuk pada permendikbud nomor 23 tahun 2017. permendikbud tersebut mengamanatkan bahwa sekolah dapat bekerja sama dengan lembaga pendidikan yang menyelenggarakan pendidikan karakter yang sesuai dengan nilai-nilai karakter utama, yaitu religiusitas atau keagamaan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 85,
+                "picture2_path": [
+                    "85_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "85_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 85
+            }
+        ]
+    },
+    "reasoning": null
+}

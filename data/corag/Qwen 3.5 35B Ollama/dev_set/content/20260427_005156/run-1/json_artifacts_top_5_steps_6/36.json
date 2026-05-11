@@ -1,0 +1,214 @@
+{
+    "id": 36,
+    "date": "2018-09-25",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini merupakan tangkapan layar sebuah unggahan Twitter yang menyajikan klaim mengenai sumber perpecahan dalam sebuah gerakan politik. Unggahan tersebut menampilkan kolase foto yang memuat simbol burung garuda dan adegan demonstrasi, serta menyertakan teks provokatif yang menyalahkan pihak tertentu atas konflik tersebut. Teks utama yang menjadi inti klaim dalam gambar tersebut berbunyi: \"Jadi inilah sumber perpecahan di dalam gera'an tiganti...\"",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada informasi mengenai penyebab perpecahan dalam gerakan 'Tiganti', sehingga klaim tersebut tidak dapat diverifikasi atau dibantah berdasarkan data yang diberikan.",
+    "QA_pairs": [
+        {
+            "question": "Apa penyebab perpecahan di dalam gerakan tiganti?",
+            "answer": "Berdasarkan bukti yang tersedia, tidak ada informasi mengenai penyebab perpecahan di dalam gerakan \"Tiganti\". Bukti yang ada hanya membahas perpecahan dalam organisasi Pesindo (karena perbedaan sikap terhadap PP dan Tan Malaka) serta konflik terkait Trisakti dan Ponpes Al-Zaytun, yang tidak terkait dengan gerakan \"Tiganti\"."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            608,
+            25,
+            3896
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 25,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/25_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017. Artikel tersebut berjudul \"Jejak Pesindo Dalam Revolusi\" dan memuat kutipan teks yang menyebutkan \"Peristiwa Madiun 1948\" serta \"Pesindo\" sebagai ormas pemuda terbesar di masanya. Di bagian bawah artikel, terdapat gambar ilustrasi buku atau poster dengan judul \"PESINDO PEMUDA SOSIALIS INDONESIA 1945-1950\" yang menampilkan foto hitam putih seorang pemuda mengibarkan bendera merah putih.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.19",
+                        "text": "ini memuncak pada bulan juli hingga agustus 1948. sayap kiri yang berubah nama menjadi front demokrasi rakyat (fdr) menjadi garda terdepan dalam pemogokan buruh perkebunan kapas dan pabrik-pabrik di delanggu. kemudian, pada 2 juli 1948, terjadi pembunuhan terhadap kolonel sutarto, komandan divisi iv panembahan senopati di surakarta. dari semua kejadian yang disebut sebagai tindakan provokasi itu, memuncak pada 18 september 1948, yang kita kenal sebagai peristiwa madiun. peristiwa ini menjadi titik awal kejatuhan pesindo. setelah peristiwa itu, tokoh-tokoh fdr dan pesindo ditangkap. musso tewas dalam sebuah penyergapan, sedangkan amir termasuk yang ditangkap dan akhirnya ditembak mati. bkpri menskors keanggotaan pesindo, meski kemudian ormas ini tidak menjadi organisasi terlarang. setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat."
+                    },
+                    {
+                        "chunk_id": "1.17",
+                        "text": "mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna. keputusan ini dianggap tepat karena sejalan dengan sikap politik pesindo yang mengusung stabilisasi pemerintahan melalui oposisi korektif dan konstruktif. perkembangan politik pada waktu itu membuat pp menentang segala bentuk perundingan dengan pihak belanda dan sekutunya. melihat hal ini, pesindo beranggapan tindakan pp itu tidak lagi sebagai hal yang konstruktif. pimpinan pesindo menyadari tindakan pp justru bisa menggoyahkan pemerintahan, sikap yang tidak sesuai dengan cita-cita politik pesindo. karena itu, tepatnya pada maret 1946, pesindo memutuskan pisah dengan pp. pesindo lantas menarik perwakilannya dari pp. setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis."
+                    },
+                    {
+                        "chunk_id": "1.18",
+                        "text": "setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis. norman mengatakan pesindo bernasib tragis setelah membaktikan diri sepenuhnya kepada republik. kemunduran nyata dialami ormas ini dimulai dari 1947 hingga 1948. ketika itu, pesindo yang berada di federasi politik sayap kiri mendukung kabinet amir sjarifuddin. pesindo ikut mengalami pukulan setelah amir sjarifuddin menandatangani perjanjian renville. ketika amir mundur dari kursi perdana menteri dan digantikan kabinet hatta, sayap kiri memilih menjadi oposisi pemerintahan hatta. pada era hatta, sayap kiri, khususnya pesindo, mengalami tekanan dari hatta dengan program reorganisasi rasionalisasi (rera), program yang memicu ketegangan. ini memuncak pada bulan juli hingga agustus 1948."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 608,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/608_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1). Tangkapan layar di sebelah kiri memperlihatkan sebuah postingan yang diterbitkan pada 11 Mei 2019 pukul 04:25 AM, yang berisi teks \"Mahasiswa trisakti dan jayabaya sudah mulai jalan td malam..tdk diliput oleh tv\" dan hashtag \"#RakyatTahuKalianCurang\". Tangkapan layar di sebelah kanan menampilkan halaman profil pengguna tersebut dengan bio \"saatnya rakyat berdaulat\" dan statistik akun yang menunjukkan 5.707 pengikut (Followers).",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis. awalnya, di media sosial beredar video mahasiswa trisakti berkumpul malam-malam dan menyatakan sumpah berbahasa satu tanpa kebohongan. beberapa video di youtube menuliskan keterangan \"mahasiswa trisakti bergerak.\" salah satu yang mengunggah video itu adalah akun twitter @putrabanten80. fakta di balik video itu akhirnya terungkap. kegiatan mahasiswa tersebut tidak terkait politik. presiden bem universitas trisakti, dinno ardiansyah, menjelaskan bahwa kegiatan mahasiswa di video tersebut adalah bagian dari malam gelora yang bertujuan untuk mendoakan korban tragedi trisakti. \"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 3896,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3896_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan pada 21 Juni 2023, dengan judul utama \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\". Teks tambahan di bawah judul menyatakan bahwa \"MUI Jabar akan didampingi aparat penegak hukum\". Di bagian kanan atas terdapat logo \"MAFINDO\" dengan slogan \"TURN BACK HOAX\", dan terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian gambar latar belakang sebuah bangunan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.4",
+                        "text": "pertama, massa meminta pihak berwajib untuk mengusut tuntas dugaan ajaran sesat al zaytun dengan melibatkan mui dan kementerian agama. selain itu, massa aksi juga meminta pihak kepolisian dan aparat penegak hukum lainnya untuk mengusut tuntas dugaan tindak pidana pemerkosaan yang terjadi di ponpes al zaytun. untuk poin tuntutan ketiga, forum indramayu menggugat meminta penegakan undang-undang tentang kepemilikan tanah dan tindak pidana penguasaan tanah. massa forum indramayu menggugat juga meminta diberhentikannya pembuatan dermaga khusus al zaytun. untuk poin terakhir, massa aksi menilai al zaytun dianggap tidak bermanfaat bagi masyarakat sekitar."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini merupakan tangkapan layar sebuah unggahan Twitter yang menyajikan klaim mengenai sumber perpecahan dalam sebuah gerakan politik. Unggahan tersebut menampilkan kolase foto yang memuat simbol burung garuda dan adegan demonstrasi, serta menyertakan teks provokatif yang menyalahkan pihak tertentu atas konflik tersebut. Teks utama yang menjadi inti klaim dalam gambar tersebut berbunyi: \"Jadi inilah sumber perpecahan di dalam gera'an tiganti...\"\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-25\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apa penyebab perpecahan di dalam gerakan tiganti?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa penyebab perpecahan di dalam gerakan tiganti?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apa penyebab perpecahan di dalam gerakan tiganti?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017. Artikel tersebut berjudul \"Jejak Pesindo Dalam Revolusi\" dan memuat kutipan teks yang menyebutkan \"Peristiwa Madiun 1948\" serta \"Pesindo\" sebagai ormas pemuda terbesar di masanya. Di bagian bawah artikel, terdapat gambar ilustrasi buku atau poster dengan judul \"PESINDO PEMUDA SOSIALIS INDONESIA 1945-1950\" yang menampilkan foto hitam putih seorang pemuda mengibarkan bendera merah putih.\n  <text_chunks>\n    <chunk id='1.19'>ini memuncak pada bulan juli hingga agustus 1948. sayap kiri yang berubah nama menjadi front demokrasi rakyat (fdr) menjadi garda terdepan dalam pemogokan buruh perkebunan kapas dan pabrik-pabrik di delanggu. kemudian, pada 2 juli 1948, terjadi pembunuhan terhadap kolonel sutarto, komandan divisi iv panembahan senopati di surakarta. dari semua kejadian yang disebut sebagai tindakan provokasi itu, memuncak pada 18 september 1948, yang kita kenal sebagai peristiwa madiun. peristiwa ini menjadi titik awal kejatuhan pesindo. setelah peristiwa itu, tokoh-tokoh fdr dan pesindo ditangkap. musso tewas dalam sebuah penyergapan, sedangkan amir termasuk yang ditangkap dan akhirnya ditembak mati. bkpri menskors keanggotaan pesindo, meski kemudian ormas ini tidak menjadi organisasi terlarang. setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat.</chunk>\n    <chunk id='1.17'>mulanya, pesindo memilih bergabung dengan persatuan perjuangan (pp) di bawah pimpinan tan malaka. ormas ini diwakili oleh ibnu parna. keputusan ini dianggap tepat karena sejalan dengan sikap politik pesindo yang mengusung stabilisasi pemerintahan melalui oposisi korektif dan konstruktif. perkembangan politik pada waktu itu membuat pp menentang segala bentuk perundingan dengan pihak belanda dan sekutunya. melihat hal ini, pesindo beranggapan tindakan pp itu tidak lagi sebagai hal yang konstruktif. pimpinan pesindo menyadari tindakan pp justru bisa menggoyahkan pemerintahan, sikap yang tidak sesuai dengan cita-cita politik pesindo. karena itu, tepatnya pada maret 1946, pesindo memutuskan pisah dengan pp. pesindo lantas menarik perwakilannya dari pp. setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis.</chunk>\n    <chunk id='1.18'>setelahnya, pesindo memecat ibnu parna karena kedekatannya dengan tan malaka dan ikut mendirikan partai murba. hubungan pesindo dan pp pada akhirnya berakhir tidak harmonis. norman mengatakan pesindo bernasib tragis setelah membaktikan diri sepenuhnya kepada republik. kemunduran nyata dialami ormas ini dimulai dari 1947 hingga 1948. ketika itu, pesindo yang berada di federasi politik sayap kiri mendukung kabinet amir sjarifuddin. pesindo ikut mengalami pukulan setelah amir sjarifuddin menandatangani perjanjian renville. ketika amir mundur dari kursi perdana menteri dan digantikan kabinet hatta, sayap kiri memilih menjadi oposisi pemerintahan hatta. pada era hatta, sayap kiri, khususnya pesindo, mengalami tekanan dari hatta dengan program reorganisasi rasionalisasi (rera), program yang memicu ketegangan. ini memuncak pada bulan juli hingga agustus 1948.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan dua tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1). Tangkapan layar di sebelah kiri memperlihatkan sebuah postingan yang diterbitkan pada 11 Mei 2019 pukul 04:25 AM, yang berisi teks \"Mahasiswa trisakti dan jayabaya sudah mulai jalan td malam..tdk diliput oleh tv\" dan hashtag \"#RakyatTahuKalianCurang\". Tangkapan layar di sebelah kanan menampilkan halaman profil pengguna tersebut dengan bio \"saatnya rakyat berdaulat\" dan statistik akun yang menunjukkan 5.707 pengikut (Followers).\n  <text_chunks>\n    <chunk id='2.3'>peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis. awalnya, di media sosial beredar video mahasiswa trisakti berkumpul malam-malam dan menyatakan sumpah berbahasa satu tanpa kebohongan. beberapa video di youtube menuliskan keterangan \"mahasiswa trisakti bergerak.\" salah satu yang mengunggah video itu adalah akun twitter @putrabanten80. fakta di balik video itu akhirnya terungkap. kegiatan mahasiswa tersebut tidak terkait politik. presiden bem universitas trisakti, dinno ardiansyah, menjelaskan bahwa kegiatan mahasiswa di video tersebut adalah bagian dari malam gelora yang bertujuan untuk mendoakan korban tragedi trisakti. \"malam gelora itu adalah kegiatan kita berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah,\" kata dinno.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan pada 21 Juni 2023, dengan judul utama \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\". Teks tambahan di bawah judul menyatakan bahwa \"MUI Jabar akan didampingi aparat penegak hukum\". Di bagian kanan atas terdapat logo \"MAFINDO\" dengan slogan \"TURN BACK HOAX\", dan terdapat watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian gambar latar belakang sebuah bangunan.\n  <text_chunks>\n    <chunk id='3.4'>pertama, massa meminta pihak berwajib untuk mengusut tuntas dugaan ajaran sesat al zaytun dengan melibatkan mui dan kementerian agama. selain itu, massa aksi juga meminta pihak kepolisian dan aparat penegak hukum lainnya untuk mengusut tuntas dugaan tindak pidana pemerkosaan yang terjadi di ponpes al zaytun. untuk poin tuntutan ketiga, forum indramayu menggugat meminta penegakan undang-undang tentang kepemilikan tanah dan tindak pidana penguasaan tanah. massa forum indramayu menggugat juga meminta diberhentikannya pembuatan dermaga khusus al zaytun. untuk poin terakhir, massa aksi menilai al zaytun dianggap tidak bermanfaat bagi masyarakat sekitar.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Berdasarkan bukti yang tersedia, tidak ada informasi mengenai penyebab perpecahan di dalam gerakan \"Tiganti\". Bukti yang ada hanya membahas perpecahan dalam organisasi Pesindo (karena perbedaan sikap terhadap PP dan Tan Malaka) serta konflik terkait Trisakti dan Ponpes Al-Zaytun, yang tidak terkait dengan gerakan \"Tiganti\"."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini merupakan tangkapan layar sebuah unggahan Twitter yang menyajikan klaim mengenai sumber perpecahan dalam sebuah gerakan politik. Unggahan tersebut menampilkan kolase foto yang memuat simbol burung garuda dan adegan demonstrasi, serta menyertakan teks provokatif yang menyalahkan pihak tertentu atas konflik tersebut. Teks utama yang menjadi inti klaim dalam gambar tersebut berbunyi: \"Jadi inilah sumber perpecahan di dalam gera'an tiganti...\"\n    </visual_context>\n\n    <qa_pairs>\n    [('Apa penyebab perpecahan di dalam gerakan tiganti?', 'Berdasarkan bukti yang tersedia, tidak ada informasi mengenai penyebab perpecahan di dalam gerakan \"Tiganti\". Bukti yang ada hanya membahas perpecahan dalam organisasi Pesindo (karena perbedaan sikap terhadap PP dan Tan Malaka) serta konflik terkait Trisakti dan Ponpes Al-Zaytun, yang tidak terkait dengan gerakan \"Tiganti\".')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-25\n\n\n<claim>\nKlaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini merupakan tangkapan layar sebuah unggahan Twitter yang menyajikan klaim mengenai sumber perpecahan dalam sebuah gerakan politik. Unggahan tersebut menampilkan kolase foto yang memuat simbol burung garuda dan adegan demonstrasi, serta menyertakan teks provokatif yang menyalahkan pihak tertentu atas konflik tersebut. Teks utama yang menjadi inti klaim dalam gambar tersebut berbunyi: \"Jadi inilah sumber perpecahan di dalam gera'an tiganti...\"\n</visual_context>\n\n<evidence>\nQuestion 1: Apa penyebab perpecahan di dalam gerakan tiganti?\nAnswer 1: Berdasarkan bukti yang tersedia, tidak ada informasi mengenai penyebab perpecahan di dalam gerakan \"Tiganti\". Bukti yang ada hanya membahas perpecahan dalam organisasi Pesindo (karena perbedaan sikap terhadap PP dan Tan Malaka) serta konflik terkait Trisakti dan Ponpes Al-Zaytun, yang tidak terkait dengan gerakan \"Tiganti\".\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Not Enough Information",
+                "explanation": "Bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada informasi mengenai penyebab perpecahan dalam gerakan 'Tiganti', sehingga klaim tersebut tidak dapat diverifikasi atau dibantah berdasarkan data yang diberikan."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f3a9082b-c324-4b83-9275-8a1668530ab9",
+            "6ad801a8-d2da-4352-b560-c95e52e27ce8",
+            "4472836c-4c4b-450b-9b0b-669d70e6819e",
+            "071b7b36-8414-4877-abe0-7adf32c8d7f2",
+            "0472b12c-9e5e-410b-844c-acc22d4177b3",
+            "4e13ebcc-a318-4fae-b232-700a639653b2",
+            "8aa66351-c365-43b5-b361-6b2730333eaf",
+            "2fda8f2b-7dd6-4b04-9a07-51cbd3155909",
+            "1624e5d1-1e25-4714-8fda-5058279cdf2e"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: analisis bingkai, yang terkadang disebut juga analisis pembingkaian atau analisis framing, adalah salah satu metode analisis media, seperti halnya analisis isi dan analisis semiotika. secara sederhana, pembingkaian adalah cara membingkai sebuah peristiwa. dengan kata lain, pembingkaian digunakan untuk mengetahui bagaimana perspektif atau cara pandang yang digunakan wartawan atau media massa ketika menyeleksi isu dan menulis berita. pembingkaian merupakan metode penyajian realitas di mana kebenaran tentang suatu kejadian tidak diingkari secara total, melainkan dibelokkan secara halus dengan memberikan penonjolan pada aspek tertentu. penonjolan aspek tertentu dari isu berkaitan dengan penulisan fakta. ketika aspek tertentu dari suatu peristiwa dipilih, cara penulisan aspek tersebut sangat berkaitan dengan pemakaian diksi, kata, kalimat, gambar, atau foto, serta citra tertentu yang ditampilkan kepada khalayak.",
+            "analisis bingkai digunakan untuk mengkaji pembingkaian realitas peristiwa individu, kelompok, dan lainnya yang dilakukan oleh media massa. pembingkaian tersebut merupakan proses konstruksi yang berarti realitas dimaknai dan direkonstruksi dengan cara dan makna tertentu. akibatnya, hanya bagian tertentu saja yang lebih bermakna, lebih diperhatikan, dianggap penting, dan lebih mengena dalam pikiran khalayak. dalam praktiknya, analisis ini banyak digunakan untuk melihat bingkai surat kabar, sehingga dapat dilihat bahwa masing-masing surat kabar sebenarnya memiliki kebijakan politik tersendiri. analisis bingkai sebagai suatu metode analisis teks banyak mendapat pengaruh dari teori sosiologi dan psikologi. dari sosiologi, terutama sumbangan pemikiran peter l. berger dan erving goffman, sedangkan teori psikologi terutama berhubungan dengan skema dan kognisi. analisis bingkai termasuk ke dalam paradigma konstruksionis.",
+            "berger dan erving goffman, sedangkan teori psikologi terutama berhubungan dengan skema dan kognisi. analisis bingkai termasuk ke dalam paradigma konstruksionis. paradigma ini mempunyai posisi dan pandangan terhadap media dan teks berita yang dihasilkannya. konsep konstruksionisme diperkenalkan oleh sosiolog interpretatif peter l. berger. menurut berger, realitas itu tidak dibentuk secara ilmiah, tidak juga sesuatu yang diturunkan oleh tuhan, tetapi sebaliknya, ia dibentuk dan dikonstruksi. analisis bingkai memiliki banyak model, antara lain model murray edelman, robert n. entman, william a. gamson, serta zhongdang pan dan gerald m. kosicki. murray edelman adalah ahli komunikasi yang banyak menulis mengenai bahasa dan simbol politik dalam komunikasi. edelman menyejajarkan pembingkaian sebagai kategorisasi pemakaian perspektif tertentu dengan pemakaian kata-kata tertentu pula yang dapat menandakan bagaimana fakta atau realitas dipahami.",
+            "edelman menyejajarkan pembingkaian sebagai kategorisasi pemakaian perspektif tertentu dengan pemakaian kata-kata tertentu pula yang dapat menandakan bagaimana fakta atau realitas dipahami. kategorisasi itu merupakan kekuatan yang besar dalam memengaruhi pikiran dan kesadaran publik. dalam memengaruhi kesadaran publik, kategorisasi lebih halus dibanding propaganda. kategorisasi merupakan salah satu gagasan utama dari edelman yang dapat mengarahkan pandangan khalayak akan suatu isu dan membentuk pengertian mereka akan suatu isu. untuk itu, dalam melihat suatu peristiwa, elemen paling penting adalah bagaimana orang membuat kategorisasi atas peristiwa. robert n. entman adalah salah seorang ahli yang meletakkan dasar-dasar bagi analisis bingkai untuk studi isu media. konsep pembingkaian oleh entman digunakan untuk menggambarkan proses seleksi dan penonjolan aspek tertentu dari realitas yang dibangun oleh media massa.",
+            "konsep pembingkaian oleh entman digunakan untuk menggambarkan proses seleksi dan penonjolan aspek tertentu dari realitas yang dibangun oleh media massa. framing dapat dipandang sebagai penempatan informasi dalam konteks yang khas, sehingga isu tertentu mendapatkan alokasi lebih besar daripada isu yang lain. selain itu, pembingkaian juga memberi tekanan lebih pada bagaimana teks komunikasi ditampilkan dan bagian mana yang ditonjolkan atau dianggap penting oleh pembuat teks. dengan bentuk seperti itu, sebuah gagasan atau informasi lebih mudah terlihat, lebih mudah diperhatikan, diingat, dan ditafsirkan karena berhubungan dengan skema pandangan khalayak. william a. gamson adalah seorang sosiolog yang menaruh minat besar pada studi media dan salah satu ahli yang paling banyak menulis tentang framing. gagasan gamson terutama menghubungkan wacana media di satu sisi dengan pendapat umum di sisi yang lain.",
+            "gagasan gamson terutama menghubungkan wacana media di satu sisi dengan pendapat umum di sisi yang lain. menurut gamson, wacana media adalah elemen yang penting untuk memahami dan mengerti pendapat umum yang berkembang atas suatu isu atau peristiwa. sebagai sosiolog, titik perhatian gamson terutama pada studi mengenai gerakan sosial. perhatiannya pada studi gerakan sosial mau tidak mau menyinggung studi media karena media merupakan elemen penting dari gerakan sosial. jika dikaitkan dengan pembingkaian, gamson berpendapat bahwa dalam suatu peristiwa, pembingkaian berperan dalam mengorganisasi pengalaman dan petunjuk tindakan, baik secara individu maupun kolektif. dalam pemahaman ini, bingkai tentu saja berperan dan menjadi aspek yang menentukan dalam partisipasi gerakan sosial. misalnya, media massa membingkai sebuah peristiwa sehingga khalayak mempunyai pandangan yang sama atas suatu isu dan memiliki tujuan bersama. model pembingkaian yang diperkenalkan oleh zhongdang pan dan gerald m.",
+            "model pembingkaian yang diperkenalkan oleh zhongdang pan dan gerald m. kosicki adalah model yang paling populer dan banyak dipakai. bagi pan dan kosicki, analisis ini dapat menjadi salah satu alternatif dalam menganalisis teks media di samping analisis isi kuantitatif. pembingkaian didefinisikan sebagai proses membuat suatu pesan lebih menonjol, menempatkan informasi lebih daripada yang lain, sehingga khalayak lebih tertuju pada pesan tersebut. menurut pan dan kosicki, ada dua konsepsi dari framing yang saling berkaitan. pertama adalah konsepsi psikologis dan kedua adalah konsepsi sosiologis. framing dalam konsepsi psikologis lebih menekankan bagaimana seseorang memproses informasi dalam dirinya atau berkaitan dengan struktur dan proses kognitif seseorang dalam mengolah sejumlah informasi dan ditunjukkan dalam skema tertentu.",
+            "sedangkan pembingkaian dalam konsepsi sosiologis lebih melihat pada proses internal seseorang, bagaimana individu secara kognitif menafsirkan suatu peristiwa dalam cara pandang tertentu. maka, pandangan sosiologis lebih melihat konstruksi sosial atas realitas. bingkai di sini dipahami sebagai proses bagaimana seseorang mengklasifikasikan, mengorganisasikan, dan menafsirkan pengalaman sosialnya untuk mengerti dirinya dan realitas luar dirinya. bingkai di sini berfungsi membuat suatu realitas menjadi teridentifikasi karena sudah ditandai dengan label tertentu. dalam analisis bingkai, model ini memiliki tujuh perangkat utama.",
+            "passage: momen ini bermula saat dhani naik ke atas panggung dan mendekati sandi yang tengah bermain gitar bass. secara tiba-tiba, sandi merangkul dhani dan mendaratkan kecupan di pipi kiri dhani. dhani yang mendapatkan perlakuan tersebut hanya tersenyum dan tertawa."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 36
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 36,
+                "picture2_path": [
+                    "36_picture2.png"
+                ]
+            },
+            {
+                "original_id": 36,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36,
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 36
+            },
+            {
+                "chunk_id": 6,
+                "original_id": 36,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 7,
+                "evidence_id": 1,
+                "original_id": 36,
+                "picture2_path": [
+                    "36_picture2.png"
+                ]
+            },
+            {
+                "original_id": 36,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "chunk_id": 8
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36
+            }
+        ]
+    },
+    "reasoning": null
+}

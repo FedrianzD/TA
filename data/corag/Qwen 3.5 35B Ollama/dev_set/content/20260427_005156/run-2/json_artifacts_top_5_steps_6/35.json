@@ -1,0 +1,251 @@
+{
+    "id": 35,
+    "date": "2018-09-25",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi kpk terkait foto setya novanto tanpa baju tahanan.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang mengklaim melihat mantan Ketua DPR-RI, Setya Novanto, yang sedang menjalani hukuman penjara. Narasi dalam unggahan tersebut menyatakan bahwa rombongan wartawan menemukan orang yang mirip Setya Novanto dengan pengawalan di Rest Area Tol Purbaleunyi pada pukul 06.00 WIB. Unggahan ini menggunakan judul provokatif \"KO BISA...\" dan teks yang menegaskan bahwa Setya Novanto adalah \"terpidana 15 tahun penjara\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti secara langsung mengonfirmasi bahwa KPK telah mengeluarkan klarifikasi resmi terkait foto Setya Novanto tanpa baju tahanan, yang menjelaskan bahwa kondisi tersebut terjadi saat ia diantar ke pengadilan setelah putusan berkekuatan hukum tetap.",
+    "QA_pairs": [
+        {
+            "question": "Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?",
+            "answer": "KPK menjelaskan bahwa Setya Novanto tidak mengenakan baju tahanan karena ia sudah dieksekusi ke Lapas Sukamiskin setelah putusan berkekuatan hukum tetap, sehingga tidak lagi berada dalam masa penahanan KPK. Foto tersebut diambil saat Novanto diantar ke Pengadilan Tipikor Jakarta untuk menjadi saksi dalam kasus korupsi proyek KTP elektronik pada 18 September 2018. KPK menegaskan bahwa keberadaan Novanto di luar lapas dalam kondisi tersebut adalah sah karena tujuan resmi ke pengadilan, bukan karena bebas."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            35
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 35,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: lebih cepat paham, rangkuman informasi berbasis ai. komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri, setya novanto, tanpa mengenakan baju tahanan kpk yang sempat heboh di media sosial. saat itu, disebutkan bahwa setya novanto sedang berada di jalan tol. terkait sejumlah informasi yang beredar dan pertanyaan tentang mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin, 24 september. pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik (ktp-e) di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 35,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: jakarta, antara news - komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri setya novanto yang sempat heboh di media sosial, di mana ia terlihat tidak mengenakan baju tahanan kpk. terkait sejumlah informasi yang beredar dan pertanyaan mengenai mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada dalam masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin. namun, kata febri, pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung. terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 35,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.3",
+                        "text": "sebab, beredarnya foto ini seolah-olah terpidana yang berada di luar dalam kondisi bebas. hal ini diharapkan semakin membuat pengawasan di lapas-lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, sebut febri. foto juru bicara kpk, febri diansyah, mendapat respons dari pengacara kuasa hukum novanto, maqdir ismail. ia menjelaskan bahwa foto itu kemungkinan kliennya yang diperiksa kpk sebagai saksi di pengadilan tindak pidana korupsi jakarta. ia menilai sebenarnya hal ini lumrah dan bukan persoalan, apalagi dalam foto itu ada pengawalan dari petugas kpk yang berbaju merah. \"kalau saya tidak salah lihat, itu adalah anang sugiana, terpidana perkara e-ktp, dan yang di belakang sekali pakai baju kaos itu sepertinya petugas kpk,\" kata maqdir saat dikonfirmasi terkait foto bahwa novanto tak pakai rompi tahanan. ia memberikan jawaban bahwa dengan status terpidana, sebenarnya tidak ada kewajiban mengenakan rompi tahanan."
+                    },
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva beredar foto terpidana kasus korupsi e-ktp, setya novanto, yang disebut berada di rest area kilometer 97 tol purbaleunyi arah jakarta. kemunculan novanto tanpa rompi tahanan sempat heboh di media sosial. juru bicara komisi pemberantasan korupsi (kpk), febri diansyah, memberikan klarifikasi. ia menekankan bahwa foto tersebut terkait agenda novanto yang hendak menjadi saksi dalam kasus e-ktp di persidangan tipikor jakarta. saat itu, agenda mantan ketua dpr ri itu dipanggil jaksa guna dimintai keterangan untuk dua terdakwa kasus e-ktp, yaitu irvanto hendra pambudi dan made oka masagung. memang sekitar tanggal 18 tersebut ada jadwal persidangan kasus e-ktp di pengadilan tipikor jakarta dengan terdakwa irvanto dan made oka, kata febri saat dikonfirmasi viva, senin, 24 september 2018. menurut febri, dalam perjalanan dari lapas sukamiskin ke jakarta yang jauh jaraknya, tentu ada kemungkinan tim petugas saat itu ingin istirahat sejenak di tempat tertentu."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 35,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani. mengenai kenapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dieksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, jelasnya. kendati begitu, kpk tetap mengapresiasi masyarakat yang mengawasi narapidana korupsi. kpk berharap hal ini dapat membuat pengawasan di lapas semakin ketat sehingga tidak ada lagi napi korupsi yang berada di luar lapas. hal ini diharapkan dapat membuat pengawasan di lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tutur febri."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: klarifikasi kpk terkait foto setya novanto tanpa baju tahanan.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang mengklaim melihat mantan Ketua DPR-RI, Setya Novanto, yang sedang menjalani hukuman penjara. Narasi dalam unggahan tersebut menyatakan bahwa rombongan wartawan menemukan orang yang mirip Setya Novanto dengan pengawalan di Rest Area Tol Purbaleunyi pada pukul 06.00 WIB. Unggahan ini menggunakan judul provokatif \"KO BISA...\" dan teks yang menegaskan bahwa Setya Novanto adalah \"terpidana 15 tahun penjara\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-09-25\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.\nPotongan Teks Bukti 1:\n[1.1] passage: lebih cepat paham, rangkuman informasi berbasis ai. komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri, setya novanto, tanpa mengenakan baju tahanan kpk yang sempat heboh di media sosial. saat itu, disebutkan bahwa setya novanto sedang berada di jalan tol. terkait sejumlah informasi yang beredar dan pertanyaan tentang mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin, 24 september. pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik (ktp-e) di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.\nPotongan Teks Bukti 2:\n[2.1] passage: jakarta, antara news - komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri setya novanto yang sempat heboh di media sosial, di mana ia terlihat tidak mengenakan baju tahanan kpk. terkait sejumlah informasi yang beredar dan pertanyaan mengenai mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada dalam masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin. namun, kata febri, pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung. terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.\nPotongan Teks Bukti 3:\n[3.3] sebab, beredarnya foto ini seolah-olah terpidana yang berada di luar dalam kondisi bebas. hal ini diharapkan semakin membuat pengawasan di lapas-lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, sebut febri. foto juru bicara kpk, febri diansyah, mendapat respons dari pengacara kuasa hukum novanto, maqdir ismail. ia menjelaskan bahwa foto itu kemungkinan kliennya yang diperiksa kpk sebagai saksi di pengadilan tindak pidana korupsi jakarta. ia menilai sebenarnya hal ini lumrah dan bukan persoalan, apalagi dalam foto itu ada pengawalan dari petugas kpk yang berbaju merah. \"kalau saya tidak salah lihat, itu adalah anang sugiana, terpidana perkara e-ktp, dan yang di belakang sekali pakai baju kaos itu sepertinya petugas kpk,\" kata maqdir saat dikonfirmasi terkait foto bahwa novanto tak pakai rompi tahanan. ia memberikan jawaban bahwa dengan status terpidana, sebenarnya tidak ada kewajiban mengenakan rompi tahanan.\n[3.1] passage: viva beredar foto terpidana kasus korupsi e-ktp, setya novanto, yang disebut berada di rest area kilometer 97 tol purbaleunyi arah jakarta. kemunculan novanto tanpa rompi tahanan sempat heboh di media sosial. juru bicara komisi pemberantasan korupsi (kpk), febri diansyah, memberikan klarifikasi. ia menekankan bahwa foto tersebut terkait agenda novanto yang hendak menjadi saksi dalam kasus e-ktp di persidangan tipikor jakarta. saat itu, agenda mantan ketua dpr ri itu dipanggil jaksa guna dimintai keterangan untuk dua terdakwa kasus e-ktp, yaitu irvanto hendra pambudi dan made oka masagung. memang sekitar tanggal 18 tersebut ada jadwal persidangan kasus e-ktp di pengadilan tipikor jakarta dengan terdakwa irvanto dan made oka, kata febri saat dikonfirmasi viva, senin, 24 september 2018. menurut febri, dalam perjalanan dari lapas sukamiskin ke jakarta yang jauh jaraknya, tentu ada kemungkinan tim petugas saat itu ingin istirahat sejenak di tempat tertentu.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", yang mengindikasikan adanya pernyataan resmi terkait subjek Setya Novanto. Di bawah judul, terdapat foto yang menampilkan seorang pria berpakaian kemeja biru muda sedang berinteraksi dengan orang lain di dalam sebuah ruangan.\nPotongan Teks Bukti 4:\n[4.3] menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani. mengenai kenapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dieksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, jelasnya. kendati begitu, kpk tetap mengapresiasi masyarakat yang mengawasi narapidana korupsi. kpk berharap hal ini dapat membuat pengawasan di lapas semakin ketat sehingga tidak ada lagi napi korupsi yang berada di luar lapas. hal ini diharapkan dapat membuat pengawasan di lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tutur febri.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "KPK menjelaskan bahwa Setya Novanto tidak mengenakan baju tahanan karena ia sudah dieksekusi ke Lapas Sukamiskin setelah putusan berkekuatan hukum tetap, sehingga tidak lagi berada dalam masa penahanan KPK. Foto tersebut diambil saat Novanto diantar ke Pengadilan Tipikor Jakarta untuk menjadi saksi dalam kasus korupsi proyek KTP elektronik pada 18 September 2018. KPK menegaskan bahwa keberadaan Novanto di luar lapas dalam kondisi tersebut adalah sah karena tujuan resmi ke pengadilan, bukan karena bebas."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: klarifikasi kpk terkait foto setya novanto tanpa baju tahanan.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang mengklaim melihat mantan Ketua DPR-RI, Setya Novanto, yang sedang menjalani hukuman penjara. Narasi dalam unggahan tersebut menyatakan bahwa rombongan wartawan menemukan orang yang mirip Setya Novanto dengan pengawalan di Rest Area Tol Purbaleunyi pada pukul 06.00 WIB. Unggahan ini menggunakan judul provokatif \"KO BISA...\" dan teks yang menegaskan bahwa Setya Novanto adalah \"terpidana 15 tahun penjara\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?', 'KPK menjelaskan bahwa Setya Novanto tidak mengenakan baju tahanan karena ia sudah dieksekusi ke Lapas Sukamiskin setelah putusan berkekuatan hukum tetap, sehingga tidak lagi berada dalam masa penahanan KPK. Foto tersebut diambil saat Novanto diantar ke Pengadilan Tipikor Jakarta untuk menjadi saksi dalam kasus korupsi proyek KTP elektronik pada 18 September 2018. KPK menegaskan bahwa keberadaan Novanto di luar lapas dalam kondisi tersebut adalah sah karena tujuan resmi ke pengadilan, bukan karena bebas.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-25\n\n\n<claim>\nKlaim Teks: klarifikasi kpk terkait foto setya novanto tanpa baju tahanan.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang mengklaim melihat mantan Ketua DPR-RI, Setya Novanto, yang sedang menjalani hukuman penjara. Narasi dalam unggahan tersebut menyatakan bahwa rombongan wartawan menemukan orang yang mirip Setya Novanto dengan pengawalan di Rest Area Tol Purbaleunyi pada pukul 06.00 WIB. Unggahan ini menggunakan judul provokatif \"KO BISA...\" dan teks yang menegaskan bahwa Setya Novanto adalah \"terpidana 15 tahun penjara\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi KPK terkait foto Setya Novanto tanpa baju tahanan?\nAnswer 1: KPK menjelaskan bahwa Setya Novanto tidak mengenakan baju tahanan karena ia sudah dieksekusi ke Lapas Sukamiskin setelah putusan berkekuatan hukum tetap, sehingga tidak lagi berada dalam masa penahanan KPK. Foto tersebut diambil saat Novanto diantar ke Pengadilan Tipikor Jakarta untuk menjadi saksi dalam kasus korupsi proyek KTP elektronik pada 18 September 2018. KPK menegaskan bahwa keberadaan Novanto di luar lapas dalam kondisi tersebut adalah sah karena tujuan resmi ke pengadilan, bukan karena bebas.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa KPK telah mengeluarkan klarifikasi resmi terkait foto Setya Novanto tanpa baju tahanan, yang menjelaskan bahwa kondisi tersebut terjadi saat ia diantar ke pengadilan setelah putusan berkekuatan hukum tetap."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "3950d856-5d71-4e22-bea6-34ac8729e951",
+            "bde76d73-e22c-4262-bbc8-870ce3e7e5dc",
+            "1e46344b-b071-40aa-b56e-69a575abaa22",
+            "775f08ef-5127-4370-a16e-cec172037fe0",
+            "3cf2cb3c-e31b-45a6-9d21-da032b5fd2b7",
+            "68a0bd8d-a392-40dc-a4eb-be498444e85b",
+            "4af150a8-f1b5-4f85-8000-70ba9202d493",
+            "fb7414e9-e35d-49c3-aa42-edda549b9781",
+            "3980f5cd-5adc-4bfe-8006-981df45fb3f8",
+            "c0e3914a-0750-4b51-b54e-ecf615afd2b6",
+            "4f4d2beb-1f9f-49d9-bb7e-603ac779f319",
+            "ec762e11-d5a5-4c00-863e-51b3b0a3ae62"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: lebih cepat paham, rangkuman informasi berbasis ai. komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri, setya novanto, tanpa mengenakan baju tahanan kpk yang sempat heboh di media sosial. saat itu, disebutkan bahwa setya novanto sedang berada di jalan tol. terkait sejumlah informasi yang beredar dan pertanyaan tentang mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin, 24 september. pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik (ktp-e) di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung.",
+            "terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri. tentu, dalam perjalanan dari lapas sukamiskin, bandung, ke jakarta, lanjut febri, ada jeda waktu dan kemungkinan petugas beristirahat di tempat tertentu. namun, hal tersebut tetap perlu sesuai dengan sop (standar operasional prosedur) di ditjen pemasyarakatan, khususnya lapas sukamiskin, ungkap febri. meskipun informasi yang beredar tidak sepenuhnya tepat, lembaganya menghargai keinginan dan peran masyarakat untuk mengawasi ketika melihat ada terpidana yang berada di luar seolah-olah dalam kondisi bebas. hal ini diharapkan dapat membuat pengawasan di lapas-lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tegas kpk.",
+            "passage: viva beredar foto terpidana kasus korupsi e-ktp, setya novanto, yang disebut berada di rest area kilometer 97 tol purbaleunyi arah jakarta. kemunculan novanto tanpa rompi tahanan sempat heboh di media sosial. juru bicara komisi pemberantasan korupsi (kpk), febri diansyah, memberikan klarifikasi. ia menekankan bahwa foto tersebut terkait agenda novanto yang hendak menjadi saksi dalam kasus e-ktp di persidangan tipikor jakarta. saat itu, agenda mantan ketua dpr ri itu dipanggil jaksa guna dimintai keterangan untuk dua terdakwa kasus e-ktp, yaitu irvanto hendra pambudi dan made oka masagung. memang sekitar tanggal 18 tersebut ada jadwal persidangan kasus e-ktp di pengadilan tipikor jakarta dengan terdakwa irvanto dan made oka, kata febri saat dikonfirmasi viva, senin, 24 september 2018. menurut febri, dalam perjalanan dari lapas sukamiskin ke jakarta yang jauh jaraknya, tentu ada kemungkinan tim petugas saat itu ingin istirahat sejenak di tempat tertentu.",
+            "menurut febri, dalam perjalanan dari lapas sukamiskin ke jakarta yang jauh jaraknya, tentu ada kemungkinan tim petugas saat itu ingin istirahat sejenak di tempat tertentu. namun, hal tersebut tetap perlu sesuai dengan sop di ditjen pas, khususnya lapas sukamiskin, jelas febri. terkait novanto yang tak mengenakan rompi tahanan yang kerap ia gunakan saat ditahan kpk, febri pun memberikan penjelasan. menurutnya, novanto sudah tidak lagi menjadi tahanan kpk dan sudah dieksekusi ke lapas sukamiskin, sehingga tidak perlu mengenakan rompi tahanan. \"perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap,\" tutur febri. meski informasi yang berkembang kurang tepat, menurut dia, pihak kpk menghargai keinginan dan peran masyarakat dalam melakukan pengawasan. sebab, beredarnya foto ini seolah-olah terpidana yang berada di luar dalam kondisi bebas.",
+            "sebab, beredarnya foto ini seolah-olah terpidana yang berada di luar dalam kondisi bebas. hal ini diharapkan semakin membuat pengawasan di lapas-lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, sebut febri. foto juru bicara kpk, febri diansyah, mendapat respons dari pengacara kuasa hukum novanto, maqdir ismail. ia menjelaskan bahwa foto itu kemungkinan kliennya yang diperiksa kpk sebagai saksi di pengadilan tindak pidana korupsi jakarta. ia menilai sebenarnya hal ini lumrah dan bukan persoalan, apalagi dalam foto itu ada pengawalan dari petugas kpk yang berbaju merah. \"kalau saya tidak salah lihat, itu adalah anang sugiana, terpidana perkara e-ktp, dan yang di belakang sekali pakai baju kaos itu sepertinya petugas kpk,\" kata maqdir saat dikonfirmasi terkait foto bahwa novanto tak pakai rompi tahanan. ia memberikan jawaban bahwa dengan status terpidana, sebenarnya tidak ada kewajiban mengenakan rompi tahanan.",
+            "ia memberikan jawaban bahwa dengan status terpidana, sebenarnya tidak ada kewajiban mengenakan rompi tahanan. kpk tidak ada urusan lagi dengan perkara kpk selain memberi keterangan sebagai saksi jika diminta bersaksi, dan tidak juga ada perlunya pakai rompi tahanan, tutur maqdir. sebelumnya, foto novanto dengan memakai kemeja berbalut jaket ramai di media sosial dan menjadi pembahasan netizen. hal ini menjadi pertanyaan karena novanto tak pakai rompi tahanan, mengingat statusnya sebagai terpidana kasus e-ktp dengan vonis 15 tahun penjara.",
+            "passage: jakarta, antara news - komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri setya novanto yang sempat heboh di media sosial, di mana ia terlihat tidak mengenakan baju tahanan kpk. terkait sejumlah informasi yang beredar dan pertanyaan mengenai mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada dalam masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin. namun, kata febri, pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung. terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri.",
+            "terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri. tentu, dalam perjalanan dari lapas sukamiskin bandung ke jakarta, lanjut febri, ada jeda waktu dan kemungkinan petugas beristirahat di tempat tertentu. namun, hal tersebut sepenuhnya tetap perlu sesuai dengan sop (standar operasional prosedur) di ditjen pemasyarakatan, khususnya lapas sukamiskin, ungkap febri. meskipun informasi yang beredar tidak sepenuhnya tepat, lembaganya menghargai keinginan dan peran masyarakat untuk mengawasi ketika melihat ada terpidana yang berada di luar seolah-olah dalam kondisi bebas. hal ini diharapkan dapat semakin membuat pengawasan di lapas-lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, ucap febri. pewarta: benardy ferdiansyah editor: unggul tri ratomo copyright antara 2018",
+            "passage: kejadian tersebut terjadi secara tidak sengaja sekitar pukul 06.00 wib di rest area kilometer 97 tol purbaleunyi arah jakarta. rombongan investigasi gabungan wartawan indonesia (gwi) melihat seseorang yang dikawal, mirip mantan ketua dpr ri setya novanto (setnov), yang merupakan terpidana 15 tahun penjara.",
+            "passage: foto setya novanto heboh karena seharusnya dia mendekam di lapas sukamiskin, bandung. diperbarui 24 september 2018, 20:33 wib. diterbitkan 24 september 2018, 20:33 wib. jakarta, komisi pemberantasan korupsi (kpk) menanggapi beredarnya foto terpidana kasus korupsi e-ktp, setya novanto, yang tengah berada di rest area jalan tol. dalam foto itu, novanto juga bersama terpidana kasus korupsi e-ktp lainnya, anang sugiana sudihardja. foto mantan ketua dpr ri itu heboh karena seharusnya dia mendekam di lapas sukamiskin, bandung, berdasarkan putusan majelis hakim. setnov divonis hukuman 15 tahun penjara. juru bicara kpk, febri diansyah, menjelaskan bahwa pihaknya memang sempat membawa setnov dari lapas sukamiskin ke jakarta. setya novanto saat itu dijadwalkan bersaksi dalam persidangan e-ktp dengan terdakwa irvanto hendra pambudi dan made oka masagung di pengadilan tipikor jakarta pada selasa, 18 september 2018.",
+            "setya novanto saat itu dijadwalkan bersaksi dalam persidangan e-ktp dengan terdakwa irvanto hendra pambudi dan made oka masagung di pengadilan tipikor jakarta pada selasa, 18 september 2018. terdapat kebutuhan menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut. tentu dalam perjalanan dari sukamiskin ke jakarta ada jeda waktu dan ada kemungkinan petugas beristirahat di tempat tertentu, kata febri diansyah saat dikonfirmasi pada senin, 24 september 2018. dalam foto itu, setya novanto tidak mengenakan rompi tahanan berwarna oranye. febri mengatakan bahwa status mantan ketum golkar itu saat ini bukanlah tahanan kpk. menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani.",
+            "menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani. mengenai kenapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dieksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, jelasnya. kendati begitu, kpk tetap mengapresiasi masyarakat yang mengawasi narapidana korupsi. kpk berharap hal ini dapat membuat pengawasan di lapas semakin ketat sehingga tidak ada lagi napi korupsi yang berada di luar lapas. hal ini diharapkan dapat membuat pengawasan di lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tutur febri."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 35,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "original_id": 35,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 35,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "original_id": 35,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 35,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 35,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 35,
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 35,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "original_id": 35,
+                "evidence_id": 4,
+                "chunk_id": 1
+            },
+            {
+                "original_id": 35,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "evidence_id": 5
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "original_id": 35
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "35_picture2.jpg"
+                ],
+                "original_id": 35,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "reasoning": null
+}

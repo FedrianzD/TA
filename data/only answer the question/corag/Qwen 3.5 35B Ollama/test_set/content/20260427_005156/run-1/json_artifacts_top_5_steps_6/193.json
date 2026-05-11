@@ -1,0 +1,143 @@
+{
+    "id": 193,
+    "date": "2018-07-17",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: bkd provinsi papua tidak pernah menjanjikan jatah penerimaan cpns 2018.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pria yang sedang memberikan keterangan kepada wartawan, yang diframing sebagai pembantahan terhadap isu tertentu. Narasi utama disajikan melalui judul berita yang besar dan teks tambahan di bagian bawah gambar yang menegaskan bahwa pihak BKD tidak pernah meminta uang untuk janji penerimaan CPNS. Teks yang dikutip secara verbatim dari gambar meliputi headline \"Nicolaus Wenda : BKD tidak pernah janjikan jatah penerimaan CPNS\" dan kutipan di bawah foto \"Saya dan staf di BKD Papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan CPNS\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa BKD Provinsi Papua tidak pernah menjanjikan jatah penerimaan CPNS 2018 didukung sepenuhnya oleh bukti yang menyatakan bahwa BKD Papua menegaskan tidak pernah menjanjikan hal tersebut dan Kepala BKD Nicolaus Wenda membantah permintaan uang untuk janji penerimaan.",
+    "QA_pairs": [
+        {
+            "question": "Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?",
+            "answer": "BKD Provinsi Papua menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan CPNS formasi 2018 melalui media sosial maupun cara lainnya. Kepala BKD Papua, Nicolaus Wenda, juga menyatakan bahwa ia tidak pernah meminta uang untuk menjanjikan jatah penerimaan tersebut."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            193,
+            234,
+            746
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 193,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"PASIC POS.COM\" pada tanggal 19 Juli 2018. Artikel tersebut menampilkan foto Kepala BKD Papua, Nicolaus Wenda, dan memuat judul utama \"Hati-Hati Modus Penipuan Penerimaan CPNS 2018\". Di bagian atas halaman, terdapat berita *breaking news* yang menyebutkan \"Dispora Kabupaten Jayapura Gelar Pemilihan Putra Putri Kenambai Umbai\".",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: 17 juli 2018, muhammad khairil, badan kepegawaian daerah (bkd) provinsi papua memberikan klarifikasi atas isu adanya janji pemberian jatah penerimaan calon pegawai negeri sipil (cpns) formasi 2018. dilansir dari tabloid jubi dan pacific pos, kepala bkd provinsi papua, nicolaus wenda, menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan cpns formasi 2018 melalui media sosial maupun lainnya. \"saya dan staf di bkd papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan cpns ini. saya perlu klarifikasi mengingat ada keluhan masyarakat yang sebelumnya mengaku telah mentransfer dana senilai rp5 juta kepada seseorang dalam akun facebook yang mengaku sebagai diri saya,\" tegas wenda. nicolaus menjelaskan bahwa hingga saat ini ia tidak pernah membuat atau memiliki akun facebook maupun media sosial lainnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 234,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs JPNN.com pada tanggal 1 Juli 2018. Judul utama artikel tersebut berbunyi \"Rekrutmen CPNS 2018: KemenPAN-RB Imbau Masyarakat Hati-hati\". Konten visual menampilkan foto kegiatan ujian komputer di dalam ruangan yang mendukung topik rekrutmen pegawai negeri sipil.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: pada 2 juli 2018, muhammad khairil dari kementerian pendayagunaan aparatur negara dan reformasi birokrasi (kemenpan rb) memberikan klarifikasi atas beredarnya poster acara seminar nasional mengenai pengadaan tes cpns 2018 yang menyebutkan keynote speaker berasal dari institusi tersebut. dilansir dari menpan.go.id dan jpnn, kepala biro hukum, komunikasi, dan informasi publik kemenpan rb, herman suryatman, menegaskan bahwa pihak kementerian tidak pernah bekerja sama dengan pihak mana pun untuk menyelenggarakan seminar nasional mengenai pengadaan cpns 2018. herman mengingatkan masyarakat untuk waspada terhadap pihak mana pun yang mengklaim mendapatkan dukungan dari kementerian panrb dan seolah-olah dapat menghadirkan narasumber pejabat dari kementerian dalam penyelenggaraan seminar, pelatihan, bimbingan belajar, atau kegiatan sejenis lainnya. herman juga menyatakan bahwa segala informasi terkait pengadaan cpns akan disampaikan melalui portal resmi kementerian di menpan.go.id."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 234,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs JPNN.com pada tanggal 1 Juli 2018. Judul utama artikel tersebut berbunyi \"Rekrutmen CPNS 2018: KemenPAN-RB Imbau Masyarakat Hati-hati\". Konten visual menampilkan foto kegiatan ujian komputer di dalam ruangan yang mendukung topik rekrutmen pegawai negeri sipil.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "dia menjelaskan bahwa semua informasi terkait perkembangan pengadaan cpns akan disampaikan melalui portal resmi kemenpan rb. pemerintah memang berencana melaksanakan pengadaan cpns 2018, tetapi saat ini masih dalam tahap validasi data formasi. jadi, mohon tunggu pengumuman resmi dari kami. semua informasi terkait perkembangan cpns akan kami sampaikan melalui portal resmi, pungkas herman."
+                    },
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: banyak cara digunakan calo cpns untuk mencari mangsa, salah satunya lewat seminar nasional pengadaan cpns 2018. informasinya beredar melalui media sosial. kementerian pendayagunaan aparatur negara dan reformasi birokrasi (kemenpan rb) mewanti-wanti masyarakat agar berhati-hati. kemenpan rb tidak pernah bekerja sama dengan pihak mana pun untuk menyelenggarakan seminar nasional mengenai pengadaan cpns 2018, sebagaimana klaim dalam acara tersebut. ungkap herman suryatman, kepala biro hukum, komunikasi, dan informasi publik kemenpan rb di jakarta, minggu, 17 september. herman mengingatkan agar masyarakat waspada terhadap inisiatif pihak yang tidak bertanggung jawab tersebut, yang seolah-olah bisa menghadirkan narasumber pejabat dari kemenpan rb dalam penyelenggaraan seminar, pelatihan, bimbingan belajar, atau kegiatan sejenis lainnya. dia menjelaskan bahwa semua informasi terkait perkembangan pengadaan cpns akan disampaikan melalui portal resmi kemenpan rb."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 746,
+                "evidence_id": 5,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel tersebut menyatakan \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\" dan menampilkan foto Febri Diansyah yang diidentifikasi sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK). Konten visual ini menyajikan pernyataan dari pejabat KPK mengenai LHKPN, bukan mengenai janji penerimaan CPNS di Provinsi Papua.",
+                "chunks": [
+                    {
+                        "chunk_id": 3,
+                        "text": "untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk. berdasarkan data direktorat pelaporan lhkpn kpk, tingkat kepatuhan lhkpn penyelenggara negara untuk menyerahkan lhkpn-nya secara total baru 1,78 persen atau 58.598 orang dari jumlah wajib lapor 329.142 orang. menurut juru bicara kpk, febri diansyah, dua pegawai yang dianiaya tersebut datang ke lokasi rapat antara pemprov dan dprd papua yang tengah membahas apbd 2019."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: bkd provinsi papua tidak pernah menjanjikan jatah penerimaan cpns 2018.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pria yang sedang memberikan keterangan kepada wartawan, yang diframing sebagai pembantahan terhadap isu tertentu. Narasi utama disajikan melalui judul berita yang besar dan teks tambahan di bagian bawah gambar yang menegaskan bahwa pihak BKD tidak pernah meminta uang untuk janji penerimaan CPNS. Teks yang dikutip secara verbatim dari gambar meliputi headline \"Nicolaus Wenda : BKD tidak pernah janjikan jatah penerimaan CPNS\" dan kutipan di bawah foto \"Saya dan staf di BKD Papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan CPNS\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-07-17\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"PASIC POS.COM\" pada tanggal 19 Juli 2018. Artikel tersebut menampilkan foto Kepala BKD Papua, Nicolaus Wenda, dan memuat judul utama \"Hati-Hati Modus Penipuan Penerimaan CPNS 2018\". Di bagian atas halaman, terdapat berita *breaking news* yang menyebutkan \"Dispora Kabupaten Jayapura Gelar Pemilihan Putra Putri Kenambai Umbai\".\nPotongan Teks Bukti 1:\n[1.1] passage: 17 juli 2018, muhammad khairil, badan kepegawaian daerah (bkd) provinsi papua memberikan klarifikasi atas isu adanya janji pemberian jatah penerimaan calon pegawai negeri sipil (cpns) formasi 2018. dilansir dari tabloid jubi dan pacific pos, kepala bkd provinsi papua, nicolaus wenda, menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan cpns formasi 2018 melalui media sosial maupun lainnya. \"saya dan staf di bkd papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan cpns ini. saya perlu klarifikasi mengingat ada keluhan masyarakat yang sebelumnya mengaku telah mentransfer dana senilai rp5 juta kepada seseorang dalam akun facebook yang mengaku sebagai diri saya,\" tegas wenda. nicolaus menjelaskan bahwa hingga saat ini ia tidak pernah membuat atau memiliki akun facebook maupun media sosial lainnya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs JPNN.com pada tanggal 1 Juli 2018. Judul utama artikel tersebut berbunyi \"Rekrutmen CPNS 2018: KemenPAN-RB Imbau Masyarakat Hati-hati\". Konten visual menampilkan foto kegiatan ujian komputer di dalam ruangan yang mendukung topik rekrutmen pegawai negeri sipil.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 2 juli 2018, muhammad khairil dari kementerian pendayagunaan aparatur negara dan reformasi birokrasi (kemenpan rb) memberikan klarifikasi atas beredarnya poster acara seminar nasional mengenai pengadaan tes cpns 2018 yang menyebutkan keynote speaker berasal dari institusi tersebut. dilansir dari menpan.go.id dan jpnn, kepala biro hukum, komunikasi, dan informasi publik kemenpan rb, herman suryatman, menegaskan bahwa pihak kementerian tidak pernah bekerja sama dengan pihak mana pun untuk menyelenggarakan seminar nasional mengenai pengadaan cpns 2018. herman mengingatkan masyarakat untuk waspada terhadap pihak mana pun yang mengklaim mendapatkan dukungan dari kementerian panrb dan seolah-olah dapat menghadirkan narasumber pejabat dari kementerian dalam penyelenggaraan seminar, pelatihan, bimbingan belajar, atau kegiatan sejenis lainnya. herman juga menyatakan bahwa segala informasi terkait pengadaan cpns akan disampaikan melalui portal resmi kementerian di menpan.go.id.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs JPNN.com pada tanggal 1 Juli 2018. Judul utama artikel tersebut berbunyi \"Rekrutmen CPNS 2018: KemenPAN-RB Imbau Masyarakat Hati-hati\". Konten visual menampilkan foto kegiatan ujian komputer di dalam ruangan yang mendukung topik rekrutmen pegawai negeri sipil.\nPotongan Teks Bukti 3:\n[3.2] dia menjelaskan bahwa semua informasi terkait perkembangan pengadaan cpns akan disampaikan melalui portal resmi kemenpan rb. pemerintah memang berencana melaksanakan pengadaan cpns 2018, tetapi saat ini masih dalam tahap validasi data formasi. jadi, mohon tunggu pengumuman resmi dari kami. semua informasi terkait perkembangan cpns akan kami sampaikan melalui portal resmi, pungkas herman.\n[3.1] passage: banyak cara digunakan calo cpns untuk mencari mangsa, salah satunya lewat seminar nasional pengadaan cpns 2018. informasinya beredar melalui media sosial. kementerian pendayagunaan aparatur negara dan reformasi birokrasi (kemenpan rb) mewanti-wanti masyarakat agar berhati-hati. kemenpan rb tidak pernah bekerja sama dengan pihak mana pun untuk menyelenggarakan seminar nasional mengenai pengadaan cpns 2018, sebagaimana klaim dalam acara tersebut. ungkap herman suryatman, kepala biro hukum, komunikasi, dan informasi publik kemenpan rb di jakarta, minggu, 17 september. herman mengingatkan agar masyarakat waspada terhadap inisiatif pihak yang tidak bertanggung jawab tersebut, yang seolah-olah bisa menghadirkan narasumber pejabat dari kemenpan rb dalam penyelenggaraan seminar, pelatihan, bimbingan belajar, atau kegiatan sejenis lainnya. dia menjelaskan bahwa semua informasi terkait perkembangan pengadaan cpns akan disampaikan melalui portal resmi kemenpan rb.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel tersebut menyatakan \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\" dan menampilkan foto Febri Diansyah yang diidentifikasi sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK). Konten visual ini menyajikan pernyataan dari pejabat KPK mengenai LHKPN, bukan mengenai janji penerimaan CPNS di Provinsi Papua.\nPotongan Teks Bukti 4:\n[4.3] untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk. berdasarkan data direktorat pelaporan lhkpn kpk, tingkat kepatuhan lhkpn penyelenggara negara untuk menyerahkan lhkpn-nya secara total baru 1,78 persen atau 58.598 orang dari jumlah wajib lapor 329.142 orang. menurut juru bicara kpk, febri diansyah, dua pegawai yang dianiaya tersebut datang ke lokasi rapat antara pemprov dan dprd papua yang tengah membahas apbd 2019.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n4. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "BKD Provinsi Papua menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan CPNS formasi 2018 melalui media sosial maupun cara lainnya. Kepala BKD Papua, Nicolaus Wenda, juga menyatakan bahwa ia tidak pernah meminta uang untuk menjanjikan jatah penerimaan tersebut."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: bkd provinsi papua tidak pernah menjanjikan jatah penerimaan cpns 2018.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pria yang sedang memberikan keterangan kepada wartawan, yang diframing sebagai pembantahan terhadap isu tertentu. Narasi utama disajikan melalui judul berita yang besar dan teks tambahan di bagian bawah gambar yang menegaskan bahwa pihak BKD tidak pernah meminta uang untuk janji penerimaan CPNS. Teks yang dikutip secara verbatim dari gambar meliputi headline \"Nicolaus Wenda : BKD tidak pernah janjikan jatah penerimaan CPNS\" dan kutipan di bawah foto \"Saya dan staf di BKD Papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan CPNS\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?', 'BKD Provinsi Papua menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan CPNS formasi 2018 melalui media sosial maupun cara lainnya. Kepala BKD Papua, Nicolaus Wenda, juga menyatakan bahwa ia tidak pernah meminta uang untuk menjanjikan jatah penerimaan tersebut.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-17\n\n\n<claim>\nKlaim Teks: bkd provinsi papua tidak pernah menjanjikan jatah penerimaan cpns 2018.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pria yang sedang memberikan keterangan kepada wartawan, yang diframing sebagai pembantahan terhadap isu tertentu. Narasi utama disajikan melalui judul berita yang besar dan teks tambahan di bagian bawah gambar yang menegaskan bahwa pihak BKD tidak pernah meminta uang untuk janji penerimaan CPNS. Teks yang dikutip secara verbatim dari gambar meliputi headline \"Nicolaus Wenda : BKD tidak pernah janjikan jatah penerimaan CPNS\" dan kutipan di bawah foto \"Saya dan staf di BKD Papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan CPNS\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah BKD Provinsi Papua pernah menjanjikan jatah penerimaan CPNS?\nAnswer 1: BKD Provinsi Papua menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan CPNS formasi 2018 melalui media sosial maupun cara lainnya. Kepala BKD Papua, Nicolaus Wenda, juga menyatakan bahwa ia tidak pernah meminta uang untuk menjanjikan jatah penerimaan tersebut.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim bahwa BKD Provinsi Papua tidak pernah menjanjikan jatah penerimaan CPNS 2018 didukung sepenuhnya oleh bukti yang menyatakan bahwa BKD Papua menegaskan tidak pernah menjanjikan hal tersebut dan Kepala BKD Nicolaus Wenda membantah permintaan uang untuk janji penerimaan."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "ff22695b-abc0-4eb7-8b04-eef8e2c2a9e7",
+            "ceb4ee42-72f3-4aa3-a762-a351bfa6e2b4"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 17 juli 2018, muhammad khairil, badan kepegawaian daerah (bkd) provinsi papua memberikan klarifikasi atas isu adanya janji pemberian jatah penerimaan calon pegawai negeri sipil (cpns) formasi 2018. dilansir dari tabloid jubi dan pacific pos, kepala bkd provinsi papua, nicolaus wenda, menegaskan bahwa pihaknya tidak pernah menjanjikan jatah penerimaan cpns formasi 2018 melalui media sosial maupun lainnya. \"saya dan staf di bkd papua tidak pernah meminta uang untuk menjanjikan jatah dalam penerimaan cpns ini. saya perlu klarifikasi mengingat ada keluhan masyarakat yang sebelumnya mengaku telah mentransfer dana senilai rp5 juta kepada seseorang dalam akun facebook yang mengaku sebagai diri saya,\" tegas wenda. nicolaus menjelaskan bahwa hingga saat ini ia tidak pernah membuat atau memiliki akun facebook maupun media sosial lainnya.",
+            "nicolaus menjelaskan bahwa hingga saat ini ia tidak pernah membuat atau memiliki akun facebook maupun media sosial lainnya. \"saya hanya menggunakan aplikasi whatsapp yang dipergunakan sebagai sarana komunikasi bersama para kepala organisasi perangkat daerah (opd), asisten sekda, maupun gubernur. namun, untuk facebook, instagram, dan sebagainya, saya tidak pernah punya. jadi, jika ada yang mengaku sebagai saya, mohon tidak ditanggapi,\" ujarnya. terkait kasus pencatutan namanya, nicolaus mengatakan bahwa ia baru akan melaporkannya kepada pihak berwajib guna meminta kepolisian turun tangan dengan harapan kejadian pencatutan tidak terulang kembali. \"sampai sekarang saya belum melapor, namun kami tetap akan meminta aparat penegak hukum turun tangan. kami juga mengimbau masyarakat, jika ada yang mengetahui, mohon untuk segera dilaporkan kepada kami,\" kata nicolaus."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 193
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 193
+            }
+        ]
+    },
+    "reasoning": null
+}

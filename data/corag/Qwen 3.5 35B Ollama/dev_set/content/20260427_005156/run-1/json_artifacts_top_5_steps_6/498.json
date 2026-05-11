@@ -1,0 +1,214 @@
+{
+    "id": 498,
+    "date": "2019-09-06",
+    "true_label": "Fabricated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: selebaran dpo provokator kerusuhan veronica koman oleh polda metro jaya\n\nKonten Klaim: berita beredar mengenai selebaran daftar pencarian orang (dpo) atas nama veronica koman. dalam selebaran tersebut terdapat lambang polda metro jaya dan nomor kontak 081213120006 sebagai narahubung. narasi dalam selebaran itu menyebutkan bahwa veronica koman adalah orang yang sangat aktif dalam melakukan provokasi, baik di dalam maupun di luar negeri, untuk menyebarkan hoaks dan juga provokasi. #bravopolri #bravotni #nkrihargamati #tumpasprovokator #tangkapveronicakoman",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah selebaran Daftar Pencarian Orang (DPO) yang diklaim diterbitkan oleh Polda Metro Jaya, yang menargetkan Veronica Koman sebagai \"Provokator Aksi Kerusuhan di Papua\". Narasi provokatif dalam gambar tersebut menggambarkan Veronica Koman sebagai individu yang sangat aktif melakukan provokasi dan menyebarkan hoaks di dalam maupun luar negeri. Teks utama pada selebaran tersebut berbunyi \"PROVOKATOR AKSI KERUSUHAN DI PAPUA\" dan menyertakan detail pribadi serta nomor kontak untuk pelaporan.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Polda Metro Jaya menerbitkan selebaran DPO tersebut telah dibantah oleh pihak Polda Metro Jaya sendiri yang menyatakan selebaran itu adalah hoaks dengan format yang tidak sesuai standar kepolisian.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?",
+            "answer": "Tidak, Polda Metro Jaya membantah menerbitkan selebaran DPO tersebut dan menyatakan bahwa selebaran yang beredar adalah hoaks dengan format yang tidak sesuai standar kepolisian. Selebaran tersebut juga memuat informasi identitas yang keliru mengenai usia dan kewarganegaraan Veronica Koman."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            498
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 498,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/498_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat foto seorang wanita dengan teks \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "benarkah polda metro jaya mengeluarkan selebaran dpo terhadap veronica koman? lalu, benarkah narasi yang menyebut veronica adalah orang cina? pemeriksaan fakta unggahan ini muncul setelah polda jawa timur menetapkan veronica koman sebagai tersangka pada rabu, 4 september 2019. polisi menganggap veronica aktif melakukan provokasi terkait insiden di asrama mahasiswa papua di surabaya pada 16 agustus 2019. lewat media sosial, polisi pun menjerat veronica dengan pasal berlapis, antara lain pasal dalam undang-undang informasi dan transaksi elektronik (ite), kitab undang-undang hukum pidana, undang-undang nomor 1 tahun 1946, dan undang-undang nomor 40 tahun 2008. menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol."
+                    },
+                    {
+                        "chunk_id": "1.7",
+                        "text": "\"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya. sebelum kerusuhan papua pada agustus lalu, veronica sebagai pengacara sedang membela komite nasional papua barat yang kantornya di mimika digerebek polisi saat malam tahun baru 2019 lalu. kesimpulan dari pemeriksaan fakta di atas, tempo menyimpulkan bahwa unggahan halaman alamindo barakah di facebook keliru karena polda metro jaya membantah bahwa selebaran dpo terhadap veronica koman berasal dari lembaganya. narasi yang menyebut veronica orang cina pun keliru. veronica adalah orang indonesia yang menjadi pengacara dan pembela ham, khususnya terkait isu minoritas serta kelompok rentan, pencari suaka, hingga aktivis papua."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol. meskipun begitu, kepala bidang humas polda metro jaya komisaris besar argo yuwono mengatakan pihaknya tidak menerbitkan ataupun mengedarkan selebaran dpo terhadap veronica. dia juga menegaskan bahwa format selebaran dpo yang beredar di media sosial bukanlah format yang biasa dibuat oleh polda metro jaya. \"format dpo itu bukan seperti itu,\" kata argo. selain dibantah oleh polda metro jaya, tim cek fakta tempo menemukan kejanggalan dalam informasi identitas veronica dalam selebaran tersebut. veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina. narasi dalam unggahan halaman facebook alamindo barakah menyebutkan veronica koman berasal dari cina, padahal ia lahir di medan, sumatera utara. veronica pun meraih gelar sebagai sarjana hukum di sebuah kampus swasta di jakarta. narasi yang menyebut veronica sebagai orang cina tentu tidak akurat dan mengarahkan pada sentimen etnis tertentu. sebutan itu juga tidak relevan dengan sangkaan yang kini dihadapinya, yaitu sebagai pembela ham. penetapan veronica koman sebagai tersangka provokasi kasus papua juga mendapat kritik dari berbagai pihak. wakil ketua bidang eksternal komnas ham sandrayati moniaga mengatakan veronica seharusnya diperlakukan sebagai pembela ham dan mendapatkan perlindungan dari negara. sandrayati mengatakan veronica aktif dalam pemajuan dan perlindungan ham."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: selebaran dpo provokator kerusuhan veronica koman oleh polda metro jaya\n\nKonten Klaim: berita beredar mengenai selebaran daftar pencarian orang (dpo) atas nama veronica koman. dalam selebaran tersebut terdapat lambang polda metro jaya dan nomor kontak 081213120006 sebagai narahubung. narasi dalam selebaran itu menyebutkan bahwa veronica koman adalah orang yang sangat aktif dalam melakukan provokasi, baik di dalam maupun di luar negeri, untuk menyebarkan hoaks dan juga provokasi. #bravopolri #bravotni #nkrihargamati #tumpasprovokator #tangkapveronicakoman\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah selebaran Daftar Pencarian Orang (DPO) yang diklaim diterbitkan oleh Polda Metro Jaya, yang menargetkan Veronica Koman sebagai \"Provokator Aksi Kerusuhan di Papua\". Narasi provokatif dalam gambar tersebut menggambarkan Veronica Koman sebagai individu yang sangat aktif melakukan provokasi dan menyebarkan hoaks di dalam maupun luar negeri. Teks utama pada selebaran tersebut berbunyi \"PROVOKATOR AKSI KERUSUHAN DI PAPUA\" dan menyertakan detail pribadi serta nomor kontak untuk pelaporan.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-09-06\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat foto seorang wanita dengan teks \"SCREENSHOT BY\" dan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\n  <text_chunks>\n    <chunk id='1.1'>passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.</chunk>\n    <chunk id='1.2'>benarkah polda metro jaya mengeluarkan selebaran dpo terhadap veronica koman? lalu, benarkah narasi yang menyebut veronica adalah orang cina? pemeriksaan fakta unggahan ini muncul setelah polda jawa timur menetapkan veronica koman sebagai tersangka pada rabu, 4 september 2019. polisi menganggap veronica aktif melakukan provokasi terkait insiden di asrama mahasiswa papua di surabaya pada 16 agustus 2019. lewat media sosial, polisi pun menjerat veronica dengan pasal berlapis, antara lain pasal dalam undang-undang informasi dan transaksi elektronik (ite), kitab undang-undang hukum pidana, undang-undang nomor 1 tahun 1946, dan undang-undang nomor 40 tahun 2008. menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol.</chunk>\n    <chunk id='1.7'>\"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya. sebelum kerusuhan papua pada agustus lalu, veronica sebagai pengacara sedang membela komite nasional papua barat yang kantornya di mimika digerebek polisi saat malam tahun baru 2019 lalu. kesimpulan dari pemeriksaan fakta di atas, tempo menyimpulkan bahwa unggahan halaman alamindo barakah di facebook keliru karena polda metro jaya membantah bahwa selebaran dpo terhadap veronica koman berasal dari lembaganya. narasi yang menyebut veronica orang cina pun keliru. veronica adalah orang indonesia yang menjadi pengacara dan pembela ham, khususnya terkait isu minoritas serta kelompok rentan, pencari suaka, hingga aktivis papua.</chunk>\n    <chunk id='1.3'>menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol. meskipun begitu, kepala bidang humas polda metro jaya komisaris besar argo yuwono mengatakan pihaknya tidak menerbitkan ataupun mengedarkan selebaran dpo terhadap veronica. dia juga menegaskan bahwa format selebaran dpo yang beredar di media sosial bukanlah format yang biasa dibuat oleh polda metro jaya. \"format dpo itu bukan seperti itu,\" kata argo. selain dibantah oleh polda metro jaya, tim cek fakta tempo menemukan kejanggalan dalam informasi identitas veronica dalam selebaran tersebut. veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina.</chunk>\n    <chunk id='1.4'>veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina. narasi dalam unggahan halaman facebook alamindo barakah menyebutkan veronica koman berasal dari cina, padahal ia lahir di medan, sumatera utara. veronica pun meraih gelar sebagai sarjana hukum di sebuah kampus swasta di jakarta. narasi yang menyebut veronica sebagai orang cina tentu tidak akurat dan mengarahkan pada sentimen etnis tertentu. sebutan itu juga tidak relevan dengan sangkaan yang kini dihadapinya, yaitu sebagai pembela ham. penetapan veronica koman sebagai tersangka provokasi kasus papua juga mendapat kritik dari berbagai pihak. wakil ketua bidang eksternal komnas ham sandrayati moniaga mengatakan veronica seharusnya diperlakukan sebagai pembela ham dan mendapatkan perlindungan dari negara. sandrayati mengatakan veronica aktif dalam pemajuan dan perlindungan ham.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, Polda Metro Jaya membantah menerbitkan selebaran DPO tersebut dan menyatakan bahwa selebaran yang beredar adalah hoaks dengan format yang tidak sesuai standar kepolisian. Selebaran tersebut juga memuat informasi identitas yang keliru mengenai usia dan kewarganegaraan Veronica Koman."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: selebaran dpo provokator kerusuhan veronica koman oleh polda metro jaya\n\nKonten Klaim: berita beredar mengenai selebaran daftar pencarian orang (dpo) atas nama veronica koman. dalam selebaran tersebut terdapat lambang polda metro jaya dan nomor kontak 081213120006 sebagai narahubung. narasi dalam selebaran itu menyebutkan bahwa veronica koman adalah orang yang sangat aktif dalam melakukan provokasi, baik di dalam maupun di luar negeri, untuk menyebarkan hoaks dan juga provokasi. #bravopolri #bravotni #nkrihargamati #tumpasprovokator #tangkapveronicakoman\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah selebaran Daftar Pencarian Orang (DPO) yang diklaim diterbitkan oleh Polda Metro Jaya, yang menargetkan Veronica Koman sebagai \"Provokator Aksi Kerusuhan di Papua\". Narasi provokatif dalam gambar tersebut menggambarkan Veronica Koman sebagai individu yang sangat aktif melakukan provokasi dan menyebarkan hoaks di dalam maupun luar negeri. Teks utama pada selebaran tersebut berbunyi \"PROVOKATOR AKSI KERUSUHAN DI PAPUA\" dan menyertakan detail pribadi serta nomor kontak untuk pelaporan.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?', 'Tidak, Polda Metro Jaya membantah menerbitkan selebaran DPO tersebut dan menyatakan bahwa selebaran yang beredar adalah hoaks dengan format yang tidak sesuai standar kepolisian. Selebaran tersebut juga memuat informasi identitas yang keliru mengenai usia dan kewarganegaraan Veronica Koman.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-09-06\n\n\n<claim>\nKlaim Teks: selebaran dpo provokator kerusuhan veronica koman oleh polda metro jaya\n\nKonten Klaim: berita beredar mengenai selebaran daftar pencarian orang (dpo) atas nama veronica koman. dalam selebaran tersebut terdapat lambang polda metro jaya dan nomor kontak 081213120006 sebagai narahubung. narasi dalam selebaran itu menyebutkan bahwa veronica koman adalah orang yang sangat aktif dalam melakukan provokasi, baik di dalam maupun di luar negeri, untuk menyebarkan hoaks dan juga provokasi. #bravopolri #bravotni #nkrihargamati #tumpasprovokator #tangkapveronicakoman\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah selebaran Daftar Pencarian Orang (DPO) yang diklaim diterbitkan oleh Polda Metro Jaya, yang menargetkan Veronica Koman sebagai \"Provokator Aksi Kerusuhan di Papua\". Narasi provokatif dalam gambar tersebut menggambarkan Veronica Koman sebagai individu yang sangat aktif melakukan provokasi dan menyebarkan hoaks di dalam maupun luar negeri. Teks utama pada selebaran tersebut berbunyi \"PROVOKATOR AKSI KERUSUHAN DI PAPUA\" dan menyertakan detail pribadi serta nomor kontak untuk pelaporan.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Polda Metro Jaya menerbitkan selebaran DPO yang menargetkan Veronica Koman sebagai provokator kerusuhan di Papua?\nAnswer 1: Tidak, Polda Metro Jaya membantah menerbitkan selebaran DPO tersebut dan menyatakan bahwa selebaran yang beredar adalah hoaks dengan format yang tidak sesuai standar kepolisian. Selebaran tersebut juga memuat informasi identitas yang keliru mengenai usia dan kewarganegaraan Veronica Koman.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Polda Metro Jaya menerbitkan selebaran DPO tersebut telah dibantah oleh pihak Polda Metro Jaya sendiri yang menyatakan selebaran itu adalah hoaks dengan format yang tidak sesuai standar kepolisian."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "eddfb3fa-9ccf-4a5a-8e57-2661e69d3656",
+            "e5ec76ea-1c0e-447a-bc43-50e2c55b1ef8",
+            "5002adcb-fd8e-406b-b824-f0f0ab4f96de",
+            "8ee2fed9-b39b-4314-b001-fb9be0b5cd3d",
+            "1df3f894-323e-4637-ae0d-4de77aab4ec0",
+            "bb04ae31-3083-4747-9355-6499419aa9e9",
+            "f990b8b0-e8db-481f-b871-39777339161b",
+            "e57d3699-7ac2-4ba2-8a8e-70c8a96c7afd",
+            "05b0ddfa-3121-478b-a064-bea8fd63ee83",
+            "8b330677-0fd3-42df-8a1a-ac5a398d3e48",
+            "55326e33-6acb-4691-ab0c-fc76e211c410"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: serangan oleh pasukan khusus amerika serikat di wilayah perbatasan irak-suriah akhir pekan lalu diyakini telah menewaskan pemimpin jaringan al-qaeda di suriah. kelompok tersebut bertugas menyelundupkan para pejuang, senjata, dan uang ke irak. demikian diungkapkan pejabat yang menangani soal terorisme di as pada senin, 27 oktober 2008. nama pejuang yang menjadi target operasi militer as adalah abu ghadiyah. operasi tersebut berjalan sukses, kata seorang pihak berwenang as. dia diyakini telah tewas. kematian ghadiyah tanpa ragu akan mengurangi dampak dari adanya jaringan penyelundupan pejuang asing, tambahnya. pejabat berwenang as yang tidak bisa disebutkan namanya mengatakan bahwa target operasi tersebut adalah kediaman abu ghadiyah, julukan pemimpin kelompok pejuang asing di irak. as menyebut abu ghadiyah sebagai salah satu dari empat tokoh utama kelompok al-qaeda yang tinggal di suriah.",
+            "as menyebut abu ghadiyah sebagai salah satu dari empat tokoh utama kelompok al-qaeda yang tinggal di suriah. pihak berwenang as menambahkan bahwa nama asli abu ghadiyah adalah badran turki almazidih. dia adalah seorang irak yang bekerja di suriah untuk melayani kebutuhan logistik jaringan al-qaeda di irak sejak tahun 2004. tugas almazidih termasuk melengkapi pejuang asing dengan paspor, senjata, panduan, dan tempat tinggal yang aman dalam perjalanan mereka menuju baghdad atau wilayah lain di mana pemberontakan kaum sunni membuncah. sementara duka mendalam menyelimuti warga di kawasan perbatasan ketika jenazah keluarga mereka dimakamkan, beberapa orang meneriakkan slogan anti-amerika dan membawa spanduk bertuliskan \"hancurlah bush\" dan \"musuh amerika\". serangan empat helikopter as ke teritori suriah pada hari minggu lalu telah menewaskan delapan orang dan melukai beberapa lainnya.",
+            "serangan empat helikopter as ke teritori suriah pada hari minggu lalu telah menewaskan delapan orang dan melukai beberapa lainnya. suriah menyebut serangan yang menewaskan delapan orang itu sebagai sebuah serangan teroris dan menuntut as serta irak untuk menunjukkan tanggung jawabnya. menurut keterangan sebuah sumber dari kementerian luar negeri irak, saat ini mereka sedang memeriksa kejadian tersebut dan akan memberikan informasinya kepada suriah. peristiwa serangan tersebut menegaskan betapa pentingnya kerja sama keamanan antara irak dan suriah untuk mencegah aksi serupa terjadi lagi di masa mendatang. sumber tersebut menambahkan bahwa irak berharap hubungan persaudaraan dengan suriah tidak akan terpengaruh oleh operasi militer as di wilayah sukkariyeh, sekitar delapan kilometer dari perbatasan irak. operasi dilakukan beberapa hari setelah komandan militer as jenderal john kelly mengatakan bahwa daerah perbatasan tersebut tidak terkontrol dengan benar.",
+            "operasi dilakukan beberapa hari setelah komandan militer as jenderal john kelly mengatakan bahwa daerah perbatasan tersebut tidak terkontrol dengan benar. oleh karena itu, wilayah perbatasan tersebut dijadikan jalur bagi para pejuang al-qaeda untuk menuju irak. pada saat itu, kelly mengatakan bahwa langkah-langkah sedang diambil untuk mengamankan wilayah tersebut.",
+            "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.",
+            "benarkah polda metro jaya mengeluarkan selebaran dpo terhadap veronica koman? lalu, benarkah narasi yang menyebut veronica adalah orang cina? pemeriksaan fakta unggahan ini muncul setelah polda jawa timur menetapkan veronica koman sebagai tersangka pada rabu, 4 september 2019. polisi menganggap veronica aktif melakukan provokasi terkait insiden di asrama mahasiswa papua di surabaya pada 16 agustus 2019. lewat media sosial, polisi pun menjerat veronica dengan pasal berlapis, antara lain pasal dalam undang-undang informasi dan transaksi elektronik (ite), kitab undang-undang hukum pidana, undang-undang nomor 1 tahun 1946, dan undang-undang nomor 40 tahun 2008. menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol.",
+            "menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol. meskipun begitu, kepala bidang humas polda metro jaya komisaris besar argo yuwono mengatakan pihaknya tidak menerbitkan ataupun mengedarkan selebaran dpo terhadap veronica. dia juga menegaskan bahwa format selebaran dpo yang beredar di media sosial bukanlah format yang biasa dibuat oleh polda metro jaya. \"format dpo itu bukan seperti itu,\" kata argo. selain dibantah oleh polda metro jaya, tim cek fakta tempo menemukan kejanggalan dalam informasi identitas veronica dalam selebaran tersebut. veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina.",
+            "veronica disebut lahir pada 1998 dan berusia 21 tahun, padahal dalam catatan tempo, veronica berusia 31 tahun, yang berarti veronica lahir pada 1988. veronica bukan orang cina. narasi dalam unggahan halaman facebook alamindo barakah menyebutkan veronica koman berasal dari cina, padahal ia lahir di medan, sumatera utara. veronica pun meraih gelar sebagai sarjana hukum di sebuah kampus swasta di jakarta. narasi yang menyebut veronica sebagai orang cina tentu tidak akurat dan mengarahkan pada sentimen etnis tertentu. sebutan itu juga tidak relevan dengan sangkaan yang kini dihadapinya, yaitu sebagai pembela ham. penetapan veronica koman sebagai tersangka provokasi kasus papua juga mendapat kritik dari berbagai pihak. wakil ketua bidang eksternal komnas ham sandrayati moniaga mengatakan veronica seharusnya diperlakukan sebagai pembela ham dan mendapatkan perlindungan dari negara. sandrayati mengatakan veronica aktif dalam pemajuan dan perlindungan ham.",
+            "sandrayati mengatakan veronica aktif dalam pemajuan dan perlindungan ham. veronica juga sudah menjadi pengacara bagi masyarakat papua sejak tergabung di lembaga bantuan hukum jakarta. menurut sandrayati, seharusnya ada pendekatan dan perlindungan khusus bagi veronica dalam konteks pembela ham. hanya saja, polisi masih memperlakukan veronica seperti warga biasa yang diduga melanggar uu ite. sudah cukup lama veronica berkiprah sebagai pembela ham dan pengacara publik. dikutip dari tirto, veronica pernah tercatat sebagai pengacara publik di lbh jakarta. ia kerap mengadvokasi isu minoritas dan kelompok rentan, pencari suaka, hingga aktivis papua. pada 2016, veronica tergabung dalam tim kuasa hukum yang mengajukan sengketa informasi di komisi informasi pusat untuk mendesak pemerintah membuka dokumen laporan tim pencari fakta kasus munir, aktivis ham yang dibunuh pada dekade 2000-an. keterlibatan veronica dalam isu-isu papua bukan hanya terjadi belakangan ini saja.",
+            "keterlibatan veronica dalam isu-isu papua bukan hanya terjadi belakangan ini saja. dalam wawancara dengan media inggris, the guardian, veronica menjelaskan bahwa dirinya mulai terlibat dalam isu papua setelah mengetahui penembakan yang menewaskan murid sekolah pada desember 2014. \"begitu mendengar kasus pembunuhan tahun 2014 itu, saya mulai belajar banyak soal papua dan itu benar-benar membuka mata saya,\" katanya. \"itulah misi saya sekarang, yaitu membuka apa yang terjadi di papua,\" ujarnya menambahkan. veronica pun mengatakan bahwa dia banyak belajar dari keberanian dan ketabahan rakyat papua. \"hal ini mengubah hidup saya, bagaimana saya melihatnya dan bagaimana saya melihat perlawanan mereka,\" tuturnya. aparat keamanan indonesia cenderung meremehkan apa yang terjadi, misalnya tentang jumlah korban, sedangkan warga papua cenderung melebih-lebihkan. \"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya.",
+            "\"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya. sebelum kerusuhan papua pada agustus lalu, veronica sebagai pengacara sedang membela komite nasional papua barat yang kantornya di mimika digerebek polisi saat malam tahun baru 2019 lalu. kesimpulan dari pemeriksaan fakta di atas, tempo menyimpulkan bahwa unggahan halaman alamindo barakah di facebook keliru karena polda metro jaya membantah bahwa selebaran dpo terhadap veronica koman berasal dari lembaganya. narasi yang menyebut veronica orang cina pun keliru. veronica adalah orang indonesia yang menjadi pengacara dan pembela ham, khususnya terkait isu minoritas serta kelompok rentan, pencari suaka, hingga aktivis papua."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 498,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "original_id": 498,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "original_id": 498,
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "original_id": 498
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "original_id": 498,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "original_id": 498,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "original_id": 498
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "original_id": 498,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 498,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 498,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 6
+            },
+            {
+                "original_id": 498,
+                "picture2_path": [
+                    "498_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 7
+            }
+        ]
+    },
+    "reasoning": null
+}

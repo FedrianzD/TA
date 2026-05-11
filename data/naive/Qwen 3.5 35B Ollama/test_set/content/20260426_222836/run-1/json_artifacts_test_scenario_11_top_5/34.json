@@ -1,0 +1,140 @@
+{
+    "id": 34,
+    "date": "2018-09-27",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".\n",
+    "explanation": "Bukti yang disediakan membahas peristiwa berbeda seperti foto satelit palsu tentang Wuhan, razia imigran di Jakarta, dan video pemukulan teroris di Ottawa, namun tidak ada satupun bukti yang secara spesifik mengonfirmasi atau menyangkal kejadian penyiksaan anggota TNI AU di Medan oleh keturunan Tionghoa sebagaimana diklaim.",
+    "retrieved_original_ids": [
+        826,
+        692,
+        1973,
+        167
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1973,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1973_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"E-man Syg\" lima jam sebelum waktu tangkapan layar. Konten visual mencakup teks panjang yang berisi tuduhan terhadap Tiongkok dan gambar satelit yang menunjukkan banyak orang terbaring di tanah di sebuah alun-alun kota. Teks dalam postingan tersebut memuat kalimat-kalimat seperti \"Keterangan Foto Mayat mayat orang Cina bergelimpangan di jalan jalan kota Wuhan Cina foto di ambil dari Satelit\" dan \"*Azab Untuk China Komunis*\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 826,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/826_picture2.png",
+            "image_caption": "Gambar ini merupakan kolase tiga tangkapan layar dari platform digital, mencakup video YouTube dari saluran CTV Network, artikel berita dari detikNews, dan artikel dari Kompas.com. Konten visual utama menampilkan judul berita \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\" yang dipublikasikan pada Kamis, 17 September 2015, serta cuplikan video berjudul \"WNA Asal China Marah Marah Dirazia\". Teks deskripsi di bawah video YouTube menyebutkan bahwa \"53 warga negara asing asal China diamankan petugas dalam sebuah operasi keimigrasian di Apartemen Mediterania Gajah Mada Jakarta Barat\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "petugas yang ingin melakukan razia di kamar apartemen sempat dihalang-halangi oleh petugas keamanan apartemen, meski telah dilengkapi surat tugas. tidak hanya merazia di dalam kamar, petugas juga melakukan razia di facebook.\" narasi itu dibagikan oleh akun hilda surya ningrat pada selasa, 10 maret 2020. hingga artikel ini dimuat, video itu telah disukai lebih dari 400 kali, dikomentari lebih dari 100 kali, dan dibagikan sebanyak 42 kali. apakah benar video di atas adalah video wna asal cina di jakarta yang dipulangkan oleh anies baswedan? untuk memeriksa klaim tersebut, tim cek fakta tempo mula-mula mencari asal usul video itu dengan memasukkan kata kunci \"razia imigran cina di apartemen mediterania\" dalam kolom pencarian youtube. hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019."
+                },
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "kanal youtube berita satu memuat video peristiwa tersebut pada 17 september 2015. menurut video berita itu, terdapat 53 wna cina yang ditangkap oleh petugas imigrasi jakarta barat. berikut keterangan yang ditulis oleh kanal berita satu terkait video razia imigran cina itu: \"petugas imigrasi jakarta barat menangkap 53 warga negara tiongkok di apartemen mediterania, gajah mada, jakarta barat, karena menyalahi peraturan keimigrasian, seperti tidak memiliki paspor dan menyalahi izin tinggal.\" razia imigran cina di apartemen mediterania ini pun diberitakan oleh situs warta kota pada 18 september 2015 dengan judul \"53 wna terjaring razia imigrasi oleh petugas.\" menurut berita itu, para wna tersebut dapat dikenai pidana penjara maksimal 5 tahun atau dideportasi ke negara asalnya. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi yang menyertai video tersebut bahwa video itu adalah video imigran asal cina di jakarta yang dipulangkan oleh anies baswedan adalah menyesatkan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 167,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/167_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar antarmuka situs web Etsy yang menampilkan toko bernama \"babycreatures\" dengan peringkat bintang 331. Konten visual didominasi oleh galeri produk yang menampilkan foto-foto hewan kecil, termasuk \"baby Nina\" seharga USD 78.68, \"mini monkey Capuchin\" seharga USD 418.84, serta \"Micro chihuahua hairless\" dan \"Baby sphynx\". Tidak terdapat teks, gambar, atau bukti visual dalam gambar ini yang mendukung klaim mengenai kejadian penyiksaan anggota TNI AU di Medan atau pelaku keturunan Tionghoa.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 692,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"National Post\". Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", yang mengindikasikan lokasi kejadian adalah Ottawa. Teks tambahan di bawah judul menyebutkan nama \"Carlos Larmond\" dan menyatakan bahwa video tersebut dirilis oleh seorang hakim kepada pers pada hari Kamis.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "12512589-c12b-4507-b8f8-2898d90e1768",
+            "0968bff3-14b0-4403-bd98-d99e41d7bd7e",
+            "c2cb3159-92bb-4c8f-9f81-136441ded935",
+            "a3d6c65c-f4a3-46a2-b0ab-56f2365bb299",
+            "18df12d0-35d4-47e3-b04b-9c05def382b4"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: rental playstation tempat anggota tni au dipukuli seorang anggota tni au di medan dianiaya oleh pemilik rental playstation. hal ini terjadi karena playstation milik anaknya tidak diperbaiki, namun tetap ditagih biayanya. pada akhirnya, pemilik rental meminta maaf. peristiwa itu berawal ketika anak anggota tni au bernama pelda chalik memperbaiki ps di rental milik pria berinisial joni di jalan brigjen abdul hamid, medan. saat ps belum bisa diperbaiki, joni sudah menagih biaya rp 100 ribu kepada anak chalik. anak chalik kemudian menelepon sang ayah yang datang ke rental. perdebatan pun tidak terelakkan. saat chalik hendak pergi membawa ps milik anaknya, joni lalu memukuli chalik. saat itu terjadi cekcok, adu mulut, dan berantem. dalam keributan tersebut, pemilik rental, joni, mungkin secara refleks mengambil stik baseball berbahan besi dan mengeroyok chalik bersama satpamnya, kata danlanud soewondo kolonel pnb dirk poltjen lengkey di lanud soewondo, selasa, 25 september 2018.",
+            "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.",
+            "usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya. harapannya untuk anggota agar menghindari masalah, apalagi dengan masyarakat sipil. kemarin saya ambil apel khusus, kalau ada masalah silakan lapor ke saya sebagai yang dituakan di sini. kita harus menyelesaikan masalah itu bersama, tutup lengkey.",
+            "passage: pemilik toko playstation yang menganiaya anggota tni di medan meminta maaf. pelaku penganiayaan anggota tni au lanud soewondo, jhoni, meminta maaf setelah melakukan penganiayaan terhadap pelda muhammad chalik (45) bersama petugas jaga parkir di toko playstation tomb raider miliknya di jalan brigjen hamid nomor 36, medan johor, sumatera utara, pada minggu, 23 september 2018. \"saya meminta maaf yang sebesar-besarnya kepada anggota tni au lanud soewondo dan kepada korban muhammad chalik,\" ujarnya pada selasa, 25 september 2018. danlanud kolonel pnb dirk poltje lengkey mengatakan, kejadian tersebut terjadi saat anak pelda muhammad chalik mengantarkan playstation untuk diservis di toko tersebut. setelah pulang ke rumah, pihak toko kembali menghubungi anak chalik dan mengatakan bahwa playstation tersebut tidak bisa diperbaiki. sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi.",
+            "sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 34,
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "34_picture2.png"
+                ],
+                "original_id": 34,
+                "evidence_id": 1,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 34,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "34_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 34,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 34,
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "34_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-27\n\n\n<claim>\nKlaim Teks: penggunaan salah satu video dalam pos ini menunjukkan kejadian di medan di mana seorang anggota tni au disiksa oleh keturunan cina.\n\nKonten Klaim: kejadian ini terjadi di medan, di mana seorang anggota tni au disiksa oleh pelaku yang merupakan keturunan cina. saat ini, pelaku sudah tertangkap.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan serangkaian tangkapan layar dari postingan Facebook yang menyebarkan narasi mengenai penyiksaan seorang anggota TNI AU. Konten visual menampilkan cuplikan video yang menunjukkan seorang pria berseragam militer sedang dipukuli oleh beberapa orang, yang dikaitkan dengan klaim bahwa pelaku adalah keturunan Tionghoa. Teks utama dalam postingan tersebut berbunyi: \"Ini kejadian dmedan TNI AU disiksa oleh cina keturunan sekarang sipelaku sudah tertangkap\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"E-man Syg\" lima jam sebelum waktu tangkapan layar. Konten visual mencakup teks panjang yang berisi tuduhan terhadap Tiongkok dan gambar satelit yang menunjukkan banyak orang terbaring di tanah di sebuah alun-alun kota. Teks dalam postingan tersebut memuat kalimat-kalimat seperti \"Keterangan Foto Mayat mayat orang Cina bergelimpangan di jalan jalan kota Wuhan Cina foto di ambil dari Satelit\" dan \"*Azab Untuk China Komunis*\".\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan kolase tiga tangkapan layar dari platform digital, mencakup video YouTube dari saluran CTV Network, artikel berita dari detikNews, dan artikel dari Kompas.com. Konten visual utama menampilkan judul berita \"Razia WNA di Apartemen Mediterania, 18 Warga China Diamankan\" yang dipublikasikan pada Kamis, 17 September 2015, serta cuplikan video berjudul \"WNA Asal China Marah Marah Dirazia\". Teks deskripsi di bawah video YouTube menyebutkan bahwa \"53 warga negara asing asal China diamankan petugas dalam sebuah operasi keimigrasian di Apartemen Mediterania Gajah Mada Jakarta Barat\".\nPotongan Teks Bukti 2:\n    <chunk id='2.2'>petugas yang ingin melakukan razia di kamar apartemen sempat dihalang-halangi oleh petugas keamanan apartemen, meski telah dilengkapi surat tugas. tidak hanya merazia di dalam kamar, petugas juga melakukan razia di facebook.\" narasi itu dibagikan oleh akun hilda surya ningrat pada selasa, 10 maret 2020. hingga artikel ini dimuat, video itu telah disukai lebih dari 400 kali, dikomentari lebih dari 100 kali, dan dibagikan sebanyak 42 kali. apakah benar video di atas adalah video wna asal cina di jakarta yang dipulangkan oleh anies baswedan? untuk memeriksa klaim tersebut, tim cek fakta tempo mula-mula mencari asal usul video itu dengan memasukkan kata kunci \"razia imigran cina di apartemen mediterania\" dalam kolom pencarian youtube. hasilnya ditemukan video yang sama yang diunggah oleh kanal hanif channel pada 22 januari 2019.</chunk>\n    <chunk id='2.5'>kanal youtube berita satu memuat video peristiwa tersebut pada 17 september 2015. menurut video berita itu, terdapat 53 wna cina yang ditangkap oleh petugas imigrasi jakarta barat. berikut keterangan yang ditulis oleh kanal berita satu terkait video razia imigran cina itu: \"petugas imigrasi jakarta barat menangkap 53 warga negara tiongkok di apartemen mediterania, gajah mada, jakarta barat, karena menyalahi peraturan keimigrasian, seperti tidak memiliki paspor dan menyalahi izin tinggal.\" razia imigran cina di apartemen mediterania ini pun diberitakan oleh situs warta kota pada 18 september 2015 dengan judul \"53 wna terjaring razia imigrasi oleh petugas.\" menurut berita itu, para wna tersebut dapat dikenai pidana penjara maksimal 5 tahun atau dideportasi ke negara asalnya. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi yang menyertai video tersebut bahwa video itu adalah video imigran asal cina di jakarta yang dipulangkan oleh anies baswedan adalah menyesatkan.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar antarmuka situs web Etsy yang menampilkan toko bernama \"babycreatures\" dengan peringkat bintang 331. Konten visual didominasi oleh galeri produk yang menampilkan foto-foto hewan kecil, termasuk \"baby Nina\" seharga USD 78.68, \"mini monkey Capuchin\" seharga USD 418.84, serta \"Micro chihuahua hairless\" dan \"Baby sphynx\". Tidak terdapat teks, gambar, atau bukti visual dalam gambar ini yang mendukung klaim mengenai kejadian penyiksaan anggota TNI AU di Medan atau pelaku keturunan Tionghoa.\nPotongan Teks Bukti 3:\n    <chunk id='3.2'>fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut.</chunk>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"National Post\". Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", yang mengindikasikan lokasi kejadian adalah Ottawa. Teks tambahan di bawah judul menyebutkan nama \"Carlos Larmond\" dan menyatakan bahwa video tersebut dirilis oleh seorang hakim kepada pers pada hari Kamis.\nPotongan Teks Bukti 4:\n    <chunk id='4.1'>passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

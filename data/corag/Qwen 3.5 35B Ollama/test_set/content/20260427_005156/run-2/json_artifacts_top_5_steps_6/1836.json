@@ -1,0 +1,154 @@
+{
+    "id": 1836,
+    "date": "2020-03-31",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: foto mayat yang diduga sebagai mamak palsu jokowi tidak diterima di bumi.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat foto mayat di tanah berlumpur sebagai bukti klaim bahwa \"Mayat Mamak palsu jokowi kagak diterima bumi\". Unggahan tersebut menggunakan narasi provokatif dengan teks tambahan yang menyatakan mayat tersebut \"nongol lagi kepermukaan tanah\" dan membandingkan penampilannya dengan \"ikan sapu sapu\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa mayat tersebut adalah 'mamak palsu Jokowi' yang tidak diterima bumi telah dibantah oleh bukti yang menjelaskan bahwa kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul akibat kondisi tanah, dan narasi yang menghubungkannya dengan Jokowi adalah informasi yang salah.",
+    "QA_pairs": [
+        {
+            "question": "Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?",
+            "answer": "Tidak, mayat yang muncul dari tanah tersebut tidak diterima sebagai mayat palsu Jokowi; kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul ke permukaan akibat tanah yang lembek dan tergenang air. Narasi yang menghubungkan kejadian ini dengan \"mamak palsu Jokowi\" adalah konten yang salah karena memadukan foto asli dengan konteks informasi yang tidak berkaitan."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4185,
+            1836,
+            617
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1836,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1836_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat klaim serupa mengenai jenazah yang muncul dari tanah: sebuah artikel berita dari situs \"Dream\" yang diterbitkan pada Selasa, 14 November 2017, dan sebuah postingan Facebook dari akun \"Adam Song > MANUSIA MERDEKA\" yang diposting 7 menit sebelum tangkapan layar diambil. Artikel berita berjudul \"Cerita Sebenarnya Mayat Masih Berkafan Keluar dari Makam\" dan menyebutkan lokasi kejadian di pemakaman Islam Gang Kenari di Pontianak, Kalimantan Barat. Sementara itu, postingan Facebook menyertakan teks provokatif yang menyebut \"Mayat Mamak palsu jokowi kagak diterima bumi\" dan \"Semoga jokowi secepatnya menyusul beliau ke nerakabjahanam.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 29 maret 2020, aribowo sasmito mengungkapkan bahwa foto yang beredar bukanlah makam almarhumah ibunda jokowi, melainkan merupakan peristiwa tahun 2017 di mana mayat muncul ke permukaan akibat struktur tanah yang lembek. sumber tangkapan layar diposting oleh pelaku dan dibagikan oleh akun rizqina rahayu di facebook. narasi mengenai mayat makam palsu jokowi tidak diterima oleh bumi setelah dikuburkan, dan mayat tersebut muncul lagi ke permukaan tanah. beberapa orang bahkan berkomentar bahwa mayat tersebut mirip ikan sapu-sapu dan berharap jokowi segera menyusul ke neraka. penjelasan: 1. konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2. salah satu foto yang berkaitan, warga sekitar pemakaman islam gang kenari di pontianak, kalimantan barat, dikejutkan dengan ditemukannya jenazah yang muncul ke permukaan tanah pada senin kemarin. berbagai spekulasi muncul di seputar desa tempat pemakaman itu berada, terutama di media sosial facebook. sejak kejadian tersebut menjadi viral, bahkan ada beberapa orang yang memanfaatkan insiden tersebut untuk mencari popularitas dengan mengaitkannya dengan agama. referensi: 1. beberapa artikel berkaitan dengan sebuah video yang membuat geger dan viral di media sosial menunjukkan mayat yang muncul di atas permukaan tanah. peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat. dari video yang beredar, terlihat warga mengerumuni lokasi dan tampak sosok mayat berkain kafan yang muncul di atas permukaan tanah. 2. faktanya, tanah lembek dan tergenang air di pontianak menjadi penyebab timbulnya mayat yang sudah dikubur. agar jenazah tidak muncul lagi, polisi menyarankan penguburan menggunakan peti mati sebagai penopang dan penyangga tanah, kata kepala urusan liputan produksi dokumentasi humas polda kalbar, akp cucu safiyudin, kepada detikcom pada kamis, 16 november 2017."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4185,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4185_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020 pukul 21:15 WIB. Judul artikel tersebut adalah \"6 Foto Suasana Rumah Duka Idan Separo\" dan menampilkan foto utama sebuah acara pemakaman di mana jenazah yang tertutup kain batik sedang disemayamkan di tengah ruangan. Di bagian bawah gambar, terdapat baris teks keterangan \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo\" serta sebuah foto wajah seorang pria yang tersenyum.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 617,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB, dengan nama penulis Fajar Pebrianto dan editor Rahma Tri. Artikel di sebelah kiri memiliki judul \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\", sedangkan artikel di sebelah kanan berjudul \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Kedua artikel tersebut dilengkapi dengan foto yang sama menampilkan Presiden Joko Widodo sedang berbicara di sebuah ruangan rapat.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: foto mayat yang diduga sebagai mamak palsu jokowi tidak diterima di bumi.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat foto mayat di tanah berlumpur sebagai bukti klaim bahwa \"Mayat Mamak palsu jokowi kagak diterima bumi\". Unggahan tersebut menggunakan narasi provokatif dengan teks tambahan yang menyatakan mayat tersebut \"nongol lagi kepermukaan tanah\" dan membandingkan penampilannya dengan \"ikan sapu sapu\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-03-31\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar yang memuat klaim serupa mengenai jenazah yang muncul dari tanah: sebuah artikel berita dari situs \"Dream\" yang diterbitkan pada Selasa, 14 November 2017, dan sebuah postingan Facebook dari akun \"Adam Song > MANUSIA MERDEKA\" yang diposting 7 menit sebelum tangkapan layar diambil. Artikel berita berjudul \"Cerita Sebenarnya Mayat Masih Berkafan Keluar dari Makam\" dan menyebutkan lokasi kejadian di pemakaman Islam Gang Kenari di Pontianak, Kalimantan Barat. Sementara itu, postingan Facebook menyertakan teks provokatif yang menyebut \"Mayat Mamak palsu jokowi kagak diterima bumi\" dan \"Semoga jokowi secepatnya menyusul beliau ke nerakabjahanam.\"\nPotongan Teks Bukti 1:\n[1.1] passage: 29 maret 2020, aribowo sasmito mengungkapkan bahwa foto yang beredar bukanlah makam almarhumah ibunda jokowi, melainkan merupakan peristiwa tahun 2017 di mana mayat muncul ke permukaan akibat struktur tanah yang lembek. sumber tangkapan layar diposting oleh pelaku dan dibagikan oleh akun rizqina rahayu di facebook. narasi mengenai mayat makam palsu jokowi tidak diterima oleh bumi setelah dikuburkan, dan mayat tersebut muncul lagi ke permukaan tanah. beberapa orang bahkan berkomentar bahwa mayat tersebut mirip ikan sapu-sapu dan berharap jokowi segera menyusul ke neraka. penjelasan: 1. konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2.\n[1.2] postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2. salah satu foto yang berkaitan, warga sekitar pemakaman islam gang kenari di pontianak, kalimantan barat, dikejutkan dengan ditemukannya jenazah yang muncul ke permukaan tanah pada senin kemarin. berbagai spekulasi muncul di seputar desa tempat pemakaman itu berada, terutama di media sosial facebook. sejak kejadian tersebut menjadi viral, bahkan ada beberapa orang yang memanfaatkan insiden tersebut untuk mencari popularitas dengan mengaitkannya dengan agama. referensi: 1. beberapa artikel berkaitan dengan sebuah video yang membuat geger dan viral di media sosial menunjukkan mayat yang muncul di atas permukaan tanah. peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat.\n[1.3] peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat. dari video yang beredar, terlihat warga mengerumuni lokasi dan tampak sosok mayat berkain kafan yang muncul di atas permukaan tanah. 2. faktanya, tanah lembek dan tergenang air di pontianak menjadi penyebab timbulnya mayat yang sudah dikubur. agar jenazah tidak muncul lagi, polisi menyarankan penguburan menggunakan peti mati sebagai penopang dan penyangga tanah, kata kepala urusan liputan produksi dokumentasi humas polda kalbar, akp cucu safiyudin, kepada detikcom pada kamis, 16 november 2017.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020 pukul 21:15 WIB. Judul artikel tersebut adalah \"6 Foto Suasana Rumah Duka Idan Separo\" dan menampilkan foto utama sebuah acara pemakaman di mana jenazah yang tertutup kain batik sedang disemayamkan di tengah ruangan. Di bagian bawah gambar, terdapat baris teks keterangan \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo\" serta sebuah foto wajah seorang pria yang tersenyum.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB, dengan nama penulis Fajar Pebrianto dan editor Rahma Tri. Artikel di sebelah kiri memiliki judul \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\", sedangkan artikel di sebelah kanan berjudul \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Kedua artikel tersebut dilengkapi dengan foto yang sama menampilkan Presiden Joko Widodo sedang berbicara di sebuah ruangan rapat.\nPotongan Teks Bukti 3:\n[3.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, mayat yang muncul dari tanah tersebut tidak diterima sebagai mayat palsu Jokowi; kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul ke permukaan akibat tanah yang lembek dan tergenang air. Narasi yang menghubungkan kejadian ini dengan \"mamak palsu Jokowi\" adalah konten yang salah karena memadukan foto asli dengan konteks informasi yang tidak berkaitan."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: foto mayat yang diduga sebagai mamak palsu jokowi tidak diterima di bumi.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat foto mayat di tanah berlumpur sebagai bukti klaim bahwa \"Mayat Mamak palsu jokowi kagak diterima bumi\". Unggahan tersebut menggunakan narasi provokatif dengan teks tambahan yang menyatakan mayat tersebut \"nongol lagi kepermukaan tanah\" dan membandingkan penampilannya dengan \"ikan sapu sapu\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?', 'Tidak, mayat yang muncul dari tanah tersebut tidak diterima sebagai mayat palsu Jokowi; kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul ke permukaan akibat tanah yang lembek dan tergenang air. Narasi yang menghubungkan kejadian ini dengan \"mamak palsu Jokowi\" adalah konten yang salah karena memadukan foto asli dengan konteks informasi yang tidak berkaitan.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-31\n\n\n<claim>\nKlaim Teks: foto mayat yang diduga sebagai mamak palsu jokowi tidak diterima di bumi.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat foto mayat di tanah berlumpur sebagai bukti klaim bahwa \"Mayat Mamak palsu jokowi kagak diterima bumi\". Unggahan tersebut menggunakan narasi provokatif dengan teks tambahan yang menyatakan mayat tersebut \"nongol lagi kepermukaan tanah\" dan membandingkan penampilannya dengan \"ikan sapu sapu\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah mayat yang diduga sebagai mamak palsu Jokowi tidak diterima di bumi?\nAnswer 1: Tidak, mayat yang muncul dari tanah tersebut tidak diterima sebagai mayat palsu Jokowi; kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul ke permukaan akibat tanah yang lembek dan tergenang air. Narasi yang menghubungkan kejadian ini dengan \"mamak palsu Jokowi\" adalah konten yang salah karena memadukan foto asli dengan konteks informasi yang tidak berkaitan.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa mayat tersebut adalah 'mamak palsu Jokowi' yang tidak diterima bumi telah dibantah oleh bukti yang menjelaskan bahwa kejadian tersebut adalah peristiwa tahun 2017 di Pontianak di mana jenazah muncul akibat kondisi tanah, dan narasi yang menghubungkannya dengan Jokowi adalah informasi yang salah."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6339e1f7-8625-47e8-badb-9d253e0c56ce",
+            "6ea74e2d-5661-4c64-baf6-f3360ae9e407",
+            "929fe3af-e68c-442c-abd8-a4b331cab752"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 29 maret 2020, aribowo sasmito mengungkapkan bahwa foto yang beredar bukanlah makam almarhumah ibunda jokowi, melainkan merupakan peristiwa tahun 2017 di mana mayat muncul ke permukaan akibat struktur tanah yang lembek. sumber tangkapan layar diposting oleh pelaku dan dibagikan oleh akun rizqina rahayu di facebook. narasi mengenai mayat makam palsu jokowi tidak diterima oleh bumi setelah dikuburkan, dan mayat tersebut muncul lagi ke permukaan tanah. beberapa orang bahkan berkomentar bahwa mayat tersebut mirip ikan sapu-sapu dan berharap jokowi segera menyusul ke neraka. penjelasan: 1. konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2.",
+            "postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2. salah satu foto yang berkaitan, warga sekitar pemakaman islam gang kenari di pontianak, kalimantan barat, dikejutkan dengan ditemukannya jenazah yang muncul ke permukaan tanah pada senin kemarin. berbagai spekulasi muncul di seputar desa tempat pemakaman itu berada, terutama di media sosial facebook. sejak kejadian tersebut menjadi viral, bahkan ada beberapa orang yang memanfaatkan insiden tersebut untuk mencari popularitas dengan mengaitkannya dengan agama. referensi: 1. beberapa artikel berkaitan dengan sebuah video yang membuat geger dan viral di media sosial menunjukkan mayat yang muncul di atas permukaan tanah. peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat.",
+            "peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat. dari video yang beredar, terlihat warga mengerumuni lokasi dan tampak sosok mayat berkain kafan yang muncul di atas permukaan tanah. 2. faktanya, tanah lembek dan tergenang air di pontianak menjadi penyebab timbulnya mayat yang sudah dikubur. agar jenazah tidak muncul lagi, polisi menyarankan penguburan menggunakan peti mati sebagai penopang dan penyangga tanah, kata kepala urusan liputan produksi dokumentasi humas polda kalbar, akp cucu safiyudin, kepada detikcom pada kamis, 16 november 2017."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 1836,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1836_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1836_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 1836,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1836_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1836,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "reasoning": null
+}

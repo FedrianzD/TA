@@ -1,0 +1,179 @@
+{
+    "id": 1872,
+    "date": "2020-03-19",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: koordinator lapangan fpi menyatakan bahwa hanya imam besar mereka yang memiliki penangkal virus corona, karena imam besar mereka adalah cucu nabi.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria dengan teks klaim besar di atasnya. Teks tersebut menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa hanya Imam Besar mereka yang memiliki penangkal virus Corona karena beliau adalah cucu Nabi. Unggahan ini juga menyertakan peringatan \"HOAX\" dari MAFINDO dan komentar pengguna yang mengejek klaim tersebut.\n",
+    "explanation": "Klaim bahwa Korlap FPI menyatakan Imam Besar FPI memiliki penangkal virus corona karena cucu Nabi telah dibantah oleh fakta bahwa gambar yang digunakan adalah hasil suntingan (manipulasi) dari foto Presiden Joko Widodo pada tahun 2018, dan hingga saat itu belum ada penangkal virus corona yang tersedia.",
+    "retrieved_original_ids": [
+        1872
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1872,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah postingan media sosial di Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar seorang pria yang diidentifikasi dalam teks sebagai \"KORLAP FPI\" dengan klaim tertulis: \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan plakat meja bertuliskan \"PRESIDEN\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kamis, 27 agustus 2020, 08:44 wib. gambar yang mirip dengan tangkapan layar sebuah berita beredar di media sosial dengan klaim bahwa hanya imam besar fpi yang memiliki penangkal virus corona. imam besar front pembela islam (fpi) adalah muhammad rizieq shihab. menurut narasi dalam gambar tersebut, klaim itu berasal dari koordinator lapangan (korlap) fpi. saat ditanya soal virus corona, korlap fpi menyatakan, \"hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi.\" demikian narasi dalam gambar itu. narasi tersebut dilengkapi dengan foto seorang pria berkopiah putih dan berjaket hitam yang sedang duduk. di depan pria itu terdapat papan kayu bertuliskan \"korlap fpi\". ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020."
+                },
+                {
+                    "chunk_id": "1.6",
+                    "text_content": "perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia. perusahaan kedua adalah china national biotec group (cnbg) sinopharm yang menggelar uji klinis fase iii di uni emirat arab (uea), peru, maroko, dan argentina. adapun perusahaan ketiga adalah cansino, perusahaan pertama penerima paten teknologi pembuatan vaksin covid-19. sama seperti sinopharm, cansino telah melakukan uji klinis fase iii pada agustus 2020 dan saat ini tengah bernegosiasi dengan negara lain untuk uji coba lebih lanjut, termasuk di indonesia. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa hanya imam besar fpi yang punya penangkal virus corona covid-19 keliru. pertama, tangkapan layar mirip berita yang memuat klaim itu adalah hasil suntingan dari sebuah berita yang disertai foto jokowi saat memimpin rapat terbatas persiapan asian games 2018. kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung. untuk memverifikasi klaim dalam unggahan akun raden kemulan sarung, tempo awalnya memasukkan kata kunci \"korlap fpi hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi\" ke mesin pencarian google, namun tidak ditemukan bahwa berita dengan judul tersebut pernah dimuat di media massa. tempo kemudian menelusuri foto pria berkopiah putih dan berjaket hitam dalam gambar yang dibagikan oleh akun raden kemulan sarung dengan alat pencarian gambar terbalik (reverse image tool). hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah postingan media sosial di Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar seorang pria yang diidentifikasi dalam teks sebagai \"KORLAP FPI\" dengan klaim tertulis: \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan plakat meja bertuliskan \"PRESIDEN\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7c071aef-34c7-4d0b-bd62-3a7b648ded2d",
+            "39fb33e7-7a59-4c86-82d3-440a943f85fd",
+            "9a5838fa-b499-4f33-8ae6-96801eeb16c8",
+            "87142587-af29-45e4-9696-dedd02cf4079",
+            "64de65a9-79a8-4acb-9c8a-a41423a240c3",
+            "3fb4d81b-7f3d-4b83-9539-d29a05d01cbe",
+            "d092518b-c21f-4d49-a900-f4e546e9e613",
+            "40021568-52a0-43d9-bd45-cfb9b109ebba",
+            "18a29077-d3e5-4965-b9b9-888d184d6c01",
+            "9862b440-ee72-470e-b141-4ec33a524581",
+            "6b347746-4496-4f44-8fd9-41fdd0269ea7"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.",
+            "gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games.",
+            "pemberitaan tersebut hanya membahas mengenai promosi asian games. berikut kutipan pemberitaannya: \"presiden joko widodo (jokowi) kembali menekankan pentingnya promosi, publikasi, dan marketing dari penyelenggaraan asian games xviii tahun 2018 agar terus dikerjakan, baik menyasar publik di dalam negeri maupun target promosi di negara-negara asia yang menjadi peserta asian games,\" kata presiden jokowi dalam rapat terbatas tentang promosi penyelenggaraan asian games xviii tahun 2018 di kantor presiden jakarta, jumat, 4 mei pagi. \"tujuannya,\" lanjut presiden, \"hanya satu, agar dalam waktu yang semakin dekat ini asian games makin diketahui masyarakat luas.\" sebagaimana diketahui, asian games xviii tahun 2018 akan digelar di jakarta dan palembang pertengahan agustus mendatang. tampak hadir dalam rapat terbatas itu antara lain menko polhukam wiranto, menko perekonomian darmin nasution, menko pmk puan maharani, menko kemaritiman luhut b.",
+            "tampak hadir dalam rapat terbatas itu antara lain menko polhukam wiranto, menko perekonomian darmin nasution, menko pmk puan maharani, menko kemaritiman luhut b. pandjaitan, mensesneg pratikno, sekretaris kabinet pramono anung, menlu retno lp marsudi, mendagri tjahjo kumolo, menkominfo rudiantara, menteri pupr basuki hadimuljono, mendikbud muhadjir effendy, menteri bumn rini soemarno, menteri pemuda dan olahraga imam nahrawi, menristekdikti m. nasir, menteri pariwisata arief yahya, menteri perhubungan budi k. sumadi, menteri atr/kepala bpn sofyan djalil, menteri panrb asman abnur, jaksa agung m. prasetyo, panglima tni hadi tjahjanto, kapolri tito karnavian, ketua inasgoc erick thohir, dan ketua koni tono suratman. berdasarkan penjelasan tersebut, maka konten yang tersebar tidak benar. oleh karena itu, konten tersebut masuk ke dalam kategori konten yang dimanipulasi.",
+            "passage: kamis, 27 agustus 2020, 08:44 wib. gambar yang mirip dengan tangkapan layar sebuah berita beredar di media sosial dengan klaim bahwa hanya imam besar fpi yang memiliki penangkal virus corona. imam besar front pembela islam (fpi) adalah muhammad rizieq shihab. menurut narasi dalam gambar tersebut, klaim itu berasal dari koordinator lapangan (korlap) fpi. saat ditanya soal virus corona, korlap fpi menyatakan, \"hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi.\" demikian narasi dalam gambar itu. narasi tersebut dilengkapi dengan foto seorang pria berkopiah putih dan berjaket hitam yang sedang duduk. di depan pria itu terdapat papan kayu bertuliskan \"korlap fpi\". ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020.",
+            "ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung.",
+            "selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung. untuk memverifikasi klaim dalam unggahan akun raden kemulan sarung, tempo awalnya memasukkan kata kunci \"korlap fpi hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi\" ke mesin pencarian google, namun tidak ditemukan bahwa berita dengan judul tersebut pernah dimuat di media massa. tempo kemudian menelusuri foto pria berkopiah putih dan berjaket hitam dalam gambar yang dibagikan oleh akun raden kemulan sarung dengan alat pencarian gambar terbalik (reverse image tool). hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018.",
+            "hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies.",
+            "pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies. menurut covid-19 vaccine tracker ciptaan regulatory affairs professionals society (raps), terdapat 42 kandidat vaksin covid-19 yang tengah dibuat oleh institusi dan perusahaan dari berbagai negara. ada yang masih dalam tahap praklinis, ada pula yang sudah dalam tahap uji klinis fase iii. dari daftar institusi dan perusahaan tersebut, tidak satu pun yang dinamai imam besar fpi. dilansir dari cnn indonesia, ada tiga vaksin covid-19 asal cina yang akan bisa diakses di indonesia. saat ini, ketiga perusahaan itu telah memasuki tahap uji klinis fase iii. ketika memasuki uji klinis fase iii, vaksin akan diuji ke ribuan relawan untuk menentukan keampuhan vaksin melawan virus. perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia.",
+            "perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia. perusahaan kedua adalah china national biotec group (cnbg) sinopharm yang menggelar uji klinis fase iii di uni emirat arab (uea), peru, maroko, dan argentina. adapun perusahaan ketiga adalah cansino, perusahaan pertama penerima paten teknologi pembuatan vaksin covid-19. sama seperti sinopharm, cansino telah melakukan uji klinis fase iii pada agustus 2020 dan saat ini tengah bernegosiasi dengan negara lain untuk uji coba lebih lanjut, termasuk di indonesia. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa hanya imam besar fpi yang punya penangkal virus corona covid-19 keliru. pertama, tangkapan layar mirip berita yang memuat klaim itu adalah hasil suntingan dari sebuah berita yang disertai foto jokowi saat memimpin rapat terbatas persiapan asian games 2018. kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin.",
+            "kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin. hingga artikel ini dimuat, vaksin covid-19 belum tersedia. dari 42 kandidat vaksin covid-19 yang tengah dibuat oleh institusi dan perusahaan dari berbagai negara pun, tidak satu pun yang bernama imam besar fpi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 1872,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "original_id": 1872,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "original_id": 1872,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1872,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1872,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 1872,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "original_id": 1872,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "original_id": 1872,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "original_id": 1872
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 6,
+                "original_id": 1872
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 1872,
+                "picture2_path": [
+                    "1872_picture2.jpg"
+                ],
+                "chunk_id": 7
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-19\n\n\n<claim>\nKlaim Teks: koordinator lapangan fpi menyatakan bahwa hanya imam besar mereka yang memiliki penangkal virus corona, karena imam besar mereka adalah cucu nabi.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria dengan teks klaim besar di atasnya. Teks tersebut menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa hanya Imam Besar mereka yang memiliki penangkal virus Corona karena beliau adalah cucu Nabi. Unggahan ini juga menyertakan peringatan \"HOAX\" dari MAFINDO dan komentar pengguna yang mengejek klaim tersebut.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari sebuah postingan media sosial di Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar seorang pria yang diidentifikasi dalam teks sebagai \"KORLAP FPI\" dengan klaim tertulis: \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan plakat meja bertuliskan \"PRESIDEN\".\nPotongan Teks Bukti 1:\n[1.1] passage: kamis, 27 agustus 2020, 08:44 wib. gambar yang mirip dengan tangkapan layar sebuah berita beredar di media sosial dengan klaim bahwa hanya imam besar fpi yang memiliki penangkal virus corona. imam besar front pembela islam (fpi) adalah muhammad rizieq shihab. menurut narasi dalam gambar tersebut, klaim itu berasal dari koordinator lapangan (korlap) fpi. saat ditanya soal virus corona, korlap fpi menyatakan, \"hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi.\" demikian narasi dalam gambar itu. narasi tersebut dilengkapi dengan foto seorang pria berkopiah putih dan berjaket hitam yang sedang duduk. di depan pria itu terdapat papan kayu bertuliskan \"korlap fpi\". ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020.\n[1.6] perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia. perusahaan kedua adalah china national biotec group (cnbg) sinopharm yang menggelar uji klinis fase iii di uni emirat arab (uea), peru, maroko, dan argentina. adapun perusahaan ketiga adalah cansino, perusahaan pertama penerima paten teknologi pembuatan vaksin covid-19. sama seperti sinopharm, cansino telah melakukan uji klinis fase iii pada agustus 2020 dan saat ini tengah bernegosiasi dengan negara lain untuk uji coba lebih lanjut, termasuk di indonesia. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa hanya imam besar fpi yang punya penangkal virus corona covid-19 keliru. pertama, tangkapan layar mirip berita yang memuat klaim itu adalah hasil suntingan dari sebuah berita yang disertai foto jokowi saat memimpin rapat terbatas persiapan asian games 2018. kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin.\n[1.3] selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung. untuk memverifikasi klaim dalam unggahan akun raden kemulan sarung, tempo awalnya memasukkan kata kunci \"korlap fpi hanya imam besar kami yang punya penangkal virus corona karena imam besar kami cucu nabi\" ke mesin pencarian google, namun tidak ditemukan bahwa berita dengan judul tersebut pernah dimuat di media massa. tempo kemudian menelusuri foto pria berkopiah putih dan berjaket hitam dalam gambar yang dibagikan oleh akun raden kemulan sarung dengan alat pencarian gambar terbalik (reverse image tool). hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018.\n[1.4] hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar dari sebuah postingan media sosial di Facebook yang diterbitkan oleh akun bernama \"Acho Acho\" dan telah diverifikasi oleh \"MAKAMAT ANTI FITNAH INDONESIA (MAFINDO)\". Postingan tersebut menyertakan gambar seorang pria yang diidentifikasi dalam teks sebagai \"KORLAP FPI\" dengan klaim tertulis: \"Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan plakat meja bertuliskan \"PRESIDEN\".\nPotongan Teks Bukti 2:\n[2.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

@@ -1,0 +1,163 @@
+{
+    "id": 439,
+    "date": "2019-11-07",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: batu ini dipijak oleh nabi untuk naik ke langit. batu ini menangis hingga sekarang dan batu ini terapung.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria berdiri di samping sebuah batu besar yang tampak melayang di udara. Narasi klaim disajikan melalui teks yang menempel pada gambar dan di kolom deskripsi, yang menyatakan bahwa batu tersebut dipijak oleh Nabi untuk naik ke langit dan kini terapung sebagai bukti keagungan Allah. Teks klaim yang tertera secara verbatim dalam gambar adalah: \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...batu ini menangis dan sehingga sekarang batu ini terapung sbg bukti keagungan Allah...#ILoveMyJob#\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa batu tersebut terapung dan menangis sebagai bukti peristiwa Isra' Mi'raj telah dibantah oleh bukti yang menyatakan bahwa objek tersebut hanyalah patung seni kontemporer di Bandara Kairo, bukan batu asli dari peristiwa tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?",
+            "answer": "Tidak, batu tersebut tidak terapung dan menangis; klaim tersebut adalah hoaks yang merujuk pada patung seni kontemporer karya Shaaban Mohamed Abbas yang terletak di Bandara Internasional Kairo, Mesir, dan bukan batu asli dari peristiwa Isra' Mi'raj."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1817,
+            490,
+            518,
+            439
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 439,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/439_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar yang menampilkan dua sumber informasi berbeda: sebuah postingan Facebook dari grup \"Bintang Libra - Grup Ayu Ting Ting\" yang diposting pada 1 November, dan sebuah artikel web berjudul \"Mind Boggling Sculptures\" dari situs cld.bz. Postingan Facebook memuat klaim teks \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...\" dan menampilkan foto seorang pria di samping dua batu besar yang tampak melayang. Artikel web di sebelah kanan mengidentifikasi patung serupa sebagai karya \"Sculptor, Shaaban Mohamed Abbas\" yang terletak di \"Cairo International Airport\" dan menjelaskan bahwa patung tersebut dibuat pada tahun 2010.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 6 november 2019, adi syafitrah mengunggah sebuah foto yang menampilkan benda yang diklaim sebagai batu yang dipijak oleh nabi untuk naik ke langit. dalam narasinya, ia menyebutkan bahwa batu tersebut ingin ikut nabi tetapi dilarang oleh jibril, dan bahwa batu ini menangis hingga sekarang serta terapung sebagai bukti keagungan allah swt. foto tersebut diunggah ke grup ayu ting ting di facebook oleh akun bintang libra. namun, setelah dilakukan penelusuran, klaim tersebut ternyata tidak benar. benda yang terlihat di foto itu adalah patung pahatan karya shaban mohamed abbas, seorang pematung kontemporer, yang dibuat untuk bandara internasional kairo pada tahun 2008. foto ini telah dipublikasikan di situs agensi foto alamy dan menunjukkan instalasi seni di bandara internasional kairo, mesir."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 490,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/490_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Henmaidi Alfian\" pada 12 September 2019 di Padang. Postingan tersebut merupakan \"KLARIFIKASI\" yang menyatakan bahwa sebuah tulisan berjudul \"KALAULAH SEMPAT\" yang beredar di media sosial bukanlah karya atau pidato dari almarhum Bpk. Habibie, melainkan tulisan asli Henmaidi yang dibuat pada tahun 2016.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.5",
+                        "text": "rumah besar tak mampu lagi menyenangkan hatinya. anak-anak sukses tak mampu lagi menyejukkan rumah mewahnya. aset-aset produktif yang terus menghasilkan entah untuk siapa. kiranya, jika malaikat datang menjemput, akan seperti apakah kematiannya nanti? siapa yang akan memandikan? di mana akan dikuburkan? sempatkah anak kesayangan dan kebanggaannya datang mengurus jenazah dan menguburkan? apa amal yang akan dibawa ke akhirat nanti? rumah akan ditinggal, aset juga akan ditinggal pula. entah apakah anak-anak akan ingat berdoa untuk kita atau tidak, sedang ibadah mereka sendiri saja belum tentu dikerjakan. jika anak tidak sempat dididik sesuai tuntunan agama, ilmu agama hanya sebagai sisipan saja. kalau lah sempat menyumbang yang cukup berarti di tempat ibadah, rumah yatim, panti asuhan, atau ke tempat-tempat di jalan allah yang lainnya. jika sempat dahulu membeli sayur dan melebihkan uang pada nenek tua yang selalu datang."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1817,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1817_picture2.png",
+                "image_caption": "Bukti ini merupakan tangkapan layar dari situs web fact-checking Perma.cc yang menampilkan artikel dari situs *panteidra.wordpress.com* dengan judul \"Tibet Budistlerinde Gökyüzü Defni -Ölü Etinin Hayvanlara Sunumu\". Artikel tersebut memuat serangkaian foto yang menunjukkan sekelompok orang sedang melakukan ritual pemakaman di area berbatu, di mana mayat yang telah dipotong-potong diletakkan di tanah untuk dimakan oleh burung-burung besar. Teks di bawah foto menjelaskan praktik pemakaman langit (sky burial) yang dilakukan oleh umat Buddha Tibet, di mana jenazah dianggap tidak bernilai lagi dan diberikan kepada burung untuk menyempurnakan siklus kehidupan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: tanggal 4 april 2020, adi syafitrah mengklaim bahwa foto yang beredar adalah kebiadaban israel. foto tersebut, yang diunggah ke internet sejak tahun 2009, sebenarnya adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. sumber klaim dan tautan referensi memuat gambar yang mungkin mengganggu bagi sebagian orang, mohon untuk bersikap bijaksana. artikel berjudul \"kalau anda benar-benar umat muslim, mohon dibagikan\" dimuat di situs berita interdotnet pada bulan april 2020. berikut kutipan artikelnya: \"apa yang ada dalam benak hati anda setelah melihat foto di atas? apakah anda hanya diam saja, menutup mulut dan telinga, serta berpura-pura tidak paham? mari sebarluaskan informasi ini supaya semua orang di seluruh dunia tahu kebiadabannya. astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 518,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/518_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah artikel berita online di situs web \"Home > Sosial Budaya\" yang menampilkan judul \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menunjukkan seorang pekerja sedang merawat instalasi taman vertikal yang terbuat dari kawat dan batu-batu kecil di Bundaran HI, dengan latar belakang gedung bertuliskan \"ESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "asri menerangkan bahwa batu gamping telah diperjualbelikan secara bebas dan tidak melanggar konservasi atau ekosistem. \"ini batu biasa yang sangat umum didapatkan di toko batuan,\" kata dia. ia menilai pernyataan pemerhati lingkungan, riyanni djangkaru, bahwa batu yang dipakai pada instalasi gabion itu batu karang merupakan sesuatu yang keliru. \"saya sudah komunikasi dengan mbak riyanni. mungkin karena beliau bidangnya di kelautan, jadi yang beliau tahu adalah terumbu karang hidup. nah, awam sekali beliau tentang terumbu karang mati menjadi batu. kurang tepat, tapi beliau sudah mau menerima masukan saya dan mau belajar tentang geologi juga,\" kata asri. riyanni djangkaru sebelumnya mengatakan bebatuan yang disusun menjadi instalasi gabion di bundaran hi merupakan batu karang. riyanni menyatakan itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 518,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/518_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar dari sebuah artikel berita online di situs web \"Home > Sosial Budaya\" yang menampilkan judul \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menunjukkan seorang pekerja sedang merawat instalasi taman vertikal yang terbuat dari kawat dan batu-batu kecil di Bundaran HI, dengan latar belakang gedung bertuliskan \"ESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "5.4",
+                        "text": "beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri. sebelumnya, pemerhati isu lingkungan, riyanni djangkaru, mengatakan bahwa bebatuan yang disusun menjadi instalasi gabion di kawasan bundaran hi adalah batu karang. riyanni mengetahui bebatuan karang itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi pada sabtu, 24 agustus 2019. riyanni juga menyampaikan kritikannya itu lewat akun instagramnya, @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi oleh undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: batu ini dipijak oleh nabi untuk naik ke langit. batu ini menangis hingga sekarang dan batu ini terapung.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria berdiri di samping sebuah batu besar yang tampak melayang di udara. Narasi klaim disajikan melalui teks yang menempel pada gambar dan di kolom deskripsi, yang menyatakan bahwa batu tersebut dipijak oleh Nabi untuk naik ke langit dan kini terapung sebagai bukti keagungan Allah. Teks klaim yang tertera secara verbatim dalam gambar adalah: \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...batu ini menangis dan sehingga sekarang batu ini terapung sbg bukti keagungan Allah...#ILoveMyJob#\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-11-07\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar yang menampilkan dua sumber informasi berbeda: sebuah postingan Facebook dari grup \"Bintang Libra - Grup Ayu Ting Ting\" yang diposting pada 1 November, dan sebuah artikel web berjudul \"Mind Boggling Sculptures\" dari situs cld.bz. Postingan Facebook memuat klaim teks \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...\" dan menampilkan foto seorang pria di samping dua batu besar yang tampak melayang. Artikel web di sebelah kanan mengidentifikasi patung serupa sebagai karya \"Sculptor, Shaaban Mohamed Abbas\" yang terletak di \"Cairo International Airport\" dan menjelaskan bahwa patung tersebut dibuat pada tahun 2010.\n  <text_chunks>\n    <chunk id='1.1'>passage: pada 6 november 2019, adi syafitrah mengunggah sebuah foto yang menampilkan benda yang diklaim sebagai batu yang dipijak oleh nabi untuk naik ke langit. dalam narasinya, ia menyebutkan bahwa batu tersebut ingin ikut nabi tetapi dilarang oleh jibril, dan bahwa batu ini menangis hingga sekarang serta terapung sebagai bukti keagungan allah swt. foto tersebut diunggah ke grup ayu ting ting di facebook oleh akun bintang libra. namun, setelah dilakukan penelusuran, klaim tersebut ternyata tidak benar. benda yang terlihat di foto itu adalah patung pahatan karya shaban mohamed abbas, seorang pematung kontemporer, yang dibuat untuk bandara internasional kairo pada tahun 2008. foto ini telah dipublikasikan di situs agensi foto alamy dan menunjukkan instalasi seni di bandara internasional kairo, mesir.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Henmaidi Alfian\" pada 12 September 2019 di Padang. Postingan tersebut merupakan \"KLARIFIKASI\" yang menyatakan bahwa sebuah tulisan berjudul \"KALAULAH SEMPAT\" yang beredar di media sosial bukanlah karya atau pidato dari almarhum Bpk. Habibie, melainkan tulisan asli Henmaidi yang dibuat pada tahun 2016.\n  <text_chunks>\n    <chunk id='2.5'>rumah besar tak mampu lagi menyenangkan hatinya. anak-anak sukses tak mampu lagi menyejukkan rumah mewahnya. aset-aset produktif yang terus menghasilkan entah untuk siapa. kiranya, jika malaikat datang menjemput, akan seperti apakah kematiannya nanti? siapa yang akan memandikan? di mana akan dikuburkan? sempatkah anak kesayangan dan kebanggaannya datang mengurus jenazah dan menguburkan? apa amal yang akan dibawa ke akhirat nanti? rumah akan ditinggal, aset juga akan ditinggal pula. entah apakah anak-anak akan ingat berdoa untuk kita atau tidak, sedang ibadah mereka sendiri saja belum tentu dikerjakan. jika anak tidak sempat dididik sesuai tuntunan agama, ilmu agama hanya sebagai sisipan saja. kalau lah sempat menyumbang yang cukup berarti di tempat ibadah, rumah yatim, panti asuhan, atau ke tempat-tempat di jalan allah yang lainnya. jika sempat dahulu membeli sayur dan melebihkan uang pada nenek tua yang selalu datang.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Bukti ini merupakan tangkapan layar dari situs web fact-checking Perma.cc yang menampilkan artikel dari situs *panteidra.wordpress.com* dengan judul \"Tibet Budistlerinde Gökyüzü Defni -Ölü Etinin Hayvanlara Sunumu\". Artikel tersebut memuat serangkaian foto yang menunjukkan sekelompok orang sedang melakukan ritual pemakaman di area berbatu, di mana mayat yang telah dipotong-potong diletakkan di tanah untuk dimakan oleh burung-burung besar. Teks di bawah foto menjelaskan praktik pemakaman langit (sky burial) yang dilakukan oleh umat Buddha Tibet, di mana jenazah dianggap tidak bernilai lagi dan diberikan kepada burung untuk menyempurnakan siklus kehidupan.\n  <text_chunks>\n    <chunk id='3.1'>passage: tanggal 4 april 2020, adi syafitrah mengklaim bahwa foto yang beredar adalah kebiadaban israel. foto tersebut, yang diunggah ke internet sejak tahun 2009, sebenarnya adalah bagian dari tradisi tibetan sky burial, sebuah tradisi kuno pemakaman langit di tibet. sumber klaim dan tautan referensi memuat gambar yang mungkin mengganggu bagi sebagian orang, mohon untuk bersikap bijaksana. artikel berjudul \"kalau anda benar-benar umat muslim, mohon dibagikan\" dimuat di situs berita interdotnet pada bulan april 2020. berikut kutipan artikelnya: \"apa yang ada dalam benak hati anda setelah melihat foto di atas? apakah anda hanya diam saja, menutup mulut dan telinga, serta berpura-pura tidak paham? mari sebarluaskan informasi ini supaya semua orang di seluruh dunia tahu kebiadabannya. astaghfirullah, tidak ada yang meragukan mengenai aktivitas tiran pasukan israel di palestina. mereka mulai meningkatkannya dalam 10-20 tahun terakhir.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar dari sebuah artikel berita online di situs web \"Home > Sosial Budaya\" yang menampilkan judul \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menunjukkan seorang pekerja sedang merawat instalasi taman vertikal yang terbuat dari kawat dan batu-batu kecil di Bundaran HI, dengan latar belakang gedung bertuliskan \"ESIA\".\n  <text_chunks>\n    <chunk id='4.3'>asri menerangkan bahwa batu gamping telah diperjualbelikan secara bebas dan tidak melanggar konservasi atau ekosistem. \"ini batu biasa yang sangat umum didapatkan di toko batuan,\" kata dia. ia menilai pernyataan pemerhati lingkungan, riyanni djangkaru, bahwa batu yang dipakai pada instalasi gabion itu batu karang merupakan sesuatu yang keliru. \"saya sudah komunikasi dengan mbak riyanni. mungkin karena beliau bidangnya di kelautan, jadi yang beliau tahu adalah terumbu karang hidup. nah, awam sekali beliau tentang terumbu karang mati menjadi batu. kurang tepat, tapi beliau sudah mau menerima masukan saya dan mau belajar tentang geologi juga,\" kata asri. riyanni djangkaru sebelumnya mengatakan bebatuan yang disusun menjadi instalasi gabion di bundaran hi merupakan batu karang. riyanni menyatakan itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini merupakan tangkapan layar dari sebuah artikel berita online di situs web \"Home > Sosial Budaya\" yang menampilkan judul \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menunjukkan seorang pekerja sedang merawat instalasi taman vertikal yang terbuat dari kawat dan batu-batu kecil di Bundaran HI, dengan latar belakang gedung bertuliskan \"ESIA\".\n  <text_chunks>\n    <chunk id='5.4'>beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri. sebelumnya, pemerhati isu lingkungan, riyanni djangkaru, mengatakan bahwa bebatuan yang disusun menjadi instalasi gabion di kawasan bundaran hi adalah batu karang. riyanni mengetahui bebatuan karang itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi pada sabtu, 24 agustus 2019. riyanni juga menyampaikan kritikannya itu lewat akun instagramnya, @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi oleh undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, batu tersebut tidak terapung dan menangis; klaim tersebut adalah hoaks yang merujuk pada patung seni kontemporer karya Shaaban Mohamed Abbas yang terletak di Bandara Internasional Kairo, Mesir, dan bukan batu asli dari peristiwa Isra' Mi'raj."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: batu ini dipijak oleh nabi untuk naik ke langit. batu ini menangis hingga sekarang dan batu ini terapung.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria berdiri di samping sebuah batu besar yang tampak melayang di udara. Narasi klaim disajikan melalui teks yang menempel pada gambar dan di kolom deskripsi, yang menyatakan bahwa batu tersebut dipijak oleh Nabi untuk naik ke langit dan kini terapung sebagai bukti keagungan Allah. Teks klaim yang tertera secara verbatim dalam gambar adalah: \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...batu ini menangis dan sehingga sekarang batu ini terapung sbg bukti keagungan Allah...#ILoveMyJob#\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?', \"Tidak, batu tersebut tidak terapung dan menangis; klaim tersebut adalah hoaks yang merujuk pada patung seni kontemporer karya Shaaban Mohamed Abbas yang terletak di Bandara Internasional Kairo, Mesir, dan bukan batu asli dari peristiwa Isra' Mi'raj.\")]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-11-07\n\n\n<claim>\nKlaim Teks: batu ini dipijak oleh nabi untuk naik ke langit. batu ini menangis hingga sekarang dan batu ini terapung.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat foto seorang pria berdiri di samping sebuah batu besar yang tampak melayang di udara. Narasi klaim disajikan melalui teks yang menempel pada gambar dan di kolom deskripsi, yang menyatakan bahwa batu tersebut dipijak oleh Nabi untuk naik ke langit dan kini terapung sebagai bukti keagungan Allah. Teks klaim yang tertera secara verbatim dalam gambar adalah: \"Batu yg dipijak oleh nabi utk naik ke langit...batu ni ingin ikut nabi tetapi dilarang oleh jibril...batu ini menangis dan sehingga sekarang batu ini terapung sbg bukti keagungan Allah...#ILoveMyJob#\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah batu yang dipijak Nabi untuk naik ke langit kini terapung dan menangis?\nAnswer 1: Tidak, batu tersebut tidak terapung dan menangis; klaim tersebut adalah hoaks yang merujuk pada patung seni kontemporer karya Shaaban Mohamed Abbas yang terletak di Bandara Internasional Kairo, Mesir, dan bukan batu asli dari peristiwa Isra' Mi'raj.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa batu tersebut terapung dan menangis sebagai bukti peristiwa Isra' Mi'raj telah dibantah oleh bukti yang menyatakan bahwa objek tersebut hanyalah patung seni kontemporer di Bandara Kairo, bukan batu asli dari peristiwa tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "c25d4a0c-9b4d-4150-a2f1-d30314c7f3a4",
+            "29b7b5d8-51f0-4a3c-9046-e980829f0dfa"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 6 november 2019, adi syafitrah mengunggah sebuah foto yang menampilkan benda yang diklaim sebagai batu yang dipijak oleh nabi untuk naik ke langit. dalam narasinya, ia menyebutkan bahwa batu tersebut ingin ikut nabi tetapi dilarang oleh jibril, dan bahwa batu ini menangis hingga sekarang serta terapung sebagai bukti keagungan allah swt. foto tersebut diunggah ke grup ayu ting ting di facebook oleh akun bintang libra. namun, setelah dilakukan penelusuran, klaim tersebut ternyata tidak benar. benda yang terlihat di foto itu adalah patung pahatan karya shaban mohamed abbas, seorang pematung kontemporer, yang dibuat untuk bandara internasional kairo pada tahun 2008. foto ini telah dipublikasikan di situs agensi foto alamy dan menunjukkan instalasi seni di bandara internasional kairo, mesir.",
+            "foto ini telah dipublikasikan di situs agensi foto alamy dan menunjukkan instalasi seni di bandara internasional kairo, mesir. jika diterjemahkan ke dalam bahasa indonesia, keterangan foto berbahasa prancis tersebut berarti \"patung ilusi optik shaban abbas 2008 di terminal 3 bandara kairo, mesir.\" shaban mohamed abbas adalah pematung kontemporer pemenang penghargaan yang wafat pada usia 41 tahun pada tanggal 17 november 2010. berita tentang wafatnya abbas dipublikasikan oleh koran mesir al-ahram pada tanggal 18 november 2010. menurut laman resmi seni rupa pemerintah mesir, karya seni abbas dapat dijumpai di berbagai museum di mesir, termasuk di museum mesir modern di kairo, bandara baru internasional kairo, dan museum taman di pusat seni gezira, kairo. foto instalasi seni yang sama juga dipublikasikan di majalah online pada bulan maret 2017."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "439_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 439,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 439,
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "439_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

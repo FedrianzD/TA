@@ -1,0 +1,110 @@
+{
+    "id": 1997,
+    "date": "2020-01-06",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: tangkapan layar berita media daring berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" dengan tambahan narasi: ini adalah salah satu faktor mengapa kami melakukan impor tenaga kerja asing secara besar-besaran dari china.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang diklaim berasal dari akun \"Jokowi for President 2019\", berisi narasi yang menyatakan bahwa impor besar-besaran tenaga kerja asing dari China dilakukan karena tenaga kerja asli Indonesia dianggap kurang bisa diandalkan. Teks klaim tersebut disajikan dengan latar belakang foto Presiden Jokowi dan diberi watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan adanya verifikasi terhadap konten tersebut. Kutipan teks utama dalam gambar berbunyi: \"Ini adalah salah satu faktor kenapa kami melakukan impor TKA besar-besaran dari China. Selain mereka lebih ahli dari kalian, mereka juga lebih mudah diarahkan. Tenaga kerja asli Indonesia kurang bisa diandalkan\".\n",
+    "explanation": "Klaim yang menyatakan Presiden Jokowi melakukan impor besar-besaran tenaga kerja asing dari China karena kualitas tenaga kerja Indonesia rendah adalah salah informasi, karena bukti menunjukkan bahwa berita asli hanya membahas rendahnya kualitas SDM tanpa menyebutkan impor TKA dari China, dan narasi tersebut merupakan tambahan yang tidak sesuai dengan fakta.",
+    "retrieved_original_ids": [
+        1997,
+        46
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1997,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1997_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar artikel berita daring dari situs Merdeka.com yang diterbitkan pada Kamis, 22 November 2018. Judul artikel tersebut adalah \"Presiden Jokowi Marah Karena Kualitas Tenaga Kerja RI Masih Rendah\" dan memuat kutipan dari Wakil Menteri Keuangan Mardiasmo mengenai rendahnya kualitas SDM di Indonesia. Artikel ini juga menyertakan foto Presiden Joko Widodo saat memberikan sambutan di Istana Bogor pada Rabu, 21 November 2018.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jakarta, antara - sebuah tangkapan layar dari akun media sosial tampak membagikan unggahan yang mengutip salah satu berita di media nasional berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\". unggahan itu beredar di grup media sosial facebook bernama \"jokowi for president 2019\" beserta narasi sebagai berikut: \"ini adalah salah satu faktor kenapa kami melakukan impor tka besar-besaran dari china. selain mereka lebih ahli, mereka juga lebih mudah diarahkan. tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook. pengunggah ulang di media sosial buatan mark zuckerberg itu turut membubuhkan narasi lain: \"gimana perasaanmu, lur, sebagai rakyat pribumi? apakah sama yang aku rasakan saat ini: galau, stres, emosi tingkat dewa, pandai menyalahkan rakyat pribumi, gantian dikritik, ngamuk-ngamuk, dan mengancam.\" hingga selasa, unggahan tersebut sudah dikomentari oleh 148 pengguna lain, disebarkan kembali sebanyak 58 kali, dan mendapatkan respons dari 133 pengguna lain. setelah melakukan penelusuran, berita milik salah satu media nasional dengan judul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah dipublikasikan pada 22 november 2018. judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "dengan demikian, unggahan akun facebook yang memuat tangkapan layar berita berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah mengalami penambahan narasi yang tidak benar. klaim bahwa presiden jokowi melakukan impor tka china karena kualitas tenaga kerja ri rendah adalah salah informasi."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china. selain itu, narasi tentang tka china yang lebih mudah diarahkan dan tenaga kerja asli indonesia yang kurang bisa diandalkan, sebagaimana unggahan di dalam grup facebook \"jokowi for president 2019\", juga tidak terdapat dalam berita tersebut. presiden joko widodo mengeluarkan pernyataan bahwa kualitas tenaga kerja ri masih rendah dalam rapat terbatas di istana bogor pada 21 november 2018 yang membahas pembangunan sumber daya manusia untuk akselerasi pertumbuhan ekonomi. dalam berita antara berjudul \"presiden pimpin ratas bahas pembangunan sdm\", presiden jokowi menyatakan kekhawatirannya terkait sumber daya manusia indonesia, namun tidak ditemukan pembahasan terkait impor tka china dalam berita itu."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 46,
+            "evidence_id": 7,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/46_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita daring yang diterbitkan oleh situs web antaranews.com pada Rabu, 19 September 2018 pukul 20:53 WIB. Judul utama artikel tersebut berbunyi \"TKA viral di Bekasi, tenaga ahli bukan pekerja kasar\", dan foto yang menyertainya menampilkan seorang pejabat yang duduk di meja rapat dengan plakat bertuliskan \"MENTERI KETENAGAKERJAAN RI\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: menteri ketenagakerjaan hanif dhakiri mengklarifikasi legalitas tenaga kerja asing yang bersitegang dengan warga saat menjalankan tugas pengukuran lahan di kelurahan jatimulya, kecamatan tambun selatan, kabupaten bekasi, jawa barat. kasus viralnya video tenaga kerja asing yang bersitegang dengan ketua rt itu sudah kami cek. intinya, saya sudah tugaskan direktorat jenderal pembinaan dan pengawasan tenaga kerja untuk melakukan klarifikasi, katanya usai membuka acara job fair 2018 di balai latihan kerja cevest, kota bekasi, jawa barat, rabu. hasilnya, kata hanif, sebanyak tiga tenaga kerja asing yang terlibat dalam video tersebut seluruhnya telah memenuhi legalitas dokumen keimigrasian. ketiga tenaga kerja asing asal china itu diketahui bernama fu zhibo, wu min, dan shen li, yang berprofesi sebagai tenaga ahli di pt sinohydro graha persada 2 yang berkantor di kecamatan tambun selatan, kabupaten bekasi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b2db8a5d-0b92-44f9-a1a5-0e4b0211c278",
+            "845d50e2-71be-4f99-85bb-5c6b70a89609",
+            "cc6d9c42-39b4-4aaf-8723-1c02e46ef3c7",
+            "88365bd0-4b26-4f30-8ff4-0231c9b4aefb"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jakarta, antara - sebuah tangkapan layar dari akun media sosial tampak membagikan unggahan yang mengutip salah satu berita di media nasional berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\". unggahan itu beredar di grup media sosial facebook bernama \"jokowi for president 2019\" beserta narasi sebagai berikut: \"ini adalah salah satu faktor kenapa kami melakukan impor tka besar-besaran dari china. selain mereka lebih ahli, mereka juga lebih mudah diarahkan. tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook.",
+            "tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook. pengunggah ulang di media sosial buatan mark zuckerberg itu turut membubuhkan narasi lain: \"gimana perasaanmu, lur, sebagai rakyat pribumi? apakah sama yang aku rasakan saat ini: galau, stres, emosi tingkat dewa, pandai menyalahkan rakyat pribumi, gantian dikritik, ngamuk-ngamuk, dan mengancam.\" hingga selasa, unggahan tersebut sudah dikomentari oleh 148 pengguna lain, disebarkan kembali sebanyak 58 kali, dan mendapatkan respons dari 133 pengguna lain. setelah melakukan penelusuran, berita milik salah satu media nasional dengan judul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah dipublikasikan pada 22 november 2018. judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china.",
+            "judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china. selain itu, narasi tentang tka china yang lebih mudah diarahkan dan tenaga kerja asli indonesia yang kurang bisa diandalkan, sebagaimana unggahan di dalam grup facebook \"jokowi for president 2019\", juga tidak terdapat dalam berita tersebut. presiden joko widodo mengeluarkan pernyataan bahwa kualitas tenaga kerja ri masih rendah dalam rapat terbatas di istana bogor pada 21 november 2018 yang membahas pembangunan sumber daya manusia untuk akselerasi pertumbuhan ekonomi. dalam berita antara berjudul \"presiden pimpin ratas bahas pembangunan sdm\", presiden jokowi menyatakan kekhawatirannya terkait sumber daya manusia indonesia, namun tidak ditemukan pembahasan terkait impor tka china dalam berita itu.",
+            "dengan demikian, unggahan akun facebook yang memuat tangkapan layar berita berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah mengalami penambahan narasi yang tidak benar. klaim bahwa presiden jokowi melakukan impor tka china karena kualitas tenaga kerja ri rendah adalah salah informasi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1997_picture2.png"
+                ],
+                "original_id": 1997
+            },
+            {
+                "original_id": 1997,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1997_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 1997,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1997_picture2.png"
+                ]
+            },
+            {
+                "original_id": 1997,
+                "picture2_path": [
+                    "1997_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 4
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-01-06\n\n\n<claim>\nKlaim Teks: tangkapan layar berita media daring berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" dengan tambahan narasi: ini adalah salah satu faktor mengapa kami melakukan impor tenaga kerja asing secara besar-besaran dari china.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang diklaim berasal dari akun \"Jokowi for President 2019\", berisi narasi yang menyatakan bahwa impor besar-besaran tenaga kerja asing dari China dilakukan karena tenaga kerja asli Indonesia dianggap kurang bisa diandalkan. Teks klaim tersebut disajikan dengan latar belakang foto Presiden Jokowi dan diberi watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan adanya verifikasi terhadap konten tersebut. Kutipan teks utama dalam gambar berbunyi: \"Ini adalah salah satu faktor kenapa kami melakukan impor TKA besar-besaran dari China. Selain mereka lebih ahli dari kalian, mereka juga lebih mudah diarahkan. Tenaga kerja asli Indonesia kurang bisa diandalkan\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar artikel berita daring dari situs Merdeka.com yang diterbitkan pada Kamis, 22 November 2018. Judul artikel tersebut adalah \"Presiden Jokowi Marah Karena Kualitas Tenaga Kerja RI Masih Rendah\" dan memuat kutipan dari Wakil Menteri Keuangan Mardiasmo mengenai rendahnya kualitas SDM di Indonesia. Artikel ini juga menyertakan foto Presiden Joko Widodo saat memberikan sambutan di Istana Bogor pada Rabu, 21 November 2018.\nPotongan Teks Bukti 1:\n[1.1] passage: jakarta, antara - sebuah tangkapan layar dari akun media sosial tampak membagikan unggahan yang mengutip salah satu berita di media nasional berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\". unggahan itu beredar di grup media sosial facebook bernama \"jokowi for president 2019\" beserta narasi sebagai berikut: \"ini adalah salah satu faktor kenapa kami melakukan impor tka besar-besaran dari china. selain mereka lebih ahli, mereka juga lebih mudah diarahkan. tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook.\n[1.2] tenaga kerja asli indonesia kurang bisa diandalkan.\" pada jumat, 31, tangkapan layar di grup itu ditampilkan ulang oleh pengguna lain di facebook. pengunggah ulang di media sosial buatan mark zuckerberg itu turut membubuhkan narasi lain: \"gimana perasaanmu, lur, sebagai rakyat pribumi? apakah sama yang aku rasakan saat ini: galau, stres, emosi tingkat dewa, pandai menyalahkan rakyat pribumi, gantian dikritik, ngamuk-ngamuk, dan mengancam.\" hingga selasa, unggahan tersebut sudah dikomentari oleh 148 pengguna lain, disebarkan kembali sebanyak 58 kali, dan mendapatkan respons dari 133 pengguna lain. setelah melakukan penelusuran, berita milik salah satu media nasional dengan judul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah dipublikasikan pada 22 november 2018. judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china.\n[1.4] dengan demikian, unggahan akun facebook yang memuat tangkapan layar berita berjudul \"presiden jokowi marah karena kualitas tenaga kerja ri masih rendah\" telah mengalami penambahan narasi yang tidak benar. klaim bahwa presiden jokowi melakukan impor tka china karena kualitas tenaga kerja ri rendah adalah salah informasi.\n[1.3] judul berita yang ditautkan dalam unggahan facebook itu memang tidak mengalami proses penyuntingan, namun isi berita tersebut sama sekali tidak membahas impor tka besar-besaran dari china. selain itu, narasi tentang tka china yang lebih mudah diarahkan dan tenaga kerja asli indonesia yang kurang bisa diandalkan, sebagaimana unggahan di dalam grup facebook \"jokowi for president 2019\", juga tidak terdapat dalam berita tersebut. presiden joko widodo mengeluarkan pernyataan bahwa kualitas tenaga kerja ri masih rendah dalam rapat terbatas di istana bogor pada 21 november 2018 yang membahas pembangunan sumber daya manusia untuk akselerasi pertumbuhan ekonomi. dalam berita antara berjudul \"presiden pimpin ratas bahas pembangunan sdm\", presiden jokowi menyatakan kekhawatirannya terkait sumber daya manusia indonesia, namun tidak ditemukan pembahasan terkait impor tka china dalam berita itu.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita daring yang diterbitkan oleh situs web antaranews.com pada Rabu, 19 September 2018 pukul 20:53 WIB. Judul utama artikel tersebut berbunyi \"TKA viral di Bekasi, tenaga ahli bukan pekerja kasar\", dan foto yang menyertainya menampilkan seorang pejabat yang duduk di meja rapat dengan plakat bertuliskan \"MENTERI KETENAGAKERJAAN RI\".\nPotongan Teks Bukti 2:\n[2.1] passage: menteri ketenagakerjaan hanif dhakiri mengklarifikasi legalitas tenaga kerja asing yang bersitegang dengan warga saat menjalankan tugas pengukuran lahan di kelurahan jatimulya, kecamatan tambun selatan, kabupaten bekasi, jawa barat. kasus viralnya video tenaga kerja asing yang bersitegang dengan ketua rt itu sudah kami cek. intinya, saya sudah tugaskan direktorat jenderal pembinaan dan pengawasan tenaga kerja untuk melakukan klarifikasi, katanya usai membuka acara job fair 2018 di balai latihan kerja cevest, kota bekasi, jawa barat, rabu. hasilnya, kata hanif, sebanyak tiga tenaga kerja asing yang terlibat dalam video tersebut seluruhnya telah memenuhi legalitas dokumen keimigrasian. ketiga tenaga kerja asing asal china itu diketahui bernama fu zhibo, wu min, dan shen li, yang berprofesi sebagai tenaga ahli di pt sinohydro graha persada 2 yang berkantor di kecamatan tambun selatan, kabupaten bekasi.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

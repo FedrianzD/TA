@@ -1,0 +1,140 @@
+{
+    "id": 1876,
+    "date": "2020-03-19",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi pesan berantai mengenai penyebaran virus corona. Unggahan tersebut memuat klaim provokatif yang menyatakan bahwa \"Corona sudah masuk ke TB telaga Bestari\" dan bahwa seorang \"pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\". Selain itu, pesan tersebut juga menyertakan himbauan agar masyarakat menghindari lokasi tertentu seperti \"TB dan juga Citra raya\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa telah dibantah secara resmi oleh kedua pihak terkait, sehingga informasi tersebut terbukti tidak benar.",
+    "QA_pairs": [
+        {
+            "question": "Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?",
+            "answer": "Kabar bahwa seorang pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari adalah tidak benar. Baik pihak Lion Air maupun manajemen RS Annisa Tangerang telah membantah informasi tersebut secara resmi, dengan Lion Air menyatakan tidak ada pramugari yang terkonfirmasi positif dan RS Annisa menegaskan tidak merawat pasien positif COVID-19. Informasi tersebut merupakan kabar bohong yang beredar melalui pesan berantai di WhatsApp."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1928,
+            1876
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1876,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar unggahan Instagram dari akun resmi \"rsannisatangerang\" yang berisi dokumen pernyataan resmi dari Manajemen RS AN-NISA TANGERANG. Dokumen tersebut, yang diperbarui pada tanggal 14 Maret 2020, menyatakan secara tegas bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan \"tidak ada tenaga kesehatan kami yang diduga maupun positif COVID-19\". Pernyataan ini juga menginformasikan bahwa pasien dengan indikasi gejala COVID-19 akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan oleh Kementerian Kesehatan RI.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020."
+                    },
+                    {
+                        "chunk_id": 2,
+                        "text": "\"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19."
+                    },
+                    {
+                        "chunk_id": 3,
+                        "text": "berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut."
+                    },
+                    {
+                        "chunk_id": 4,
+                        "text": "pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1928,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web Bisnis.com yang diterbitkan pada 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan memuat foto kapal kargo CMA CGM Tage yang sedang bersandar di dermaga JICT.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: 7 maret 2020, adi syafitrah melaporkan bahwa direktur kesatuan penjagaan laut dan pantai (kplp) ditjen perhubungan laut kemenhub, ahmad, menegaskan bahwa informasi tersebut tidak benar dan menyesatkan. nakhoda kapal berkewarganegaraan ukraina tersebut tidak terindikasi virus corona, melainkan sakit flu biasa. namun demikian, nakhoda kapal tersebut masih diobservasi di rumah sakit pmc hingga saat ini, kata ahmad. selengkapnya, akun m. iqbal maulana di facebook mengunggah sebuah video dengan narasi agar rekan-rekan yang bekerja di area pelabuhan, khususnya tkbm, berhati-hati. video tersebut menginformasikan bahwa kapten kapal cma cgm virginia terkena corona, sehingga kapten kapal tersebut langsung dibawa dengan mobil ambulans menuju rs suroso sunter. semua tim diimbau untuk tetap berhati-hati. informasi terbaru dari jict menyebutkan bahwa kru abk-nya dievakuasi kembali ke rs suroso karena terkena virus corona, dan semua tally dan tkbm disuruh turun."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi pesan berantai mengenai penyebaran virus corona. Unggahan tersebut memuat klaim provokatif yang menyatakan bahwa \"Corona sudah masuk ke TB telaga Bestari\" dan bahwa seorang \"pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\". Selain itu, pesan tersebut juga menyertakan himbauan agar masyarakat menghindari lokasi tertentu seperti \"TB dan juga Citra raya\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-03-19\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar unggahan Instagram dari akun resmi \"rsannisatangerang\" yang berisi dokumen pernyataan resmi dari Manajemen RS AN-NISA TANGERANG. Dokumen tersebut, yang diperbarui pada tanggal 14 Maret 2020, menyatakan secara tegas bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan \"tidak ada tenaga kesehatan kami yang diduga maupun positif COVID-19\". Pernyataan ini juga menginformasikan bahwa pasien dengan indikasi gejala COVID-19 akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan oleh Kementerian Kesehatan RI.\nPotongan Teks Bukti 1:\n[1.1] passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020.\n[1.2] \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19.\n[1.3] berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut.\n[1.4] pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel berita dari situs web Bisnis.com yang diterbitkan pada 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan memuat foto kapal kargo CMA CGM Tage yang sedang bersandar di dermaga JICT.\nPotongan Teks Bukti 2:\n[2.1] passage: 7 maret 2020, adi syafitrah melaporkan bahwa direktur kesatuan penjagaan laut dan pantai (kplp) ditjen perhubungan laut kemenhub, ahmad, menegaskan bahwa informasi tersebut tidak benar dan menyesatkan. nakhoda kapal berkewarganegaraan ukraina tersebut tidak terindikasi virus corona, melainkan sakit flu biasa. namun demikian, nakhoda kapal tersebut masih diobservasi di rumah sakit pmc hingga saat ini, kata ahmad. selengkapnya, akun m. iqbal maulana di facebook mengunggah sebuah video dengan narasi agar rekan-rekan yang bekerja di area pelabuhan, khususnya tkbm, berhati-hati. video tersebut menginformasikan bahwa kapten kapal cma cgm virginia terkena corona, sehingga kapten kapal tersebut langsung dibawa dengan mobil ambulans menuju rs suroso sunter. semua tim diimbau untuk tetap berhati-hati. informasi terbaru dari jict menyebutkan bahwa kru abk-nya dievakuasi kembali ke rs suroso karena terkena virus corona, dan semua tally dan tkbm disuruh turun.\n\nInstructions:\n1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n2. Answer the question directly using relevant evidence.\n3. Expose more information from the evidence that is relevant to the question.\n4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\nAnswer:",
+            "response": "Kabar bahwa seorang pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari adalah tidak benar. Baik pihak Lion Air maupun manajemen RS Annisa Tangerang telah membantah informasi tersebut secara resmi, dengan Lion Air menyatakan tidak ada pramugari yang terkonfirmasi positif dan RS Annisa menegaskan tidak merawat pasien positif COVID-19. Informasi tersebut merupakan kabar bohong yang beredar melalui pesan berantai di WhatsApp."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi pesan berantai mengenai penyebaran virus corona. Unggahan tersebut memuat klaim provokatif yang menyatakan bahwa \"Corona sudah masuk ke TB telaga Bestari\" dan bahwa seorang \"pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\". Selain itu, pesan tersebut juga menyertakan himbauan agar masyarakat menghindari lokasi tertentu seperti \"TB dan juga Citra raya\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?', 'Kabar bahwa seorang pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari adalah tidak benar. Baik pihak Lion Air maupun manajemen RS Annisa Tangerang telah membantah informasi tersebut secara resmi, dengan Lion Air menyatakan tidak ada pramugari yang terkonfirmasi positif dan RS Annisa menegaskan tidak merawat pasien positif COVID-19. Informasi tersebut merupakan kabar bohong yang beredar melalui pesan berantai di WhatsApp.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-19\n\n\n<claim>\nKlaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi pesan berantai mengenai penyebaran virus corona. Unggahan tersebut memuat klaim provokatif yang menyatakan bahwa \"Corona sudah masuk ke TB telaga Bestari\" dan bahwa seorang \"pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\". Selain itu, pesan tersebut juga menyertakan himbauan agar masyarakat menghindari lokasi tertentu seperti \"TB dan juga Citra raya\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari?\nAnswer 1: Kabar bahwa seorang pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa di TB Telaga Bestari adalah tidak benar. Baik pihak Lion Air maupun manajemen RS Annisa Tangerang telah membantah informasi tersebut secara resmi, dengan Lion Air menyatakan tidak ada pramugari yang terkonfirmasi positif dan RS Annisa menegaskan tidak merawat pasien positif COVID-19. Informasi tersebut merupakan kabar bohong yang beredar melalui pesan berantai di WhatsApp.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa pramugari Lion Air terinfeksi corona dan dirawat di RS Annisa telah dibantah secara resmi oleh kedua pihak terkait, sehingga informasi tersebut terbukti tidak benar."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d09670b1-6683-45ab-ba0e-3e0a67aaebe8",
+            "ce0ebf90-b3e9-4e48-ae80-9e8c80751dab",
+            "a1481bb4-bc28-42c8-a17d-d8ea96e92a50",
+            "7dd2b82c-5b54-404d-8055-93846fc108e1"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020.",
+            "\"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19.",
+            "berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut.",
+            "pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1876
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1876,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 1876
+            },
+            {
+                "original_id": 1876,
+                "chunk_id": 4,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

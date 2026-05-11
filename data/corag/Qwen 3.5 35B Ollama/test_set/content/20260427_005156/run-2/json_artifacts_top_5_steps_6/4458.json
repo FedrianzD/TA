@@ -1,0 +1,153 @@
+{
+    "id": 4458,
+    "date": "2023-02-16",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: daun ciplukan dapat menyembuhkan lumpuh dan stroke.\n\nKonten Klaim: terbukti efektif, lumpuh akibat stroke dapat sembuh dan langsung bisa berjalan hanya dengan satu bahan saja.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang mempromosikan klaim kesehatan mengenai daun ciplukan sebagai obat mujarab. Teks berwarna kuning yang mencolok di atas gambar makanan menyertakan klaim provokatif \"TERBUKTI MANJUR!!!\" dan menjanjikan kesembuhan total bagi penderita lumpuh akibat stroke hanya dengan satu bahan. Pesan utama yang ditampilkan secara eksplisit dalam gambar adalah: \"LUMPUH / STROKE LANGSUNG BISA JALAN, HANYA DENGAN 1 BAHAN SAJA!!!!\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan telah dibantah oleh bukti yang menyatakan bahwa klaim tersebut tidak benar dan tanaman ini hanya berfungsi sebagai pelengkap pengobatan, bukan pengganti penanganan medis utama.",
+    "QA_pairs": [
+        {
+            "question": "Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?",
+            "answer": "Tidak, klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan adalah tidak benar. Berdasarkan keterangan dokter herbal, daun ciplukan hanya dapat digunakan sebagai pelengkap pengobatan medis dan bukan sebagai pengobatan utama. Penggunaan tanaman obat ini tidak boleh menggantikan penanganan medis yang tepat, terutama karena penanganan stroke sangat bergantung pada jenisnya (pendarahan atau sumbatan)."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4458,
+            4199
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4458,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4458_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"DetikHealth\" yang diterbitkan pada 25 Maret 2016 oleh penulis Aditya Eka Prawira. Judul artikel yang tertera secara jelas adalah \"Daun Ciplukan Berkhasiat Sembuhkan Stroke?\". Di bagian bawah gambar, terdapat stiker verifikasi berwarna kuning dari \"MAFINDO\" (Masyarakat Anti Fitnah Indonesia) dengan tulisan \"TURN BACK HOAX\" yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: benarkah rebusan daun ciplukan berkhasiat untuk penyakit stroke atau diabetes melitus? keluarga pasien stroke atau diabetes melitus mungkin tidak asing dengan daun ciplukan. konon, air rebusan daun ciplukan berkhasiat menyembuhkan pasien yang sudah terlanjur terkena penyakit ini, sehingga ada saja orang yang menyarankan keluarga untuk melakukan hal itu. benarkah demikian? secara tradisional, daun ciplukan dapat membantu dalam penyembuhan, tetapi tidak sebagai pengobatan utama. kata dokter herbal rumah sakit kanker dharmais, aldrin neilwan, md, mars, m.biomed, m.kes, sp.ak, saat dihubungi health liputan6.com pada jumat, 25 maret 2016, prinsip yang harus dipahami masyarakat awam adalah penggunaan tanaman obat atau pengobatan alternatif hanya bisa digunakan sebagai pelengkap dari pengobatan medis yang ada. masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula. kata aldrin, jika ada yang mempercayai daun ciplukan dapat mencegah terjadinya penyakit stroke 100 persen, perlu diberi pemahaman bahwa itu tidak semudah yang mereka pikirkan. jika hanya minum daun ciplukan tetapi tidak mencegah dengan mengeliminasi faktor risiko, itu percuma. kata aldrin menekankan, sebab faktor risiko dari stroke sendiri ada dua macam, yaitu mayor dan minor. contoh dari faktor risiko mayor di antaranya hipertensi, diabetes melitus, dan gangguan jantung. hal-hal seperti itulah yang seharusnya dicegah. nah, penanganan faktor risiko hipertensi juga berbeda dengan diabetes melitus, kata aldrin menerangkan."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya. ujar aldrin yang tergabung dalam perhimpunan dokter herbal medik indonesia. misalnya, pasien stroke tentu akan mendapat obat-obatan stroke. jika pasien mau menambahkan dengan tanaman herbal, silakan saja, asal sudah berkonsultasi dengan dokter strokanya atau bertanya pada dokter yang memang mengerti. sebab, banyak persyaratannya dan tidak bisa sembarangan. kata aldrin menekankan, pemberian obat-obatan tidak boleh sembarangan, terlebih untuk stroke yang penangannya berbeda-beda. stroke, jelas aldrin, ada yang disebabkan oleh pendarahan otak dan ada pula yang disebabkan oleh sumbatan pembuluh darah. nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4199,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4199_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"6news\" yang diterbitkan di bawah kategori \"Cek Fakta\". Artikel tersebut ditulis oleh Adyaksa Vidi dan diperbarui pada tanggal 18 April 2023 pukul 15:00 WIB. Judul utama yang tertera secara verbatim adalah \"Cek Fakta: Tidak Benar Rebusan Jeruk dan Air Garam Merupakan Obat Sakit Gigi Seumur Hidup\", yang disertai dengan logo \"Turn Back Hoax MAFINDO\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: senin, 29 mei 2023, pukul 21.36 wib, sebuah akun facebook membagikan video yang berisi khasiat bahan-bahan alami seperti daun jeruk nipis dan garam yang diklaim dapat menyembuhkan sakit gigi. konten video berdurasi singkat itu diberi keterangan \"ramuan ampuh atasi sakit gigi\". berikut narasi lengkapnya: \"seumur hidup tidak sakit gigi lagi. kenapa baru tahu ramuan alami sakit gigi gratis? caranya, siapkan 6 lembar daun jeruk nipis. setelah itu, remas-remas daun jeruk sampai sedikit hancur. siapkan gelas, masukkan daun jeruk ke dalam gelas, selanjutnya tambahkan air panas hingga satu gelas.\" hingga artikel ini diturunkan, video tersebut sudah mendapat 20 ribuan tanggapan, 310 komentar, dan 13 ribu kali dibagikan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 4199,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4199_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"6news\" yang diterbitkan di bawah kategori \"Cek Fakta\". Artikel tersebut ditulis oleh Adyaksa Vidi dan diperbarui pada tanggal 18 April 2023 pukul 15:00 WIB. Judul utama yang tertera secara verbatim adalah \"Cek Fakta: Tidak Benar Rebusan Jeruk dan Air Garam Merupakan Obat Sakit Gigi Seumur Hidup\", yang disertai dengan logo \"Turn Back Hoax MAFINDO\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.5",
+                        "text": "singkatnya, menukil hasil penelitian yang dipublikasikan di international research journal of pharmacy and medical sciences pada tahun 2021 tentang efektivitas berkumur larutan garam, penggunaan larutan garam untuk mengurangi rasa sakit akibat kerusakan gigi terbukti cukup efektif. disebutkan bahwa masyarakat umum dapat berkumur dengan larutan garam sebelum mendapatkan perawatan dari tenaga profesional, dan tidak ada efek negatif dari penggunaannya. terkait dengan daun jeruk, artikel dari platform hello sehat yang telah ditinjau secara medis membeberkan bahwa daun yang dimanfaatkan sebagai obat alami adalah dari jeruk purut. daun tersebut mengandung senyawa lupeol yang diyakini bisa mengurangi produksi senyawa pemicu peradangan penyebab nyeri. meski begitu, penelitian yang dilakukan masih berkutat dalam ekstrak daun skala laboratorium, bukan pada manusia yang mengonsumsinya langsung atau mengoleskannya ke sumber rasa sakit. perlu riset lebih lanjut untuk menguji manfaatnya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: daun ciplukan dapat menyembuhkan lumpuh dan stroke.\n\nKonten Klaim: terbukti efektif, lumpuh akibat stroke dapat sembuh dan langsung bisa berjalan hanya dengan satu bahan saja.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang mempromosikan klaim kesehatan mengenai daun ciplukan sebagai obat mujarab. Teks berwarna kuning yang mencolok di atas gambar makanan menyertakan klaim provokatif \"TERBUKTI MANJUR!!!\" dan menjanjikan kesembuhan total bagi penderita lumpuh akibat stroke hanya dengan satu bahan. Pesan utama yang ditampilkan secara eksplisit dalam gambar adalah: \"LUMPUH / STROKE LANGSUNG BISA JALAN, HANYA DENGAN 1 BAHAN SAJA!!!!\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-02-16\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"DetikHealth\" yang diterbitkan pada 25 Maret 2016 oleh penulis Aditya Eka Prawira. Judul artikel yang tertera secara jelas adalah \"Daun Ciplukan Berkhasiat Sembuhkan Stroke?\". Di bagian bawah gambar, terdapat stiker verifikasi berwarna kuning dari \"MAFINDO\" (Masyarakat Anti Fitnah Indonesia) dengan tulisan \"TURN BACK HOAX\" yang menandakan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 1:\n[1.1] passage: benarkah rebusan daun ciplukan berkhasiat untuk penyakit stroke atau diabetes melitus? keluarga pasien stroke atau diabetes melitus mungkin tidak asing dengan daun ciplukan. konon, air rebusan daun ciplukan berkhasiat menyembuhkan pasien yang sudah terlanjur terkena penyakit ini, sehingga ada saja orang yang menyarankan keluarga untuk melakukan hal itu. benarkah demikian? secara tradisional, daun ciplukan dapat membantu dalam penyembuhan, tetapi tidak sebagai pengobatan utama. kata dokter herbal rumah sakit kanker dharmais, aldrin neilwan, md, mars, m.biomed, m.kes, sp.ak, saat dihubungi health liputan6.com pada jumat, 25 maret 2016, prinsip yang harus dipahami masyarakat awam adalah penggunaan tanaman obat atau pengobatan alternatif hanya bisa digunakan sebagai pelengkap dari pengobatan medis yang ada. masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya.\n[1.3] nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula. kata aldrin, jika ada yang mempercayai daun ciplukan dapat mencegah terjadinya penyakit stroke 100 persen, perlu diberi pemahaman bahwa itu tidak semudah yang mereka pikirkan. jika hanya minum daun ciplukan tetapi tidak mencegah dengan mengeliminasi faktor risiko, itu percuma. kata aldrin menekankan, sebab faktor risiko dari stroke sendiri ada dua macam, yaitu mayor dan minor. contoh dari faktor risiko mayor di antaranya hipertensi, diabetes melitus, dan gangguan jantung. hal-hal seperti itulah yang seharusnya dicegah. nah, penanganan faktor risiko hipertensi juga berbeda dengan diabetes melitus, kata aldrin menerangkan.\n[1.2] masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya. ujar aldrin yang tergabung dalam perhimpunan dokter herbal medik indonesia. misalnya, pasien stroke tentu akan mendapat obat-obatan stroke. jika pasien mau menambahkan dengan tanaman herbal, silakan saja, asal sudah berkonsultasi dengan dokter strokanya atau bertanya pada dokter yang memang mengerti. sebab, banyak persyaratannya dan tidak bisa sembarangan. kata aldrin menekankan, pemberian obat-obatan tidak boleh sembarangan, terlebih untuk stroke yang penangannya berbeda-beda. stroke, jelas aldrin, ada yang disebabkan oleh pendarahan otak dan ada pula yang disebabkan oleh sumbatan pembuluh darah. nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"6news\" yang diterbitkan di bawah kategori \"Cek Fakta\". Artikel tersebut ditulis oleh Adyaksa Vidi dan diperbarui pada tanggal 18 April 2023 pukul 15:00 WIB. Judul utama yang tertera secara verbatim adalah \"Cek Fakta: Tidak Benar Rebusan Jeruk dan Air Garam Merupakan Obat Sakit Gigi Seumur Hidup\", yang disertai dengan logo \"Turn Back Hoax MAFINDO\".\nPotongan Teks Bukti 2:\n[2.1] passage: senin, 29 mei 2023, pukul 21.36 wib, sebuah akun facebook membagikan video yang berisi khasiat bahan-bahan alami seperti daun jeruk nipis dan garam yang diklaim dapat menyembuhkan sakit gigi. konten video berdurasi singkat itu diberi keterangan \"ramuan ampuh atasi sakit gigi\". berikut narasi lengkapnya: \"seumur hidup tidak sakit gigi lagi. kenapa baru tahu ramuan alami sakit gigi gratis? caranya, siapkan 6 lembar daun jeruk nipis. setelah itu, remas-remas daun jeruk sampai sedikit hancur. siapkan gelas, masukkan daun jeruk ke dalam gelas, selanjutnya tambahkan air panas hingga satu gelas.\" hingga artikel ini diturunkan, video tersebut sudah mendapat 20 ribuan tanggapan, 310 komentar, dan 13 ribu kali dibagikan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"6news\" yang diterbitkan di bawah kategori \"Cek Fakta\". Artikel tersebut ditulis oleh Adyaksa Vidi dan diperbarui pada tanggal 18 April 2023 pukul 15:00 WIB. Judul utama yang tertera secara verbatim adalah \"Cek Fakta: Tidak Benar Rebusan Jeruk dan Air Garam Merupakan Obat Sakit Gigi Seumur Hidup\", yang disertai dengan logo \"Turn Back Hoax MAFINDO\".\nPotongan Teks Bukti 3:\n[3.5] singkatnya, menukil hasil penelitian yang dipublikasikan di international research journal of pharmacy and medical sciences pada tahun 2021 tentang efektivitas berkumur larutan garam, penggunaan larutan garam untuk mengurangi rasa sakit akibat kerusakan gigi terbukti cukup efektif. disebutkan bahwa masyarakat umum dapat berkumur dengan larutan garam sebelum mendapatkan perawatan dari tenaga profesional, dan tidak ada efek negatif dari penggunaannya. terkait dengan daun jeruk, artikel dari platform hello sehat yang telah ditinjau secara medis membeberkan bahwa daun yang dimanfaatkan sebagai obat alami adalah dari jeruk purut. daun tersebut mengandung senyawa lupeol yang diyakini bisa mengurangi produksi senyawa pemicu peradangan penyebab nyeri. meski begitu, penelitian yang dilakukan masih berkutat dalam ekstrak daun skala laboratorium, bukan pada manusia yang mengonsumsinya langsung atau mengoleskannya ke sumber rasa sakit. perlu riset lebih lanjut untuk menguji manfaatnya.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan adalah tidak benar. Berdasarkan keterangan dokter herbal, daun ciplukan hanya dapat digunakan sebagai pelengkap pengobatan medis dan bukan sebagai pengobatan utama. Penggunaan tanaman obat ini tidak boleh menggantikan penanganan medis yang tepat, terutama karena penanganan stroke sangat bergantung pada jenisnya (pendarahan atau sumbatan)."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: daun ciplukan dapat menyembuhkan lumpuh dan stroke.\n\nKonten Klaim: terbukti efektif, lumpuh akibat stroke dapat sembuh dan langsung bisa berjalan hanya dengan satu bahan saja.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang mempromosikan klaim kesehatan mengenai daun ciplukan sebagai obat mujarab. Teks berwarna kuning yang mencolok di atas gambar makanan menyertakan klaim provokatif \"TERBUKTI MANJUR!!!\" dan menjanjikan kesembuhan total bagi penderita lumpuh akibat stroke hanya dengan satu bahan. Pesan utama yang ditampilkan secara eksplisit dalam gambar adalah: \"LUMPUH / STROKE LANGSUNG BISA JALAN, HANYA DENGAN 1 BAHAN SAJA!!!!\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?', 'Tidak, klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan adalah tidak benar. Berdasarkan keterangan dokter herbal, daun ciplukan hanya dapat digunakan sebagai pelengkap pengobatan medis dan bukan sebagai pengobatan utama. Penggunaan tanaman obat ini tidak boleh menggantikan penanganan medis yang tepat, terutama karena penanganan stroke sangat bergantung pada jenisnya (pendarahan atau sumbatan).')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-02-16\n\n\n<claim>\nKlaim Teks: daun ciplukan dapat menyembuhkan lumpuh dan stroke.\n\nKonten Klaim: terbukti efektif, lumpuh akibat stroke dapat sembuh dan langsung bisa berjalan hanya dengan satu bahan saja.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang mempromosikan klaim kesehatan mengenai daun ciplukan sebagai obat mujarab. Teks berwarna kuning yang mencolok di atas gambar makanan menyertakan klaim provokatif \"TERBUKTI MANJUR!!!\" dan menjanjikan kesembuhan total bagi penderita lumpuh akibat stroke hanya dengan satu bahan. Pesan utama yang ditampilkan secara eksplisit dalam gambar adalah: \"LUMPUH / STROKE LANGSUNG BISA JALAN, HANYA DENGAN 1 BAHAN SAJA!!!!\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah daun ciplukan terbukti menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan?\nAnswer 1: Tidak, klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan adalah tidak benar. Berdasarkan keterangan dokter herbal, daun ciplukan hanya dapat digunakan sebagai pelengkap pengobatan medis dan bukan sebagai pengobatan utama. Penggunaan tanaman obat ini tidak boleh menggantikan penanganan medis yang tepat, terutama karena penanganan stroke sangat bergantung pada jenisnya (pendarahan atau sumbatan).\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa daun ciplukan dapat menyembuhkan lumpuh dan stroke sehingga penderita bisa langsung berjalan telah dibantah oleh bukti yang menyatakan bahwa klaim tersebut tidak benar dan tanaman ini hanya berfungsi sebagai pelengkap pengobatan, bukan pengganti penanganan medis utama."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "3e5bc47b-85e8-4186-8cbe-9a8b14ff2e34",
+            "06492732-649c-484d-915f-b8d729b08b48",
+            "04c2a230-e3d7-48c8-aae8-9ae48bc82018"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: benarkah rebusan daun ciplukan berkhasiat untuk penyakit stroke atau diabetes melitus? keluarga pasien stroke atau diabetes melitus mungkin tidak asing dengan daun ciplukan. konon, air rebusan daun ciplukan berkhasiat menyembuhkan pasien yang sudah terlanjur terkena penyakit ini, sehingga ada saja orang yang menyarankan keluarga untuk melakukan hal itu. benarkah demikian? secara tradisional, daun ciplukan dapat membantu dalam penyembuhan, tetapi tidak sebagai pengobatan utama. kata dokter herbal rumah sakit kanker dharmais, aldrin neilwan, md, mars, m.biomed, m.kes, sp.ak, saat dihubungi health liputan6.com pada jumat, 25 maret 2016, prinsip yang harus dipahami masyarakat awam adalah penggunaan tanaman obat atau pengobatan alternatif hanya bisa digunakan sebagai pelengkap dari pengobatan medis yang ada. masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya.",
+            "masyarakat harus diberitahu bahwa tanaman obat hanya sebagai pelengkap, jangan tinggalkan pengobatan medisnya. ujar aldrin yang tergabung dalam perhimpunan dokter herbal medik indonesia. misalnya, pasien stroke tentu akan mendapat obat-obatan stroke. jika pasien mau menambahkan dengan tanaman herbal, silakan saja, asal sudah berkonsultasi dengan dokter strokanya atau bertanya pada dokter yang memang mengerti. sebab, banyak persyaratannya dan tidak bisa sembarangan. kata aldrin menekankan, pemberian obat-obatan tidak boleh sembarangan, terlebih untuk stroke yang penangannya berbeda-beda. stroke, jelas aldrin, ada yang disebabkan oleh pendarahan otak dan ada pula yang disebabkan oleh sumbatan pembuluh darah. nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula.",
+            "nah, sekarang stroke yang mana? karena ada perbedaannya dan itu sangat bertolak belakang, penanganannya sangat berbeda sehingga obat-obatan penunjangnya akan berbeda pula. kata aldrin, jika ada yang mempercayai daun ciplukan dapat mencegah terjadinya penyakit stroke 100 persen, perlu diberi pemahaman bahwa itu tidak semudah yang mereka pikirkan. jika hanya minum daun ciplukan tetapi tidak mencegah dengan mengeliminasi faktor risiko, itu percuma. kata aldrin menekankan, sebab faktor risiko dari stroke sendiri ada dua macam, yaitu mayor dan minor. contoh dari faktor risiko mayor di antaranya hipertensi, diabetes melitus, dan gangguan jantung. hal-hal seperti itulah yang seharusnya dicegah. nah, penanganan faktor risiko hipertensi juga berbeda dengan diabetes melitus, kata aldrin menerangkan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 4458,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4458_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4458_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4458
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 4458,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4458_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

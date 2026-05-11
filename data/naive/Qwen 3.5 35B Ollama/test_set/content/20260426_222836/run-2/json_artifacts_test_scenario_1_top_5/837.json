@@ -1,0 +1,148 @@
+{
+    "id": 837,
+    "date": "2019-01-23",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: patung ahok di museum lilin madame tussauds hong kong.\n\nKonten Klaim: ahok, sang saka merah putih, adalah patung yang terletak di museum lilin madame tussauds hong kong. ia diakui sebagai salah satu gubernur terbaik di dunia dan merupakan gubernur pertama yang dibuatkan patungnya di sana. bangsa indonesia bangga memiliki ahok.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar percakapan pesan instan yang berisi pesan yang diteruskan mengenai figur publik bernama Ahok. Pesan tersebut memuat klaim bahwa patung Ahok telah didirikan di Museum Lilin Madame Tussauds Hongkong dan digambarkan sebagai \"salah satu gubernur terbaik dunia\" serta \"gubernur pertama yang dibuatkan patungnya di sana.\" Teks dalam pesan tersebut diakhiri dengan pernyataan \"Bangsa Indonesia bangga punya Ahok\" yang disertai emoji tangan bertepuk dan berdoa.\n",
+    "explanation": "Klaim tersebut dibantah karena bukti menunjukkan bahwa patung yang dimaksud adalah action figure buatan lokal (Simbiosix Studio) yang dijual di pameran mainan Jakarta, bukan patung lilin resmi yang berlokasi di Museum Lilin Madame Tussauds Hong Kong.",
+    "retrieved_original_ids": [
+        170,
+        2012,
+        837
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 837,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/837_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kamis, 24 januari 2019, basuki tjahaja purnama alias ahok tuntas menjalani masa tahanan di mako brimob kelapa dua. pada mei 2017, ahok divonis bersalah karena melakukan penodaan agama. media sosial riuh dengan berbagai tagar dan postingan mengenai rencana ahok selanjutnya dalam menjalani hidup dan urusan kehidupan pribadi lainnya. namun, tidak semua informasi yang beredar adalah benar. kali ini, kita cek salah satu postingan di media sosial. akun zen assegaf mengunggah foto berjudul \"ahok sang saka merah putih\". dalam narasinya, dia menyebutkan bahwa itu adalah foto patung ahok di museum lilin madame tussauds hong kong. kami ingin mendengar saran dan komentar anda terkait podcast yang baru saja anda simak melalui surel ke podcast@kbrprime.id."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 837,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/837_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: ada yang menarik dari gelaran jakarta 14th toys comics fair 2018 di balai kartini, jakarta selatan, pada minggu, 25 februari 2018. muncul action figure tokoh nasional mulai dari gubernur dki jakarta hingga presiden indonesia. di salah satu booth pameran, terpajang action figure yang sudah familiar di masyarakat, yaitu abdul rahman wahid yang akrab disapa gus dur hingga basuki tjahaja purnama alias ahok. rickie saputra, salah satu tim simbiosix studio yang memproduksi figure tersebut, mengatakan bahwa masing-masing tokoh rata-rata dihargai rp 3 juta dengan ukuran 1:6 dari ukuran tokoh yang asli. \"figure ukuran 1:6 sekitar rp 3 jutaan atau sekitar 30 cm,\" kata dia di lokasi kemarin. namun, usaha ini baru dirintis beberapa tahun. dia mengatakan omzetnya belum seberapa, jika dirata-rata sekitar rp 10-20 juta dalam sebulan. tapi jika ada tokoh publik yang sedang digandrungi masyarakat, omzet bisa melejit tiba-tiba."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 2012,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2012_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar dari dua platform media sosial, Instagram dan VKontakte (VK), yang memuat video berdurasi pendek dengan judul \"Копчёный человечки\" (Manusia Asap). Konten visual menampilkan sebuah patung figur manusia yang terikat pada sebuah rak logam di atas tumpukan arang, yang secara visual menyerupai proses pengasapan makanan. Informasi metadata pada platform VKontakte menunjukkan video tersebut diunggah oleh pengguna bernama \"Vladlen Galaxi\" pada tanggal 3 November 2018.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 1 januari 2020, aribowo sasmito mengungkapkan bahwa foto yang beredar bukanlah manusia sesungguhnya. foto tersebut berasal dari diorama di chimelong ocean kingdom, taman hiburan di hengqin, zhuhai, tiongkok. konten yang salah ini muncul ketika konten asli dipadankan dengan konteks informasi yang keliru. sumber membagikan foto diorama di chimelong ocean kingdom dan menambahkan narasi yang memelintir konteks dari foto tersebut, sehingga menimbulkan premis yang salah. beberapa sumber mengunggah video oleh pengunjung di akun instagram galaxy chimelong dan di vk.com. menurut wikipedia, kerajaan laut chimelong adalah taman hiburan yang terletak di hengqin, zhuhai, republik rakyat cina. taman ini dirancang oleh pgav dan dibuka pada tanggal 28 november 2010, dengan pembukaan lembut pada tanggal 28 januari 2014. pembukaan grand terjadi pada 29 maret tahun itu. fase pertama taman ini membutuhkan biaya 10 miliar rmb untuk dibangun."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 170,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/170_picture2.png",
+            "image_caption": "Bukti gambar ini menampilkan tangkapan layar dari pemutar video YouTube yang sedang memutar rekaman pidato seorang pria berkacamata dengan kemeja batik merah. Judul video yang terlihat di bagian atas layar adalah \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di bagian bawah pemutar video, terdapat teks berjalan (scrolling text) yang terbaca \"Bapak Yori Antar.\", dan durasi video menunjukkan waktu 00:15:38 dari total durasi 01:48:71.",
+            "chunks": [
+                {
+                    "chunk_id": "4.4",
+                    "text_content": "foto-foto udara monumen pembebasan irian barat di lapangan banteng jakarta, senin 23 juli, foto oleh akbar nugroho gumay. beredar video pendukung mantan gubernur dki jakarta, basuki tjahaja purnama alias ahok, yang marah saat peresmian kembali lapangan banteng setelah renovasi. mereka berteriak saat gubernur dki jakarta anies baswedan menyebut kalimat yang merancang dan menyiapkan grand design dari nol dalam sambutannya. dalam video tersebut, beberapa orang terdengar berteriak \"siapa yang bilang, siapa yang bilang, woi, ahok yang rancang semua, ahok tahu nggak lo?\" mereka marah karena menduga anies telah mengklaim pengerjaan dan rancangan lapangan banteng. ternyata, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. anies malah berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. dalam video pidato anies yang diterima kumparan, beliau secara khusus memberikan apresiasi kepada yori antar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 837,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/837_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: stok paket set siap dengan bonus kit bash ahok, terdiri dari baju kotak-kotak, celana hitam, dan sepatu sport. action figure ahok berukuran 12 inci (30 cm), seukuran dengan hot toys. isi set meliputi: - 1 x patung kepala yang dicetak dari resin poliuretan - 1 x kacamata - 1 x tubuh pria dengan 36 titik artikulasi - 1 pasang tangan mengepal - 1 pasang tangan santai - 1 pasang tangan menunjuk - 1 x baju pns - 1 x celana pns - 1 x sabuk kulit asli - 1 pasang sepatu - 1 pasang tanda bahu gubernur - 1 pin korpri - 1 lambang pancasila - 1 kartu identitas - 1 alas stand - 1 kotak seni - 1 kotak cokelat - 1 sertifikat keaslian produk ini dibuat oleh seniman, bukan produk pabrik. produk yang dirilis mungkin berbeda dari gambar katalog."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d4e7f511-c568-4a67-967a-5135990c86c2",
+            "2d170d45-a6ff-43d0-a048-4853f5b4a076",
+            "e220e365-6759-4b55-98f2-b4c60991a046",
+            "6d007210-5f2b-4f05-9be6-9999ca5bc872",
+            "a2698887-0836-4f04-9600-358174792f0d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ada yang menarik dari gelaran jakarta 14th toys comics fair 2018 di balai kartini, jakarta selatan, pada minggu, 25 februari 2018. muncul action figure tokoh nasional mulai dari gubernur dki jakarta hingga presiden indonesia. di salah satu booth pameran, terpajang action figure yang sudah familiar di masyarakat, yaitu abdul rahman wahid yang akrab disapa gus dur hingga basuki tjahaja purnama alias ahok. rickie saputra, salah satu tim simbiosix studio yang memproduksi figure tersebut, mengatakan bahwa masing-masing tokoh rata-rata dihargai rp 3 juta dengan ukuran 1:6 dari ukuran tokoh yang asli. \"figure ukuran 1:6 sekitar rp 3 jutaan atau sekitar 30 cm,\" kata dia di lokasi kemarin. namun, usaha ini baru dirintis beberapa tahun. dia mengatakan omzetnya belum seberapa, jika dirata-rata sekitar rp 10-20 juta dalam sebulan. tapi jika ada tokoh publik yang sedang digandrungi masyarakat, omzet bisa melejit tiba-tiba.",
+            "dia mengatakan omzetnya belum seberapa, jika dirata-rata sekitar rp 10-20 juta dalam sebulan. tapi jika ada tokoh publik yang sedang digandrungi masyarakat, omzet bisa melejit tiba-tiba. \"yang paling sold out saja itu pak ahok, harganya rp 3 juta, sold out 100 pcs dalam 2 bulanan. itu saja total sudah rp 300 jutaan,\" ujarnya. seluruh action figure yang dijual, kata dia, adalah buatan tangan. proses dari awal hingga siap dijual membutuhkan waktu sekitar 3 bulan. \"kalau untuk masternya sendiri, kita pakai digital sculpting, jadi 3d. 3d sendiri sebulan mungkin bisa bikin 2 sampai 3, tapi masih dalam bentuk 3d. sampai finishing bisa 2-3 bulan prosesnya,\" jelasnya. namun, dirinya belum menjual figure presiden joko widodo (jokowi). pihaknya baru membuat sampel saja untuk mengetes respons pasar, apakah tertarik atau tidak. \"action figure jokowi belum produksi, baru sampel saja. kita jual tergantung request sih.",
+            "pihaknya baru membuat sampel saja untuk mengetes respons pasar, apakah tertarik atau tidak. \"action figure jokowi belum produksi, baru sampel saja. kita jual tergantung request sih. ready stock jarang, makanya kita di media sosial ada yang suka, baru kita produksi.\" ada pula tokoh-tokoh ternama lainnya seperti presiden dan wakil presiden pertama indonesia, yakni soekarno dan mohammad hatta. ada juga walikota bandung, ridwan kamil, yang rencananya akan dibuat, serta walikota surabaya, tri rismaharini.",
+            "passage: kamis, 24 januari 2019, basuki tjahaja purnama alias ahok tuntas menjalani masa tahanan di mako brimob kelapa dua. pada mei 2017, ahok divonis bersalah karena melakukan penodaan agama. media sosial riuh dengan berbagai tagar dan postingan mengenai rencana ahok selanjutnya dalam menjalani hidup dan urusan kehidupan pribadi lainnya. namun, tidak semua informasi yang beredar adalah benar. kali ini, kita cek salah satu postingan di media sosial. akun zen assegaf mengunggah foto berjudul \"ahok sang saka merah putih\". dalam narasinya, dia menyebutkan bahwa itu adalah foto patung ahok di museum lilin madame tussauds hong kong. kami ingin mendengar saran dan komentar anda terkait podcast yang baru saja anda simak melalui surel ke podcast@kbrprime.id.",
+            "passage: stok paket set siap dengan bonus kit bash ahok, terdiri dari baju kotak-kotak, celana hitam, dan sepatu sport. action figure ahok berukuran 12 inci (30 cm), seukuran dengan hot toys. isi set meliputi: - 1 x patung kepala yang dicetak dari resin poliuretan - 1 x kacamata - 1 x tubuh pria dengan 36 titik artikulasi - 1 pasang tangan mengepal - 1 pasang tangan santai - 1 pasang tangan menunjuk - 1 x baju pns - 1 x celana pns - 1 x sabuk kulit asli - 1 pasang sepatu - 1 pasang tanda bahu gubernur - 1 pin korpri - 1 lambang pancasila - 1 kartu identitas - 1 alas stand - 1 kotak seni - 1 kotak cokelat - 1 sertifikat keaslian produk ini dibuat oleh seniman, bukan produk pabrik. produk yang dirilis mungkin berbeda dari gambar katalog."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "837_picture2.png"
+                ],
+                "original_id": 837,
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "837_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 837
+            },
+            {
+                "original_id": 837,
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "837_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 837,
+                "picture2_path": [
+                    "837_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "837_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 837
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-01-23\n\n\n<claim>\nKlaim Teks: patung ahok di museum lilin madame tussauds hong kong.\n\nKonten Klaim: ahok, sang saka merah putih, adalah patung yang terletak di museum lilin madame tussauds hong kong. ia diakui sebagai salah satu gubernur terbaik di dunia dan merupakan gubernur pertama yang dibuatkan patungnya di sana. bangsa indonesia bangga memiliki ahok.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar percakapan pesan instan yang berisi pesan yang diteruskan mengenai figur publik bernama Ahok. Pesan tersebut memuat klaim bahwa patung Ahok telah didirikan di Museum Lilin Madame Tussauds Hongkong dan digambarkan sebagai \"salah satu gubernur terbaik dunia\" serta \"gubernur pertama yang dibuatkan patungnya di sana.\" Teks dalam pesan tersebut diakhiri dengan pernyataan \"Bangsa Indonesia bangga punya Ahok\" yang disertai emoji tangan bertepuk dan berdoa.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.\nPotongan Teks Bukti 1:\n[1.1] passage: kamis, 24 januari 2019, basuki tjahaja purnama alias ahok tuntas menjalani masa tahanan di mako brimob kelapa dua. pada mei 2017, ahok divonis bersalah karena melakukan penodaan agama. media sosial riuh dengan berbagai tagar dan postingan mengenai rencana ahok selanjutnya dalam menjalani hidup dan urusan kehidupan pribadi lainnya. namun, tidak semua informasi yang beredar adalah benar. kali ini, kita cek salah satu postingan di media sosial. akun zen assegaf mengunggah foto berjudul \"ahok sang saka merah putih\". dalam narasinya, dia menyebutkan bahwa itu adalah foto patung ahok di museum lilin madame tussauds hong kong. kami ingin mendengar saran dan komentar anda terkait podcast yang baru saja anda simak melalui surel ke podcast@kbrprime.id.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.\nPotongan Teks Bukti 2:\n[2.1] passage: ada yang menarik dari gelaran jakarta 14th toys comics fair 2018 di balai kartini, jakarta selatan, pada minggu, 25 februari 2018. muncul action figure tokoh nasional mulai dari gubernur dki jakarta hingga presiden indonesia. di salah satu booth pameran, terpajang action figure yang sudah familiar di masyarakat, yaitu abdul rahman wahid yang akrab disapa gus dur hingga basuki tjahaja purnama alias ahok. rickie saputra, salah satu tim simbiosix studio yang memproduksi figure tersebut, mengatakan bahwa masing-masing tokoh rata-rata dihargai rp 3 juta dengan ukuran 1:6 dari ukuran tokoh yang asli. \"figure ukuran 1:6 sekitar rp 3 jutaan atau sekitar 30 cm,\" kata dia di lokasi kemarin. namun, usaha ini baru dirintis beberapa tahun. dia mengatakan omzetnya belum seberapa, jika dirata-rata sekitar rp 10-20 juta dalam sebulan. tapi jika ada tokoh publik yang sedang digandrungi masyarakat, omzet bisa melejit tiba-tiba.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari dua platform media sosial, Instagram dan VKontakte (VK), yang memuat video berdurasi pendek dengan judul \"Копчёный человечки\" (Manusia Asap). Konten visual menampilkan sebuah patung figur manusia yang terikat pada sebuah rak logam di atas tumpukan arang, yang secara visual menyerupai proses pengasapan makanan. Informasi metadata pada platform VKontakte menunjukkan video tersebut diunggah oleh pengguna bernama \"Vladlen Galaxi\" pada tanggal 3 November 2018.\nPotongan Teks Bukti 3:\n[3.1] passage: 1 januari 2020, aribowo sasmito mengungkapkan bahwa foto yang beredar bukanlah manusia sesungguhnya. foto tersebut berasal dari diorama di chimelong ocean kingdom, taman hiburan di hengqin, zhuhai, tiongkok. konten yang salah ini muncul ketika konten asli dipadankan dengan konteks informasi yang keliru. sumber membagikan foto diorama di chimelong ocean kingdom dan menambahkan narasi yang memelintir konteks dari foto tersebut, sehingga menimbulkan premis yang salah. beberapa sumber mengunggah video oleh pengunjung di akun instagram galaxy chimelong dan di vk.com. menurut wikipedia, kerajaan laut chimelong adalah taman hiburan yang terletak di hengqin, zhuhai, republik rakyat cina. taman ini dirancang oleh pgav dan dibuka pada tanggal 28 november 2010, dengan pembukaan lembut pada tanggal 28 januari 2014. pembukaan grand terjadi pada 29 maret tahun itu. fase pertama taman ini membutuhkan biaya 10 miliar rmb untuk dibangun.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Bukti gambar ini menampilkan tangkapan layar dari pemutar video YouTube yang sedang memutar rekaman pidato seorang pria berkacamata dengan kemeja batik merah. Judul video yang terlihat di bagian atas layar adalah \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di bagian bawah pemutar video, terdapat teks berjalan (scrolling text) yang terbaca \"Bapak Yori Antar.\", dan durasi video menunjukkan waktu 00:15:38 dari total durasi 01:48:71.\nPotongan Teks Bukti 4:\n[4.4] foto-foto udara monumen pembebasan irian barat di lapangan banteng jakarta, senin 23 juli, foto oleh akbar nugroho gumay. beredar video pendukung mantan gubernur dki jakarta, basuki tjahaja purnama alias ahok, yang marah saat peresmian kembali lapangan banteng setelah renovasi. mereka berteriak saat gubernur dki jakarta anies baswedan menyebut kalimat yang merancang dan menyiapkan grand design dari nol dalam sambutannya. dalam video tersebut, beberapa orang terdengar berteriak \"siapa yang bilang, siapa yang bilang, woi, ahok yang rancang semua, ahok tahu nggak lo?\" mereka marah karena menduga anies telah mengklaim pengerjaan dan rancangan lapangan banteng. ternyata, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. anies malah berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. dalam video pidato anies yang diterima kumparan, beliau secara khusus memberikan apresiasi kepada yori antar.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini merupakan tangkapan layar dari tiga perangkat yang menampilkan postingan Facebook dan halaman e-commerce mengenai patung figur Ahok. Postingan Facebook dari pengguna bernama Zen Assegaf, yang diposting pada 21 Desember 2017, menyertakan teks klaim bahwa \"Patung Ahok di museum lilin Madame Tussauds Hongkong\" dan \"Gubernur pertama yang dibuatkan patungnya di sana.\" Selain itu, terdapat gambar produk figur aksi dengan label \"Ahok Action Figure 1/6 THE GOVERNOR\" yang dijual seharga Rp 3.450.000.\nPotongan Teks Bukti 5:\n[5.1] passage: stok paket set siap dengan bonus kit bash ahok, terdiri dari baju kotak-kotak, celana hitam, dan sepatu sport. action figure ahok berukuran 12 inci (30 cm), seukuran dengan hot toys. isi set meliputi: - 1 x patung kepala yang dicetak dari resin poliuretan - 1 x kacamata - 1 x tubuh pria dengan 36 titik artikulasi - 1 pasang tangan mengepal - 1 pasang tangan santai - 1 pasang tangan menunjuk - 1 x baju pns - 1 x celana pns - 1 x sabuk kulit asli - 1 pasang sepatu - 1 pasang tanda bahu gubernur - 1 pin korpri - 1 lambang pancasila - 1 kartu identitas - 1 alas stand - 1 kotak seni - 1 kotak cokelat - 1 sertifikat keaslian produk ini dibuat oleh seniman, bukan produk pabrik. produk yang dirilis mungkin berbeda dari gambar katalog.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

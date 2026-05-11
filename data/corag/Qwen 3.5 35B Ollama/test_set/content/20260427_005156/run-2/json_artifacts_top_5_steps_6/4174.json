@@ -1,0 +1,173 @@
+{
+    "id": 4174,
+    "date": "2023-05-26",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: erick thohir bersama fifa dan pssi mendukung anies.\n\nKonten Klaim: erick thohir bersama fifa dan pssi dapat membawa dunia sepak bola ke arah yang lebih baik dengan mendukung anies.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual yang menyertakan foto Erick Thohir bersama pejabat FIFA dan PSSI, yang dikaitkan dengan dukungan politik. Narasi utama disajikan melalui teks berita palsu bergaya \"BREAKING NEWS\" yang menyatakan bahwa mereka sepakat mendukung Anies Pilpres. Teks utama pada gambar berbunyi \"JUARA HARAPAN DI MATA SEPAK BOLA\" dan \"ERICK TOHIR BESERTA JAJARAN PSSI DAN FIFA SEPAKET DUKUNG ANIES PILPRES\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres telah dibantah oleh bukti yang menyatakan tidak ada bukti resmi mengenai kesepakatan tersebut dan klaim tersebut hanyalah informasi yang tidak terbukti.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?",
+            "answer": "Tidak ada bukti bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Baswedan dalam Pilpres 2024. Klaim tersebut merupakan informasi yang tidak terbukti dan hanya muncul dalam video yang dikaitkan dengan tanggapan politisi NasDem terhadap sikap Ganjar Pranowo, bukan sebagai pernyataan resmi dari Erick Thohir, FIFA, atau PSSI."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            144,
+            4174
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4174,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4174_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto yang menyertai artikel menampilkan tiga pria yang diidentifikasi dalam keterangan gambar sebagai Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 26 mei 2023, tim kalimasada menyampaikan bahwa hasil pemeriksaan fakta oleh agnes amungkasari menunjukkan bahwa tidak ada informasi mengenai dukungan erick thohir, fifa, dan pssi untuk anies baswedan. narasi dalam video hanya berisi tanggapan wakil ketua umum partai nasdem terhadap ganjar pranowo yang menolak kedatangan timnas israel. konten yang dimanipulasi ini dapat membawa dunia sepak bola menjadi lebih baik. erick thohir bersama fifa dan pssi mendukung anies. penjelasan dari kanal youtube lidah rakyat mengunggah video dengan klaim bahwa erick thohir bersama fifa dan pssi sepakat untuk mendukung anies baswedan. hal tersebut dikaitkan dengan keberhasilan erick membawa dunia sepak bola menjadi lebih baik setelah pelantikannya sebagai ketua umum pssi. namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024. narator dalam video hanya membacakan ulang artikel milik liputan 6 dengan judul \"nasdem klaim anies jadi magnet pilpres 2024 usai ganjar tolak timnas israel di piala dunia u-20.\" dalam artikel yang diunggah pada 31 maret 2023 tersebut terdapat tanggapan wakil ketua umum partai nasdem, willy aditya, terhadap sikap gubernur jawa tengah, ganjar pranowo, yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. menurut willy, sikap ganjar soal timnas israel yang menuai polemik justru membuat kehebatan calon presiden koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4174,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4174_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto yang menyertai artikel menampilkan tiga pria yang diidentifikasi dalam keterangan gambar sebagai Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "\"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah. ini yang membuat anies baswedan menjadi magnet utama dari pilpres 2024,\" katanya di acara rilis survei polmark research center (prc) di jakarta pusat, kamis, 30 maret 2023. maka dari itu, politikus nasdem ini menegaskan bahwa anies baswedan layak menjadi presiden indonesia di masa mendatang. \"jadi sekali lagi, ini waktunya anies baswedan,\" ujar willy. terbaru, ganjar pranowo mengaku ikut kecewa karena indonesia batal menjadi tuan rumah piala dunia u-20. dia juga masih berharap ada keputusan terbaik dari fifa. \"kita tunggu saja apa yang menjadi keputusan dari fifa dan pssi. saya pantau, belum ada surat yang masuk dari fifa ke pssi atau pemerintah, pasti ke pssi,\" kata ganjar pranowo pada kamis, 30 maret 2023, setelah fifa memutuskan memindahkan lokasi piala dunia u-20 2023."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: menurut willy, sikap ganjar pranowo terkait timnas israel yang menuai polemik justru semakin menyoroti kehebatan anies baswedan di panggung pilpres 2024. willy aditya, wakil ketua umum partai nasdem, merespons sikap gubernur jawa tengah ganjar pranowo yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. diketahui bahwa indonesia akhirnya batal menjadi tuan rumah perhelatan piala dunia u-20. menurut willy, sikap ganjar terkait timnas israel yang menuai polemik itu justru membuat kehebatan calon presiden dari koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024. \"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 144,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/144_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Konten postingan tersebut berisi teks keluhan mengenai kondisi sampah di Kali Marto dan foto-foto anak-anak yang sedang berenang di sungai tersebut. Teks dalam gambar menyebutkan lokasi \"kali marto\" dan menyatakan bahwa sampah di sana \"bejibun\" serta airnya \"jernih sekali\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: rabu, 8 agustus 2018, pukul 13.30 wib, wakil presiden jusuf kalla mengajak gubernur dki jakarta anies baswedan, menteri pekerjaan umum dan perumahan rakyat basuki hadimuljono, menteri pemuda dan olahraga imam nahrawi, dan ketua panitia asian games 2018 eric thohir makan pisang di pinggir kali sentiong, jakarta pusat. \"bau enggak? enggak kan? ini hanya bau pisang saja, jadi ya sudah ketahuan kan gimana, sudah tidak bau,\" kata jusuf kalla kepada wartawan yang meliput acara tersebut. jusuf kalla, anies baswedan, dan para panitia pelaksana asian games 2018 makan pisang di pinggir kali sentiong atau kali item saat berada di depan wisma atlet kemayoran, jakarta, pada jumat, 3 agustus 2018. dalam kesempatan tersebut, jusuf kalla menyatakan bahwa kali tersebut kini sudah tidak bau. wisma ini merupakan tempat menginap 11.000 atlet yang akan berlaga di asian games yang berlangsung pada 18 agustus 2018 hingga 2 september 2018."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: erick thohir bersama fifa dan pssi mendukung anies.\n\nKonten Klaim: erick thohir bersama fifa dan pssi dapat membawa dunia sepak bola ke arah yang lebih baik dengan mendukung anies.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual yang menyertakan foto Erick Thohir bersama pejabat FIFA dan PSSI, yang dikaitkan dengan dukungan politik. Narasi utama disajikan melalui teks berita palsu bergaya \"BREAKING NEWS\" yang menyatakan bahwa mereka sepakat mendukung Anies Pilpres. Teks utama pada gambar berbunyi \"JUARA HARAPAN DI MATA SEPAK BOLA\" dan \"ERICK TOHIR BESERTA JAJARAN PSSI DAN FIFA SEPAKET DUKUNG ANIES PILPRES\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-26\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto yang menyertai artikel menampilkan tiga pria yang diidentifikasi dalam keterangan gambar sebagai Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 26 mei 2023, tim kalimasada menyampaikan bahwa hasil pemeriksaan fakta oleh agnes amungkasari menunjukkan bahwa tidak ada informasi mengenai dukungan erick thohir, fifa, dan pssi untuk anies baswedan. narasi dalam video hanya berisi tanggapan wakil ketua umum partai nasdem terhadap ganjar pranowo yang menolak kedatangan timnas israel. konten yang dimanipulasi ini dapat membawa dunia sepak bola menjadi lebih baik. erick thohir bersama fifa dan pssi mendukung anies. penjelasan dari kanal youtube lidah rakyat mengunggah video dengan klaim bahwa erick thohir bersama fifa dan pssi sepakat untuk mendukung anies baswedan. hal tersebut dikaitkan dengan keberhasilan erick membawa dunia sepak bola menjadi lebih baik setelah pelantikannya sebagai ketua umum pssi. namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024.\n[1.2] namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024. narator dalam video hanya membacakan ulang artikel milik liputan 6 dengan judul \"nasdem klaim anies jadi magnet pilpres 2024 usai ganjar tolak timnas israel di piala dunia u-20.\" dalam artikel yang diunggah pada 31 maret 2023 tersebut terdapat tanggapan wakil ketua umum partai nasdem, willy aditya, terhadap sikap gubernur jawa tengah, ganjar pranowo, yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. menurut willy, sikap ganjar soal timnas israel yang menuai polemik justru membuat kehebatan calon presiden koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 31 Maret 2023 pukul 01:10 WIB. Judul artikel yang tertera adalah \"NasDem Klaim Anies Jadi Magnet Pilpres 2024 Usai Ganjar Tolak Timnas Israel di Piala Dunia U-20\". Foto yang menyertai artikel menampilkan tiga pria yang diidentifikasi dalam keterangan gambar sebagai Anies Baswedan, Ganjar Pranowo, dan Ridwan Kamil.\nPotongan Teks Bukti 2:\n[2.2] \"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah. ini yang membuat anies baswedan menjadi magnet utama dari pilpres 2024,\" katanya di acara rilis survei polmark research center (prc) di jakarta pusat, kamis, 30 maret 2023. maka dari itu, politikus nasdem ini menegaskan bahwa anies baswedan layak menjadi presiden indonesia di masa mendatang. \"jadi sekali lagi, ini waktunya anies baswedan,\" ujar willy. terbaru, ganjar pranowo mengaku ikut kecewa karena indonesia batal menjadi tuan rumah piala dunia u-20. dia juga masih berharap ada keputusan terbaik dari fifa. \"kita tunggu saja apa yang menjadi keputusan dari fifa dan pssi. saya pantau, belum ada surat yang masuk dari fifa ke pssi atau pemerintah, pasti ke pssi,\" kata ganjar pranowo pada kamis, 30 maret 2023, setelah fifa memutuskan memindahkan lokasi piala dunia u-20 2023.\n[2.1] passage: menurut willy, sikap ganjar pranowo terkait timnas israel yang menuai polemik justru semakin menyoroti kehebatan anies baswedan di panggung pilpres 2024. willy aditya, wakil ketua umum partai nasdem, merespons sikap gubernur jawa tengah ganjar pranowo yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. diketahui bahwa indonesia akhirnya batal menjadi tuan rumah perhelatan piala dunia u-20. menurut willy, sikap ganjar terkait timnas israel yang menuai polemik itu justru membuat kehebatan calon presiden dari koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024. \"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Konten postingan tersebut berisi teks keluhan mengenai kondisi sampah di Kali Marto dan foto-foto anak-anak yang sedang berenang di sungai tersebut. Teks dalam gambar menyebutkan lokasi \"kali marto\" dan menyatakan bahwa sampah di sana \"bejibun\" serta airnya \"jernih sekali\".\nPotongan Teks Bukti 3:\n[3.1] passage: rabu, 8 agustus 2018, pukul 13.30 wib, wakil presiden jusuf kalla mengajak gubernur dki jakarta anies baswedan, menteri pekerjaan umum dan perumahan rakyat basuki hadimuljono, menteri pemuda dan olahraga imam nahrawi, dan ketua panitia asian games 2018 eric thohir makan pisang di pinggir kali sentiong, jakarta pusat. \"bau enggak? enggak kan? ini hanya bau pisang saja, jadi ya sudah ketahuan kan gimana, sudah tidak bau,\" kata jusuf kalla kepada wartawan yang meliput acara tersebut. jusuf kalla, anies baswedan, dan para panitia pelaksana asian games 2018 makan pisang di pinggir kali sentiong atau kali item saat berada di depan wisma atlet kemayoran, jakarta, pada jumat, 3 agustus 2018. dalam kesempatan tersebut, jusuf kalla menyatakan bahwa kali tersebut kini sudah tidak bau. wisma ini merupakan tempat menginap 11.000 atlet yang akan berlaga di asian games yang berlangsung pada 18 agustus 2018 hingga 2 september 2018.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Baswedan dalam Pilpres 2024. Klaim tersebut merupakan informasi yang tidak terbukti dan hanya muncul dalam video yang dikaitkan dengan tanggapan politisi NasDem terhadap sikap Ganjar Pranowo, bukan sebagai pernyataan resmi dari Erick Thohir, FIFA, atau PSSI."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: erick thohir bersama fifa dan pssi mendukung anies.\n\nKonten Klaim: erick thohir bersama fifa dan pssi dapat membawa dunia sepak bola ke arah yang lebih baik dengan mendukung anies.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual yang menyertakan foto Erick Thohir bersama pejabat FIFA dan PSSI, yang dikaitkan dengan dukungan politik. Narasi utama disajikan melalui teks berita palsu bergaya \"BREAKING NEWS\" yang menyatakan bahwa mereka sepakat mendukung Anies Pilpres. Teks utama pada gambar berbunyi \"JUARA HARAPAN DI MATA SEPAK BOLA\" dan \"ERICK TOHIR BESERTA JAJARAN PSSI DAN FIFA SEPAKET DUKUNG ANIES PILPRES\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?', 'Tidak ada bukti bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Baswedan dalam Pilpres 2024. Klaim tersebut merupakan informasi yang tidak terbukti dan hanya muncul dalam video yang dikaitkan dengan tanggapan politisi NasDem terhadap sikap Ganjar Pranowo, bukan sebagai pernyataan resmi dari Erick Thohir, FIFA, atau PSSI.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-26\n\n\n<claim>\nKlaim Teks: erick thohir bersama fifa dan pssi mendukung anies.\n\nKonten Klaim: erick thohir bersama fifa dan pssi dapat membawa dunia sepak bola ke arah yang lebih baik dengan mendukung anies.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim visual yang menyertakan foto Erick Thohir bersama pejabat FIFA dan PSSI, yang dikaitkan dengan dukungan politik. Narasi utama disajikan melalui teks berita palsu bergaya \"BREAKING NEWS\" yang menyatakan bahwa mereka sepakat mendukung Anies Pilpres. Teks utama pada gambar berbunyi \"JUARA HARAPAN DI MATA SEPAK BOLA\" dan \"ERICK TOHIR BESERTA JAJARAN PSSI DAN FIFA SEPAKET DUKUNG ANIES PILPRES\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres?\nAnswer 1: Tidak ada bukti bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Baswedan dalam Pilpres 2024. Klaim tersebut merupakan informasi yang tidak terbukti dan hanya muncul dalam video yang dikaitkan dengan tanggapan politisi NasDem terhadap sikap Ganjar Pranowo, bukan sebagai pernyataan resmi dari Erick Thohir, FIFA, atau PSSI.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Erick Thohir bersama FIFA dan PSSI sepakat mendukung Anies Pilpres telah dibantah oleh bukti yang menyatakan tidak ada bukti resmi mengenai kesepakatan tersebut dan klaim tersebut hanyalah informasi yang tidak terbukti."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "dee4ffd7-148e-43f9-a6f8-99ec00c21333",
+            "22e1f938-d028-4ac4-8049-b664b2ee1277",
+            "83d0112a-e6c4-4d69-84d6-3b63d12e7f93",
+            "6a36ade2-0364-4222-9746-c9615cda7e80",
+            "18febb90-a135-4791-a5a9-cc0758717559"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut willy, sikap ganjar pranowo terkait timnas israel yang menuai polemik justru semakin menyoroti kehebatan anies baswedan di panggung pilpres 2024. willy aditya, wakil ketua umum partai nasdem, merespons sikap gubernur jawa tengah ganjar pranowo yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. diketahui bahwa indonesia akhirnya batal menjadi tuan rumah perhelatan piala dunia u-20. menurut willy, sikap ganjar terkait timnas israel yang menuai polemik itu justru membuat kehebatan calon presiden dari koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024. \"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah.",
+            "\"kita sudah mau berhelat piala dunia, tetapi gubernur jawa tengahnya menolak israel. ini konteksnya apa? bukan anies yang hebat, tetapi orang yang banyak salah. ini yang membuat anies baswedan menjadi magnet utama dari pilpres 2024,\" katanya di acara rilis survei polmark research center (prc) di jakarta pusat, kamis, 30 maret 2023. maka dari itu, politikus nasdem ini menegaskan bahwa anies baswedan layak menjadi presiden indonesia di masa mendatang. \"jadi sekali lagi, ini waktunya anies baswedan,\" ujar willy. terbaru, ganjar pranowo mengaku ikut kecewa karena indonesia batal menjadi tuan rumah piala dunia u-20. dia juga masih berharap ada keputusan terbaik dari fifa. \"kita tunggu saja apa yang menjadi keputusan dari fifa dan pssi. saya pantau, belum ada surat yang masuk dari fifa ke pssi atau pemerintah, pasti ke pssi,\" kata ganjar pranowo pada kamis, 30 maret 2023, setelah fifa memutuskan memindahkan lokasi piala dunia u-20 2023.",
+            "pemain timnas indonesia u-20 ramai-ramai melabrak ganjar di media sosial, mereka menyindir ganjar yang dianggap sebagai salah satu biang keladi. selain itu, kekecewaan ganjar selanjutnya adalah persiapan yang sudah dilakukan sejak lama. sebelum mengeluarkan pernyataan soal penolakan timnas israel, ganjar mengaku sudah berkomunikasi dan ada peluang untuk digelar secara co-host. \"kecewa karena sudah disiapkan sejak awal. kalau boleh, sampaikan di awal-awal yang berkomunikasi sebelum saya berstatemen kepada seluruh kementerian, termasuk pssi, punya peluang-peluang co-host sehingga relasi antarnegara konstitusinya terpegang, olahraga berjalan,\" ungkapnya. reporter: alma fikhasari, merdeka.com",
+            "passage: pada 26 mei 2023, tim kalimasada menyampaikan bahwa hasil pemeriksaan fakta oleh agnes amungkasari menunjukkan bahwa tidak ada informasi mengenai dukungan erick thohir, fifa, dan pssi untuk anies baswedan. narasi dalam video hanya berisi tanggapan wakil ketua umum partai nasdem terhadap ganjar pranowo yang menolak kedatangan timnas israel. konten yang dimanipulasi ini dapat membawa dunia sepak bola menjadi lebih baik. erick thohir bersama fifa dan pssi mendukung anies. penjelasan dari kanal youtube lidah rakyat mengunggah video dengan klaim bahwa erick thohir bersama fifa dan pssi sepakat untuk mendukung anies baswedan. hal tersebut dikaitkan dengan keberhasilan erick membawa dunia sepak bola menjadi lebih baik setelah pelantikannya sebagai ketua umum pssi. namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024.",
+            "namun, setelah menonton keseluruhan video, tidak ada informasi yang menyebutkan bahwa erick bersama jajaran fifa dan pssi mendukung pencalonan anies baswedan sebagai calon presiden pada pemilu 2024. narator dalam video hanya membacakan ulang artikel milik liputan 6 dengan judul \"nasdem klaim anies jadi magnet pilpres 2024 usai ganjar tolak timnas israel di piala dunia u-20.\" dalam artikel yang diunggah pada 31 maret 2023 tersebut terdapat tanggapan wakil ketua umum partai nasdem, willy aditya, terhadap sikap gubernur jawa tengah, ganjar pranowo, yang menolak kedatangan timnas israel ke indonesia untuk ajang piala dunia u-20. menurut willy, sikap ganjar soal timnas israel yang menuai polemik justru membuat kehebatan calon presiden koalisi perubahan, anies baswedan, semakin tersorot. bahkan, willy mengklaim anies menjadi pusat perhatian utama di pilpres 2024."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4174_picture2.png"
+                ],
+                "original_id": 4174
+            },
+            {
+                "picture2_path": [
+                    "4174_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4174,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "original_id": 4174,
+                "picture2_path": [
+                    "4174_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "4174_picture2.png"
+                ],
+                "original_id": 4174,
+                "chunk_id": 1
+            },
+            {
+                "original_id": 4174,
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "4174_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

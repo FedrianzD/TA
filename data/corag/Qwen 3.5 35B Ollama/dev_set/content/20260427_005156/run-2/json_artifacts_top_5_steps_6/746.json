@@ -1,0 +1,290 @@
+{
+    "id": 746,
+    "date": "2019-03-05",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi kpk terkait isu pengusulan penghapusan lhkpn\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews yang menampilkan seorang pejabat KPK sedang memberikan keterangan kepada para wartawan. Narasi utama yang disajikan dalam artikel ini adalah penyangkalan resmi KPK terkait isu penghapusan LHKPN. Judul berita yang menjadi fokus klaim tersebut tertulis jelas: \"KPK bantah adanya pernyataan soal usulan LHKPN dihapus\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti secara langsung mengonfirmasi bahwa KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN, yang selaras dengan klaim tentang adanya klarifikasi tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?",
+            "answer": "Ya, KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN. Juru Bicara KPK, Febri Diansyah, menegaskan bahwa tidak benar jika diklaim Ketua KPK Agus Rahardjo mengusulkan penghapusan LHKPN, karena undang-undang justru memberikan tugas tersebut kepada KPK. Pernyataan yang benar adalah usulan KPK untuk menyinkronkan data LHKPN dengan pelaporan pajak, bukan menghapusnya."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            746
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 746,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pernyataan yang benar disampaikan oleh febri agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. pada 5 maret 2019, pukul 05.25 wib, liputan6.com melaporkan dari jakarta bahwa komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah bertanya kepada pak agus, ketua kpk agus rahardjo, dan tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk jakarta, senin, 4 maret 2019. jadi, kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 746,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 5 maret 2019, ketua komisi pemberantasan korupsi (kpk) agus rahardjo mengusulkan penghapusan laporan harta kekayaan penyelenggara negara (lhkpn). menanggapi isu tersebut, pihak kpk memberikan klarifikasi. juru bicara kpk, febri diansyah, menyatakan bahwa isu tersebut tidak benar. usulan kpk sebenarnya adalah sinkronisasi antara lhkpn dengan pelaporan pajak. kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, mereka sangat antusias menyambut ini, tutur febri. febri juga menjelaskan bahwa dirinya sudah bertanya langsung kepada agus, dan ternyata tidak benar. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 746,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: jakarta, antara - komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk, jakarta, senin. pernyataan yang benar, lanjut febri, adalah agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. kami sangat antusias menyambut ini,\" tuturnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 746,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: jakarta, kpk membantah pernyataan wakil ketua dpr fadli zon mengenai usul penghapusan lhkpn yang berasal dari ketua kpk agus rahardjo. \"pertama, saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal uu memberikan tugas itu ke kpk,\" ujar kabiro humas kpk febri diansyah di gedung kpk, jl. kuningan persada, jakarta selatan, senin, 4 maret 2019. febri menegaskan bahwa kpk memiliki usulan terkait sinkronisasi data lhkpn dengan data pajak, terutama untuk pejabat negara. usulan ini, menurut febri, mendapat respons baik dari kementerian keuangan (kemenkeu). \"kami tegaskan tidak benar kalau diklaim ketua kpk agus rahardjo itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data-data dari pihak kemenkeu. jika kita baca, itu sangat antusias untuk menyambut ini,\" tutur febri."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 746,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: kpk bantah klaim fadli zon soal penghapusan lhkpn yang diusulkan agus rahardjo komisi pemberantasan korupsi (kpk) membantah klaim wakil ketua dpr fadli zon yang menyebut ketua kpk agus rahardjo mengusulkan agar penyelenggara negara tidak perlu lagi membuat laporan harta kekayaan penyelenggara negara (lhkpn). \"saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk kemudian mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu pada kpk,\" kata juru bicara kpk febri diansyah di gedung merah putih kpk, jakarta, senin, 4 maret 2019. febri mengklarifikasi bahwa kpk berharap adanya sinkronisasi antara data pelaporan pajak dan data lhkpn. menurut febri, pihak kementerian keuangan juga antusias terhadap usulan tersebut. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data datanya,\" ujar febri."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: klarifikasi kpk terkait isu pengusulan penghapusan lhkpn\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews yang menampilkan seorang pejabat KPK sedang memberikan keterangan kepada para wartawan. Narasi utama yang disajikan dalam artikel ini adalah penyangkalan resmi KPK terkait isu penghapusan LHKPN. Judul berita yang menjadi fokus klaim tersebut tertulis jelas: \"KPK bantah adanya pernyataan soal usulan LHKPN dihapus\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-03-05\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 1:\n[1.1] passage: pernyataan yang benar disampaikan oleh febri agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. pada 5 maret 2019, pukul 05.25 wib, liputan6.com melaporkan dari jakarta bahwa komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah bertanya kepada pak agus, ketua kpk agus rahardjo, dan tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk jakarta, senin, 4 maret 2019. jadi, kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 2:\n[2.1] passage: pada 5 maret 2019, ketua komisi pemberantasan korupsi (kpk) agus rahardjo mengusulkan penghapusan laporan harta kekayaan penyelenggara negara (lhkpn). menanggapi isu tersebut, pihak kpk memberikan klarifikasi. juru bicara kpk, febri diansyah, menyatakan bahwa isu tersebut tidak benar. usulan kpk sebenarnya adalah sinkronisasi antara lhkpn dengan pelaporan pajak. kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, mereka sangat antusias menyambut ini, tutur febri. febri juga menjelaskan bahwa dirinya sudah bertanya langsung kepada agus, dan ternyata tidak benar. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 3:\n[3.1] passage: jakarta, antara - komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk, jakarta, senin. pernyataan yang benar, lanjut febri, adalah agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. kami sangat antusias menyambut ini,\" tuturnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 4:\n[4.1] passage: jakarta, kpk membantah pernyataan wakil ketua dpr fadli zon mengenai usul penghapusan lhkpn yang berasal dari ketua kpk agus rahardjo. \"pertama, saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal uu memberikan tugas itu ke kpk,\" ujar kabiro humas kpk febri diansyah di gedung kpk, jl. kuningan persada, jakarta selatan, senin, 4 maret 2019. febri menegaskan bahwa kpk memiliki usulan terkait sinkronisasi data lhkpn dengan data pajak, terutama untuk pejabat negara. usulan ini, menurut febri, mendapat respons baik dari kementerian keuangan (kemenkeu). \"kami tegaskan tidak benar kalau diklaim ketua kpk agus rahardjo itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data-data dari pihak kemenkeu. jika kita baca, itu sangat antusias untuk menyambut ini,\" tutur febri.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul utama artikel tersebut berbunyi \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", yang menampilkan foto Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 5:\n[5.1] passage: kpk bantah klaim fadli zon soal penghapusan lhkpn yang diusulkan agus rahardjo komisi pemberantasan korupsi (kpk) membantah klaim wakil ketua dpr fadli zon yang menyebut ketua kpk agus rahardjo mengusulkan agar penyelenggara negara tidak perlu lagi membuat laporan harta kekayaan penyelenggara negara (lhkpn). \"saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk kemudian mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu pada kpk,\" kata juru bicara kpk febri diansyah di gedung merah putih kpk, jakarta, senin, 4 maret 2019. febri mengklarifikasi bahwa kpk berharap adanya sinkronisasi antara data pelaporan pajak dan data lhkpn. menurut febri, pihak kementerian keuangan juga antusias terhadap usulan tersebut. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data datanya,\" ujar febri.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Ya, KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN. Juru Bicara KPK, Febri Diansyah, menegaskan bahwa tidak benar jika diklaim Ketua KPK Agus Rahardjo mengusulkan penghapusan LHKPN, karena undang-undang justru memberikan tugas tersebut kepada KPK. Pernyataan yang benar adalah usulan KPK untuk menyinkronkan data LHKPN dengan pelaporan pajak, bukan menghapusnya."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: klarifikasi kpk terkait isu pengusulan penghapusan lhkpn\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews yang menampilkan seorang pejabat KPK sedang memberikan keterangan kepada para wartawan. Narasi utama yang disajikan dalam artikel ini adalah penyangkalan resmi KPK terkait isu penghapusan LHKPN. Judul berita yang menjadi fokus klaim tersebut tertulis jelas: \"KPK bantah adanya pernyataan soal usulan LHKPN dihapus\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?', 'Ya, KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN. Juru Bicara KPK, Febri Diansyah, menegaskan bahwa tidak benar jika diklaim Ketua KPK Agus Rahardjo mengusulkan penghapusan LHKPN, karena undang-undang justru memberikan tugas tersebut kepada KPK. Pernyataan yang benar adalah usulan KPK untuk menyinkronkan data LHKPN dengan pelaporan pajak, bukan menghapusnya.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-03-05\n\n\n<claim>\nKlaim Teks: klarifikasi kpk terkait isu pengusulan penghapusan lhkpn\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews yang menampilkan seorang pejabat KPK sedang memberikan keterangan kepada para wartawan. Narasi utama yang disajikan dalam artikel ini adalah penyangkalan resmi KPK terkait isu penghapusan LHKPN. Judul berita yang menjadi fokus klaim tersebut tertulis jelas: \"KPK bantah adanya pernyataan soal usulan LHKPN dihapus\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN?\nAnswer 1: Ya, KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN. Juru Bicara KPK, Febri Diansyah, menegaskan bahwa tidak benar jika diklaim Ketua KPK Agus Rahardjo mengusulkan penghapusan LHKPN, karena undang-undang justru memberikan tugas tersebut kepada KPK. Pernyataan yang benar adalah usulan KPK untuk menyinkronkan data LHKPN dengan pelaporan pajak, bukan menghapusnya.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa KPK telah mengeluarkan pernyataan resmi yang membantah isu pengusulan penghapusan LHKPN, yang selaras dengan klaim tentang adanya klarifikasi tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "79a25089-4ed3-4c27-a0e8-875c657b3f8f",
+            "eb398bde-98f8-4d48-bd0f-4d5fec13f969",
+            "9b5f6b8f-ad23-4f7f-98b9-234e7d2b8425",
+            "ecfbd11c-f359-4772-9f2d-dbd3d7696b75",
+            "f504aaab-6771-4674-aaf1-c7b219299829",
+            "9445e041-68a8-4c72-81a6-bdbc662f0128",
+            "897df7d3-74fa-4612-959f-3ccb3cc897f1",
+            "9b46994b-ba36-4207-a715-f38f5af91a43",
+            "8bb228a3-b21a-4fd7-af74-50a0ab41ea5f",
+            "3af70ef7-4138-4f7b-bdc4-81a8a5eb21e6",
+            "26e9db46-bb22-462c-b0db-513d7bfeda74",
+            "ab2a89be-d153-4697-a60a-6ffeb7876f93",
+            "e14fd023-121b-437b-b789-8a9b4a951ace",
+            "e6df650b-e49b-40c0-ab6f-d80c8cd3b592",
+            "1e24a528-0868-4e04-96f9-104f8293bfd9"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jakarta, kpk membantah pernyataan wakil ketua dpr fadli zon mengenai usul penghapusan lhkpn yang berasal dari ketua kpk agus rahardjo. \"pertama, saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal uu memberikan tugas itu ke kpk,\" ujar kabiro humas kpk febri diansyah di gedung kpk, jl. kuningan persada, jakarta selatan, senin, 4 maret 2019. febri menegaskan bahwa kpk memiliki usulan terkait sinkronisasi data lhkpn dengan data pajak, terutama untuk pejabat negara. usulan ini, menurut febri, mendapat respons baik dari kementerian keuangan (kemenkeu). \"kami tegaskan tidak benar kalau diklaim ketua kpk agus rahardjo itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data-data dari pihak kemenkeu. jika kita baca, itu sangat antusias untuk menyambut ini,\" tutur febri.",
+            "jika kita baca, itu sangat antusias untuk menyambut ini,\" tutur febri. febri meminta para penyelenggara negara memiliki itikad baik dalam melaporkan lhkpn. dia menyebut batas pelaporan lhkpn adalah 31 maret 2019 dan sebaiknya pelaporan dilakukan segera meskipun masih ada waktu hingga 31 maret 2019. menurutnya, pelaporan lhkpn merupakan hal terpenting yang harus dilakukan setiap penyelenggara negara. hal tersebut untuk menunjukkan transparansi terkait kekayaan yang dimiliki para penyelenggara negara. \"keterbukaan jadi hal penting bagi penyelenggara negara, karena tentu orang-orang akan bertanya apa yang harus disembunyikan oleh penyelenggara negara sampai tidak mau melaporkan kekayaannya. jadi, lebih baik kita transparan dan laporkan kekayaan sesuai aturan yang berlaku,\" sebut febri. fadli zon sebelumnya menjelaskan soal saran penghapusan lhkpn yang sempat dilontarkannya. fadli menyebut penghapusan lhkpn itu diusulkan oleh ketua kpk agus rahardjo.",
+            "fadli zon sebelumnya menjelaskan soal saran penghapusan lhkpn yang sempat dilontarkannya. fadli menyebut penghapusan lhkpn itu diusulkan oleh ketua kpk agus rahardjo. \"saya waktu itu berdiskusi dengan pak agus rahardjo, ketua kpk. pak agus rahardjo sendiri yang mengusulkan agar lhkpn ini tidak usah lagi, tapi digabungkan dengan data pajak di spt, karena semuanya sama. jadi ada redundansi antara pajak dan lhkpn,\" kata fadli di gedung dpr, senayan, jakarta, senin, 4 maret 2019. wakil ketua kpk saut situmorang sebelumnya juga menjelaskan dasar hukum pelaksanaan lhkpn. saut mengatakan kpk melaksanakan perintah undang-undang no. 28 tahun 1999 tentang penyelenggaraan negara yang bersih dan bebas dari korupsi, kolusi, dan nepotisme. saut menjelaskan kewajiban lhkpn disetor ke kpk setiap tahun diatur dalam peraturan komisi (perkom) no. 7 tahun 2016 tentang tata cara pendaftaran, pengumuman, dan pemeriksaan harta kekayaan penyelenggara negara. \"kpk itu pelaksana uu, bukan pembuat (law maker).",
+            "7 tahun 2016 tentang tata cara pendaftaran, pengumuman, dan pemeriksaan harta kekayaan penyelenggara negara. \"kpk itu pelaksana uu, bukan pembuat (law maker). lhkpn itu perintah uu, dasarnya uu 28 tahun 1999. lalu atas uu itu, kpk membuat bentuk laporan tahunan. dasarnya perkom. kalau tidak setuju lhkpn itu soal lain. lhkpn itu moral obligation,\" ujar saut.",
+            "passage: kpk bantah klaim fadli zon soal penghapusan lhkpn yang diusulkan agus rahardjo komisi pemberantasan korupsi (kpk) membantah klaim wakil ketua dpr fadli zon yang menyebut ketua kpk agus rahardjo mengusulkan agar penyelenggara negara tidak perlu lagi membuat laporan harta kekayaan penyelenggara negara (lhkpn). \"saya sudah tanya langsung ke pak agus, tidak benar seperti itu. tidak mungkin ketua kpk kemudian mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu pada kpk,\" kata juru bicara kpk febri diansyah di gedung merah putih kpk, jakarta, senin, 4 maret 2019. febri mengklarifikasi bahwa kpk berharap adanya sinkronisasi antara data pelaporan pajak dan data lhkpn. menurut febri, pihak kementerian keuangan juga antusias terhadap usulan tersebut. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk itu meminta penghapusan lhkpn. yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data datanya,\" ujar febri.",
+            "yang benar adalah ke depan kami berharap pelaporan lhkpn ini bisa sinkron dengan pelaporan pajak untuk data datanya,\" ujar febri. sebelumnya, fadli zon mengatakan meski tidak memperbarui lhkpn tiap tahun, dia selalu melaporkan spt tahunannya. menurut dia, hal itu sudah cukup. \"di spt kan saya laporkan tiap tahun, makanya ini jadi ada double. bisa diperiksa spt kita juga, jadi kalau lhkpn itu menurut saya di awal masa jabatan dan di akhir masa jabatan,\" kata fadli di kompleks parlemen senayan, jakarta, senin, 4 maret 2019. fadli berpendapat bahwa penyelenggara negara tidak perlu membuat lhkpn. fadli mengklaim hal itu juga merupakan pendapat dari ketua kpk agus rahardjo. \"ketua kpk pak agus rahardjo sendiri yang mengusulkan agar lhkpn ini tidak usah lagi, tapi digabungkan dengan data pajak di spt karena semuanya sama,\" kata dia.",
+            "passage: jakarta, antara - komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk, jakarta, senin. pernyataan yang benar, lanjut febri, adalah agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. \"jadi kami tegaskan, tidak benar kalau diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. kami sangat antusias menyambut ini,\" tuturnya.",
+            "yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. kami sangat antusias menyambut ini,\" tuturnya. kpk pun, kata dia, kembali mengingatkan bagi penyelenggara negara agar memiliki itikad baik untuk melaporkan perubahan harta kekayaan dari 2018 sampai sisa waktu pada 31 maret 2019. sebaiknya pelaporan dilakukan segera, meski masih ada waktu sampai 31 maret 2019. keterbukaan menjadi hal penting bagi penyelenggara negara, ucap febri. sebagai contoh, kata dia, tentu orang akan bertanya apa yang disembunyikan penyelenggara negara sampai tidak mau melaporkan harta kekayaannya. \"jadi lebih baik kita transparan dan laporkan harta kekayaan sesuai aturan,\" katanya. untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah, karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk.",
+            "untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah, karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk. berdasarkan data direktorat pelaporan lhkpn kpk, tingkat kepatuhan lhkpn penyelenggara negara untuk menyerahkan lhkpn secara total baru 1,78 persen atau 58.598 orang dari jumlah wajib lapor 329.142 orang. rinciannya, tingkat kepatuhan pelaporan dari bidang eksekutif adalah 18,54 persen, yaitu sudah lapor 48.460 orang dari wajib lapor 260.460 orang. bidang yudikatif kepatuhannya 13,12 persen, yaitu sudah lapor 3.129 orang dari wajib lapor 23.855 orang. selanjutnya, mpr 50 persen karena hanya 1 orang yang sudah melaporkan lhkpn dari total 2 orang. anggota dpd sudah melapor 60,29 persen dengan rincian sudah lapor 82 orang dari wajib lapor 136 orang. anggota dprd tingkat kepatuhannya juga hanya 10,21 persen dengan rincian sudah lapor 1.665 orang dari wajib lapor 16.310 orang.",
+            "anggota dprd tingkat kepatuhannya juga hanya 10,21 persen dengan rincian sudah lapor 1.665 orang dari wajib lapor 16.310 orang. bumn/bumd tingkat kepatuhannya 19,34 persen yang sudah lapor 5.387 orang dari wajib lapor 27.855 orang. pewarta: benardy ferdiansyah redaktur: kunto wibisono copyright: antara 2019",
+            "passage: pada 5 maret 2019, ketua komisi pemberantasan korupsi (kpk) agus rahardjo mengusulkan penghapusan laporan harta kekayaan penyelenggara negara (lhkpn). menanggapi isu tersebut, pihak kpk memberikan klarifikasi. juru bicara kpk, febri diansyah, menyatakan bahwa isu tersebut tidak benar. usulan kpk sebenarnya adalah sinkronisasi antara lhkpn dengan pelaporan pajak. kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, mereka sangat antusias menyambut ini, tutur febri. febri juga menjelaskan bahwa dirinya sudah bertanya langsung kepada agus, dan ternyata tidak benar. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya.",
+            "tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya. pernyataan yang benar dari ketua kpk adalah agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. kpk juga mengingatkan penyelenggara negara agar memiliki itikad baik untuk melaporkan perubahan harta kekayaan 2018 hingga batas waktu 31 maret 2019. sebaiknya pelaporan dilakukan segera, meskipun masih ada waktu hingga 31 maret 2019. keterbukaan menjadi hal penting bagi penyelenggara negara, ucap febri. sebagai contoh, kata dia, tentu orang akan bertanya apa yang disembunyikan penyelenggara negara sampai tidak mau melaporkan harta kekayaannya. jadi, lebih baik kita transparan dan laporkan harta kekayaan sesuai aturan, kata dia.",
+            "passage: pernyataan yang benar disampaikan oleh febri agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. pada 5 maret 2019, pukul 05.25 wib, liputan6.com melaporkan dari jakarta bahwa komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah bertanya kepada pak agus, ketua kpk agus rahardjo, dan tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk jakarta, senin, 4 maret 2019. jadi, kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri.",
+            "yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri. kpk pun, kata dia, kembali mengingatkan bagi penyelenggara negara agar memiliki itikad baik untuk melaporkan perubahan harta kekayaan 2018 hingga batas waktu pada 31 maret 2019. sebaiknya pelaporan dilakukan segera meskipun masih ada waktu hingga 31 maret 2019. keterbukaan menjadi hal penting bagi penyelenggara negara, ucap febri. sebagai contoh, kata dia, tentu orang akan bertanya apa yang disembunyikan penyelenggara negara sampai tidak mau melaporkan harta kekayaannya. jadi, lebih baik kita transparan dan melaporkan harta kekayaan sesuai aturan. untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk.",
+            "untuk diketahui, penyerahan lhkpn oleh anggota dpr dinilai paling rendah karena hanya 40 orang dari 524 anggota dpr atau 7,63 persen yang sudah melaporkan lhkpn ke kpk. berdasarkan data direktorat pelaporan lhkpn kpk, tingkat kepatuhan lhkpn penyelenggara negara untuk menyerahkan lhkpn-nya secara total baru 1,78 persen atau 58.598 orang dari jumlah wajib lapor 329.142 orang. menurut juru bicara kpk, febri diansyah, dua pegawai yang dianiaya tersebut datang ke lokasi rapat antara pemprov dan dprd papua yang tengah membahas apbd 2019."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 746,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 746,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 746,
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "original_id": 746,
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 746,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "original_id": 746,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 746,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "original_id": 746,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "original_id": 746
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 4,
+                "original_id": 746,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 4,
+                "chunk_id": 1,
+                "original_id": 746,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "original_id": 746
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 746,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 5
+            },
+            {
+                "original_id": 746,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "evidence_id": 5,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 5,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "746_picture2.jpg"
+                ],
+                "original_id": 746
+            }
+        ]
+    },
+    "reasoning": null
+}

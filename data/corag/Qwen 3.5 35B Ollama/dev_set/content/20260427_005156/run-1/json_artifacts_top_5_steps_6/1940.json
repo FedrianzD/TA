@@ -1,0 +1,164 @@
+{
+    "id": 1940,
+    "date": "2020-02-25",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: arena perjudian baloot di arab saudi pertama kali dibuka dan diresmikan.\n\nKonten Klaim: video turnamen permainan kartu di kota riyadh, arab saudi, di mana judi dilarang keras, menampilkan baloot yang mirip dengan permainan kartu belote dari prancis. permainan ini merupakan salah satu yang terpopuler di kalangan pemuda di teluk persia, terutama pemuda saudi. akun daeng soma ucu di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"baloot, arena perjudian di arab saudi, pertama kali dibuka dan diresmikan.\"",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Daeng Soma Ucu Zar yang memuat video berdurasi 46 detik tentang turnamen permainan kartu baloot. Narasi klaim disajikan dalam teks postingan yang menyatakan bahwa \"arena Perjudian di Arab Saudi Pertama kali dibuka dan diresmikan\" serta menyertakan tautan ke situs web perjudian. Di atas video, terdapat teks overlay besar berwarna kuning yang bertuliskan \"SCREENSHOT BY\" dan stiker peringatan \"TURN BACK HOAX\" dari MAFINDO yang menandai konten tersebut sebagai hoaks.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah salah karena bukti menunjukkan bahwa acara tersebut adalah turnamen permainan kartu yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020.",
+    "QA_pairs": [
+        {
+            "question": "Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?",
+            "answer": "Tidak, klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah menyesatkan; bukti menunjukkan bahwa yang terjadi adalah turnamen permainan kartu baloot yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            144,
+            2012,
+            171,
+            1940
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1940,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1940_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang berisi tautan ke situs web \"jeddahcasino.com\" dengan judul \"#BALOOT arena Perjudian di Arab Saudi\". Teks dalam gambar tersebut menyatakan bahwa arena ini \"Pertama kali dibuka dan diresmikan\", disertai dengan URL yang merujuk pada hukum perjudian di Arab Saudi. Terdapat teks overlay besar berwarna hitam dan oranye yang bertuliskan \"Kasino di Arab Saudi?\" dan \"SESAT\", serta logo AFP di pojok kanan bawah.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020. laporan itu berjudul \"kemeriahan menyelimuti turnamen baloot saat wanita bertanding melawan pria untuk pertama kalinya.\" dua paragraf pertama dari laporan itu berbunyi: \"semangat kemeriahan dan kegembiraan menyelimuti turnamen baloot musim dingin riyadh saat para perempuan bertanding untuk pertama kalinya dalam salah satu permainan paling populer di kerajaan arab saudi. turnamen ini diadakan di riyadh front mulai tanggal 13 hingga 22 februari 2020, dengan para peserta bersaing untuk mendapatkan hadiah senilai lebih dari sr2 juta.\" harian saudi lainnya juga mempublikasikan laporan mengenai turnamen tersebut pada tanggal 17 februari 2020. judul laporan itu adalah \"pemain baloot wanita memamerkan kebolehan mereka di turnamen saudi.\" turnamen itu memberikan total hadiah dua juta riyal kepada para pemenang."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh. pencarian gambar terbalik di google, diikuti dengan pencarian kata kunci, menemukan video asli yang diunggah di akun youtube terverifikasi al ekhbariya tv, sebuah stasiun tv dari arab saudi, pada tanggal 15 februari 2020. jurnalis afp yang mengerti bahasa arab menerjemahkan judul video itu sebagai \"perempuan berpartisipasi dalam turnamen permainan baloot.\" turnamen baloot ini dimulai dari tanggal 13 februari hingga 20 februari 2020 dan diadakan di pusat perbelanjaan riyadh front. menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 171,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/171_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada Rabu (11/7/2018). Artikel tersebut melaporkan bahwa penataan pedestrian sepanjang 2 km di kawasan sekitar Gelora Bung Karno (GBK), Jakarta, telah selesai 100 persen menjelang Asian Games 2018. Teks dalam gambar menyebutkan bahwa Kementerian PUPR mengerjakan pedestrian di Jalan Gerbang Pemuda, Jalan Asia Afrika, dan Jalan Pintu Satu Senayan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: berikut adalah rincian proyek rehabilitasi venue gelora bung karno (gbk) yang disampaikan oleh penulis jakarta kompas. melalui direktorat jenderal cipta karya kementerian pekerjaan umum dan perumahan rakyat (pupr), anggaran sebesar rp 28 triliun disiapkan untuk merehabilitasi venue atau tempat pertandingan olahraga gelora bung karno di senayan, jakarta. proyek ini melibatkan sejumlah kontraktor dan konsultan untuk memenuhi persyaratan teknis dari olympic council of asia (oca). pasalnya, pada 2018 mendatang, asian games xviii akan dihelat di jakarta dan palembang. \"kita semua satu tim. penandatanganan kontrak ini merupakan langkah untuk menyelesaikan tugas, mulai dari jakabaring, kemayoran, dan sekarang gbk,\" ujar menteri pupr basuki hadimuljono di kantor pusat pengelola kompleks gbk jakarta, senin, 15 agustus 2016. paket-paket pekerjaan rehabilitasi dilaksanakan dengan menggunakan sistem kontrak terintegrasi rancang bangun dan sistem kontrak konvensional."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 2012,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2012_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari dua platform media sosial, Instagram dan VK Video, yang memuat konten video serupa. Pada unggahan Instagram dari akun \"galaxychimelong\" yang berlokasi di \"Hengqin, Guangdong, China\", terdapat video dengan judul \"Копчёный человечки\" dan keterangan \"Праздник в разгаре..!\". Screenshot kedua dari VK Video menampilkan video yang sama dengan judul \"Шашлычок готов....\", diunggah oleh \"Vladlen Galaxi\" pada tanggal 3 November 2018 dengan jumlah 478 views.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "pembukaan grand terjadi pada 29 maret tahun itu. fase pertama taman ini membutuhkan biaya 10 miliar rmb untuk dibangun. taman ini merupakan bagian dari resor wisata lautan internasional chimelong yang bertujuan untuk menjadi orlando cina. menurut tea dan aecom, ini adalah taman hiburan ke-10 yang paling banyak dikunjungi di dunia pada tahun 2018 dengan 10,83 juta pengunjung. video serupa ditemukan diunggah oleh akun instagram galaxy chimelong pada 31 oktober 2018 yang merujuk pada tempat wisata di hengqin, guangdong, tiongkok."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 144,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/144_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Konten postingan tersebut berisi teks keluhan mengenai kondisi Sungai Ciliwung di Jakarta yang tercemar sampah, disertai serangkaian foto yang menunjukkan tumpukan sampah di sungai dan anak-anak yang berenang di air tersebut. Teks dalam gambar mencakup kutipan \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "wisma ini merupakan tempat menginap 11.000 atlet yang akan berlaga di asian games yang berlangsung pada 18 agustus 2018 hingga 2 september 2018. aksi yang dilakukan jusuf kalla itu memang ingin menghentikan kontroversi di media sosial mengenai kondisi kali sentiong dan kali item terkait bau dan kebersihannya. anies baswedan mengakui bahwa jusuf kalla bertanya kepadanya soal kontroversi itu dalam peninjauan ke halaman belakang wisma atlet yang bersebelahan dengan kali sentiong. \"mereka makan pisang. iya, pak, emang sudah enggak bau. yang masih bau itu di medsos, tapi kalau di kalinya sudah enggak ada,\" kata anies baswedan yang berdiri di sebelah jusuf kalla. kontroversi itu semakin panas setelah anies baswedan menyinggung soal gubernur sebelumnya yang tidak melakukan pembersihan kali sentiong."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: arena perjudian baloot di arab saudi pertama kali dibuka dan diresmikan.\n\nKonten Klaim: video turnamen permainan kartu di kota riyadh, arab saudi, di mana judi dilarang keras, menampilkan baloot yang mirip dengan permainan kartu belote dari prancis. permainan ini merupakan salah satu yang terpopuler di kalangan pemuda di teluk persia, terutama pemuda saudi. akun daeng soma ucu di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"baloot, arena perjudian di arab saudi, pertama kali dibuka dan diresmikan.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Daeng Soma Ucu Zar yang memuat video berdurasi 46 detik tentang turnamen permainan kartu baloot. Narasi klaim disajikan dalam teks postingan yang menyatakan bahwa \"arena Perjudian di Arab Saudi Pertama kali dibuka dan diresmikan\" serta menyertakan tautan ke situs web perjudian. Di atas video, terdapat teks overlay besar berwarna kuning yang bertuliskan \"SCREENSHOT BY\" dan stiker peringatan \"TURN BACK HOAX\" dari MAFINDO yang menandai konten tersebut sebagai hoaks.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-02-25\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang berisi tautan ke situs web \"jeddahcasino.com\" dengan judul \"#BALOOT arena Perjudian di Arab Saudi\". Teks dalam gambar tersebut menyatakan bahwa arena ini \"Pertama kali dibuka dan diresmikan\", disertai dengan URL yang merujuk pada hukum perjudian di Arab Saudi. Terdapat teks overlay besar berwarna hitam dan oranye yang bertuliskan \"Kasino di Arab Saudi?\" dan \"SESAT\", serta logo AFP di pojok kanan bawah.\n  <text_chunks>\n    <chunk id='1.3'>menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020. laporan itu berjudul \"kemeriahan menyelimuti turnamen baloot saat wanita bertanding melawan pria untuk pertama kalinya.\" dua paragraf pertama dari laporan itu berbunyi: \"semangat kemeriahan dan kegembiraan menyelimuti turnamen baloot musim dingin riyadh saat para perempuan bertanding untuk pertama kalinya dalam salah satu permainan paling populer di kerajaan arab saudi. turnamen ini diadakan di riyadh front mulai tanggal 13 hingga 22 februari 2020, dengan para peserta bersaing untuk mendapatkan hadiah senilai lebih dari sr2 juta.\" harian saudi lainnya juga mempublikasikan laporan mengenai turnamen tersebut pada tanggal 17 februari 2020. judul laporan itu adalah \"pemain baloot wanita memamerkan kebolehan mereka di turnamen saudi.\" turnamen itu memberikan total hadiah dua juta riyal kepada para pemenang.</chunk>\n    <chunk id='1.2'>klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh. pencarian gambar terbalik di google, diikuti dengan pencarian kata kunci, menemukan video asli yang diunggah di akun youtube terverifikasi al ekhbariya tv, sebuah stasiun tv dari arab saudi, pada tanggal 15 februari 2020. jurnalis afp yang mengerti bahasa arab menerjemahkan judul video itu sebagai \"perempuan berpartisipasi dalam turnamen permainan baloot.\" turnamen baloot ini dimulai dari tanggal 13 februari hingga 20 februari 2020 dan diadakan di pusat perbelanjaan riyadh front. menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada Rabu (11/7/2018). Artikel tersebut melaporkan bahwa penataan pedestrian sepanjang 2 km di kawasan sekitar Gelora Bung Karno (GBK), Jakarta, telah selesai 100 persen menjelang Asian Games 2018. Teks dalam gambar menyebutkan bahwa Kementerian PUPR mengerjakan pedestrian di Jalan Gerbang Pemuda, Jalan Asia Afrika, dan Jalan Pintu Satu Senayan.\n  <text_chunks>\n    <chunk id='2.1'>passage: berikut adalah rincian proyek rehabilitasi venue gelora bung karno (gbk) yang disampaikan oleh penulis jakarta kompas. melalui direktorat jenderal cipta karya kementerian pekerjaan umum dan perumahan rakyat (pupr), anggaran sebesar rp 28 triliun disiapkan untuk merehabilitasi venue atau tempat pertandingan olahraga gelora bung karno di senayan, jakarta. proyek ini melibatkan sejumlah kontraktor dan konsultan untuk memenuhi persyaratan teknis dari olympic council of asia (oca). pasalnya, pada 2018 mendatang, asian games xviii akan dihelat di jakarta dan palembang. \"kita semua satu tim. penandatanganan kontrak ini merupakan langkah untuk menyelesaikan tugas, mulai dari jakabaring, kemayoran, dan sekarang gbk,\" ujar menteri pupr basuki hadimuljono di kantor pusat pengelola kompleks gbk jakarta, senin, 15 agustus 2016. paket-paket pekerjaan rehabilitasi dilaksanakan dengan menggunakan sistem kontrak terintegrasi rancang bangun dan sistem kontrak konvensional.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar dari dua platform media sosial, Instagram dan VK Video, yang memuat konten video serupa. Pada unggahan Instagram dari akun \"galaxychimelong\" yang berlokasi di \"Hengqin, Guangdong, China\", terdapat video dengan judul \"Копчёный человечки\" dan keterangan \"Праздник в разгаре..!\". Screenshot kedua dari VK Video menampilkan video yang sama dengan judul \"Шашлычок готов....\", diunggah oleh \"Vladlen Galaxi\" pada tanggal 3 November 2018 dengan jumlah 478 views.\n  <text_chunks>\n    <chunk id='3.2'>pembukaan grand terjadi pada 29 maret tahun itu. fase pertama taman ini membutuhkan biaya 10 miliar rmb untuk dibangun. taman ini merupakan bagian dari resor wisata lautan internasional chimelong yang bertujuan untuk menjadi orlando cina. menurut tea dan aecom, ini adalah taman hiburan ke-10 yang paling banyak dikunjungi di dunia pada tahun 2018 dengan 10,83 juta pengunjung. video serupa ditemukan diunggah oleh akun instagram galaxy chimelong pada 31 oktober 2018 yang merujuk pada tempat wisata di hengqin, guangdong, tiongkok.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Konten postingan tersebut berisi teks keluhan mengenai kondisi Sungai Ciliwung di Jakarta yang tercemar sampah, disertai serangkaian foto yang menunjukkan tumpukan sampah di sungai dan anak-anak yang berenang di air tersebut. Teks dalam gambar mencakup kutipan \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".\n  <text_chunks>\n    <chunk id='4.2'>wisma ini merupakan tempat menginap 11.000 atlet yang akan berlaga di asian games yang berlangsung pada 18 agustus 2018 hingga 2 september 2018. aksi yang dilakukan jusuf kalla itu memang ingin menghentikan kontroversi di media sosial mengenai kondisi kali sentiong dan kali item terkait bau dan kebersihannya. anies baswedan mengakui bahwa jusuf kalla bertanya kepadanya soal kontroversi itu dalam peninjauan ke halaman belakang wisma atlet yang bersebelahan dengan kali sentiong. \"mereka makan pisang. iya, pak, emang sudah enggak bau. yang masih bau itu di medsos, tapi kalau di kalinya sudah enggak ada,\" kata anies baswedan yang berdiri di sebelah jusuf kalla. kontroversi itu semakin panas setelah anies baswedan menyinggung soal gubernur sebelumnya yang tidak melakukan pembersihan kali sentiong.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah menyesatkan; bukti menunjukkan bahwa yang terjadi adalah turnamen permainan kartu baloot yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: arena perjudian baloot di arab saudi pertama kali dibuka dan diresmikan.\n\nKonten Klaim: video turnamen permainan kartu di kota riyadh, arab saudi, di mana judi dilarang keras, menampilkan baloot yang mirip dengan permainan kartu belote dari prancis. permainan ini merupakan salah satu yang terpopuler di kalangan pemuda di teluk persia, terutama pemuda saudi. akun daeng soma ucu di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"baloot, arena perjudian di arab saudi, pertama kali dibuka dan diresmikan.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Daeng Soma Ucu Zar yang memuat video berdurasi 46 detik tentang turnamen permainan kartu baloot. Narasi klaim disajikan dalam teks postingan yang menyatakan bahwa \"arena Perjudian di Arab Saudi Pertama kali dibuka dan diresmikan\" serta menyertakan tautan ke situs web perjudian. Di atas video, terdapat teks overlay besar berwarna kuning yang bertuliskan \"SCREENSHOT BY\" dan stiker peringatan \"TURN BACK HOAX\" dari MAFINDO yang menandai konten tersebut sebagai hoaks.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?', 'Tidak, klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah menyesatkan; bukti menunjukkan bahwa yang terjadi adalah turnamen permainan kartu baloot yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-02-25\n\n\n<claim>\nKlaim Teks: arena perjudian baloot di arab saudi pertama kali dibuka dan diresmikan.\n\nKonten Klaim: video turnamen permainan kartu di kota riyadh, arab saudi, di mana judi dilarang keras, menampilkan baloot yang mirip dengan permainan kartu belote dari prancis. permainan ini merupakan salah satu yang terpopuler di kalangan pemuda di teluk persia, terutama pemuda saudi. akun daeng soma ucu di facebook mengunggah sebuah video dengan narasi sebagai berikut: \"baloot, arena perjudian di arab saudi, pertama kali dibuka dan diresmikan.\"\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun Daeng Soma Ucu Zar yang memuat video berdurasi 46 detik tentang turnamen permainan kartu baloot. Narasi klaim disajikan dalam teks postingan yang menyatakan bahwa \"arena Perjudian di Arab Saudi Pertama kali dibuka dan diresmikan\" serta menyertakan tautan ke situs web perjudian. Di atas video, terdapat teks overlay besar berwarna kuning yang bertuliskan \"SCREENSHOT BY\" dan stiker peringatan \"TURN BACK HOAX\" dari MAFINDO yang menandai konten tersebut sebagai hoaks.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah arena perjudian baloot di Arab Saudi pertama kali dibuka dan diresmikan?\nAnswer 1: Tidak, klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah menyesatkan; bukti menunjukkan bahwa yang terjadi adalah turnamen permainan kartu baloot yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa arena perjudian baloot di Arab Saudi dibuka dan diresmikan adalah salah karena bukti menunjukkan bahwa acara tersebut adalah turnamen permainan kartu yang sah dan populer, bukan perjudian, yang diadakan di Riyadh Front pada Februari 2020."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "058d0409-1742-4c72-8b8a-cc309242cef7",
+            "6acb34d8-a0a9-4e99-bd19-7028ed93f0cc",
+            "4ec81c8a-c19a-42ca-9e1c-e3385430be95"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 25 februari 2020, adi syafitrah. sebuah video turnamen permainan kartu di kota riyadh, arab saudi, beredar dengan narasi yang menyesatkan. judi dilarang keras di negara timur tengah itu. baloot, yang mirip dengan permainan kartu belote dari prancis, merupakan salah satu permainan kartu terpopuler di kalangan pemuda di teluk persia, terutama pemuda saudi. akun daeng soma ucu zar di facebook mengunggah video tersebut dengan narasi yang menyebutkan bahwa baloot adalah arena perjudian di arab saudi yang pertama kali dibuka dan diresmikan. video ini telah dibagikan 356 kali. penjelasan berdasarkan penelusuran tim periksa fakta afp menunjukkan bahwa video tersebut digunakan dalam konteks yang menyesatkan. klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh.",
+            "klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh. pencarian gambar terbalik di google, diikuti dengan pencarian kata kunci, menemukan video asli yang diunggah di akun youtube terverifikasi al ekhbariya tv, sebuah stasiun tv dari arab saudi, pada tanggal 15 februari 2020. jurnalis afp yang mengerti bahasa arab menerjemahkan judul video itu sebagai \"perempuan berpartisipasi dalam turnamen permainan baloot.\" turnamen baloot ini dimulai dari tanggal 13 februari hingga 20 februari 2020 dan diadakan di pusat perbelanjaan riyadh front. menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020.",
+            "menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020. laporan itu berjudul \"kemeriahan menyelimuti turnamen baloot saat wanita bertanding melawan pria untuk pertama kalinya.\" dua paragraf pertama dari laporan itu berbunyi: \"semangat kemeriahan dan kegembiraan menyelimuti turnamen baloot musim dingin riyadh saat para perempuan bertanding untuk pertama kalinya dalam salah satu permainan paling populer di kerajaan arab saudi. turnamen ini diadakan di riyadh front mulai tanggal 13 hingga 22 februari 2020, dengan para peserta bersaing untuk mendapatkan hadiah senilai lebih dari sr2 juta.\" harian saudi lainnya juga mempublikasikan laporan mengenai turnamen tersebut pada tanggal 17 februari 2020. judul laporan itu adalah \"pemain baloot wanita memamerkan kebolehan mereka di turnamen saudi.\" turnamen itu memberikan total hadiah dua juta riyal kepada para pemenang."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 1940,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1940_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "original_id": 1940,
+                "picture2_path": [
+                    "1940_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1940_picture2.png"
+                ],
+                "original_id": 1940,
+                "evidence_id": 1,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "reasoning": null
+}

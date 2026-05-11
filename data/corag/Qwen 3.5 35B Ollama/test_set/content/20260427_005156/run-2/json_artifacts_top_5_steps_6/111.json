@@ -1,0 +1,164 @@
+{
+    "id": 111,
+    "date": "2018-08-23",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: artikel tentang penjualan aset bangsa ditulis oleh akbar faisal, anggota dpr ri dari fraksi partai nasdem.\n\nKonten Klaim: artikel berjudul \"akal pendek obral aset bangsa\" diklaim sebagai tulisan dari akbar faisal, politisi partai nasdem.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang memuat artikel opini berjudul \"AKAL PENDEK OBRAL ASET BANGSA !!!\" yang diklaim ditulis oleh Akbar Faisal, seorang Anggota DPR RI dari Fraksi Partai Nasdem. Artikel tersebut menggunakan narasi yang emosional dan provokatif untuk mengkritik rencana pemerintah menjual aset strategis seperti jalan tol dan bandara kepada pihak swasta, serta menuduh pemerintah melakukan \"melelo\" aset demi menutupi kondisi ekonomi yang buruk.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Akbar Faisal menulis artikel tersebut ditolak oleh bukti yang menunjukkan bahwa artikel berjudul 'Akal Pendek Obral Aset Negara' sebenarnya ditulis oleh Moh. Nizar Zahro, bukan Akbar Faisal.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?",
+            "answer": "Tidak, Akbar Faisal tidak menulis artikel tersebut. Berdasarkan bukti yang tersedia, artikel berjudul \"Akal Pendek Obral Aset Negara\" ditulis oleh Moh. Nizar Zahro dan diterbitkan di RMOL.CO pada 14 November 2017."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            718,
+            111
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 111,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/111_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs RMOL.CO pada Selasa, 14 November 2017. Judul artikel yang tertera secara jelas adalah \"Akal Pendek Obral Aset Negara\" dan artikel tersebut dikategorikan di bawah rubrik \"SUARA PUBLIK\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik. padahal, rakyat yang tidak sekolah pun akan paham jika pemerintah menjual aset, itu artinya pemerintah tidak punya uang, ujar nizar. apakah melego aset merupakan solusi yang tepat untuk mengatasi seretnya kas pemerintah? sudah menjadi pengetahuan umum bahwa uang apbn habis disedot untuk bayar utang beserta bunganya, imbuhnya. menyoal setelah mengamati secara mendalam kebijakan pemerintah, sambung nizar, ternyata kabinet kerja hanya berakal pendek, tidak mau berpikir dan bekerja keras. selalu solusi jangka pendek yang diandalkan, yaitu menumpuk utang untuk bayar utang yang jatuh tempo, memeras pajak dari rakyat, dan melego aset strategis bangsa, ujarnya. nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan. menteri perhubungan juga mewacanakan mengalihkan operasional sejumlah bandara dan pelabuhan penting ke pihak swasta. modus tersebut ditutupi dengan argumen untuk menciptakan pelabuhan mandiri dan tidak membebani apbn, sebagaimana argumen presiden jokowi. argumen menteri perhubungan juga selintas ada benarnya, namun setelah ditelusuri, ini hanya akal-akalan semata demi mendapatkan cash money, jelas nizar. logikanya, lanjut ketua dpp partai gerindra itu, hanya orang-orang yang terdesak saja yang akan melego asetnya kepada orang lain. sebaliknya, orang-orang yang memiliki uang cukup atau bahkan berlimpah akan berlomba-lomba memborong aset. namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: kabar kurang sedap di telinga rakyat indonesia kembali menggema. pasalnya, pemerintah berniat menjual aset bangsa berupa jalan tol, pelabuhan, dan bandara kepada pihak swasta. sebagian pihak yang memahami penjualan aset oleh pemerintah ini menyebutnya sebagai jalan pintas karena terdesak oleh kondisi ekonomi yang buruk. ketua umum satria gerindra, moh. nizar zahro, menegaskan bahwa ide menjual aset bangsa pertama kali dilontarkan oleh presiden jokowi. sepintas, ide tersebut memang masuk akal, namun jika dicermati, itu bagaikan jurus dewa mabuk yang sedang kalap. sebab, bangsa yang hebat adalah bangsa yang memiliki banyak aset, bukan yang pintar menjual aset, ujar nizar dalam tulisannya. perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi. sebelum situasi buruk itu terjadi, presiden jokowi harus menghentikan ide penjualan aset strategis. menurut nizar, melego aset strategis selain merugikan secara ekonomi juga melanggar konstitusi. pasal 33 uud 1945 dengan jelas menyebutkan: 1. perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan; 2. cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara; 3. bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat; 4. perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi, keadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 718,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/718_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh akun bernama \"Ade Armando\" pada tanggal 24 Maret pukul 09:19 AM. Postingan tersebut menyertakan cuplikan video dengan teks kutipan \"Orang Indonesia itu miskin, mereka akan memilih saya jika saya berikan beberapa karung beras\" yang tertera di bagian bawah layar. Di bagian bawah postingan, terlihat informasi interaksi yang menunjukkan jumlah \"2,464 Shares\" dan nama pengguna \"Ty Supratna and 1.2K others\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.4",
+                        "text": "saya akan beli semua orang. saya akan bayar anggota dewan. saya akan bayar ketua umum partai. saya akan bayar gubernur. hanya dengan memberikan uang, mereka akan mendukung saya. saya akan bayar kpu, tolong ganti hasil pemilihan. inilah yang terjadi. namun sekarang, apa yang terjadi di malaysia menginspirasi kami.\" dari cuplikan video lengkap itu terlihat bahwa pernyataan \"orang indonesia itu miskin. mereka akan memilih saya jika saya berikan beberapa karung beras\" bukan untuk menghina orang indonesia. pernyataan itu, menurut prabowo, adalah persepsi yang berkembang di elit indonesia sehingga menyuburkan perilaku korupsi politik. kesimpulan dari fakta tersebut adalah bahwa narasi yang dibagikan di halaman humor politik serta akun ade armando adalah sesat. narasi itu dibuat dengan memotong video asli dan menghilangkan konteks sebenarnya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: artikel tentang penjualan aset bangsa ditulis oleh akbar faisal, anggota dpr ri dari fraksi partai nasdem.\n\nKonten Klaim: artikel berjudul \"akal pendek obral aset bangsa\" diklaim sebagai tulisan dari akbar faisal, politisi partai nasdem.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang memuat artikel opini berjudul \"AKAL PENDEK OBRAL ASET BANGSA !!!\" yang diklaim ditulis oleh Akbar Faisal, seorang Anggota DPR RI dari Fraksi Partai Nasdem. Artikel tersebut menggunakan narasi yang emosional dan provokatif untuk mengkritik rencana pemerintah menjual aset strategis seperti jalan tol dan bandara kepada pihak swasta, serta menuduh pemerintah melakukan \"melelo\" aset demi menutupi kondisi ekonomi yang buruk.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-08-23\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs RMOL.CO pada Selasa, 14 November 2017. Judul artikel yang tertera secara jelas adalah \"Akal Pendek Obral Aset Negara\" dan artikel tersebut dikategorikan di bawah rubrik \"SUARA PUBLIK\".\nPotongan Teks Bukti 1:\n[1.3] namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik. padahal, rakyat yang tidak sekolah pun akan paham jika pemerintah menjual aset, itu artinya pemerintah tidak punya uang, ujar nizar. apakah melego aset merupakan solusi yang tepat untuk mengatasi seretnya kas pemerintah? sudah menjadi pengetahuan umum bahwa uang apbn habis disedot untuk bayar utang beserta bunganya, imbuhnya. menyoal setelah mengamati secara mendalam kebijakan pemerintah, sambung nizar, ternyata kabinet kerja hanya berakal pendek, tidak mau berpikir dan bekerja keras. selalu solusi jangka pendek yang diandalkan, yaitu menumpuk utang untuk bayar utang yang jatuh tempo, memeras pajak dari rakyat, dan melego aset strategis bangsa, ujarnya. nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi.\n[1.2] perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan. menteri perhubungan juga mewacanakan mengalihkan operasional sejumlah bandara dan pelabuhan penting ke pihak swasta. modus tersebut ditutupi dengan argumen untuk menciptakan pelabuhan mandiri dan tidak membebani apbn, sebagaimana argumen presiden jokowi. argumen menteri perhubungan juga selintas ada benarnya, namun setelah ditelusuri, ini hanya akal-akalan semata demi mendapatkan cash money, jelas nizar. logikanya, lanjut ketua dpp partai gerindra itu, hanya orang-orang yang terdesak saja yang akan melego asetnya kepada orang lain. sebaliknya, orang-orang yang memiliki uang cukup atau bahkan berlimpah akan berlomba-lomba memborong aset. namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik.\n[1.1] passage: kabar kurang sedap di telinga rakyat indonesia kembali menggema. pasalnya, pemerintah berniat menjual aset bangsa berupa jalan tol, pelabuhan, dan bandara kepada pihak swasta. sebagian pihak yang memahami penjualan aset oleh pemerintah ini menyebutnya sebagai jalan pintas karena terdesak oleh kondisi ekonomi yang buruk. ketua umum satria gerindra, moh. nizar zahro, menegaskan bahwa ide menjual aset bangsa pertama kali dilontarkan oleh presiden jokowi. sepintas, ide tersebut memang masuk akal, namun jika dicermati, itu bagaikan jurus dewa mabuk yang sedang kalap. sebab, bangsa yang hebat adalah bangsa yang memiliki banyak aset, bukan yang pintar menjual aset, ujar nizar dalam tulisannya. perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan.\n[1.4] nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi. sebelum situasi buruk itu terjadi, presiden jokowi harus menghentikan ide penjualan aset strategis. menurut nizar, melego aset strategis selain merugikan secara ekonomi juga melanggar konstitusi. pasal 33 uud 1945 dengan jelas menyebutkan: 1. perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan; 2. cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara; 3. bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat; 4. perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi, keadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan di platform media sosial Facebook yang diterbitkan oleh akun bernama \"Ade Armando\" pada tanggal 24 Maret pukul 09:19 AM. Postingan tersebut menyertakan cuplikan video dengan teks kutipan \"Orang Indonesia itu miskin, mereka akan memilih saya jika saya berikan beberapa karung beras\" yang tertera di bagian bawah layar. Di bagian bawah postingan, terlihat informasi interaksi yang menunjukkan jumlah \"2,464 Shares\" dan nama pengguna \"Ty Supratna and 1.2K others\".\nPotongan Teks Bukti 2:\n[2.4] saya akan beli semua orang. saya akan bayar anggota dewan. saya akan bayar ketua umum partai. saya akan bayar gubernur. hanya dengan memberikan uang, mereka akan mendukung saya. saya akan bayar kpu, tolong ganti hasil pemilihan. inilah yang terjadi. namun sekarang, apa yang terjadi di malaysia menginspirasi kami.\" dari cuplikan video lengkap itu terlihat bahwa pernyataan \"orang indonesia itu miskin. mereka akan memilih saya jika saya berikan beberapa karung beras\" bukan untuk menghina orang indonesia. pernyataan itu, menurut prabowo, adalah persepsi yang berkembang di elit indonesia sehingga menyuburkan perilaku korupsi politik. kesimpulan dari fakta tersebut adalah bahwa narasi yang dibagikan di halaman humor politik serta akun ade armando adalah sesat. narasi itu dibuat dengan memotong video asli dan menghilangkan konteks sebenarnya.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak, Akbar Faisal tidak menulis artikel tersebut. Berdasarkan bukti yang tersedia, artikel berjudul \"Akal Pendek Obral Aset Negara\" ditulis oleh Moh. Nizar Zahro dan diterbitkan di RMOL.CO pada 14 November 2017."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: artikel tentang penjualan aset bangsa ditulis oleh akbar faisal, anggota dpr ri dari fraksi partai nasdem.\n\nKonten Klaim: artikel berjudul \"akal pendek obral aset bangsa\" diklaim sebagai tulisan dari akbar faisal, politisi partai nasdem.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang memuat artikel opini berjudul \"AKAL PENDEK OBRAL ASET BANGSA !!!\" yang diklaim ditulis oleh Akbar Faisal, seorang Anggota DPR RI dari Fraksi Partai Nasdem. Artikel tersebut menggunakan narasi yang emosional dan provokatif untuk mengkritik rencana pemerintah menjual aset strategis seperti jalan tol dan bandara kepada pihak swasta, serta menuduh pemerintah melakukan \"melelo\" aset demi menutupi kondisi ekonomi yang buruk.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?', 'Tidak, Akbar Faisal tidak menulis artikel tersebut. Berdasarkan bukti yang tersedia, artikel berjudul \"Akal Pendek Obral Aset Negara\" ditulis oleh Moh. Nizar Zahro dan diterbitkan di RMOL.CO pada 14 November 2017.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-08-23\n\n\n<claim>\nKlaim Teks: artikel tentang penjualan aset bangsa ditulis oleh akbar faisal, anggota dpr ri dari fraksi partai nasdem.\n\nKonten Klaim: artikel berjudul \"akal pendek obral aset bangsa\" diklaim sebagai tulisan dari akbar faisal, politisi partai nasdem.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah postingan media sosial yang memuat artikel opini berjudul \"AKAL PENDEK OBRAL ASET BANGSA !!!\" yang diklaim ditulis oleh Akbar Faisal, seorang Anggota DPR RI dari Fraksi Partai Nasdem. Artikel tersebut menggunakan narasi yang emosional dan provokatif untuk mengkritik rencana pemerintah menjual aset strategis seperti jalan tol dan bandara kepada pihak swasta, serta menuduh pemerintah melakukan \"melelo\" aset demi menutupi kondisi ekonomi yang buruk.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Akbar Faisal menulis artikel berjudul \"Akal Pendek Obral Aset Bangsa\"?\nAnswer 1: Tidak, Akbar Faisal tidak menulis artikel tersebut. Berdasarkan bukti yang tersedia, artikel berjudul \"Akal Pendek Obral Aset Negara\" ditulis oleh Moh. Nizar Zahro dan diterbitkan di RMOL.CO pada 14 November 2017.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Akbar Faisal menulis artikel tersebut ditolak oleh bukti yang menunjukkan bahwa artikel berjudul 'Akal Pendek Obral Aset Negara' sebenarnya ditulis oleh Moh. Nizar Zahro, bukan Akbar Faisal."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "e2bc4ed5-faae-4503-b86a-149a5c66350d",
+            "6ade31f6-f986-47fc-bd2b-ef20e88613a4",
+            "d5a1daeb-9d52-408c-9b49-ecaba8d6cd14",
+            "32916e9b-1481-4099-b2f2-745bbb33e28a",
+            "df3c7281-8ecf-46b8-ae06-f4556c803426"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kabar kurang sedap di telinga rakyat indonesia kembali menggema. pasalnya, pemerintah berniat menjual aset bangsa berupa jalan tol, pelabuhan, dan bandara kepada pihak swasta. sebagian pihak yang memahami penjualan aset oleh pemerintah ini menyebutnya sebagai jalan pintas karena terdesak oleh kondisi ekonomi yang buruk. ketua umum satria gerindra, moh. nizar zahro, menegaskan bahwa ide menjual aset bangsa pertama kali dilontarkan oleh presiden jokowi. sepintas, ide tersebut memang masuk akal, namun jika dicermati, itu bagaikan jurus dewa mabuk yang sedang kalap. sebab, bangsa yang hebat adalah bangsa yang memiliki banyak aset, bukan yang pintar menjual aset, ujar nizar dalam tulisannya. perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan.",
+            "perintah presiden untuk melego aset segera ditindaklanjuti para menteri, termasuk menteri bumn yang langsung memerintahkan waskita untuk menjual tol becakayu yang baru saja diresmikan. menteri perhubungan juga mewacanakan mengalihkan operasional sejumlah bandara dan pelabuhan penting ke pihak swasta. modus tersebut ditutupi dengan argumen untuk menciptakan pelabuhan mandiri dan tidak membebani apbn, sebagaimana argumen presiden jokowi. argumen menteri perhubungan juga selintas ada benarnya, namun setelah ditelusuri, ini hanya akal-akalan semata demi mendapatkan cash money, jelas nizar. logikanya, lanjut ketua dpp partai gerindra itu, hanya orang-orang yang terdesak saja yang akan melego asetnya kepada orang lain. sebaliknya, orang-orang yang memiliki uang cukup atau bahkan berlimpah akan berlomba-lomba memborong aset. namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik.",
+            "namun, untuk menutupi kebohongan, berbagai argumen yang seakan masuk akal terus diproduksi untuk mengelabui publik. padahal, rakyat yang tidak sekolah pun akan paham jika pemerintah menjual aset, itu artinya pemerintah tidak punya uang, ujar nizar. apakah melego aset merupakan solusi yang tepat untuk mengatasi seretnya kas pemerintah? sudah menjadi pengetahuan umum bahwa uang apbn habis disedot untuk bayar utang beserta bunganya, imbuhnya. menyoal setelah mengamati secara mendalam kebijakan pemerintah, sambung nizar, ternyata kabinet kerja hanya berakal pendek, tidak mau berpikir dan bekerja keras. selalu solusi jangka pendek yang diandalkan, yaitu menumpuk utang untuk bayar utang yang jatuh tempo, memeras pajak dari rakyat, dan melego aset strategis bangsa, ujarnya. nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi.",
+            "nizar juga menyatakan, bila kebijakan tersebut terus menerus dipaksakan, bukan tidak mungkin indonesia akan terjerumus ke dalam krisis ekonomi. sebelum situasi buruk itu terjadi, presiden jokowi harus menghentikan ide penjualan aset strategis. menurut nizar, melego aset strategis selain merugikan secara ekonomi juga melanggar konstitusi. pasal 33 uud 1945 dengan jelas menyebutkan: 1. perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan; 2. cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara; 3. bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat; 4. perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi, keadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional.",
+            "harus ditempuh upaya yang lebih komprehensif dalam mengatasi seretnya kas pemerintah. di antara langkah yang bisa ditempuh adalah penjadwalan ulang utang-utang yang jatuh tempo, bila perlu mengajukan penghapusan utang, menggenjot pajak kepada korporasi-korporasi raksasa yang selama ini membandel, dan membuka komunikasi yang lebih intensif dengan negara-negara selain china, tandas anggota komisi v dpr ri itu."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 111,
+                "picture2_path": [
+                    "111_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 111,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "111_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 111,
+                "picture2_path": [
+                    "111_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "111_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "original_id": 111
+            },
+            {
+                "picture2_path": [
+                    "111_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "original_id": 111
+            }
+        ]
+    },
+    "reasoning": null
+}

@@ -1,0 +1,164 @@
+{
+    "id": 2009,
+    "date": "2020-01-04",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: foto yang tidak diliput media menunjukkan kondisi anies saat menangani banjir di jakarta.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan Gubernur DKI Jakarta, Anies Baswedan, yang sedang minum dari gelas plastik di tengah kerumunan, dengan narasi yang dikaitkan pada penanganan banjir Jakarta. Terdapat teks watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian wajah subjek, serta logo \"MASTABANAK ANTI FITNAH INDONESIA\" di pojok kanan bawah. Judul artikel di bagian atas gambar berbunyi \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah salah karena bukti menunjukkan foto tersebut diambil pada Februari 2017, bukan saat banjir Januari 2020, dan liputan media mengenai penanganan banjir tersebut justru tersedia luas.",
+    "QA_pairs": [
+        {
+            "question": "Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?",
+            "answer": "Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah tidak sepenuhnya benar karena foto yang digunakan dalam narasi tersebut sebenarnya diambil pada Februari 2017, bukan saat banjir Januari 2020. Foto-foto Anies saat menangani banjir pada Januari 2020 serta liputan terkaitnya mudah ditemukan di berbagai media arus utama. Oleh karena itu, narasi yang menyatakan Anies tidak diliput media merupakan informasi yang menyesatkan."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            144,
+            2009,
+            145,
+            1557
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 2009,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2009_picture2.png",
+                "image_caption": "Gambar ini menampilkan perbandingan antara artikel berita dari situs web \"TARBAWIA\" dan tangkapan layar postingan Facebook dari akun \"Mas Shidik\". Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" diterbitkan pada 21 Januari 2020 dan memuat foto Gubernur DKI Jakarta, Anies Baswedan, saat menangani banjir. Di sisi kanan, postingan Facebook yang diunggah pada 21 Februari 2017 menampilkan foto yang sama dengan teks tambahan \"TURN BACK HOAX\" dan \"MAFINDO\" yang ditambahkan secara digital.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "foto yang sama juga ditemukan di akun instagram terverifikasi milik anies. narasi yang mengklaim anies tidak diliput media juga tidak sepenuhnya benar, karena foto-foto yang menampilkan anies, baik pada februari 2017 maupun saat ini, mudah ditemukan di media arus utama, baik dengan pencarian gambar maupun dengan kata kunci \"calon gubernur anies baswedan mengunjungi lokasi banjir.\" begitu juga dengan liputan terkait anies baswedan dan banjir jakarta pada 1 januari 2020."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 2 januari 2020, adi syafitrah. foto tersebut diambil pada 20 februari 2017, bukan 1 januari 2020. anies baswedan, yang saat itu masih menjadi calon gubernur dki jakarta, mengunjungi kawasan banjir di cipinang melayu, jakarta timur. terdapat konten yang salah beredar berupa foto anies baswedan yang tampak sedang minum, yang dimuat di situs tarbawiadotnet pada artikel berjudul \"tak diliput media, begini kondisi anies saat tangani banjir jakarta.\" artikel ini menyebutkan bahwa gubernur dki jakarta anies baswedan langsung turun tangan untuk membantu korban banjir jakarta pada rabu, 1 januari 2020. berdasarkan hasil penelusuran, foto yang dimuat di situs tarbawiadotnet itu bukanlah foto yang diambil pada 1 januari 2020, melainkan foto yang diambil pada 20 februari 2017 ketika anies baswedan mengunjungi kawasan banjir di cipinang melayu, jakarta timur."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1557,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1557_picture2.jpg",
+                "image_caption": "Gambar ini merupakan sebuah unggahan media sosial yang menampilkan foto seorang pejabat publik, Anies Baswedan, di tengah kerumunan orang. Di bagian bawah gambar terdapat teks tebal berwarna hitam yang berbunyi \"SOLUSI BANJIR ITU MUDAH TINGGAL TUNGGU\". Terdapat pula watermark logo \"HCC JABAR\" (Hoax Crisis Center Jawa Barat) di sisi kanan bawah gambar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: bagaimana tanggapan anda mengenai artikel ini? saat ini, banjir di jakarta terjadi di beberapa titik dan tidak satu pun yang ditinjau oleh gubernur. ini berbeda dengan acara nyanyi di jis yang ditampilkan hingga dua kali. kata gilbert seperti dimuat cnn indonesia pada rabu, 19 januari 2022, yang terbaru di 2021 kemarin, terkait kebijakan sumur resapan yang menelan angka hingga ratusan miliar. selain pengerjaannya yang berantakan, pemilihan lokasinya juga tidak jelas dan terkesan main-main, kata anggara seperti dimuat detikcom pada rabu, 19 januari 2022."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 144,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/144_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh Rifqi Fathullah pada 26 Maret 2017 pukul 18.18. Postingan tersebut berisi narasi dan serangkaian foto dokumentasi mengenai kondisi Kali Marto di Jakarta yang dipenuhi sampah dan air keruh, serta aktivitas anak-anak yang berenang di lokasi tersebut. Teks dalam postingan tersebut menyatakan, \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.4",
+                        "text": "wakil gubernur dki jakarta sandiaga uno menjelaskan anggaran pemasangan waring sebesar rp 580.833.000 dari apbd dki jakarta 2018. - **20 juli 2018:** channel news asia menurunkan sebuah tulisan berjudul \"jakarta covers up stinky toxic river near asian games village.\" - **24 juli 2018:** gubernur dki jakarta anies baswedan menyebut air di kali sentiong dan kali item sudah berwarna hitam sejak bertahun-tahun sebelumnya. \"kali itu sudah item sejak tahun-tahun lalu. jika yang mengelola jakarta dulu memperhatikan ini, kita enggak punya warisan kali item,\" ujar anies baswedan di ragunan, jakarta selatan. - **25 juli 2018:** ketua dprd dki prasetyo edi marsudi membantah pernyataan anies baswedan. menurutnya, ketika jokowi dan ahok jadi gubernur, kali itu sudah dikeruk dan disodet untuk mengatasi banjir. - **25-30 juli 2018:** di twitter dan media sosial lainnya, pernyataan anies baswedan dibantah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 145,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/145_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Senin, 23 Desember 2013. Judul artikel tersebut adalah \"Sudetan Ciliwung Resmi Dibangun, Mudah-mudahan Jakarta Bebas Banjir\" dan memuat foto dokumentasi acara *ground breaking* Sudetan Kali Ciliwung. Teks di bagian bawah menyebutkan bahwa Menteri PU Djoko Kirmanto meresmikan sudetan tersebut ke Kanal Banjir Timur (KBT) di Jakarta Timur.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.7",
+                        "text": "ia menegaskan lebih baik menormalisasi sungai dan mengoptimalkan waduk serta situ-situ yang sudah ada daripada membuat waduk baru seperti yang diwacanakan pemerintah pusat dan pemprov dki jakarta. beberapa hal yang sering diabaikan pemerintah dalam penanganan banjir antara lain perbaikan drainase, normalisasi kali, normalisasi waduk, situ, tidak adanya audit tata ruang, dan belum maksimalnya rekayasa sosial, kata nirwono. ahli hidrologi dari universitas indonesia, firdaus ali, mengingatkan bahwa sebanyak 204 situ yang ada di jabodetabek selama ini tidak terurus dengan baik. jika diurus, paling tidak 20 juta meter kubik air bisa tertampung."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: foto yang tidak diliput media menunjukkan kondisi anies saat menangani banjir di jakarta.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan Gubernur DKI Jakarta, Anies Baswedan, yang sedang minum dari gelas plastik di tengah kerumunan, dengan narasi yang dikaitkan pada penanganan banjir Jakarta. Terdapat teks watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian wajah subjek, serta logo \"MASTABANAK ANTI FITNAH INDONESIA\" di pojok kanan bawah. Judul artikel di bagian atas gambar berbunyi \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-01-04\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan perbandingan antara artikel berita dari situs web \"TARBAWIA\" dan tangkapan layar postingan Facebook dari akun \"Mas Shidik\". Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" diterbitkan pada 21 Januari 2020 dan memuat foto Gubernur DKI Jakarta, Anies Baswedan, saat menangani banjir. Di sisi kanan, postingan Facebook yang diunggah pada 21 Februari 2017 menampilkan foto yang sama dengan teks tambahan \"TURN BACK HOAX\" dan \"MAFINDO\" yang ditambahkan secara digital.\nPotongan Teks Bukti 1:\n[1.3] foto yang sama juga ditemukan di akun instagram terverifikasi milik anies. narasi yang mengklaim anies tidak diliput media juga tidak sepenuhnya benar, karena foto-foto yang menampilkan anies, baik pada februari 2017 maupun saat ini, mudah ditemukan di media arus utama, baik dengan pencarian gambar maupun dengan kata kunci \"calon gubernur anies baswedan mengunjungi lokasi banjir.\" begitu juga dengan liputan terkait anies baswedan dan banjir jakarta pada 1 januari 2020.\n[1.1] passage: 2 januari 2020, adi syafitrah. foto tersebut diambil pada 20 februari 2017, bukan 1 januari 2020. anies baswedan, yang saat itu masih menjadi calon gubernur dki jakarta, mengunjungi kawasan banjir di cipinang melayu, jakarta timur. terdapat konten yang salah beredar berupa foto anies baswedan yang tampak sedang minum, yang dimuat di situs tarbawiadotnet pada artikel berjudul \"tak diliput media, begini kondisi anies saat tangani banjir jakarta.\" artikel ini menyebutkan bahwa gubernur dki jakarta anies baswedan langsung turun tangan untuk membantu korban banjir jakarta pada rabu, 1 januari 2020. berdasarkan hasil penelusuran, foto yang dimuat di situs tarbawiadotnet itu bukanlah foto yang diambil pada 1 januari 2020, melainkan foto yang diambil pada 20 februari 2017 ketika anies baswedan mengunjungi kawasan banjir di cipinang melayu, jakarta timur.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan sebuah unggahan media sosial yang menampilkan foto seorang pejabat publik, Anies Baswedan, di tengah kerumunan orang. Di bagian bawah gambar terdapat teks tebal berwarna hitam yang berbunyi \"SOLUSI BANJIR ITU MUDAH TINGGAL TUNGGU\". Terdapat pula watermark logo \"HCC JABAR\" (Hoax Crisis Center Jawa Barat) di sisi kanan bawah gambar.\nPotongan Teks Bukti 2:\n[2.1] passage: bagaimana tanggapan anda mengenai artikel ini? saat ini, banjir di jakarta terjadi di beberapa titik dan tidak satu pun yang ditinjau oleh gubernur. ini berbeda dengan acara nyanyi di jis yang ditampilkan hingga dua kali. kata gilbert seperti dimuat cnn indonesia pada rabu, 19 januari 2022, yang terbaru di 2021 kemarin, terkait kebijakan sumur resapan yang menelan angka hingga ratusan miliar. selain pengerjaannya yang berantakan, pemilihan lokasinya juga tidak jelas dan terkesan main-main, kata anggara seperti dimuat detikcom pada rabu, 19 januari 2022.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh Rifqi Fathullah pada 26 Maret 2017 pukul 18.18. Postingan tersebut berisi narasi dan serangkaian foto dokumentasi mengenai kondisi Kali Marto di Jakarta yang dipenuhi sampah dan air keruh, serta aktivitas anak-anak yang berenang di lokasi tersebut. Teks dalam postingan tersebut menyatakan, \"Tdi sore gw ga sengaja lewat kali marto.. ada sesuatu yg buat gw berhenti.. dlu kali marto yg sampah nya bejibun.. sekarang buat berenang bocah'.. dan jernih sekali airnya.. perubahan jakarta yg luar biasa... Semoga kedipannya jakarta menjadi lebih baik.. amin\".\nPotongan Teks Bukti 3:\n[3.4] wakil gubernur dki jakarta sandiaga uno menjelaskan anggaran pemasangan waring sebesar rp 580.833.000 dari apbd dki jakarta 2018. - **20 juli 2018:** channel news asia menurunkan sebuah tulisan berjudul \"jakarta covers up stinky toxic river near asian games village.\" - **24 juli 2018:** gubernur dki jakarta anies baswedan menyebut air di kali sentiong dan kali item sudah berwarna hitam sejak bertahun-tahun sebelumnya. \"kali itu sudah item sejak tahun-tahun lalu. jika yang mengelola jakarta dulu memperhatikan ini, kita enggak punya warisan kali item,\" ujar anies baswedan di ragunan, jakarta selatan. - **25 juli 2018:** ketua dprd dki prasetyo edi marsudi membantah pernyataan anies baswedan. menurutnya, ketika jokowi dan ahok jadi gubernur, kali itu sudah dikeruk dan disodet untuk mengatasi banjir. - **25-30 juli 2018:** di twitter dan media sosial lainnya, pernyataan anies baswedan dibantah.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Senin, 23 Desember 2013. Judul artikel tersebut adalah \"Sudetan Ciliwung Resmi Dibangun, Mudah-mudahan Jakarta Bebas Banjir\" dan memuat foto dokumentasi acara *ground breaking* Sudetan Kali Ciliwung. Teks di bagian bawah menyebutkan bahwa Menteri PU Djoko Kirmanto meresmikan sudetan tersebut ke Kanal Banjir Timur (KBT) di Jakarta Timur.\nPotongan Teks Bukti 4:\n[4.7] ia menegaskan lebih baik menormalisasi sungai dan mengoptimalkan waduk serta situ-situ yang sudah ada daripada membuat waduk baru seperti yang diwacanakan pemerintah pusat dan pemprov dki jakarta. beberapa hal yang sering diabaikan pemerintah dalam penanganan banjir antara lain perbaikan drainase, normalisasi kali, normalisasi waduk, situ, tidak adanya audit tata ruang, dan belum maksimalnya rekayasa sosial, kata nirwono. ahli hidrologi dari universitas indonesia, firdaus ali, mengingatkan bahwa sebanyak 204 situ yang ada di jabodetabek selama ini tidak terurus dengan baik. jika diurus, paling tidak 20 juta meter kubik air bisa tertampung.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah tidak sepenuhnya benar karena foto yang digunakan dalam narasi tersebut sebenarnya diambil pada Februari 2017, bukan saat banjir Januari 2020. Foto-foto Anies saat menangani banjir pada Januari 2020 serta liputan terkaitnya mudah ditemukan di berbagai media arus utama. Oleh karena itu, narasi yang menyatakan Anies tidak diliput media merupakan informasi yang menyesatkan."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: foto yang tidak diliput media menunjukkan kondisi anies saat menangani banjir di jakarta.\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan Gubernur DKI Jakarta, Anies Baswedan, yang sedang minum dari gelas plastik di tengah kerumunan, dengan narasi yang dikaitkan pada penanganan banjir Jakarta. Terdapat teks watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian wajah subjek, serta logo \"MASTABANAK ANTI FITNAH INDONESIA\" di pojok kanan bawah. Judul artikel di bagian atas gambar berbunyi \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?', 'Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah tidak sepenuhnya benar karena foto yang digunakan dalam narasi tersebut sebenarnya diambil pada Februari 2017, bukan saat banjir Januari 2020. Foto-foto Anies saat menangani banjir pada Januari 2020 serta liputan terkaitnya mudah ditemukan di berbagai media arus utama. Oleh karena itu, narasi yang menyatakan Anies tidak diliput media merupakan informasi yang menyesatkan.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-01-04\n\n\n<claim>\nKlaim Teks: foto yang tidak diliput media menunjukkan kondisi anies saat menangani banjir di jakarta.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan Gubernur DKI Jakarta, Anies Baswedan, yang sedang minum dari gelas plastik di tengah kerumunan, dengan narasi yang dikaitkan pada penanganan banjir Jakarta. Terdapat teks watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY\" yang menutupi sebagian wajah subjek, serta logo \"MASTABANAK ANTI FITNAH INDONESIA\" di pojok kanan bawah. Judul artikel di bagian atas gambar berbunyi \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah kondisi Anies saat menangani banjir di Jakarta benar-benar tidak diliput media?\nAnswer 1: Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah tidak sepenuhnya benar karena foto yang digunakan dalam narasi tersebut sebenarnya diambil pada Februari 2017, bukan saat banjir Januari 2020. Foto-foto Anies saat menangani banjir pada Januari 2020 serta liputan terkaitnya mudah ditemukan di berbagai media arus utama. Oleh karena itu, narasi yang menyatakan Anies tidak diliput media merupakan informasi yang menyesatkan.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa kondisi Anies saat menangani banjir tidak diliput media adalah salah karena bukti menunjukkan foto tersebut diambil pada Februari 2017, bukan saat banjir Januari 2020, dan liputan media mengenai penanganan banjir tersebut justru tersedia luas."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "27df5c5a-2685-4052-813a-ef305c0e5caa",
+            "a96de022-0eb7-4453-8bc3-dbe65c19a379",
+            "0a89802a-7969-40e2-94a2-0d172a196c0a"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 2 januari 2020, adi syafitrah. foto tersebut diambil pada 20 februari 2017, bukan 1 januari 2020. anies baswedan, yang saat itu masih menjadi calon gubernur dki jakarta, mengunjungi kawasan banjir di cipinang melayu, jakarta timur. terdapat konten yang salah beredar berupa foto anies baswedan yang tampak sedang minum, yang dimuat di situs tarbawiadotnet pada artikel berjudul \"tak diliput media, begini kondisi anies saat tangani banjir jakarta.\" artikel ini menyebutkan bahwa gubernur dki jakarta anies baswedan langsung turun tangan untuk membantu korban banjir jakarta pada rabu, 1 januari 2020. berdasarkan hasil penelusuran, foto yang dimuat di situs tarbawiadotnet itu bukanlah foto yang diambil pada 1 januari 2020, melainkan foto yang diambil pada 20 februari 2017 ketika anies baswedan mengunjungi kawasan banjir di cipinang melayu, jakarta timur.",
+            "fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies.",
+            "foto yang sama juga ditemukan di akun instagram terverifikasi milik anies. narasi yang mengklaim anies tidak diliput media juga tidak sepenuhnya benar, karena foto-foto yang menampilkan anies, baik pada februari 2017 maupun saat ini, mudah ditemukan di media arus utama, baik dengan pencarian gambar maupun dengan kata kunci \"calon gubernur anies baswedan mengunjungi lokasi banjir.\" begitu juga dengan liputan terkait anies baswedan dan banjir jakarta pada 1 januari 2020."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "2009_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 2009
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 2009,
+                "picture2_path": [
+                    "2009_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "2009_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 2009
+            }
+        ]
+    },
+    "reasoning": null
+}

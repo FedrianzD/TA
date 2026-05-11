@@ -1,0 +1,193 @@
+{
+    "id": 878,
+    "date": "2019-01-02",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs infokemendikbud.com yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas kesejahteraan antara guru honorer dan guru tetap. Narasi tersebut dibingkai secara emosional dengan kutipan provokatif yang berbunyi, \"Guru honorer banyak, tapi guru tetepnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Artikel ini mengutip pernyataan Sri Mulyani yang menyatakan bahwa guru honorer banyak, namun guru tetap yang menerima gaji justru lebih banyak mengajar.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti secara langsung mengonfirmasi bahwa Sri Mulyani menyatakan guru honorer mengajar lebih banyak dibandingkan guru tetap yang menerima gaji, yang selaras dengan inti klaim mengenai disparitas antara guru honorer dan guru tetap.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?",
+            "answer": "Ya, Sri Mulyani menyatakan bahwa guru honorer mengajar lebih banyak daripada guru tetap. Dalam pernyataannya pada 10 Juli 2018, ia bertanya, \"Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer,\" yang mengindikasikan bahwa guru honorerlah yang lebih aktif mengajar."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            315,
+            878
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 878,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/878_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance pada Selasa, 10 Juli 2018, dengan judul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\". Artikel tersebut memuat kutipan langsung dari Menteri Keuangan Sri Mulyani Indrawati yang menyatakan, \"Karena itu saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Teks ini dikutip dari situs infokemendikbud.com dan mengacu pada pernyataan yang disampaikan di Gedung Guru.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani. para guru juga diminta untuk fokus memikirkan pendidikan. pasalnya, pemerintah sudah mengalokasikan 20% dari apbn atau sekitar rp 444 triliun di tahun ini untuk pendidikan. \"kalau guru sibuk memikirkan gaji saja, siapa yang memikirkan pendidikan? karena itu, kami anggarkan 20% apbn untuk perbaikan kualitas guru, sekolah, kelas laboratorium, hingga teknologi,\" kata dia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 878,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/878_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance pada Selasa, 10 Juli 2018, dengan judul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\". Artikel tersebut memuat kutipan langsung dari Menteri Keuangan Sri Mulyani Indrawati yang menyatakan, \"Karena itu saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Teks ini dikutip dari situs infokemendikbud.com dan mengacu pada pernyataan yang disampaikan di Gedung Guru.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 315,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"tirto.id\" di bawah kategori \"Pendidikan\". Judul artikel yang ditampilkan secara jelas berbunyi \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Gambar pendukung artikel menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata dan pohon berdaun kuning.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan. saat ini, sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor. kata ghufron, para profesor bertugas meningkatkan penelitian dan juga menulis jurnal internasional. selain itu, mereka diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. gaji mereka, menurut ghufron, tergantung pada pengajuan kampus. kementerian membatasi maksimal gaji bagi para profesor tersebut sebesar 4.000 usd atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat. ia menekankan bahwa keberadaan profesor kelas dunia harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. rencananya, tahun ini kementerian mendatangkan sebanyak 200 profesor kelas dunia. pada tahun sebelumnya, kebanyakan profesor kelas dunia yang hadir di indonesia berasal dari jepang."
+                    },
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemendikti) mengundang profesor kelas dunia untuk membantu meningkatkan akreditasi perguruan tinggi. tidak hanya dosen asing, tetapi profesor kelas dunia dari indonesia juga dapat mengikuti program ini, asalkan mereka mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel. kata direktur jenderal sumber daya iptek dan pendidikan tinggi, ali ghufron mukti, di jakarta, selasa, 24 april 2018. sempat beredar informasi bahwa pemerintah mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. ghufron membantahnya, tetapi mengatakan bahwa kementerian memang mendatangkan para profesor berkelas dunia ke tanah air dalam rangkaian program world class professor. pada tahun sebelumnya, para profesor tersebut berada di indonesia maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs infokemendikbud.com yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas kesejahteraan antara guru honorer dan guru tetap. Narasi tersebut dibingkai secara emosional dengan kutipan provokatif yang berbunyi, \"Guru honorer banyak, tapi guru tetepnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Artikel ini mengutip pernyataan Sri Mulyani yang menyatakan bahwa guru honorer banyak, namun guru tetap yang menerima gaji justru lebih banyak mengajar.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-01-02\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance pada Selasa, 10 Juli 2018, dengan judul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\". Artikel tersebut memuat kutipan langsung dari Menteri Keuangan Sri Mulyani Indrawati yang menyatakan, \"Karena itu saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Teks ini dikutip dari situs infokemendikbud.com dan mengacu pada pernyataan yang disampaikan di Gedung Guru.\nPotongan Teks Bukti 1:\n[1.1] passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani.\n[1.2] ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani. para guru juga diminta untuk fokus memikirkan pendidikan. pasalnya, pemerintah sudah mengalokasikan 20% dari apbn atau sekitar rp 444 triliun di tahun ini untuk pendidikan. \"kalau guru sibuk memikirkan gaji saja, siapa yang memikirkan pendidikan? karena itu, kami anggarkan 20% apbn untuk perbaikan kualitas guru, sekolah, kelas laboratorium, hingga teknologi,\" kata dia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance pada Selasa, 10 Juli 2018, dengan judul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\". Artikel tersebut memuat kutipan langsung dari Menteri Keuangan Sri Mulyani Indrawati yang menyatakan, \"Karena itu saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Teks ini dikutip dari situs infokemendikbud.com dan mengacu pada pernyataan yang disampaikan di Gedung Guru.\nPotongan Teks Bukti 2:\n[2.3] ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"tirto.id\" di bawah kategori \"Pendidikan\". Judul artikel yang ditampilkan secara jelas berbunyi \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Gambar pendukung artikel menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata dan pohon berdaun kuning.\nPotongan Teks Bukti 3:\n[3.2] mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan. saat ini, sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor. kata ghufron, para profesor bertugas meningkatkan penelitian dan juga menulis jurnal internasional. selain itu, mereka diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. gaji mereka, menurut ghufron, tergantung pada pengajuan kampus. kementerian membatasi maksimal gaji bagi para profesor tersebut sebesar 4.000 usd atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat. ia menekankan bahwa keberadaan profesor kelas dunia harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. rencananya, tahun ini kementerian mendatangkan sebanyak 200 profesor kelas dunia. pada tahun sebelumnya, kebanyakan profesor kelas dunia yang hadir di indonesia berasal dari jepang.\n[3.1] passage: kementerian riset, teknologi, dan pendidikan tinggi (kemendikti) mengundang profesor kelas dunia untuk membantu meningkatkan akreditasi perguruan tinggi. tidak hanya dosen asing, tetapi profesor kelas dunia dari indonesia juga dapat mengikuti program ini, asalkan mereka mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel. kata direktur jenderal sumber daya iptek dan pendidikan tinggi, ali ghufron mukti, di jakarta, selasa, 24 april 2018. sempat beredar informasi bahwa pemerintah mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. ghufron membantahnya, tetapi mengatakan bahwa kementerian memang mendatangkan para profesor berkelas dunia ke tanah air dalam rangkaian program world class professor. pada tahun sebelumnya, para profesor tersebut berada di indonesia maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Ya, Sri Mulyani menyatakan bahwa guru honorer mengajar lebih banyak daripada guru tetap. Dalam pernyataannya pada 10 Juli 2018, ia bertanya, \"Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer,\" yang mengindikasikan bahwa guru honorerlah yang lebih aktif mengajar."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs infokemendikbud.com yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas kesejahteraan antara guru honorer dan guru tetap. Narasi tersebut dibingkai secara emosional dengan kutipan provokatif yang berbunyi, \"Guru honorer banyak, tapi guru tetepnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Artikel ini mengutip pernyataan Sri Mulyani yang menyatakan bahwa guru honorer banyak, namun guru tetap yang menerima gaji justru lebih banyak mengajar.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?', 'Ya, Sri Mulyani menyatakan bahwa guru honorer mengajar lebih banyak daripada guru tetap. Dalam pernyataannya pada 10 Juli 2018, ia bertanya, \"Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer,\" yang mengindikasikan bahwa guru honorerlah yang lebih aktif mengajar.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-01-02\n\n\n<claim>\nKlaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs infokemendikbud.com yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas kesejahteraan antara guru honorer dan guru tetap. Narasi tersebut dibingkai secara emosional dengan kutipan provokatif yang berbunyi, \"Guru honorer banyak, tapi guru tetepnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer\". Artikel ini mengutip pernyataan Sri Mulyani yang menyatakan bahwa guru honorer banyak, namun guru tetap yang menerima gaji justru lebih banyak mengajar.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Sri Mulyani menyatakan guru honorer mengajar lebih banyak daripada guru tetap?\nAnswer 1: Ya, Sri Mulyani menyatakan bahwa guru honorer mengajar lebih banyak daripada guru tetap. Dalam pernyataannya pada 10 Juli 2018, ia bertanya, \"Guru honorer banyak, tapi guru tetappnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer,\" yang mengindikasikan bahwa guru honorerlah yang lebih aktif mengajar.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa Sri Mulyani menyatakan guru honorer mengajar lebih banyak dibandingkan guru tetap yang menerima gaji, yang selaras dengan inti klaim mengenai disparitas antara guru honorer dan guru tetap."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7f5e1a94-5f8a-47c0-ad37-afa31abb1187",
+            "b3ed46c5-b83c-43f0-9885-871c0510f497",
+            "b74e8ebb-98f4-4b50-b3bf-cc48419d7158",
+            "528a4bbf-d49f-439a-a5ce-7e7ee8a1edbf",
+            "bd4b3d54-31da-472b-8a73-b3ba6f8643dd",
+            "4cfc0761-0821-4701-84fd-9a2592badf82",
+            "93d207e4-06a6-4b04-ab39-bf2aa55da93d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani.",
+            "ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani. para guru juga diminta untuk fokus memikirkan pendidikan. pasalnya, pemerintah sudah mengalokasikan 20% dari apbn atau sekitar rp 444 triliun di tahun ini untuk pendidikan. \"kalau guru sibuk memikirkan gaji saja, siapa yang memikirkan pendidikan? karena itu, kami anggarkan 20% apbn untuk perbaikan kualitas guru, sekolah, kelas laboratorium, hingga teknologi,\" kata dia.",
+            "passage: jakarta, negara mengalokasikan 20% anggaran belanja dan pendapatan negara (apbn) untuk pendidikan. kendati demikian, hal itu seringkali tidak sejalan dengan peningkatan kualitas pendidikan. hal tersebut diungkapkan menteri keuangan sri mulyani indrawati dalam pidatonya di hadapan ratusan guru pada acara dialog publik pendidikan nasional dan halal bihalal di gedung guru indonesia, jakarta, selasa, 10 juli 2018. menurutnya, seiring dengan peningkatan pendapatan dan belanja negara setiap tahunnya, anggaran pendidikan turut meningkat. kendati demikian, kondisi pendidikan indonesia masih jauh tertinggal dari negara lainnya. pada tahun 2018, anggaran pendidikan sebesar rp444 triliun, meningkat dari tahun 2017 yang sebesar rp419 triliun. dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa.",
+            "dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa. sehingga, dikhawatirkan anggaran pendidikan hanya sekadar menyebar sesuai konstitusi tetapi tidak dibarengi dengan peningkatan kualitas. \"saya melihat bahayanya alokasi anggaran pendidikan seperti ini membuat kita teledor merancang penggunaan anggaran. sudah mikir 20% anggaran pasti dapat rebutan untuk bisa dapat berapa dananya, tidak memikirkan anggaran yang terus meningkat ini dengan target tujuan apa yang dihubungkan untuk kepentingan anak-anak indonesia,\" jelasnya di gedung guru indonesia, jakarta, selasa, 10 juli 2018. ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal.",
+            "ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja.",
+            "di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja. \"sekarang sering sertifikasi tidak mencerminkan apa-apa, hanya prosedural untuk dapat tunjangan, bukan berarti karena dia profesional dan bertanggung jawab untuk berkualitas pada pekerjaan,\" katanya. bendahara negara ini mencontohkan kualitas siswa indonesia tertinggal dibandingkan siswa vietnam, di mana nilai rata-rata matematika siswa vietnam mencapai 90, sedangkan indonesia hanya 70, bahkan 40. begitu pula dengan kualitas membaca dan ilmu pengetahuan alam siswa indonesia yang masih tertinggal. indonesia sudah masuk industri 4.0. negara yang bisa ikut berkembang dengan revolusi ini adalah negara yang mempunyai sumber daya manusia lebih baik, bisa coding, punya empati, bahasa, bukan cuma indonesia. \"harus ada arah ke perubahan zaman,\" jelasnya.",
+            "\"harus ada arah ke perubahan zaman,\" jelasnya. dia pun menyatakan perlunya perbaikan alokasi anggaran pendidikan dengan berkoordinasi antara kemenristekdikti, kemendikbud, dan kemenag soal arah desain pendidikan indonesia yang baik dan tepat. \"kalau hanya sibuk soal gaji saja, tidak memikirkan pendidikan itu sendiri ke depannya, jadi siapa yang akan memikirkannya? dana 20% dari apbn harus dipikir strategis mau dibawa ke mana,\" katanya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "original_id": 878,
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 878
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 878
+            },
+            {
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "original_id": 878,
+                "chunk_id": 2,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 878,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 878,
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 878,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 5
+            }
+        ]
+    },
+    "reasoning": null
+}

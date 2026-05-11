@@ -1,0 +1,530 @@
+{
+    "id": 15,
+    "date": "2018-10-10",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi bnpb terkait isu pengusiran relawan bpbd\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari pengguna bernama Rifatul Fakhri yang berisi video seorang pria berpeci putih sedang berbicara di lokasi yang tampak seperti area bencana. Unggahan tersebut menyertakan teks naratif yang menyatakan \"Mereka ikhlas......namun kok ghitu yaaaa.......yaaaaa ...yaaaaa yaaa\", yang memberikan kesan emosional terkait sikap seseorang atau kelompok. Konten visual dan teks ini digunakan untuk mendukung klaim mengenai isu pengusiran relawan BPBD.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Bukti secara langsung mengonfirmasi bahwa BNPB telah menerbitkan klarifikasi resmi yang membantah isu pengusiran relawan BPBD, yang sesuai dengan inti klaim mengenai keberadaan klarifikasi tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?",
+            "answer": "Ya, BNPB telah menerbitkan klarifikasi resmi melalui Kepala Pusat Data, Informasi, dan Humas Sutopo Purwo Nugroho yang membantah isu pengusiran relawan BPBD di Palu, menegaskan bahwa relawan tersebut hanya direlokasi ke halaman kantor BPBD untuk memudahkan koordinasi."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            15
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 15,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/15_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 10 oktober 2018, muhammad khairil, atas beredarnya video relawan badan penanggulangan bencana daerah (bpbd) yang merasa diusir dari halaman kantor badan perencanaan pembangunan daerah (bappeda). pihak badan nasional penanggulangan bencana (bnpb) memberikan klarifikasi. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan bpbd, melainkan relokasi relawan. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo. sutopo menjelaskan bahwa gubernur meminta kepala bpbd sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda ke kantor bpbd provinsi sulawesi tengah, karena kantor bappeda akan dipakai asn yang mulai aktif pada tanggal 8 oktober 2018."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 15,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/15_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: badan nasional penanggulangan bencana (bnpb) meluruskan berita dan video mengenai pengusiran tenda-tenda relawan badan penanggulangan bencana daerah (bpbd) di halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu yang kemudian viral di media sosial. kepala pusat data, informasi, dan humas bnpb memastikan bahwa kepala bappeda kota palu tidak pernah mengusir relawan-relawan bpbd agar pindah ke tempat lain karena alasan kehilangan laptop di kantornya. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd,\" kata sutopo melalui keterangan tertulis pada rabu, 8 oktober. sutopo mengatakan pemindahan tersebut dilakukan untuk memudahkan koordinasi, sementara halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara (asn)."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 15,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/15_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: lebih cepat paham rangkuman informasi berbasis ai mengenai kabar relawan badan penanggulangan bencana daerah (bpbd) yang diusir oleh badan perencanaan pembangunan daerah (bappeda) kota palu tidak benar. sekitar enam tahun yang lalu, bnpb mengadakan konferensi pers mengenai dampak gempa dan tsunami di donggala dan palu pada 2018. berita yang beredar menyebutkan bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, di mana relawan mendirikan tenda. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, membantah kabar tersebut. sutopo menegaskan bahwa bappeda bukan mengusir relawan bpbd, melainkan hanya memindahkan mereka untuk memudahkan koordinasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata mereka bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 15,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/15_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: sebuah unggahan di instagram yang memuat informasi bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, sulawesi tengah, menjadi viral. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan, melainkan relokasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata, bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo dalam keterangan tertulisnya pada rabu, 10 oktober 2018. sutopo menegaskan bahwa relokasi relawan ini tidak berkaitan dengan isu kehilangan sejumlah aset kantor bappeda palu. menurutnya, kehadiran para relawan sejak hari ketiga bencana pada 21 september di lokasi ini justru memberikan keamanan bagi kantor bappeda."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 15,
+                "evidence_id": 8,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/15_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: jakarta, antara news - badan nasional penanggulangan bencana (bnpb) membantah informasi yang beredar di media sosial mengenai pengusiran sukarelawan badan penanggulangan bencana daerah (bpbd) dari halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu. saya telah mengonfirmasi hal itu kepada beberapa pihak, dan ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara, kata kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, dalam keterangan pers, rabu. gubernur sulawesi tengah, longki djanggola, juga telah memastikan bahwa tidak ada pengusiran terhadap sukarelawan bpbd dari berbagai daerah."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: klarifikasi bnpb terkait isu pengusiran relawan bpbd\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari pengguna bernama Rifatul Fakhri yang berisi video seorang pria berpeci putih sedang berbicara di lokasi yang tampak seperti area bencana. Unggahan tersebut menyertakan teks naratif yang menyatakan \"Mereka ikhlas......namun kok ghitu yaaaa.......yaaaaa ...yaaaaa yaaa\", yang memberikan kesan emosional terkait sikap seseorang atau kelompok. Konten visual dan teks ini digunakan untuk mendukung klaim mengenai isu pengusiran relawan BPBD.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-10-10\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".\n  <text_chunks>\n    <chunk id='1.1'>passage: 10 oktober 2018, muhammad khairil, atas beredarnya video relawan badan penanggulangan bencana daerah (bpbd) yang merasa diusir dari halaman kantor badan perencanaan pembangunan daerah (bappeda). pihak badan nasional penanggulangan bencana (bnpb) memberikan klarifikasi. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan bpbd, melainkan relokasi relawan. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo. sutopo menjelaskan bahwa gubernur meminta kepala bpbd sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda ke kantor bpbd provinsi sulawesi tengah, karena kantor bappeda akan dipakai asn yang mulai aktif pada tanggal 8 oktober 2018.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".\n  <text_chunks>\n    <chunk id='2.1'>passage: badan nasional penanggulangan bencana (bnpb) meluruskan berita dan video mengenai pengusiran tenda-tenda relawan badan penanggulangan bencana daerah (bpbd) di halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu yang kemudian viral di media sosial. kepala pusat data, informasi, dan humas bnpb memastikan bahwa kepala bappeda kota palu tidak pernah mengusir relawan-relawan bpbd agar pindah ke tempat lain karena alasan kehilangan laptop di kantornya. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd,\" kata sutopo melalui keterangan tertulis pada rabu, 8 oktober. sutopo mengatakan pemindahan tersebut dilakukan untuk memudahkan koordinasi, sementara halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara (asn).</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".\n  <text_chunks>\n    <chunk id='3.1'>passage: lebih cepat paham rangkuman informasi berbasis ai mengenai kabar relawan badan penanggulangan bencana daerah (bpbd) yang diusir oleh badan perencanaan pembangunan daerah (bappeda) kota palu tidak benar. sekitar enam tahun yang lalu, bnpb mengadakan konferensi pers mengenai dampak gempa dan tsunami di donggala dan palu pada 2018. berita yang beredar menyebutkan bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, di mana relawan mendirikan tenda. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, membantah kabar tersebut. sutopo menegaskan bahwa bappeda bukan mengusir relawan bpbd, melainkan hanya memindahkan mereka untuk memudahkan koordinasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata mereka bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".\n  <text_chunks>\n    <chunk id='4.1'>passage: sebuah unggahan di instagram yang memuat informasi bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, sulawesi tengah, menjadi viral. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan, melainkan relokasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata, bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo dalam keterangan tertulisnya pada rabu, 10 oktober 2018. sutopo menegaskan bahwa relokasi relawan ini tidak berkaitan dengan isu kehilangan sejumlah aset kantor bappeda palu. menurutnya, kehadiran para relawan sejak hari ketiga bencana pada 21 september di lokasi ini justru memberikan keamanan bagi kantor bappeda.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Rabu, 10 Oktober 2018 pukul 09:25 WIB. Judul utama artikel tersebut berbunyi \"BNPB bantah ada pengusiran relawan di Palu\", yang mengindikasikan adanya klarifikasi resmi dari Badan Nasional Penanggulangan Bencana (BNPB). Di bawah judul, terdapat foto seorang pejabat yang sedang berbicara di depan latar belakang bertuliskan \"RUMAH MEDIS DARURAT 9\" dan \"percaya\".\n  <text_chunks>\n    <chunk id='5.1'>passage: jakarta, antara news - badan nasional penanggulangan bencana (bnpb) membantah informasi yang beredar di media sosial mengenai pengusiran sukarelawan badan penanggulangan bencana daerah (bpbd) dari halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu. saya telah mengonfirmasi hal itu kepada beberapa pihak, dan ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara, kata kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, dalam keterangan pers, rabu. gubernur sulawesi tengah, longki djanggola, juga telah memastikan bahwa tidak ada pengusiran terhadap sukarelawan bpbd dari berbagai daerah.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Ya, BNPB telah menerbitkan klarifikasi resmi melalui Kepala Pusat Data, Informasi, dan Humas Sutopo Purwo Nugroho yang membantah isu pengusiran relawan BPBD di Palu, menegaskan bahwa relawan tersebut hanya direlokasi ke halaman kantor BPBD untuk memudahkan koordinasi."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: klarifikasi bnpb terkait isu pengusiran relawan bpbd\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari pengguna bernama Rifatul Fakhri yang berisi video seorang pria berpeci putih sedang berbicara di lokasi yang tampak seperti area bencana. Unggahan tersebut menyertakan teks naratif yang menyatakan \"Mereka ikhlas......namun kok ghitu yaaaa.......yaaaaa ...yaaaaa yaaa\", yang memberikan kesan emosional terkait sikap seseorang atau kelompok. Konten visual dan teks ini digunakan untuk mendukung klaim mengenai isu pengusiran relawan BPBD.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?', 'Ya, BNPB telah menerbitkan klarifikasi resmi melalui Kepala Pusat Data, Informasi, dan Humas Sutopo Purwo Nugroho yang membantah isu pengusiran relawan BPBD di Palu, menegaskan bahwa relawan tersebut hanya direlokasi ke halaman kantor BPBD untuk memudahkan koordinasi.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-10-10\n\n\n<claim>\nKlaim Teks: klarifikasi bnpb terkait isu pengusiran relawan bpbd\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari pengguna bernama Rifatul Fakhri yang berisi video seorang pria berpeci putih sedang berbicara di lokasi yang tampak seperti area bencana. Unggahan tersebut menyertakan teks naratif yang menyatakan \"Mereka ikhlas......namun kok ghitu yaaaa.......yaaaaa ...yaaaaa yaaa\", yang memberikan kesan emosional terkait sikap seseorang atau kelompok. Konten visual dan teks ini digunakan untuk mendukung klaim mengenai isu pengusiran relawan BPBD.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah BNPB telah menerbitkan klarifikasi resmi terkait isu pengusiran relawan BPBD?\nAnswer 1: Ya, BNPB telah menerbitkan klarifikasi resmi melalui Kepala Pusat Data, Informasi, dan Humas Sutopo Purwo Nugroho yang membantah isu pengusiran relawan BPBD di Palu, menegaskan bahwa relawan tersebut hanya direlokasi ke halaman kantor BPBD untuk memudahkan koordinasi.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa BNPB telah menerbitkan klarifikasi resmi yang membantah isu pengusiran relawan BPBD, yang sesuai dengan inti klaim mengenai keberadaan klarifikasi tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "09bd1010-eccb-4f7d-8f8b-6f6069916e1f",
+            "a57c8dd4-e2a5-48f2-bb6c-f33f960e8ea8",
+            "39e28b93-9dd8-4230-a98d-1658f72dce07",
+            "b2fcf4d2-7b75-4d3f-85d3-8bd28b2e6b94",
+            "3b2d09c1-5fac-4f83-b0e2-c224bf2ca8d8",
+            "08cf07e1-0414-4b82-88d6-5fb080773b44",
+            "12733b72-0c0f-4a31-a15d-374ae39b26ef",
+            "9ddb5d67-0a7c-43fe-b542-bcb4110073fe",
+            "93d0b2eb-81c5-4414-90ad-e5fc15ff4693",
+            "6e608576-0a5d-49e8-bca0-7f1d1fec35cc",
+            "8de8c823-11e7-4600-95eb-21231cbaea52",
+            "9579e9c2-9354-4836-80ed-9468fddf8c93",
+            "16606026-efb7-42b6-aed5-f290a9cc23c9",
+            "a0854701-b077-4330-8821-869f671927dc",
+            "eeba8ef2-2d8b-4a51-b48f-159730722690",
+            "871de41e-3043-4bb9-8aed-cf213a374086",
+            "7b460f1a-feb3-4205-add6-5fd9ddbbfae3",
+            "a3755bf8-34a5-49dc-aef2-7266ee09a215",
+            "0f43e5de-1f35-4e31-9690-9f1ee5f4cd9a",
+            "340f31ba-7567-4bc5-a507-9fff7069e3eb",
+            "b4cdcbb2-c317-46a9-88cb-ce91a8a0d6b7",
+            "5ef0d24e-5147-494d-bcbf-bb8d3056fe5c",
+            "517561aa-39f6-452c-a086-2baf52946156",
+            "a0f2974a-34df-469e-b226-a7880ca7adb6",
+            "07095abf-684c-45e4-af31-7f51de4e8bc1",
+            "efa70de9-ee39-499c-b103-d80736760f4b",
+            "e47fc5d1-6839-46bc-8826-969fe45bada6",
+            "3b5998d0-6342-41e4-8f04-063ec1b74a00",
+            "002a1318-065d-414b-87d7-a1f772d19e70",
+            "64cf5289-6ebd-46b2-9223-16235b9ee5ba",
+            "8735eb04-c393-4278-aae8-33236be228a3",
+            "2ba4c21b-420d-43fa-b0d2-f1820f735382",
+            "5024d06d-f797-4ef7-bec4-89cb5100f02e",
+            "fc2a3e5b-66ff-48db-9046-202e5986fd86",
+            "ddba5697-e7ad-4de7-ab3b-4f2e0fc59f8a",
+            "2be27064-5e1a-4311-91c4-44135d3c6053",
+            "db2b337c-148f-4dc1-8c2f-d4611cbf9f71",
+            "c0a0d23c-6215-41f1-b4c4-adabe975c243",
+            "d18fdb03-0c7f-45ac-8cc7-bf09fcceea8d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: sebuah unggahan di instagram yang memuat informasi bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, sulawesi tengah, menjadi viral. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan, melainkan relokasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata, bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo dalam keterangan tertulisnya pada rabu, 10 oktober 2018. sutopo menegaskan bahwa relokasi relawan ini tidak berkaitan dengan isu kehilangan sejumlah aset kantor bappeda palu. menurutnya, kehadiran para relawan sejak hari ketiga bencana pada 21 september di lokasi ini justru memberikan keamanan bagi kantor bappeda.",
+            "menurutnya, kehadiran para relawan sejak hari ketiga bencana pada 21 september di lokasi ini justru memberikan keamanan bagi kantor bappeda. kehadiran relawan yang mendirikan tenda juga ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. pasca-gempa, kondisi kantor kosong karena pegawainya tidak masuk, dan kehilangan barang yang sempat terjadi juga sudah dilaporkan oleh kepala bappeda palu kepada gubernur sulawesi tengah, longki djanggola. kondisi keamanan di lingkungan kota palu diakui menjadi rawan setelah bencana mengguncang. terkait dengan kehilangan barang tersebut, kepala bappeda sudah melapor ke gubernur dan menjelaskan tentang kehilangan aset kantor. maka, diambil keputusan untuk mengosongkan halaman kantor bappeda. selanjutnya, bpbd provinsi sulteng sudah mengajak relawan dari bpbd provinsi sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng.",
+            "selanjutnya, bpbd provinsi sulteng sudah mengajak relawan dari bpbd provinsi sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng. namun sekali lagi, sutopo menegaskan bahwa relokasi tersebut tidak berarti para relawan diusir. longki meminta para relawan direlokasi ke kantor bpbd sulteng karena alasan kantor bappeda akan dipakai asn yang aktif bekerja per 8 oktober 2018. dikhawatirkan, kegiatan asn akan mengganggu kenyamanan relawan. \"yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai para asn yang sudah mulai aktif sejak 8 oktober 2018,\" sebut sutopo. kantor bappeda akan dibersihkan dan dirapikan lagi karena dampak gempa belum dibersihkan. selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja, tentu kegiatan mereka akan mengganggu kenyamanan relawan.",
+            "selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja, tentu kegiatan mereka akan mengganggu kenyamanan relawan. longki menyampaikan terima kasih atas dukungan para relawan untuk membantu korban terdampak bencana di sulawesi tengah. ia mengapresiasi rasa kemanusiaan para relawan. gubernur sulteng juga mengucapkan terima kasih atas dukungan, bantuan, dan peran aktif relawan bpbd se-indonesia yang hadir ke palu dan daerah terdampak bencana untuk membantu korban. rasa panggilan kemanusiaan untuk membantu masyarakat sulteng yang tertimpa bencana benar-benar diperlukan oleh masyarakat. gubernur sulteng dan masyarakat sulteng mengucapkan terima kasih kepada relawan dan semua pihak yang terlibat dalam penanganan bencana di sulteng, tutur sutopo.",
+            "passage: badan nasional penanggulangan bencana (bnpb) meluruskan berita dan video mengenai pengusiran tenda-tenda relawan badan penanggulangan bencana daerah (bpbd) di halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu yang kemudian viral di media sosial. kepala pusat data, informasi, dan humas bnpb memastikan bahwa kepala bappeda kota palu tidak pernah mengusir relawan-relawan bpbd agar pindah ke tempat lain karena alasan kehilangan laptop di kantornya. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd,\" kata sutopo melalui keterangan tertulis pada rabu, 8 oktober. sutopo mengatakan pemindahan tersebut dilakukan untuk memudahkan koordinasi, sementara halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara (asn).",
+            "sutopo mengatakan pemindahan tersebut dilakukan untuk memudahkan koordinasi, sementara halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara (asn). menurut dia, beberapa relawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah (sulteng), sementara di bagian belakang kantor bappeda adalah relawan dari bpbd kabupaten banggai kepulauan yang mendirikan dapur umum. bpbd provinsi sulawesi utara, bpbd bolaang mongondow selatan, dan bpbd bitung berada di halaman depan kantor bappeda. selain itu, ada beberapa relawan lainnya yang mendirikan tenda di halaman kantor bappeda dan melakukan bantuan penanganan bencana sejak 3 oktober. menurut informasi dari bpbd sulteng, memang terjadi kehilangan barang milik bappeda palu pascagempa. kondisi keamanan dan ketertiban di sebagian kota palu terganggu, khususnya hingga 2 oktober. kondisi keamanan dan lingkungan di kota palu terbilang rawan.",
+            "kondisi keamanan dan ketertiban di sebagian kota palu terganggu, khususnya hingga 2 oktober. kondisi keamanan dan lingkungan di kota palu terbilang rawan. aparat kepolisian telah menangkap beberapa pencuri yang melakukan tindakan kriminal. menurut sutopo, justru kehadiran relawan sejak 3 oktober dengan mendirikan tenda-tenda relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. pascagempa, kondisi kantor kosong karena pegawainya tidak masuk kantor. terkait dengan kehilangan barang tersebut, kepala bappeda palu sudah melapor ke gubernur dan menjelaskan tentang kehilangan aset kantor. atas kejadian itu, diambil keputusan untuk mengosongkan halaman kantor bappeda. gubernur sulteng juga mengatakan tidak ada istilah diusir.",
+            "atas kejadian itu, diambil keputusan untuk mengosongkan halaman kantor bappeda. gubernur sulteng juga mengatakan tidak ada istilah diusir. gubernur meminta kepala bpbd sulteng untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai para asn yang sudah mulai aktif sejak senin, 8 oktober. kantor bappeda akan dibersihkan dan dirapikan lagi karena dampak gempa belum dibersihkan. selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja. tentu kegiatan mereka akan mengganggu kenyamanan relawan. sutopo menekankan bahwa fakta yang terjadi di lapangan adalah pengaturan dan relokasi tempat tenda relawan saja, bukan pengusiran. sutopo mengakui adanya miskomunikasi dalam penyampaian informasi yang sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan.",
+            "passage: 10 oktober 2018, muhammad khairil, atas beredarnya video relawan badan penanggulangan bencana daerah (bpbd) yang merasa diusir dari halaman kantor badan perencanaan pembangunan daerah (bappeda). pihak badan nasional penanggulangan bencana (bnpb) memberikan klarifikasi. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, menjelaskan bahwa tidak ada pengusiran terhadap relawan bpbd, melainkan relokasi relawan. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn,\" kata sutopo. sutopo menjelaskan bahwa gubernur meminta kepala bpbd sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda ke kantor bpbd provinsi sulawesi tengah, karena kantor bappeda akan dipakai asn yang mulai aktif pada tanggal 8 oktober 2018.",
+            "\"kantor bappeda akan dibersihkan dan dirapikan lagi karena dampak gempa belum dibersihkan. selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja. tentu kegiatan mereka akan mengganggu kenyamanan relawan,\" ujar sutopo. sutopo menegaskan bahwa relokasi tersebut tidak terkait dengan isu kehilangan sejumlah aset kantor bappeda. menurutnya, kehadiran para relawan sejak hari ketiga bencana 210 di lokasi justru memberikan keamanan bagi kantor bappeda. \"adanya kehadiran relawan sejak h3 210 dengan mendirikan tenda-tenda relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. pascagempa, kondisi kantor kosong karena pegawainya tidak masuk kantor,\" ucapnya. sutopo kembali menekankan bahwa fakta yang terjadi di lapangan adalah pengaturan dan relokasi tempat tenda relawan saja, bukan pengusiran.",
+            "sutopo kembali menekankan bahwa fakta yang terjadi di lapangan adalah pengaturan dan relokasi tempat tenda relawan saja, bukan pengusiran. ia mengakui telah terjadi miskomunikasi dalam penyampaian informasi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. \"jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana, tetapi semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana,\" tegas sutopo. di lain pihak, gubernur sulawesi tengah, longki djanggola, memastikan bahwa tidak ada pengusiran terhadap para relawan bpbd dari berbagai daerah yang menempati halaman kantor bappeda sebagai posko bertenda. \"saya meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda sulawesi tengah ke kantor bpbd sulawesi tengah,\" kata gubernur djanggola.",
+            "djanggola mengucapkan terima kasih atas bantuan, dukungan, dan peran aktif para relawan bpbd se-indonesia dalam menangani permasalahan akibat gempa dan tsunami. ia juga memohon maaf bila permintaan atau perintah untuk mengatur dan merelokasi para relawan itu tidak bisa diterima oleh para relawan. \"semua ini demi kebaikan kita sebagai abdi negara dan abdi rakyat dalam memberikan pelayanan kepada masyarakat luas,\" katanya.",
+            "passage: lebih cepat paham rangkuman informasi berbasis ai mengenai kabar relawan badan penanggulangan bencana daerah (bpbd) yang diusir oleh badan perencanaan pembangunan daerah (bappeda) kota palu tidak benar. sekitar enam tahun yang lalu, bnpb mengadakan konferensi pers mengenai dampak gempa dan tsunami di donggala dan palu pada 2018. berita yang beredar menyebutkan bahwa relawan bpbd diusir dari halaman kantor bappeda kota palu, di mana relawan mendirikan tenda. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, membantah kabar tersebut. sutopo menegaskan bahwa bappeda bukan mengusir relawan bpbd, melainkan hanya memindahkan mereka untuk memudahkan koordinasi. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata mereka bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi.",
+            "\"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata mereka bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara,\" kata sutopo dalam keterangannya pada rabu, 10 oktober. sejumlah relawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah, di antaranya relawan dari bpbd kabupaten banggai kepulauan yang berada di bagian belakang kantor bappeda dan mendirikan dapur umum. sementara itu, bpbd provinsi sulawesi utara, bpbd bolaang mongondow selatan, dan bpbd bitung mendirikan tenda di halaman depan kantor bappeda dan membantu penanganan bencana sejak 1 oktober 2018. sutopo menuturkan bahwa kondisi keamanan dan ketertiban pascagempa di sebagian kota palu terganggu, apalagi hingga 30 september 2018, kondisi keamanan dan lingkungan di kota palu agak rawan.",
+            "sutopo menuturkan bahwa kondisi keamanan dan ketertiban pascagempa di sebagian kota palu terganggu, apalagi hingga 30 september 2018, kondisi keamanan dan lingkungan di kota palu agak rawan. namun, aparat kepolisian telah menangkap beberapa pencuri yang melakukan tindakan kriminal. sutopo menegaskan bahwa keberadaan relawan di lingkungan kantor bappeda juga membantu menjaga dari aksi kriminal, sebab informasi yang diperoleh menyebutkan adanya kehilangan barang milik bappeda, di mana kondisi kantor memang kosong pascagempa karena pegawainya tidak masuk kantor. kepala bappeda setempat telah melaporkan dan menjelaskan kehilangan aset kantor itu kepada gubernur setempat, dan diambil keputusan untuk mengosongkan halaman kantor bappeda. untuk itu, bpbd provinsi sulawesi tengah mengajak relawan dari bpbd provinsi sulawesi utara dan bolaang mongondow selatan untuk menempati halaman kantor bpbd provinsi sulawesi tengah.",
+            "untuk itu, bpbd provinsi sulawesi tengah mengajak relawan dari bpbd provinsi sulawesi utara dan bolaang mongondow selatan untuk menempati halaman kantor bpbd provinsi sulawesi tengah. selain itu, kantor bappeda akan dibersihkan dan dirapikan lagi karena asn bappeda sudah kembali aktif bekerja dan harus apel di halaman kantor. sutopo menuturkan bahwa gubernur sulawesi tengah, longki djanggola, juga telah memastikan tidak ada pengusiran terhadap relawan bpbd dari berbagai daerah, tetapi adanya relokasi yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai oleh para asn yang sudah mulai aktif sejak 8 oktober 2018.",
+            "gubernur sulawesi tengah menyampaikan terima kasih atas dukungan, bantuan, dan peran aktif relawan bpbd se-indonesia serta semua pihak yang terlibat dalam penanganan bencana di palu dan daerah lain yang terdampak bencana. jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana, tegas sutopo.",
+            "passage: sebuah video tentang pengusiran relawan gempa palu dan donggala, sulawesi tengah, viral di media sosial. diperbarui pada 10 oktober 2018, pukul 08.20 wib. dalam video tersebut, seorang pria yang mengenakan seragam hitam badan penanggulangan bencana daerah (bpbd) menjelaskan tentang pengusiran yang dilakukan oleh bappeda sulteng. terlihat sejumlah relawan tengah membersihkan perlengkapan dan tenda. pria lainnya menjelaskan bahwa pengusiran dilakukan karena bappeda merasa banyak barang yang hilang usai gempa palu dan donggala. \"kami ini dituduh mencuri, sampai-sampai kami diusir dan disuruh pindah, padahal niat kami ke sini kan baik, membantu warga palu. balasannya malah diusir, dikira mencuri,\" kata pria itu dalam kompilasi video berdurasi 11 menit 32 detik. kepala pusat data, informasi, dan humas badan nasional penanggulangan bencana (bnpb) sutopo purwo nugroho, yang membawahi bpbd, menjelaskan bahwa tidak ada pengusiran relawan oleh bappeda sulteng.",
+            "kepala pusat data, informasi, dan humas badan nasional penanggulangan bencana (bnpb) sutopo purwo nugroho, yang membawahi bpbd, menjelaskan bahwa tidak ada pengusiran relawan oleh bappeda sulteng. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn (aparatur sipil negara),\" kata sutopo di jakarta, rabu, 10 oktober 2018. dia menuturkan bahwa sejak hari ketiga pascagempa palu, relawan memang mendirikan tenda di kantor bappeda. tenda relawan bpbd banggai kepulauan ada di halaman belakang, dan mereka juga mendirikan dapur umum. sementara itu, bpbd provinsi sulawesi utara, bpbd bolaang mongondow selatan, dan bpbd bitung menempati halaman depan kantor bappeda. ada juga beberapa relawan lainnya. menurut informasi dari bpbd sulteng, lanjut sutopo, bappeda mengaku kehilangan sejumlah barang.",
+            "ada juga beberapa relawan lainnya. menurut informasi dari bpbd sulteng, lanjut sutopo, bappeda mengaku kehilangan sejumlah barang. memang, pascagempa, kondisi keamanan dan ketertiban di sebagian kota palu terganggu, khususnya hingga hari kedua atau 1 oktober 2018. namun, aparat polisi telah menangkap beberapa pencuri yang memanfaatkan kondisi pascabencana. justru adanya kehadiran relawan sejak hari ketiga, 2 oktober 2018, dengan mendirikan tenda, relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. \"kondisi kantor kosong karena pegawainya tidak masuk kantor,\" kata sutopo. terkait dengan kehilangan barang tersebut, kepala bappeda melapor ke gubernur sulteng. setelah itu, diambil keputusan untuk mengosongkan halaman kantor bappeda. bpbd sulteng sudah mengajak relawan gempa palu dari bpbd sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng. gubernur sulawesi tengah juga mengatakan tidak ada istilah diusir.",
+            "bpbd sulteng sudah mengajak relawan gempa palu dari bpbd sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng. gubernur sulawesi tengah juga mengatakan tidak ada istilah diusir. yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai para asn yang sudah mulai aktif sejak 8 oktober 2018, tutur sutopo. dia menegaskan bahwa bappeda akan membersihkan kantornya untuk mulai digunakan beraktivitas. semua asn bappeda harus apel dan masuk kerja. gubernur sulteng pun, kata sutopo, mengucapkan terima kasih atas dukungan, bantuan, dan peran aktif relawan bpbd se-indonesia yang memang hadir ke palu dan daerah terdampak bencana untuk membantu korban bencana. rasa panggilan kemanusiaan untuk membantu masyarakat sulteng yang tertimpa bencana benar-benar diperlukan oleh masyarakat.",
+            "rasa panggilan kemanusiaan untuk membantu masyarakat sulteng yang tertimpa bencana benar-benar diperlukan oleh masyarakat. gubernur sulteng dan masyarakat sulteng mengucapkan terima kasih kepada relawan dan semua pihak yang terlibat dalam penanganan bencana di sulteng. jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan, ucap sutopo. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana, lanjut dia.",
+            "passage: palu, sulawesi tengah - gubernur sulawesi tengah, longki djanggola, memastikan tidak ada pengusiran terhadap para relawan badan penanggulangan bencana daerah (bpbd) dari berbagai daerah yang menempati halaman kantor badan perencanaan pembangunan daerah (bappeda) sulawesi tengah sebagai posko. ia meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda sulawesi tengah ke kantor bpbd sulawesi tengah. kata dia, hal ini disampaikan sebagai tanggapan atas pertanyaan wartawan di palu pada hari rabu mengenai informasi di media sosial tentang relawan bpbd dari berbagai daerah yang diusir dari halaman kantor bappeda sulawesi tengah. kehadiran relawan dari berbagai provinsi di indonesia sangat mempercepat upaya pemulihan pada tahap tanggap darurat bencana alam di sulawesi tengah kali ini. kabar mengenai hal ini sempat merebak di berbagai media sosial.",
+            "kabar mengenai hal ini sempat merebak di berbagai media sosial. tadi pagi, bnpb di jakarta juga sudah mengeluarkan pernyataan tentang situasi ini. kontributor kantor berita antara, biro sulawesi tengah, fauzi lamboka, berhasil menghubungi gubernur sulawesi tengah untuk meminta konfirmasi atas kabar tersebut. ia menjelaskan bahwa sejak senin kemarin, 9 oktober, kantor dan halaman kantor bappeda sulawesi tengah sudah dipakai oleh aparatur sipil negara yang mulai bekerja kembali setelah terpaksa libur akibat gempa bumi dan tsunami pada jumat, 28 september. ia mengatakan kantor bappeda sulawesi tengah akan dibersihkan dan dirapikan lagi karena sejak terjadi gempa, kantor tersebut belum dibersihkan. sejak aparatur sipil negara kembali bekerja, mereka harus apel dan masuk kerja di kantor itu, sehingga kegiatan mereka dapat mengganggu kenyamanan relawan, demikian juga sebaliknya.",
+            "sejak aparatur sipil negara kembali bekerja, mereka harus apel dan masuk kerja di kantor itu, sehingga kegiatan mereka dapat mengganggu kenyamanan relawan, demikian juga sebaliknya. permintaan tersebut kemudian disampaikan kepala bpbd sulawesi tengah, bartholomeus tandigala, kepada masing-masing kelompok relawan yang menginap di halaman kantor bappeda sulawesi tengah. djanggola mengucapkan terima kasih atas bantuan, dukungan, dan peran aktif para relawan bpbd se-indonesia dalam menangani permasalahan akibat gempa dan tsunami. ia juga memohon maaf jika permintaan atau perintah untuk mengatur dan merelokasi para relawan itu tidak bisa diterima oleh para relawan. semua ini demi kebaikan kita sebagai abdi negara dan abdi rakyat dalam memberikan pelayanan kepada masyarakat luas.",
+            "passage: di media sosial tengah viral video dan berita mengenai pengusiran relawan bpbd yang mendirikan tenda di halaman kantor bappeda kota palu. berita tersebut menyebutkan bahwa kepala bappeda mengusir relawan-relawan bpbd dengan alasan adanya kehilangan laptop di kantor bappeda. namun, hal itu dibantah oleh kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. \"saya telah mengonfirmasi hal itu kepada beberapa pihak. ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn (aparatur sipil negara),\" ungkap sutopo dalam keterangan resmi yang diterima media indonesia, rabu, 10 oktober. beberapa relawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah.",
+            "beberapa relawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah. di bagian belakang kantor bappeda adalah relawan dari bpbd kabupaten banggai kepulauan yang mendirikan dapur umum, sedangkan bpbd provinsi sulawesi utara, bpbd bolsel, dan bpbd bitung berada di halaman depan kantor bappeda. selain itu, ada beberapa relawan lainnya yang juga mendirikan tenda di halaman kantor bappeda dan melakukan bantuan penanganan bencana sejak 3 oktober. menurut informasi dari bpbd provinsi sulteng, terjadi kehilangan barang milik bappeda pascagempa. memang, kondisi keamanan dan ketertiban di sebagian kota palu terganggu, khususnya hingga 2 oktober. kondisi keamanan dan lingkungan di kota palu agak rawan. aparat polisi telah menangkap beberapa pencuri yang melakukan tindakan kriminal. justru, adanya kehadiran relawan sejak 3 oktober dengan mendirikan tenda-tenda relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal.",
+            "justru, adanya kehadiran relawan sejak 3 oktober dengan mendirikan tenda-tenda relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. pascagempa, kondisi kantor kosong karena pegawainya tidak masuk kantor, ungkap sutopo terkait kehilangan barang tersebut. kepala bappeda sudah melapor ke gubernur dan menjelaskan tentang kehilangan aset kantor. maka, diambil keputusan untuk mengosongkan halaman kantor bappeda. selanjutnya, bpbd provinsi sulteng mengajak relawan-relawan dari bpbd provinsi sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng. gubernur sulawesi tengah juga mengatakan tidak ada istilah diusir. yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai para asn yang sudah mulai aktif sejak senin, 8 oktober.",
+            "kantor bappeda akan dibersihkan dan dirapikan lagi karena dampak gempa belum dibersihkan. selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja. tentu kegiatan mereka akan mengganggu kenyamanan relawan. perintah gubernur sulteng tersebut kemudian disampaikan kepala bpbd sulteng kepada koordinator relawan yang menginap di halaman kantor bappeda. gubernur sulteng mengucapkan terima kasih atas dukungan, bantuan, dan peran aktif relawan bpbd se-indonesia yang hadir ke palu dan daerah terdampak bencana untuk membantu korban bencana. rasa panggilan kemanusiaan untuk membantu masyarakat sulteng yang tertimpa bencana benar-benar diperlukan oleh masyarakat. gubernur sulteng dan masyarakat sulteng mengucapkan terima kasih kepada relawan dan semua pihak yang terlibat dalam penanganan bencana di sulteng, jelas sutopo. jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja.",
+            "jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana, pungkasnya.",
+            "passage: jakarta, antara news - badan nasional penanggulangan bencana (bnpb) membantah informasi yang beredar di media sosial mengenai pengusiran sukarelawan badan penanggulangan bencana daerah (bpbd) dari halaman kantor badan perencanaan pembangunan daerah (bappeda) kota palu. saya telah mengonfirmasi hal itu kepada beberapa pihak, dan ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel aparatur sipil negara, kata kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, dalam keterangan pers, rabu. gubernur sulawesi tengah, longki djanggola, juga telah memastikan bahwa tidak ada pengusiran terhadap sukarelawan bpbd dari berbagai daerah.",
+            "gubernur sulawesi tengah, longki djanggola, juga telah memastikan bahwa tidak ada pengusiran terhadap sukarelawan bpbd dari berbagai daerah. yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar dipindahkan ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai oleh para asn yang sudah mulai aktif sejak 8 oktober 2018, ujar sutopo. jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana, ia menegaskan.",
+            "namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana, ia menegaskan. menurut bnpb, sejumlah sukarelawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah, termasuk sukarelawan dari bpbd kabupaten banggai kepulauan yang membangun tenda di bagian belakang kantor bappeda dan mendirikan dapur umum sementara. bpbd provinsi sulawesi utara, bpbd bolsel, dan bpbd bitung mendirikan tenda di halaman depan kantor bappeda dan membantu penanganan bencana sejak 1 oktober. sutopo menjelaskan bahwa kondisi keamanan dan ketertiban pascagempa di sebagian kota palu memang terganggu, dan hingga 30 september, kondisi keamanan dan lingkungan di kota palu agak rawan. polisi telah menangkap beberapa pencuri yang melakukan tindakan kriminal. para sukarelawan juga ikut menjaga lingkungan kantor bappeda dari aksi oknum yang ingin melakukan tindakan kriminal.",
+            "polisi telah menangkap beberapa pencuri yang melakukan tindakan kriminal. para sukarelawan juga ikut menjaga lingkungan kantor bappeda dari aksi oknum yang ingin melakukan tindakan kriminal. bpbd provinsi sulawesi tengah menginformasikan mengenai hilangnya barang milik bappeda yang kantornya memang kosong pascagempa. kepala bappeda setempat telah melaporkan dan menjelaskan kehilangan aset kantor itu kepada gubernur setempat dan memutuskan untuk mengosongkan halaman kantor bappeda. bpbd provinsi sulawesi tengah mengajak sukarelawan dari bpbd provinsi sulawesi utara dan bolsel untuk menempati halaman kantor bpbd provinsi sulawesi tengah, karena kantor bappeda akan dibersihkan dan dirapikan untuk aktivitas pegawai dan apel.",
+            "passage: tidak ada pengusiran relawan bpbd, tetapi ada pengaturan dan relokasi tempat relawan. di media sosial, viral video dan berita mengenai pengusiran tenda-tenda relawan bpbd di halaman kantor bappeda kota palu. berita yang beredar menyebutkan bahwa kepala bappeda mengusir relawan-relawan bpbd agar pindah ke tempat lain. beberapa alasan dalam berita tersebut adalah adanya kehilangan laptop di kantor bappeda. saya telah mengonfirmasi hal itu kepada beberapa pihak, dan ternyata bukan diusir, tetapi direlokasi atau dipindahkan ke halaman kantor bpbd agar memudahkan koordinasi. halaman kantor bappeda akan dibersihkan dan digunakan untuk apel asn (aparatur sipil negara). beberapa relawan mendirikan tenda di halaman kantor bappeda provinsi sulawesi tengah. di bagian belakang kantor bappeda adalah relawan dari bpbd kabupaten banggai kepulauan yang mendirikan dapur umum, sedangkan bpbd provinsi sulawesi utara, bpbd bolsel, dan bpbd bitung berada di halaman depan kantor bappeda.",
+            "selain itu, ada beberapa relawan lainnya yang mendirikan tenda di halaman kantor bappeda dan melakukan bantuan penanganan bencana sejak h+3, 11 februari 2018. menurut informasi dari bpbd provinsi sulteng, terjadi kehilangan barang milik bappeda pascagempa. memang, kondisi keamanan dan ketertiban di sebagian kota palu terganggu, khususnya hingga h+2, 11 februari 2018. kondisi keamanan dan lingkungan di kota palu agak rawan. aparat polisi telah menangkap beberapa pencuri yang melakukan tindakan kriminal. justru kehadiran relawan sejak h+3, 21 februari 2018, dengan mendirikan tenda-tenda relawan bpbd dan lainnya ikut menjaga lingkungan kantor bappeda dari aksi oknum yang melakukan tindakan kriminal. pascagempa, kondisi kantor kosong karena pegawainya tidak masuk kantor terkait dengan kehilangan barang tersebut. kepala bappeda sudah melapor ke gubernur dan menjelaskan tentang kehilangan aset kantor. maka diambil keputusan untuk mengosongkan halaman kantor bappeda.",
+            "kepala bappeda sudah melapor ke gubernur dan menjelaskan tentang kehilangan aset kantor. maka diambil keputusan untuk mengosongkan halaman kantor bappeda. selanjutnya, bpbd provinsi sulteng sudah mengajak relawan-relawan dari bpbd provinsi sulut dan bolsel untuk bergeser ke halaman kantor bpbd provinsi sulteng. gubernur sulawesi tengah juga mengatakan tidak ada istilah diusir; yang benar adalah meminta kepala bpbd provinsi sulawesi tengah untuk mengatur dan merelokasi semua relawan bpbd yang ada di kantor bappeda agar direlokasi ke kantor bpbd provinsi sulteng, karena kantor bappeda akan dipakai para asn yang sudah mulai aktif sejak 8 oktober 2018. kantor bappeda akan dibersihkan dan dirapikan lagi karena dampak gempa belum dibersihkan. selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja, tentu kegiatan mereka akan mengganggu kenyamanan relawan.",
+            "selain itu, sejak asn aktif, semua asn bappeda harus apel dan masuk kerja, tentu kegiatan mereka akan mengganggu kenyamanan relawan. perintah gubernur sulteng tersebut kemudian disampaikan kepala bpbd sulteng kepada koordinator relawan yang menginap di halaman kantor bappeda. gubernur sulteng mengucapkan terima kasih atas dukungan, bantuan, dan peran aktif relawan bpbd se-indonesia yang hadir ke palu dan daerah terdampak bencana untuk membantu korban bencana. rasa panggilan kemanusiaan untuk membantu masyarakat sulteng yang tertimpa bencana benar-benar diperlukan oleh masyarakat. gubernur sulteng dan masyarakat sulteng mengucapkan terima kasih kepada relawan dan semua pihak yang terlibat dalam penanganan bencana di sulteng. jadi, tidak ada pengusiran, hanya pengaturan dan relokasi tempat tenda relawan saja. adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan.",
+            "adanya miskomunikasi dalam penyampaian informasi sering terjadi di tempat bencana karena kondisi yang sudah lelah, kurang istirahat, dan banyak keterbatasan. namun, semuanya memiliki niat baik untuk membantu masyarakat yang terdampak bencana."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 15
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 15,
+                "chunk_id": 1
+            },
+            {
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "original_id": 15
+            },
+            {
+                "original_id": 15,
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 15
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 3,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "chunk_id": 4,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "evidence_id": 4,
+                "chunk_id": 1
+            },
+            {
+                "original_id": 15,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 4,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "evidence_id": 4
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "evidence_id": 4,
+                "original_id": 15,
+                "chunk_id": 5
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 5,
+                "chunk_id": 2,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 5
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "chunk_id": 4
+            },
+            {
+                "original_id": 15,
+                "chunk_id": 5,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 6,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 6,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 6,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "evidence_id": 7
+            },
+            {
+                "evidence_id": 7,
+                "original_id": 15,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 7,
+                "chunk_id": 3,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 7,
+                "chunk_id": 4,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 15,
+                "chunk_id": 5,
+                "evidence_id": 7,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 8,
+                "chunk_id": 1,
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 8,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15
+            },
+            {
+                "original_id": 15,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "evidence_id": 8,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 15,
+                "evidence_id": 8,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 9,
+                "original_id": 15,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 15,
+                "chunk_id": 2,
+                "evidence_id": 9,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 15,
+                "evidence_id": 9,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "evidence_id": 9,
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "15_picture2.jpg"
+                ],
+                "original_id": 15,
+                "evidence_id": 9
+            }
+        ]
+    },
+    "reasoning": null
+}

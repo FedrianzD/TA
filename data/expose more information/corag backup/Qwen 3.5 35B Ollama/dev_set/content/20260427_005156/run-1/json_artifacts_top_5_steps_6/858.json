@@ -1,0 +1,145 @@
+{
+    "id": 858,
+    "date": "2019-01-12",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Kopiah Hijau\" yang memuat narasi tentang perlunya perbaikan kebijakan. Unggahan tersebut menyertakan teks provokatif \"Ayo diralat lagi Kebijakannya...!!!\" dan \"Daripada berabe ke depannya...\" sebagai ajakan emosional. Di bawah teks tersebut, terdapat gambar berita dengan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" yang digunakan untuk mendukung argumen tersebut.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim mengasumsikan bahwa insiden petugas Disdukcapil Banjarmasin ditampar adalah fakta yang memerlukan perbaikan kebijakan, namun bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada konfirmasi atas insiden tersebut dan hanya membahas kasus lain, sehingga klaim tersebut didasarkan pada premis yang tidak terbukti.",
+    "QA_pairs": [
+        {
+            "question": "Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?",
+            "answer": "Tidak ada bukti dalam dokumen yang disediakan yang mengonfirmasi adanya insiden petugas Disdukcapil Banjarmasin ditampar saat rekam data, sehingga tidak dapat disimpulkan adanya kebijakan yang perlu diperbaiki terkait peristiwa tersebut berdasarkan bukti ini. Bukti yang tersedia hanya membahas kasus lain seperti viral video warga China di Kendari, interogasi pakai ular di Jayawijaya, penganiayaan terhadap anggota TNI AU di Sarawak, dan persekusi terhadap anggota Banser."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1914,
+            34,
+            349,
+            814
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1914,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada 15 Maret 2020 pukul 23:38 Wita. Judul artikel tersebut menyatakan \"Viral Video Puluhan TKA China Tiba di Bandara Haluoleo, Ini Penjelasan Kapolda\". Foto yang disertakan menampilkan sekelompok orang dengan barang bawaan di dalam sebuah ruangan yang memiliki pintu berwarna merah, dengan keterangan di bawah foto yang menyebutkan lokasi kejadian adalah Bandara Haluoleo Kendari pada Minggu (15/3/2020).",
+                "chunks": [
+                    {
+                        "chunk_id": 6,
+                        "text": "\"hal ini kepanikan warga terjadi karena ada yang mengupload sesuai dengan video yang kita terima. saya ingatkan, jangan membuat hal-hal yang dapat meresahkan masyarakat tanpa ada dasar, karena bisa dikenakan dengan tindak pidana, khususnya uu ite. jadi, peringatan keras bagi masyarakat, jangan sembarangan mengupload dan membuat resah masyarakat,\" pungkasnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 814,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jubi, dengan judul utama \"Polisi jelaskan soal 'interogasi pakai ular untuk terduga jambret' di Jayawijaya\". Artikel tersebut memuat foto konferensi pers yang dihadiri oleh pejabat Polda Papua dan Kapolres Jayawijaya, di mana latar belakang spanduk bertuliskan \"PRESS CONFERENCE POLRES JAYAWIJAYA\". Teks dalam artikel menyebutkan nama Kapolres Jayawijaya, AKBP Tonny Ananda Swadaya, dan merujuk pada kasus viral penggunaan ular dalam penyelidikan di Wamena.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "saat di kantor polisi, pelaku tidak mengakuinya. seorang oknum polisi kemudian berinisiatif melilitkan ular di tubuh pelaku sehingga pelaku mengakui perbuatannya. langkah yang dilakukan anggota tersebut adalah berupaya meyakinkan dan memberi tahu bahwa pelaku sebenarnya adalah pelakunya. namun, karena tidak ada pengakuan, timbul inisiatif menggunakan ular dengan maksud dan tujuan untuk mengetahui kejujuran pelaku, dan langkah tersebut efektif hingga pelaku mengakui perbuatannya, kata kabid propam polda papua, kombes polisi jannus p. siregar. kapolres jayawijaya, akbp tonny ananda swadaya, juga menyampaikan permohonan maaf karena penyidik kurang profesional dalam bertugas. \"ke depan, polres jayawijaya akan bekerja lebih profesional,\" kata tonny. menurutnya, ular tersebut jinak serta tidak berbisa dan berbahaya. tindakan yang dilakukan oleh anggota merupakan inisiatif sendiri agar dalam waktu sekejap ada pengakuan dan tidak ada tindakan pemukulan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 34,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video rekaman insiden yang melibatkan individu dengan senjata tajam.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 349,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online dengan label \"Anti Hoax\" yang diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan unggahan media sosial dari akun Facebook yang diposting pada 13 Desember pukul 10.39, berisi teks yang meragukan keaslian permintaan maaf pelaku persekusi Banser NU dengan kalimat \"hanya sandiwara?\". Unggahan tersebut menyertakan foto sekelompok orang, termasuk seorang petugas kepolisian, yang sedang berinteraksi di dalam ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: telah beredar sebuah postingan berisi video pelaku persekusi anggota banser yang meminta maaf kepada korban dan pihak terkait. namun, dalam postingan tersebut terdapat narasi bahwa peristiwa ini adalah sandiwara dagelan. terdapat ungkapan \"persekusi sendiri, viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri.\" hal ini seolah-olah menunjukkan bahwa kasus persekusi tersebut adalah sandiwara semata. faktanya, hal tersebut tidak benar dan merupakan tuduhan yang tidak berdasar, karena kepolisian sudah menangkap tersangka pelaku persekusi terhadap anggota banser. pelaku mengaku bahwa motif persekusi tersebut adalah karena korban tidak meminta maaf usai menyenggol kendaraannya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 34,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video rekaman insiden yang melibatkan individu dengan senjata tajam.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Kopiah Hijau\" yang memuat narasi tentang perlunya perbaikan kebijakan. Unggahan tersebut menyertakan teks provokatif \"Ayo diralat lagi Kebijakannya...!!!\" dan \"Daripada berabe ke depannya...\" sebagai ajakan emosional. Di bawah teks tersebut, terdapat gambar berita dengan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" yang digunakan untuk mendukung argumen tersebut.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-01-12\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada 15 Maret 2020 pukul 23:38 Wita. Judul artikel tersebut menyatakan \"Viral Video Puluhan TKA China Tiba di Bandara Haluoleo, Ini Penjelasan Kapolda\". Foto yang disertakan menampilkan sekelompok orang dengan barang bawaan di dalam sebuah ruangan yang memiliki pintu berwarna merah, dengan keterangan di bawah foto yang menyebutkan lokasi kejadian adalah Bandara Haluoleo Kendari pada Minggu (15/3/2020).\nPotongan Teks Bukti 1:\n[1.6] \"hal ini kepanikan warga terjadi karena ada yang mengupload sesuai dengan video yang kita terima. saya ingatkan, jangan membuat hal-hal yang dapat meresahkan masyarakat tanpa ada dasar, karena bisa dikenakan dengan tindak pidana, khususnya uu ite. jadi, peringatan keras bagi masyarakat, jangan sembarangan mengupload dan membuat resah masyarakat,\" pungkasnya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jubi, dengan judul utama \"Polisi jelaskan soal 'interogasi pakai ular untuk terduga jambret' di Jayawijaya\". Artikel tersebut memuat foto konferensi pers yang dihadiri oleh pejabat Polda Papua dan Kapolres Jayawijaya, di mana latar belakang spanduk bertuliskan \"PRESS CONFERENCE POLRES JAYAWIJAYA\". Teks dalam artikel menyebutkan nama Kapolres Jayawijaya, AKBP Tonny Ananda Swadaya, dan merujuk pada kasus viral penggunaan ular dalam penyelidikan di Wamena.\nPotongan Teks Bukti 2:\n[2.2] saat di kantor polisi, pelaku tidak mengakuinya. seorang oknum polisi kemudian berinisiatif melilitkan ular di tubuh pelaku sehingga pelaku mengakui perbuatannya. langkah yang dilakukan anggota tersebut adalah berupaya meyakinkan dan memberi tahu bahwa pelaku sebenarnya adalah pelakunya. namun, karena tidak ada pengakuan, timbul inisiatif menggunakan ular dengan maksud dan tujuan untuk mengetahui kejujuran pelaku, dan langkah tersebut efektif hingga pelaku mengakui perbuatannya, kata kabid propam polda papua, kombes polisi jannus p. siregar. kapolres jayawijaya, akbp tonny ananda swadaya, juga menyampaikan permohonan maaf karena penyidik kurang profesional dalam bertugas. \"ke depan, polres jayawijaya akan bekerja lebih profesional,\" kata tonny. menurutnya, ular tersebut jinak serta tidak berbisa dan berbahaya. tindakan yang dilakukan oleh anggota merupakan inisiatif sendiri agar dalam waktu sekejap ada pengakuan dan tidak ada tindakan pemukulan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video rekaman insiden yang melibatkan individu dengan senjata tajam.\nPotongan Teks Bukti 3:\n[3.2] sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah artikel berita online dengan label \"Anti Hoax\" yang diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan unggahan media sosial dari akun Facebook yang diposting pada 13 Desember pukul 10.39, berisi teks yang meragukan keaslian permintaan maaf pelaku persekusi Banser NU dengan kalimat \"hanya sandiwara?\". Unggahan tersebut menyertakan foto sekelompok orang, termasuk seorang petugas kepolisian, yang sedang berinteraksi di dalam ruangan.\nPotongan Teks Bukti 4:\n[4.1] passage: telah beredar sebuah postingan berisi video pelaku persekusi anggota banser yang meminta maaf kepada korban dan pihak terkait. namun, dalam postingan tersebut terdapat narasi bahwa peristiwa ini adalah sandiwara dagelan. terdapat ungkapan \"persekusi sendiri, viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri.\" hal ini seolah-olah menunjukkan bahwa kasus persekusi tersebut adalah sandiwara semata. faktanya, hal tersebut tidak benar dan merupakan tuduhan yang tidak berdasar, karena kepolisian sudah menangkap tersangka pelaku persekusi terhadap anggota banser. pelaku mengaku bahwa motif persekusi tersebut adalah karena korban tidak meminta maaf usai menyenggol kendaraannya.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video rekaman insiden yang melibatkan individu dengan senjata tajam.\nPotongan Teks Bukti 5:\n[5.2] akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.\n\nInstructions:\n1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n2. Answer the question directly using relevant evidence.\n3. Expose more information from the evidence that is relevant to the question.\n4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang disediakan yang mengonfirmasi adanya insiden petugas Disdukcapil Banjarmasin ditampar saat rekam data, sehingga tidak dapat disimpulkan adanya kebijakan yang perlu diperbaiki terkait peristiwa tersebut berdasarkan bukti ini. Bukti yang tersedia hanya membahas kasus lain seperti viral video warga China di Kendari, interogasi pakai ular di Jayawijaya, penganiayaan terhadap anggota TNI AU di Sarawak, dan persekusi terhadap anggota Banser."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Kopiah Hijau\" yang memuat narasi tentang perlunya perbaikan kebijakan. Unggahan tersebut menyertakan teks provokatif \"Ayo diralat lagi Kebijakannya...!!!\" dan \"Daripada berabe ke depannya...\" sebagai ajakan emosional. Di bawah teks tersebut, terdapat gambar berita dengan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" yang digunakan untuk mendukung argumen tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?', 'Tidak ada bukti dalam dokumen yang disediakan yang mengonfirmasi adanya insiden petugas Disdukcapil Banjarmasin ditampar saat rekam data, sehingga tidak dapat disimpulkan adanya kebijakan yang perlu diperbaiki terkait peristiwa tersebut berdasarkan bukti ini. Bukti yang tersedia hanya membahas kasus lain seperti viral video warga China di Kendari, interogasi pakai ular di Jayawijaya, penganiayaan terhadap anggota TNI AU di Sarawak, dan persekusi terhadap anggota Banser.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-01-12\n\n\n<claim>\nKlaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Kopiah Hijau\" yang memuat narasi tentang perlunya perbaikan kebijakan. Unggahan tersebut menyertakan teks provokatif \"Ayo diralat lagi Kebijakannya...!!!\" dan \"Daripada berabe ke depannya...\" sebagai ajakan emosional. Di bawah teks tersebut, terdapat gambar berita dengan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" yang digunakan untuk mendukung argumen tersebut.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ada kebijakan yang perlu diperbaiki terkait insiden petugas Disdukcapil Banjarmasin ditampar orang saat rekam data?\nAnswer 1: Tidak ada bukti dalam dokumen yang disediakan yang mengonfirmasi adanya insiden petugas Disdukcapil Banjarmasin ditampar saat rekam data, sehingga tidak dapat disimpulkan adanya kebijakan yang perlu diperbaiki terkait peristiwa tersebut berdasarkan bukti ini. Bukti yang tersedia hanya membahas kasus lain seperti viral video warga China di Kendari, interogasi pakai ular di Jayawijaya, penganiayaan terhadap anggota TNI AU di Sarawak, dan persekusi terhadap anggota Banser.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim mengasumsikan bahwa insiden petugas Disdukcapil Banjarmasin ditampar adalah fakta yang memerlukan perbaikan kebijakan, namun bukti yang tersedia secara eksplisit menyatakan bahwa tidak ada konfirmasi atas insiden tersebut dan hanya membahas kasus lain, sehingga klaim tersebut didasarkan pada premis yang tidak terbukti."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "65b49aac-d469-4929-941a-0408ab0940bc"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut dia, pelayanan bagi warga yang mengalami sakit jiwa dilakukan dengan cara jemput bola. kita mendatangi rumah mereka dan terpaksa ada sedikit paksaan dalam melakukannya. harus ada foto dan rekam sidik jari. kadang-kadang, petugas kita ikut terkena tampar saat melaksanakan itu karena harus berhasil, ujar dia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 858,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "reasoning": null
+}

@@ -1,0 +1,203 @@
+{
+    "id": 4195,
+    "date": "2023-05-12",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: video penggabungan dna hewan\n\nKonten Klaim: greenheart cw di tiktok mengangkat pertanyaan serius: apakah mencampurkan tes dna hewan seperti ini diperbolehkan? jujur, melihatnya sangat menyeramkan, terutama karena tes ini mengikuti kemauan netizen. sudah banyak hasil yang diperoleh.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video TikTok dari akun \"greenheart cw\" yang mempertanyakan etika penggabungan DNA hewan. Konten visual menampilkan seorang pria yang menyoroti video eksperimen yang diklaim mengikuti kemauan netizen, dengan teks provokatif \"menurut kalian\" yang muncul di atas gambar hasil percobaan. Teks utama dalam unggahan tersebut berbunyi: \"Cw // Tiktok. Guyss serius tanya emang nyampurin tes DNA hewan? gini tuh boleh ya? Seremmm banget jujur liatnya\".",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim menyatakan bahwa eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan, namun bukti yang tersedia secara eksplisit menyatakan bahwa eksperimen tersebut adalah rekayasa video yang fiktif dan tidak pernah dilakukan secara nyata.",
+    "QA_pairs": [
+        {
+            "question": "Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?",
+            "answer": "Eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen tersebut tidak benar-benar dilakukan, melainkan merupakan rekayasa video yang menyesatkan. Tim Kalimasada mengonfirmasi bahwa video tersebut adalah fiktif dan proses penelitian nyata untuk menggabungkan DNA hewan memerlukan waktu panjang serta biaya besar. Selain itu, para ahli menegaskan bahwa praktik semacam itu tidak bisa dilakukan sembarangan dan harus melalui kajian etik yang ketat."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            4195
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4195,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4195_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari Kompas.com yang diterbitkan pada 11/05/2023 pukul 18:30 WIB dengan judul \"Viral, Unggahan soal Gabungkan DNA Hewan-hewan Berbeda Bentuk Spesies Baru, Bisakah?\". Artikel tersebut memuat tangkapan layar unggahan Twitter dari akun @tanyaknrl yang berisi pertanyaan netizen mengenai eksperimen penggabungan DNA hewan, serta kutipan komentar dari pengguna bernama fuziizee13 yang bertanya, \"Bang tolong gabungin katak dan babi pasti dah hasilnya lucu\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 12 mei 2023, tim kalimasada mengungkap bahwa video yang menampilkan penggabungan dna hewan yang berbeda adalah rekayasa dan tidak mencerminkan kenyataan. proses penelitian yang diperlukan untuk melakukan hal tersebut sangat panjang dan memerlukan biaya yang besar. konten tersebut termasuk dalam kategori menyesatkan. sumber narasi berasal dari akun tiktok yang mempertanyakan apakah penggabungan dna hewan seperti itu diperbolehkan. dalam unggahan tersebut, pemilik akun tiktok mengaku telah menggabungkan dna katak dan babi. setelah ditelusuri, tangkapan layar yang dibagikan berasal dari unggahan akun tiktok wildan mochmaul, yang membuat konten video tentang penggabungan dna hewan dengan proses tertentu untuk mendapatkan hewan baru. selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan bahwa penggabungan dna hewan memang dapat dilakukan. namun, ia menegaskan bahwa teori tersebut tidak mudah dalam praktiknya. menurutnya, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik sebelum dipraktikkan. hal ini akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. secara terpisah, dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana yang ditampilkan dalam video. ia melanjutkan bahwa pita dna yang dipotong juga harus sesuai dengan yang dipasangkan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4195,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4195_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari Kompas.com yang diterbitkan pada 11/05/2023 pukul 18:30 WIB dengan judul \"Viral, Unggahan soal Gabungkan DNA Hewan-hewan Berbeda Bentuk Spesies Baru, Bisakah?\". Artikel tersebut memuat tangkapan layar unggahan Twitter dari akun @tanyaknrl yang berisi pertanyaan netizen mengenai eksperimen penggabungan DNA hewan, serta kutipan komentar dari pengguna bernama fuziizee13 yang bertanya, \"Bang tolong gabungin katak dan babi pasti dah hasilnya lucu\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter. lantas, bisakah menggabungkan dna hewan seperti pada unggahan tersebut? dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan informasi di media sosial, termasuk unggahan soal menggabungkan dna hewan, tak bisa langsung diterima begitu saja. \"informasi di medsos memang tidak bisa kita terima bulat-bulat,\" kata dia ketika dihubungi kompas.com pada kamis, 11 mei 2023. kendati demikian, secara teori, aji mengatakan bahwa penggabungan dna hewan-hewan dapat dilakukan. \"jadi, secara teori memang bisa dilakukan dengan rekayasa genetika,\" ujarnya. namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: viral unggahan mengenai penggabungan dna hewan-hewan berbeda menjadi spesies baru. bisakah tim redaksi kompas.com mengunggah tentang mencampur atau menggabungkan dna hewan-hewan berbeda yang ramai di media sosial twitter? unggahan video tersebut dibuat oleh akun tiktok ini dan kembali diunggah di twitter oleh akun ini pada rabu, 10 mei 2023. dalam unggahan yang dibagikan di twitter, pemilik akun tiktok mengaku menggabungkan dna katak dan babi. \"guys, serius tanya, emang nyampurin tes dna hewan-hewan gini tuh boleh ya? serem banget, jujur liatnya, apalagi tesnya ngikutin kemauan netizen,\" tulis pengguna twitter. bukan hanya katak dan babi, pemilik akun tiktok juga mengaku telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter."
+                    },
+                    {
+                        "chunk_id": "2.3",
+                        "text": "namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya. menurut dia, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik. \"jadi, sebelum mempraktikkan, akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. tidak bisa sembarangan,\" ungkapnya. belum lagi pengkajian keberlangsungan hidup dari produk atau makhluk hasil rekayasa genetik, termasuk dampaknya bagi sekitar, karena produk rekayasa itu juga harus dikaji apakah berbahaya, apakah menderita, bertentangan dengan agama atau tidak, imbuh aji. dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana dalam video. prosesnya sangat rumit karena harus mengetahui secara detail jumlah alel dan jumlah pasangan asam basa dalam setiap pita dna."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: video penggabungan dna hewan\n\nKonten Klaim: greenheart cw di tiktok mengangkat pertanyaan serius: apakah mencampurkan tes dna hewan seperti ini diperbolehkan? jujur, melihatnya sangat menyeramkan, terutama karena tes ini mengikuti kemauan netizen. sudah banyak hasil yang diperoleh.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video TikTok dari akun \"greenheart cw\" yang mempertanyakan etika penggabungan DNA hewan. Konten visual menampilkan seorang pria yang menyoroti video eksperimen yang diklaim mengikuti kemauan netizen, dengan teks provokatif \"menurut kalian\" yang muncul di atas gambar hasil percobaan. Teks utama dalam unggahan tersebut berbunyi: \"Cw // Tiktok. Guyss serius tanya emang nyampurin tes DNA hewan? gini tuh boleh ya? Seremmm banget jujur liatnya\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2023-05-12\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar artikel berita dari Kompas.com yang diterbitkan pada 11/05/2023 pukul 18:30 WIB dengan judul \"Viral, Unggahan soal Gabungkan DNA Hewan-hewan Berbeda Bentuk Spesies Baru, Bisakah?\". Artikel tersebut memuat tangkapan layar unggahan Twitter dari akun @tanyaknrl yang berisi pertanyaan netizen mengenai eksperimen penggabungan DNA hewan, serta kutipan komentar dari pengguna bernama fuziizee13 yang bertanya, \"Bang tolong gabungin katak dan babi pasti dah hasilnya lucu\".\nPotongan Teks Bukti 1:\n[1.1] passage: pada 12 mei 2023, tim kalimasada mengungkap bahwa video yang menampilkan penggabungan dna hewan yang berbeda adalah rekayasa dan tidak mencerminkan kenyataan. proses penelitian yang diperlukan untuk melakukan hal tersebut sangat panjang dan memerlukan biaya yang besar. konten tersebut termasuk dalam kategori menyesatkan. sumber narasi berasal dari akun tiktok yang mempertanyakan apakah penggabungan dna hewan seperti itu diperbolehkan. dalam unggahan tersebut, pemilik akun tiktok mengaku telah menggabungkan dna katak dan babi. setelah ditelusuri, tangkapan layar yang dibagikan berasal dari unggahan akun tiktok wildan mochmaul, yang membuat konten video tentang penggabungan dna hewan dengan proses tertentu untuk mendapatkan hewan baru. selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam.\n[1.2] selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan bahwa penggabungan dna hewan memang dapat dilakukan. namun, ia menegaskan bahwa teori tersebut tidak mudah dalam praktiknya. menurutnya, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik sebelum dipraktikkan. hal ini akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. secara terpisah, dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana yang ditampilkan dalam video. ia melanjutkan bahwa pita dna yang dipotong juga harus sesuai dengan yang dipasangkan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar artikel berita dari Kompas.com yang diterbitkan pada 11/05/2023 pukul 18:30 WIB dengan judul \"Viral, Unggahan soal Gabungkan DNA Hewan-hewan Berbeda Bentuk Spesies Baru, Bisakah?\". Artikel tersebut memuat tangkapan layar unggahan Twitter dari akun @tanyaknrl yang berisi pertanyaan netizen mengenai eksperimen penggabungan DNA hewan, serta kutipan komentar dari pengguna bernama fuziizee13 yang bertanya, \"Bang tolong gabungin katak dan babi pasti dah hasilnya lucu\".\nPotongan Teks Bukti 2:\n[2.2] hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter. lantas, bisakah menggabungkan dna hewan seperti pada unggahan tersebut? dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan informasi di media sosial, termasuk unggahan soal menggabungkan dna hewan, tak bisa langsung diterima begitu saja. \"informasi di medsos memang tidak bisa kita terima bulat-bulat,\" kata dia ketika dihubungi kompas.com pada kamis, 11 mei 2023. kendati demikian, secara teori, aji mengatakan bahwa penggabungan dna hewan-hewan dapat dilakukan. \"jadi, secara teori memang bisa dilakukan dengan rekayasa genetika,\" ujarnya. namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya.\n[2.1] passage: viral unggahan mengenai penggabungan dna hewan-hewan berbeda menjadi spesies baru. bisakah tim redaksi kompas.com mengunggah tentang mencampur atau menggabungkan dna hewan-hewan berbeda yang ramai di media sosial twitter? unggahan video tersebut dibuat oleh akun tiktok ini dan kembali diunggah di twitter oleh akun ini pada rabu, 10 mei 2023. dalam unggahan yang dibagikan di twitter, pemilik akun tiktok mengaku menggabungkan dna katak dan babi. \"guys, serius tanya, emang nyampurin tes dna hewan-hewan gini tuh boleh ya? serem banget, jujur liatnya, apalagi tesnya ngikutin kemauan netizen,\" tulis pengguna twitter. bukan hanya katak dan babi, pemilik akun tiktok juga mengaku telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter.\n[2.3] namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya. menurut dia, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik. \"jadi, sebelum mempraktikkan, akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. tidak bisa sembarangan,\" ungkapnya. belum lagi pengkajian keberlangsungan hidup dari produk atau makhluk hasil rekayasa genetik, termasuk dampaknya bagi sekitar, karena produk rekayasa itu juga harus dikaji apakah berbahaya, apakah menderita, bertentangan dengan agama atau tidak, imbuh aji. dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana dalam video. prosesnya sangat rumit karena harus mengetahui secara detail jumlah alel dan jumlah pasangan asam basa dalam setiap pita dna.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen tersebut tidak benar-benar dilakukan, melainkan merupakan rekayasa video yang menyesatkan. Tim Kalimasada mengonfirmasi bahwa video tersebut adalah fiktif dan proses penelitian nyata untuk menggabungkan DNA hewan memerlukan waktu panjang serta biaya besar. Selain itu, para ahli menegaskan bahwa praktik semacam itu tidak bisa dilakukan sembarangan dan harus melalui kajian etik yang ketat."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: video penggabungan dna hewan\n\nKonten Klaim: greenheart cw di tiktok mengangkat pertanyaan serius: apakah mencampurkan tes dna hewan seperti ini diperbolehkan? jujur, melihatnya sangat menyeramkan, terutama karena tes ini mengikuti kemauan netizen. sudah banyak hasil yang diperoleh.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video TikTok dari akun \"greenheart cw\" yang mempertanyakan etika penggabungan DNA hewan. Konten visual menampilkan seorang pria yang menyoroti video eksperimen yang diklaim mengikuti kemauan netizen, dengan teks provokatif \"menurut kalian\" yang muncul di atas gambar hasil percobaan. Teks utama dalam unggahan tersebut berbunyi: \"Cw // Tiktok. Guyss serius tanya emang nyampurin tes DNA hewan? gini tuh boleh ya? Seremmm banget jujur liatnya\".\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?', 'Eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen tersebut tidak benar-benar dilakukan, melainkan merupakan rekayasa video yang menyesatkan. Tim Kalimasada mengonfirmasi bahwa video tersebut adalah fiktif dan proses penelitian nyata untuk menggabungkan DNA hewan memerlukan waktu panjang serta biaya besar. Selain itu, para ahli menegaskan bahwa praktik semacam itu tidak bisa dilakukan sembarangan dan harus melalui kajian etik yang ketat.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2023-05-12\n\n\n<claim>\nKlaim Teks: video penggabungan dna hewan\n\nKonten Klaim: greenheart cw di tiktok mengangkat pertanyaan serius: apakah mencampurkan tes dna hewan seperti ini diperbolehkan? jujur, melihatnya sangat menyeramkan, terutama karena tes ini mengikuti kemauan netizen. sudah banyak hasil yang diperoleh.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial yang memuat video TikTok dari akun \"greenheart cw\" yang mempertanyakan etika penggabungan DNA hewan. Konten visual menampilkan seorang pria yang menyoroti video eksperimen yang diklaim mengikuti kemauan netizen, dengan teks provokatif \"menurut kalian\" yang muncul di atas gambar hasil percobaan. Teks utama dalam unggahan tersebut berbunyi: \"Cw // Tiktok. Guyss serius tanya emang nyampurin tes DNA hewan? gini tuh boleh ya? Seremmm banget jujur liatnya\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan?\nAnswer 1: Eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen tersebut tidak benar-benar dilakukan, melainkan merupakan rekayasa video yang menyesatkan. Tim Kalimasada mengonfirmasi bahwa video tersebut adalah fiktif dan proses penelitian nyata untuk menggabungkan DNA hewan memerlukan waktu panjang serta biaya besar. Selain itu, para ahli menegaskan bahwa praktik semacam itu tidak bisa dilakukan sembarangan dan harus melalui kajian etik yang ketat.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim menyatakan bahwa eksperimen penggabungan DNA hewan yang mengikuti kemauan netizen benar-benar dilakukan, namun bukti yang tersedia secara eksplisit menyatakan bahwa eksperimen tersebut adalah rekayasa video yang fiktif dan tidak pernah dilakukan secara nyata."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7387e8a2-c760-4063-b0e6-89dfb67d9178",
+            "0a501d15-d20b-447f-854f-177d79e8e693",
+            "fb08c2c2-93a9-40a1-a1c0-9f19e95c0c92",
+            "faab681a-9f27-46f0-bba8-7df93c75259f",
+            "b7706d99-5902-4778-8906-b211471b2596",
+            "078326c6-41c5-4e5b-8c42-1193a853c5d1",
+            "0e73eea3-1417-4835-beee-557edf592a81",
+            "d7dee3a0-ebd5-4978-a506-b8ffbf662a13",
+            "39f9bcd9-4212-4487-9b08-b6e5b77d44e4"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: orang ini mencoba menggabungkan dna seekor kelinci dan ayam. lihatlah hasilnya. bagaimana tanggapan anda mengenai artikel ini? ikuti media sosial medcom id dan dapatkan berbagai keuntungan.",
+            "passage: viral unggahan mengenai penggabungan dna hewan-hewan berbeda menjadi spesies baru. bisakah tim redaksi kompas.com mengunggah tentang mencampur atau menggabungkan dna hewan-hewan berbeda yang ramai di media sosial twitter? unggahan video tersebut dibuat oleh akun tiktok ini dan kembali diunggah di twitter oleh akun ini pada rabu, 10 mei 2023. dalam unggahan yang dibagikan di twitter, pemilik akun tiktok mengaku menggabungkan dna katak dan babi. \"guys, serius tanya, emang nyampurin tes dna hewan-hewan gini tuh boleh ya? serem banget, jujur liatnya, apalagi tesnya ngikutin kemauan netizen,\" tulis pengguna twitter. bukan hanya katak dan babi, pemilik akun tiktok juga mengaku telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter.",
+            "hingga kamis, 11 mei 2023, unggahan yang disebut menyatukan dna hewan ini telah dilihat lebih dari 17 juta kali, disukai 7.600 kali, dan ditwit ulang oleh 400 warganet twitter. lantas, bisakah menggabungkan dna hewan seperti pada unggahan tersebut? dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan informasi di media sosial, termasuk unggahan soal menggabungkan dna hewan, tak bisa langsung diterima begitu saja. \"informasi di medsos memang tidak bisa kita terima bulat-bulat,\" kata dia ketika dihubungi kompas.com pada kamis, 11 mei 2023. kendati demikian, secara teori, aji mengatakan bahwa penggabungan dna hewan-hewan dapat dilakukan. \"jadi, secara teori memang bisa dilakukan dengan rekayasa genetika,\" ujarnya. namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya.",
+            "namun, aji menegaskan bahwa teori tersebut tidak mudah dalam praktiknya, sebab perlu penelitian yang panjang dan biaya yang sangat besar untuk melakukannya. menurut dia, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik. \"jadi, sebelum mempraktikkan, akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. tidak bisa sembarangan,\" ungkapnya. belum lagi pengkajian keberlangsungan hidup dari produk atau makhluk hasil rekayasa genetik, termasuk dampaknya bagi sekitar, karena produk rekayasa itu juga harus dikaji apakah berbahaya, apakah menderita, bertentangan dengan agama atau tidak, imbuh aji. dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana dalam video. prosesnya sangat rumit karena harus mengetahui secara detail jumlah alel dan jumlah pasangan asam basa dalam setiap pita dna.",
+            "prosesnya sangat rumit karena harus mengetahui secara detail jumlah alel dan jumlah pasangan asam basa dalam setiap pita dna. pita dna yang dipotong juga harus sesuai dengan yang dipasangkan, kata dia kepada kompas.com pada kamis. slamet melanjutkan bahwa pita dna yang dipotong juga harus sesuai dengan yang dipasangkan. dokter hewan ini turut menegaskan bahwa menggabungkan dna tikus atau mencit dan babi di dalam telur ayam, seperti salah satu video di akun tiktok, sangatlah tidak mungkin. \"telur ayam disisipi dna hewan apa pun akan menetas menjadi anak ayam yang membawa gen asing, tidak menetas menjadi mencit gundul,\" ungkapnya. rekayasa genetik digambarkan sebagai ilmu saat karakteristik suatu organisme sengaja dimodifikasi dengan manipulasi genetik. biasanya, cara ini menggunakan dna dan transformasi gen tertentu untuk menciptakan variasi yang baru.",
+            "biasanya, cara ini menggunakan dna dan transformasi gen tertentu untuk menciptakan variasi yang baru. dengan memanipulasi dna dan memindahkannya dari suatu organisme ke organisme lain, maka memungkinkan untuk memasukkan sifat dari hampir semua organisme tersebut. beberapa organisme hasil rekayasa genetik yang saat ini diproduksi massal termasuk enzim, antibodi monoklonal, nutrien, hormon, dan produk farmasi, yaitu obat dan vaksin. sebenarnya, penerapan rekayasa genetik sangat membantu dalam memenuhi kebutuhan manusia. misalnya, rekayasa genetik pada tumbuhan yang bermanfaat menyediakan kebutuhan pangan masa depan dengan kualitas lebih baik. rekayasa genetik juga mampu menciptakan alternatif sumber energi yang dapat diperbarui, seperti biomassa dan biofuel, sebagai pengganti sumber energi konvensional. selain itu, cara ini juga mengembangkan perawatan kesehatan yang lebih baik dengan obat-obatan yang lebih efektif bagi manusia.",
+            "passage: pada 12 mei 2023, tim kalimasada mengungkap bahwa video yang menampilkan penggabungan dna hewan yang berbeda adalah rekayasa dan tidak mencerminkan kenyataan. proses penelitian yang diperlukan untuk melakukan hal tersebut sangat panjang dan memerlukan biaya yang besar. konten tersebut termasuk dalam kategori menyesatkan. sumber narasi berasal dari akun tiktok yang mempertanyakan apakah penggabungan dna hewan seperti itu diperbolehkan. dalam unggahan tersebut, pemilik akun tiktok mengaku telah menggabungkan dna katak dan babi. setelah ditelusuri, tangkapan layar yang dibagikan berasal dari unggahan akun tiktok wildan mochmaul, yang membuat konten video tentang penggabungan dna hewan dengan proses tertentu untuk mendapatkan hewan baru. selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam.",
+            "selain katak dan babi, pemilik akun tiktok juga mengklaim telah menggabungkan dna tikus dan babi di dalam sebuah telur ayam. dokter hewan sekaligus pengajar di universitas nusa cendana (undana) kupang, nusa tenggara timur, aji winarso, mengatakan bahwa penggabungan dna hewan memang dapat dilakukan. namun, ia menegaskan bahwa teori tersebut tidak mudah dalam praktiknya. menurutnya, rekayasa genetik terhadap hewan harus didahului dengan usulan kajian etik oleh komisi etik sebelum dipraktikkan. hal ini akan dikaji terlebih dahulu apakah rekayasa genetik tersebut etis atau tidak. secara terpisah, dosen fakultas kedokteran hewan universitas gadjah mada (ugm), slamet raharjo, menjelaskan bahwa menggabungkan dua dna spesies berbeda tidak sesederhana yang ditampilkan dalam video. ia melanjutkan bahwa pita dna yang dipotong juga harus sesuai dengan yang dipasangkan.",
+            "ia melanjutkan bahwa pita dna yang dipotong juga harus sesuai dengan yang dipasangkan. dokter hewan ini turut menegaskan bahwa menggabungkan dna tikus atau mencit dan babi di dalam telur ayam, seperti yang ditampilkan dalam salah satu video di akun tiktok, sangatlah tidak mungkin."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 4195,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "original_id": 4195,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 4195,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ],
+                "original_id": 4195
+            },
+            {
+                "picture2_path": [
+                    "4195_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "original_id": 4195
+            },
+            {
+                "chunk_id": 5,
+                "original_id": 4195,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ]
+            },
+            {
+                "original_id": 4195,
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "4195_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4195,
+                "evidence_id": 3
+            },
+            {
+                "original_id": 4195,
+                "evidence_id": 3,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4195_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}

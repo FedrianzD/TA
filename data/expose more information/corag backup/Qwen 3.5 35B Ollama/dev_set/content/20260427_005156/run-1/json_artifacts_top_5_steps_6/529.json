@@ -1,0 +1,152 @@
+{
+    "id": 529,
+    "date": "2019-08-21",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ustad abdul somad, lc., m.a. sudah ditangkap oleh pihak kepolisian.\n\nKonten Klaim: berita beredar mengenai penangkapan ustad abdul somad oleh irjen pol umar septono, yang merupakan wakil direktur pengawasan umum mabes polri dan sebelumnya menjabat sebagai kapolda sulawesi selatan. klaim ini menyebar di media sosial facebook dan whatsapp. namun, sumber yang berhasil diambil tangkapan layarnya di facebook sudah tidak dapat diakses saat berita ini ditulis.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan foto Ustad Abdul Somad berjalan bersama seorang perwira polisi, yang digunakan untuk mendukung klaim bahwa ia telah ditangkap oleh pihak kepolisian. Narasi provokatif disajikan melalui teks di bawah foto yang menyatakan bahwa Ustad Abdul Somad telah ditahan karena viral menistakan agama Kristen. Teks tersebut dikutip sebagai berikut: \"Ustad abdul somad, lc, ma udah ditangkap oleh pihak kepolisian karena udah viral menistakan agama kristen...\"",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Ustad Abdul Somad ditangkap ditolak oleh bukti yang menyatakan tidak ada dokumen yang mendukung penangkapan tersebut, sementara bukti yang tersedia hanya membahas penangkapan tokoh lain seperti Habib Rizieq.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?",
+            "answer": "Tidak ada bukti dalam dokumen yang disediakan yang menyatakan bahwa Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian. Bukti-bukti yang tersedia hanya membahas penangkapan atau insiden yang melibatkan Habib Rizieq, dua guru taman kanak-kanak di Melaka, seorang warga bernama Ismail yang dikaitkan dengan Densus 88, serta Ustadz Salman Alfarisi yang menjadi korban penganiayaan. Oleh karena itu, tidak dapat disimpulkan bahwa Ustad Abdul Somad ditangkap berdasarkan informasi yang ada."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            184,
+            94,
+            133,
+            350
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 350,
+                "evidence_id": 2,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"Tunas Bangsa\" pada tanggal 12 November 2018. Judul artikel tersebut berbunyi \"Habib Rizieq Terancam Hukuman Mati dengan Pancung\", dan di bawah judul terdapat label verifikasi \"TURN BACK HOAX\" dari MAFINDO. Foto utama menampilkan seorang pria berpeci putih yang sedang berinteraksi dengan petugas kepolisian di dekat sebuah kendaraan.",
+                "chunks": [
+                    {
+                        "chunk_id": 7,
+                        "text": "namun, rizieq telah dilepaskan pada 9 november 2018 malam dengan jaminan dari rekannya yang merupakan warga saudi. saat itu, ia juga mendapatkan pendampingan dari staf konsulat jenderal ri. pemeriksaan terhadap rizieq itu dilakukan oleh mabahis ammah intelijen umum arab saudi sejak 8 november 2018 pagi. berdasarkan arsip pemberitaan tempo, menurut rizieq shihab, kepolisian arab saudi menyatakan dirinya sebagai korban dalam kasus tersebut. karena itu, kepolisian meminta rizieq membuat laporan sebagai pihak yang kediamannya dipasangi bendera tersebut. dengan laporan itu, kepolisian akan memburu pelaku. dikutip dari berita di situs jakarta post pada 13 november 2018, duta besar arab saudi untuk indonesia, osamah muhammad alsuaibi, mengatakan bahwa rizieq shihab tidak melanggar hukum walaupun sempat diperiksa terkait bendera hitam dengan kalimat tauhid yang terpasang di dinding belakang bagian luar rumahnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 133,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu Singapura (SGT). Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikaitkan dengan insiden di Melaka.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 184,
+                "evidence_id": 3,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 19 Juli 2018 pukul 11:51 WIB. Judul artikel tersebut berbunyi \"UGM Bantah Ismail yang Diciduk Densus di Sleman Pelatih Judo Kampus\" dan ditulis oleh Usman Hadi. Foto yang menyertai artikel menampilkan papan nama \"UNIVERSITAS GADJAH MADA\" di area kampus.",
+                "chunks": [
+                    {
+                        "chunk_id": 2,
+                        "text": "seorang warga setempat berinisial hm, 22, yang mengaku kenal dengan is, menilai is memiliki kepribadian yang dermawan meskipun dirinya jarang berbincang-bincang dengan yang bersangkutan. \"hampir setiap hari dia membagikan nasi bungkus ke masjid-masjid sini. kalau setiap jumat malah rutin membagikan nasi,\" kata pria yang membuka jasa tambal ban berjarak 20 meter dari rumah makan itu, di samping berjualan ayam bakar. menurut hm, sehari-hari is juga menjadi pelatih judo di universitas gadjah mada. selain menangkap is di rumah makan yang sekaligus sebagai kediamannya pada hari rabu, 18 juli, densus 88 juga menggeledah warung makan milik is yang berada di jalan selokan mataram, rt 12 rw 50, dusun pogung dalangan, desa sinduadi, kecamatan mlati, kabupaten sleman. dalam penggeledahan di warung berlantai dua itu, densus 88 membawa sejumlah barang seperti kamera digital, sejumlah keping cd, serta sejumlah buku."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 94,
+                "evidence_id": 1,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web Republika.co.id pada Selasa, 28 Agustus 2018 pukul 13:43 WIB. Judul artikel tersebut adalah \"Seorang Ustaz di Cianjur Dianiaya Orang tak Dikenal\" dan memuat ilustrasi siluet seseorang yang sedang ditendang. Teks di bagian bawah gambar menyebutkan bahwa \"Polisi telah mendatangi lokasi kejadian dan mengusut penganiayaan ini.\"",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: kasus penganiayaan menimpa seorang ustaz dan tokoh pesantren di kecamatan warungkondang, kabupaten cianjur, pada senin, 27 agustus. korban diserang oleh dua orang pelaku tidak dikenal ketika akan melaksanakan shalat subuh. ustaz tersebut adalah salman alfarisi, 35 tahun, yang juga pimpinan ponpes al mumin di ciwalen, kecamatan warungkondang, kabupaten cianjur. penyerangan terhadap korban diduga terjadi sekitar pukul 04.40 wib, atau menjelang pelaksanaan shalat subuh. korban, ustaz salman, mendapatkan serangan dengan benda tumpul sehingga mengalami luka pada bagian kepala setelah dipukul oleh kedua pelaku yang menggunakan topeng. ustaz salman terjatuh ke tanah. \"kejadiannya persis ketika saya akan ke masjid untuk shalat subuh,\" terang salman kepada wartawan pada selasa, 28 agustus. lokasi masjid tidak terlalu jauh dari rumahnya, sekitar beberapa meter. salman mengatakan sebelum ke masjid, ia berencana membangunkan para santri untuk shalat subuh."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 184,
+                "evidence_id": 4,
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 19 Juli 2018 pukul 11:51 WIB. Judul artikel tersebut berbunyi \"UGM Bantah Ismail yang Diciduk Densus di Sleman Pelatih Judo Kampus\" dan ditulis oleh Usman Hadi. Foto yang menyertai artikel menampilkan papan nama \"UNIVERSITAS GADJAH MADA\" di area kampus.",
+                "chunks": [
+                    {
+                        "chunk_id": 1,
+                        "text": "passage: teks yang diperbaiki dan diterjemahkan pada 19 juli 2018 pukul 12:55 wib. mobil polisi terparkir melintang di tengah jalan saat densus 88 menangkap seorang warga di jalan perumnas condongcatur, kabupaten sleman, rabu sore, 18 juli. foto antara luqman hakim, universitas gadjah mada, menyatakan bahwa seorang warga berinisial is yang ditangkap detasemen khusus 88 antiteror pada rabu sore di jalan perumnas, dusun ngropoh, condongcatur, kabupaten sleman, daerah istimewa yogyakarta, bukanlah pelatih judo di kampus tersebut. penangkapan terduga teroris di daerah sleman yang dikaitkan dengan pelatih judo ugm telah menimbulkan kesalahpahaman. kami informasikan bahwa yang bersangkutan bukanlah pelatih judo ugm dan tidak ada hubungannya dengan ugm, kata kepala humas dan protokol universitas gadjah mada, iva aryani, melalui keterangan tertulis di yogyakarta, kamis."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: ustad abdul somad, lc., m.a. sudah ditangkap oleh pihak kepolisian.\n\nKonten Klaim: berita beredar mengenai penangkapan ustad abdul somad oleh irjen pol umar septono, yang merupakan wakil direktur pengawasan umum mabes polri dan sebelumnya menjabat sebagai kapolda sulawesi selatan. klaim ini menyebar di media sosial facebook dan whatsapp. namun, sumber yang berhasil diambil tangkapan layarnya di facebook sudah tidak dapat diakses saat berita ini ditulis.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan foto Ustad Abdul Somad berjalan bersama seorang perwira polisi, yang digunakan untuk mendukung klaim bahwa ia telah ditangkap oleh pihak kepolisian. Narasi provokatif disajikan melalui teks di bawah foto yang menyatakan bahwa Ustad Abdul Somad telah ditahan karena viral menistakan agama Kristen. Teks tersebut dikutip sebagai berikut: \"Ustad abdul somad, lc, ma udah ditangkap oleh pihak kepolisian karena udah viral menistakan agama kristen...\"\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-08-21\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for physical context. Identify the core, real-world physical event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"Tunas Bangsa\" pada tanggal 12 November 2018. Judul artikel tersebut berbunyi \"Habib Rizieq Terancam Hukuman Mati dengan Pancung\", dan di bawah judul terdapat label verifikasi \"TURN BACK HOAX\" dari MAFINDO. Foto utama menampilkan seorang pria berpeci putih yang sedang berinteraksi dengan petugas kepolisian di dekat sebuah kendaraan.\nPotongan Teks Bukti 1:\n[1.7] namun, rizieq telah dilepaskan pada 9 november 2018 malam dengan jaminan dari rekannya yang merupakan warga saudi. saat itu, ia juga mendapatkan pendampingan dari staf konsulat jenderal ri. pemeriksaan terhadap rizieq itu dilakukan oleh mabahis ammah intelijen umum arab saudi sejak 8 november 2018 pagi. berdasarkan arsip pemberitaan tempo, menurut rizieq shihab, kepolisian arab saudi menyatakan dirinya sebagai korban dalam kasus tersebut. karena itu, kepolisian meminta rizieq membuat laporan sebagai pihak yang kediamannya dipasangi bendera tersebut. dengan laporan itu, kepolisian akan memburu pelaku. dikutip dari berita di situs jakarta post pada 13 november 2018, duta besar arab saudi untuk indonesia, osamah muhammad alsuaibi, mengatakan bahwa rizieq shihab tidak melanggar hukum walaupun sempat diperiksa terkait bendera hitam dengan kalimat tauhid yang terpasang di dinding belakang bagian luar rumahnya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu Singapura (SGT). Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikaitkan dengan insiden di Melaka.\nPotongan Teks Bukti 2:\n[2.1] passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 19 Juli 2018 pukul 11:51 WIB. Judul artikel tersebut berbunyi \"UGM Bantah Ismail yang Diciduk Densus di Sleman Pelatih Judo Kampus\" dan ditulis oleh Usman Hadi. Foto yang menyertai artikel menampilkan papan nama \"UNIVERSITAS GADJAH MADA\" di area kampus.\nPotongan Teks Bukti 3:\n[3.2] seorang warga setempat berinisial hm, 22, yang mengaku kenal dengan is, menilai is memiliki kepribadian yang dermawan meskipun dirinya jarang berbincang-bincang dengan yang bersangkutan. \"hampir setiap hari dia membagikan nasi bungkus ke masjid-masjid sini. kalau setiap jumat malah rutin membagikan nasi,\" kata pria yang membuka jasa tambal ban berjarak 20 meter dari rumah makan itu, di samping berjualan ayam bakar. menurut hm, sehari-hari is juga menjadi pelatih judo di universitas gadjah mada. selain menangkap is di rumah makan yang sekaligus sebagai kediamannya pada hari rabu, 18 juli, densus 88 juga menggeledah warung makan milik is yang berada di jalan selokan mataram, rt 12 rw 50, dusun pogung dalangan, desa sinduadi, kecamatan mlati, kabupaten sleman. dalam penggeledahan di warung berlantai dua itu, densus 88 membawa sejumlah barang seperti kamera digital, sejumlah keping cd, serta sejumlah buku.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web Republika.co.id pada Selasa, 28 Agustus 2018 pukul 13:43 WIB. Judul artikel tersebut adalah \"Seorang Ustaz di Cianjur Dianiaya Orang tak Dikenal\" dan memuat ilustrasi siluet seseorang yang sedang ditendang. Teks di bagian bawah gambar menyebutkan bahwa \"Polisi telah mendatangi lokasi kejadian dan mengusut penganiayaan ini.\"\nPotongan Teks Bukti 4:\n[4.1] passage: kasus penganiayaan menimpa seorang ustaz dan tokoh pesantren di kecamatan warungkondang, kabupaten cianjur, pada senin, 27 agustus. korban diserang oleh dua orang pelaku tidak dikenal ketika akan melaksanakan shalat subuh. ustaz tersebut adalah salman alfarisi, 35 tahun, yang juga pimpinan ponpes al mumin di ciwalen, kecamatan warungkondang, kabupaten cianjur. penyerangan terhadap korban diduga terjadi sekitar pukul 04.40 wib, atau menjelang pelaksanaan shalat subuh. korban, ustaz salman, mendapatkan serangan dengan benda tumpul sehingga mengalami luka pada bagian kepala setelah dipukul oleh kedua pelaku yang menggunakan topeng. ustaz salman terjatuh ke tanah. \"kejadiannya persis ketika saya akan ke masjid untuk shalat subuh,\" terang salman kepada wartawan pada selasa, 28 agustus. lokasi masjid tidak terlalu jauh dari rumahnya, sekitar beberapa meter. salman mengatakan sebelum ke masjid, ia berencana membangunkan para santri untuk shalat subuh.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 19 Juli 2018 pukul 11:51 WIB. Judul artikel tersebut berbunyi \"UGM Bantah Ismail yang Diciduk Densus di Sleman Pelatih Judo Kampus\" dan ditulis oleh Usman Hadi. Foto yang menyertai artikel menampilkan papan nama \"UNIVERSITAS GADJAH MADA\" di area kampus.\nPotongan Teks Bukti 5:\n[5.1] passage: teks yang diperbaiki dan diterjemahkan pada 19 juli 2018 pukul 12:55 wib. mobil polisi terparkir melintang di tengah jalan saat densus 88 menangkap seorang warga di jalan perumnas condongcatur, kabupaten sleman, rabu sore, 18 juli. foto antara luqman hakim, universitas gadjah mada, menyatakan bahwa seorang warga berinisial is yang ditangkap detasemen khusus 88 antiteror pada rabu sore di jalan perumnas, dusun ngropoh, condongcatur, kabupaten sleman, daerah istimewa yogyakarta, bukanlah pelatih judo di kampus tersebut. penangkapan terduga teroris di daerah sleman yang dikaitkan dengan pelatih judo ugm telah menimbulkan kesalahpahaman. kami informasikan bahwa yang bersangkutan bukanlah pelatih judo ugm dan tidak ada hubungannya dengan ugm, kata kepala humas dan protokol universitas gadjah mada, iva aryani, melalui keterangan tertulis di yogyakarta, kamis.\n\nInstructions:\n1. STRICT ENTITY MATCHING: Ensure actions are attributed to the correct person/entity. Do not misattribute.\n2. Answer the question directly using relevant evidence.\n3. Expose more information from the evidence that is relevant to the question.\n4. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. WATCH FOR MANIPULATION: If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian. Be concise but informative. Answers in 2-5 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang disediakan yang menyatakan bahwa Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian. Bukti-bukti yang tersedia hanya membahas penangkapan atau insiden yang melibatkan Habib Rizieq, dua guru taman kanak-kanak di Melaka, seorang warga bernama Ismail yang dikaitkan dengan Densus 88, serta Ustadz Salman Alfarisi yang menjadi korban penganiayaan. Oleh karena itu, tidak dapat disimpulkan bahwa Ustad Abdul Somad ditangkap berdasarkan informasi yang ada."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: ustad abdul somad, lc., m.a. sudah ditangkap oleh pihak kepolisian.\n\nKonten Klaim: berita beredar mengenai penangkapan ustad abdul somad oleh irjen pol umar septono, yang merupakan wakil direktur pengawasan umum mabes polri dan sebelumnya menjabat sebagai kapolda sulawesi selatan. klaim ini menyebar di media sosial facebook dan whatsapp. namun, sumber yang berhasil diambil tangkapan layarnya di facebook sudah tidak dapat diakses saat berita ini ditulis.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan foto Ustad Abdul Somad berjalan bersama seorang perwira polisi, yang digunakan untuk mendukung klaim bahwa ia telah ditangkap oleh pihak kepolisian. Narasi provokatif disajikan melalui teks di bawah foto yang menyatakan bahwa Ustad Abdul Somad telah ditahan karena viral menistakan agama Kristen. Teks tersebut dikutip sebagai berikut: \"Ustad abdul somad, lc, ma udah ditangkap oleh pihak kepolisian karena udah viral menistakan agama kristen...\"\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?', 'Tidak ada bukti dalam dokumen yang disediakan yang menyatakan bahwa Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian. Bukti-bukti yang tersedia hanya membahas penangkapan atau insiden yang melibatkan Habib Rizieq, dua guru taman kanak-kanak di Melaka, seorang warga bernama Ismail yang dikaitkan dengan Densus 88, serta Ustadz Salman Alfarisi yang menjadi korban penganiayaan. Oleh karena itu, tidak dapat disimpulkan bahwa Ustad Abdul Somad ditangkap berdasarkan informasi yang ada.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-08-21\n\n\n<claim>\nKlaim Teks: ustad abdul somad, lc., m.a. sudah ditangkap oleh pihak kepolisian.\n\nKonten Klaim: berita beredar mengenai penangkapan ustad abdul somad oleh irjen pol umar septono, yang merupakan wakil direktur pengawasan umum mabes polri dan sebelumnya menjabat sebagai kapolda sulawesi selatan. klaim ini menyebar di media sosial facebook dan whatsapp. namun, sumber yang berhasil diambil tangkapan layarnya di facebook sudah tidak dapat diakses saat berita ini ditulis.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan foto Ustad Abdul Somad berjalan bersama seorang perwira polisi, yang digunakan untuk mendukung klaim bahwa ia telah ditangkap oleh pihak kepolisian. Narasi provokatif disajikan melalui teks di bawah foto yang menyatakan bahwa Ustad Abdul Somad telah ditahan karena viral menistakan agama Kristen. Teks tersebut dikutip sebagai berikut: \"Ustad abdul somad, lc, ma udah ditangkap oleh pihak kepolisian karena udah viral menistakan agama kristen...\"\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian?\nAnswer 1: Tidak ada bukti dalam dokumen yang disediakan yang menyatakan bahwa Ustad Abdul Somad, LC., M.A. telah ditangkap oleh pihak kepolisian. Bukti-bukti yang tersedia hanya membahas penangkapan atau insiden yang melibatkan Habib Rizieq, dua guru taman kanak-kanak di Melaka, seorang warga bernama Ismail yang dikaitkan dengan Densus 88, serta Ustadz Salman Alfarisi yang menjadi korban penganiayaan. Oleh karena itu, tidak dapat disimpulkan bahwa Ustad Abdul Somad ditangkap berdasarkan informasi yang ada.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Ustad Abdul Somad ditangkap ditolak oleh bukti yang menyatakan tidak ada dokumen yang mendukung penangkapan tersebut, sementara bukti yang tersedia hanya membahas penangkapan tokoh lain seperti Habib Rizieq."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "16e5571b-a2d6-46c1-8fd1-452c6c605899",
+            "3e67db42-d658-44a2-8005-b82296b72c4e"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kapolda sulawesi selatan irjen umar septono belakangan banyak mendapat simpati publik. aksi sosialnya kerap terekam lewat sejumlah unggahan di media sosial. kali ini, mantan kapolda ntb ini juga kembali mendapat penilaian positif. hal ini terjadi ketika umar septono ikut mendampingi ustad abdul somad saat hadir mengisi ceramah di masjid al markaz al islami, makassar, sulawesi selatan, pada senin, 26 maret lalu. umar septono terlihat lengkap memakai pakaian dinas dengan peci hitam. ia mendampingi abdul somad di belakangnya, yang tampak dalam sebuah video yang diunggah di kanal youtube baru-baru ini. kesetiaannya dalam mendampingi abdul somad menuai tanggapan positif dari netizen. \"pak umar septono, hormat dan salut untuk upayanya. terima kasih, semoga bapak menjadi panutan polisi yang lain, tetap di hati,\" tulis pemilik akun abhy azki. sahrul anwar juga memberikan respons positif, \"bapak umar calon kapolri,\" sebutnya.",
+            "terima kasih, semoga bapak menjadi panutan polisi yang lain, tetap di hati,\" tulis pemilik akun abhy azki. sahrul anwar juga memberikan respons positif, \"bapak umar calon kapolri,\" sebutnya. respons ini langsung dijawab spontan oleh warganet lainnya, \"aamiin ya rabbal alamin,\" tulis rio rizki. dekapan doa beriringan datang untuk kapolda dan uas. \"semoga bapak umar septono menjadi seorang aparat kepolisian yang melindungi dan menjaga para alim ulama. semoga barokah selalu untuk bapak, untuk ustad abdul somad, serta ulama-ulama yang istiqomah. aamiin ya rabbal alamin,\" sebut faried. \"kapolda umar septono, idola kami, ustad abdul somad, guru kami. love you, pak umar,\" kata santri gaul."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 529,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 529
+            }
+        ]
+    },
+    "reasoning": null
+}

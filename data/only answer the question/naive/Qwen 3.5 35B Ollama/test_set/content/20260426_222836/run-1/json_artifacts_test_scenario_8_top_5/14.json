@@ -1,0 +1,178 @@
+{
+    "id": 14,
+    "date": "2018-10-11",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi tentang isu erupsi gunung salak.\n\nKonten Klaim: nan",
+    "claim_image_caption": "",
+    "explanation": "Bukti secara jelas mengonfirmasi bahwa Badan Nasional Penanggulangan Bencana (BNPB) dan Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) telah mengeluarkan klarifikasi resmi pada 10-11 Oktober 2018 yang membantah isu erupsi Gunung Salak.",
+    "retrieved_original_ids": [
+        14
+    ],
+    "evidences": {
+        "14": [
+            "passage: gunung salak dikabarkan mengalami erupsi. pvmbg memberikan penjelasan bahwa tim redaksi kompas.com, darwin dari volcanic ash recovery center, menerbitkan peringatan mengenai erupsi gunung salak pada rabu, 10 oktober 2018. menurut mereka, tanda erupsi itu berupa asap setinggi 50.000 kaki dari puncak. sejauh ini, lembaga tersebut masih menyatakan bahwa apa yang mereka deteksi mungkin bisa jadi false alarm. jika terbukti benar, maka itu akan menjadi erupsi pertama gunung salak dalam 80 tahun. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) menyatakan bahwa sejauh ini instrumen di pos gunung salak belum mendeteksi aktivitas yang mencolok. tidak ada suara apapun yang terdengar, kata kepala pvmbg, kasbani. rekaman seismik tidak menunjukkan adanya aktivitas tersebut. \"ini terus kami cek lagi, tapi belum ada data yang menunjukkan erupsi di sana,\" imbuhnya. dia mengatakan bahwa apa yang dideteksi sebagai erupsi bisa jadi fenomena cuaca.",
+            "passage: pusat vulkanologi dan mitigasi bencana geologi (pvmbg) kementerian energi dan sumber daya mineral membantah kabar yang menyebutkan bahwa pada rabu, 10 oktober hingga saat ini, gunung salak tidak mengalami erupsi. gunung salak saat ini masih berada pada tingkat aktivitas level i (normal). demikian pernyataan pvmbg melalui siaran pers yang diterima cnn indonesia. pvmbg pun meminta warga tetap tenang dan tidak terpancing isu-isu yang belum jelas sumbernya. isu ini bermula dari pemberitaan sejumlah media, salah satunya volcano discovery, yang melaporkan bahwa pusat pemantau abu vulkanik darwin mendeteksi ledakan besar dengan kepulan asap hingga 50 ribu kaki di gunung salak pada pagi hari. membantah pemberitaan tersebut, pvmbg melaporkan bahwa berdasarkan pengamatan visual mereka, cuaca di gunung salak cerah hingga hujan dengan embusan angin lemah ke arah selatan dan utara. rekaman gempa pada hari ini hingga pukul 20.00 wib pun tidak teramati kegempaan di gunung salak.",
+            "passage: republika.co.id, jakarta - badan nasional penanggulangan bencana (bnpb) mengklarifikasi beredarnya isu meletusnya gunung salak yang menyebabkan terganggunya penerbangan di bandara internasional soekarno-hatta pada hari ini, 10 oktober. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga menyatakan bahwa berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, tidak ada aktivitas vulkanik yang menunjukkan letusan gunung salak. selain itu, dari gempa vulkanik dangkal, gempa tektonik lokal, dan gempa tektonik jauh, tidak menunjukkan adanya peningkatan aktivitas vulkanik gunung salak. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu.",
+            "passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat.",
+            "\"sekali lagi saya sampaikan bahwa gunung salak tidak meletus, aman, dan status normal,\" ujar kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. sutopo mengungkapkan bahwa informasi tersebut menyebar berawal dari adanya volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi hal itu bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan aman, dan ia pun mengimbau masyarakat untuk tetap tenang dan tidak terpengaruh oleh informasi-informasi di luar yang tidak akurat. sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba."
+        ]
+    },
+    "gold_evidence": {
+        "ids": [
+            "2131e5ab-d5ec-4d39-90d1-5b007c1520d7",
+            "10c70e1a-bc74-4a81-8ec3-6af966cd7240",
+            "ef1fbfb5-3302-40a7-9a45-ef5be5bc379a",
+            "4f5d5968-381e-4294-b192-ce296ff25eab",
+            "86451199-603e-40d6-97ad-9271704f17ba",
+            "fe0a42fc-d517-49c7-ad22-7415bf55c1db",
+            "21b2711d-4e73-42fc-bb26-d51d26677360",
+            "37cda612-61d5-4721-bcb3-adedfb8674d5",
+            "1b140f46-457f-4e28-8c8e-988cec1fdd94",
+            "6f9ab131-33c8-406a-81d8-47dbf2b5b2e1",
+            "37f73820-4aaf-4479-994b-fd18d51846d7",
+            "ed101458-7b42-491c-a893-a70999f098e2",
+            "a3df04d3-89e3-480f-a053-68d69ab3f96c",
+            "4d2778f4-437a-40c8-b13b-8d06271bf978",
+            "ca679d57-b010-413b-ba0e-5c13b6837277",
+            "947e0bb3-82ca-4519-9225-0a8f3e29a1b3",
+            "69e40d96-cf93-4cc7-9bc3-630d6448a4a2",
+            "f79d983b-1f1e-4793-84cd-cd6d35551575",
+            "3610ef00-e4d0-4a38-9a79-7938c8af329e",
+            "444d521d-7722-4215-b45b-753c132184f9"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pusat vulkanologi dan mitigasi bencana geologi (pvmbg) kementerian energi dan sumber daya mineral membantah kabar yang menyebutkan bahwa pada rabu, 10 oktober hingga saat ini, gunung salak tidak mengalami erupsi. gunung salak saat ini masih berada pada tingkat aktivitas level i (normal). demikian pernyataan pvmbg melalui siaran pers yang diterima cnn indonesia. pvmbg pun meminta warga tetap tenang dan tidak terpancing isu-isu yang belum jelas sumbernya. isu ini bermula dari pemberitaan sejumlah media, salah satunya volcano discovery, yang melaporkan bahwa pusat pemantau abu vulkanik darwin mendeteksi ledakan besar dengan kepulan asap hingga 50 ribu kaki di gunung salak pada pagi hari. membantah pemberitaan tersebut, pvmbg melaporkan bahwa berdasarkan pengamatan visual mereka, cuaca di gunung salak cerah hingga hujan dengan embusan angin lemah ke arah selatan dan utara. rekaman gempa pada hari ini hingga pukul 20.00 wib pun tidak teramati kegempaan di gunung salak.",
+            "rekaman gempa pada hari ini hingga pukul 20.00 wib pun tidak teramati kegempaan di gunung salak. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu.",
+            "passage: gunung salak dikabarkan mengalami erupsi. pvmbg memberikan penjelasan bahwa tim redaksi kompas.com, darwin dari volcanic ash recovery center, menerbitkan peringatan mengenai erupsi gunung salak pada rabu, 10 oktober 2018. menurut mereka, tanda erupsi itu berupa asap setinggi 50.000 kaki dari puncak. sejauh ini, lembaga tersebut masih menyatakan bahwa apa yang mereka deteksi mungkin bisa jadi false alarm. jika terbukti benar, maka itu akan menjadi erupsi pertama gunung salak dalam 80 tahun. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) menyatakan bahwa sejauh ini instrumen di pos gunung salak belum mendeteksi aktivitas yang mencolok. tidak ada suara apapun yang terdengar, kata kepala pvmbg, kasbani. rekaman seismik tidak menunjukkan adanya aktivitas tersebut. \"ini terus kami cek lagi, tapi belum ada data yang menunjukkan erupsi di sana,\" imbuhnya. dia mengatakan bahwa apa yang dideteksi sebagai erupsi bisa jadi fenomena cuaca.",
+            "passage: rekaman gempa pada 10 oktober 2018 hingga pukul 20.00 wib tidak teramati peningkatan kegempaan di gunung salak. diperbarui 10 oktober 2018 pukul 21.33 wib, liputan6.com, jakarta pusat. vulkanologi dan mitigasi bencana geologi badan geologi kementerian energi dan sumber daya mineral menanggapi kabar yang beredar tentang adanya erupsi gunung salak, bogor, rabu, 10 oktober 2018. hasil pengamatan lembaga tersebut menunjukkan bahwa isu tersebut tidak benar. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu, kata pvmbg yang dikutip dari situsnya magma.vsi.esdm.go.id.",
+            "pvmbg menambahkan bahwa pengamatan visual gunung api salak dari periode oktober 2018 pada umumnya menunjukkan cuaca cerah hingga hujan dengan angin lemah ke arah selatan dan utara, suhu udara sekitar 22-29°c, dan kelembaban 92%. gunung api terlihat jelas hingga tertutup kabut. pemantauan visual pada sore hari hingga saat ini menunjukkan bahwa gunung salak umumnya tertutup kabut dan cuaca hujan, jelas pvmbg. kendati demikian, terekam 23 kali gempa tornillo dengan amplitudo 5-10 mm dan lama gempa 45-25 detik. selain itu, terdapat sembilan kali gempa vulkanik dangkal dengan amplitudo 4-7 mm dan lama gempa 41 detik, 10 kali gempa vulkanik dalam dengan amplitudo 7-12 mm, 0,52 detik, dan lama gempa 61 detik, 12 kali gempa tektonik lokal dengan amplitudo 6-12 mm, 0,58 detik, dan lama gempa 20-47 detik, serta tujuh kali gempa tektonik jauh dengan amplitudo 7-11 mm, 1,14 detik, dan lama gempa 22-97 detik.",
+            "rekaman gempa pada 10 oktober 2018 hingga pukul 20.00 wib tidak teramati peningkatan kegempaan di gunung salak, ucap pvmbg. berdasarkan data-data di atas, dapat disimpulkan bahwa hingga kini gunung salak tidak mengalami erupsi. gunung salak saat ini masih berada pada tingkat aktivitas level i atau normal. masyarakat diimbau agar tetap tenang dan tidak terpancing isu-isu yang tidak jelas sumbernya, imbau pvmbg.",
+            "passage: bnpb menambahkan bahwa pvmbg juga telah memberikan tanggapan terkait meletusnya gunung salak pada hari ini. diperbarui 10 oktober 2018 pukul 23.21 wib, diterbitkan 10 oktober 2018 pukul 23.21 wib. banyak beredar isu terkait meletusnya gunung salak yang menyebabkan pesawat tidak dapat lepas landas dan mendarat di bandara internasional soekarno-hatta pada hari ini, rabu, 10 oktober 2018. menurut kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, informasi ini menyebar bermula dari adanya vaac (darwin volcanic ash advisory centre) yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari. hal ini akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak, sehingga penerbangan pun aman, ujar dia dalam keterangan tertulis rabu, 10 oktober 2018. dia menambahkan bahwa pvmbg juga telah memberikan tanggapan terkait meletusnya gunung salak pada hari ini.",
+            "dia menambahkan bahwa pvmbg juga telah memberikan tanggapan terkait meletusnya gunung salak pada hari ini. gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat, berdasarkan pantauan visual, instrumentasi, dan observasi lapangan menunjukkan tidak ada aktivitas vulkanik yang menunjukkan adanya letusan. dari gempa vulkanik dangkal, gempa tektonik lokal, dan gempa tektonik jauh menunjukkan tidak ada peningkatan aktivitas vulkanik gunung salak. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga 10 oktober 2018 pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu. status gunung salak masih normal, level i, tidak ada letusan dari gunung salak, gunung salak aman, ujar sutopo.",
+            "status gunung salak masih normal, level i, tidak ada letusan dari gunung salak, gunung salak aman, ujar sutopo. dia menegaskan bahwa gunung api saat akan meletus pasti akan mengeluarkan tanda-tandanya sebelumnya. tidak terjadi secara tiba-tiba; alam akan memberikan peringatan lebih dahulu kepada manusia yang kemudian dapat ditangkap indikasinya. berdasarkan pengamatan visual, instrumentasi, dan observasi di lapangan, masyarakat dapat memantau aktivitas gunung api, jelas sutopo. tidak seperti gempa bumi yang terjadi tiba-tiba, terjadinya sudden onset tidak ada tanda-tanda tetapi langsung terjadi gempa, sehingga seringkali masyarakat tidak siap. memang, gempa bumi tidak dapat diprediksi secara pasti, tetapi letusan gunung api dapat diprediksi, kata dia.",
+            "memang, gempa bumi tidak dapat diprediksi secara pasti, tetapi letusan gunung api dapat diprediksi, kata dia. dari 127 gunung api di indonesia, saat ini ada 1 gunung api dengan status awas level iv, yaitu gunung sinabung; 2 gunung api dengan status siaga level iii, yaitu gunung soputan dan gunung agung; serta 18 gunung api dengan status waspada level ii. sisanya berstatus normal level i. jadi, masyarakat dihimbau tetap tenang. pvmbg pasti akan memberikan informasi kepada masyarakat, bnpb, dan bpbd jika ada peningkatan status gunung api. masyarakat tidak usah takut; aktivitas vulkanik gunung api dapat dikenali tanda-tandanya sebelum meletus, ujar dia. sutopo kembali menegaskan bahwa gunung salak tidak meletus, aman, dan berstatus normal. vaac darwin juga sudah mengoreksi bahwa tidak ada letusan gunung salak. sebagai kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho selalu menyampaikan kebenaran data dan informasi terkait setiap bencana yang melanda tanah air.",
+            "sebagai kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho selalu menyampaikan kebenaran data dan informasi terkait setiap bencana yang melanda tanah air. sosok sutopo dikenal tak pernah lelah, walaupun divonis dokter menderita penyakit.",
+            "passage: bisnis.com, jakarta pusat - vulkanologi dan mitigasi bencana geologi pvmbg memastikan bahwa hingga saat ini gunung salak tidak mengalami erupsi. hal ini disampaikan dalam keterangan resmi yang diterima bisnis pada rabu, 10 oktober 2018. pernyataan ini sekaligus meluruskan kabar yang beredar terkait dengan sebaran abu vulkanik yang menyebabkan gangguan penerbangan di bandara internasional soekarno-hatta. pvmbg menegaskan bahwa gunung salak masih berada pada tingkat aktivitas level i (normal). masyarakat diimbau agar tetap tenang dan tidak terpancing isu-isu yang tidak jelas sumbernya. tegas pvmbg, asap kawah utama teramati di ketinggian maksimum 100 meter dari atas puncak, bertekanan lemah, dengan warna putih dan intensitas tipis. pemantauan visual pada sore hari hingga saat ini menunjukkan bahwa gunung salak umumnya tertutup kabut dan cuaca hujan. pemantauan kegempaan selama oktober 2018 merekam 23 kali gempa hembusan dengan amplitudo 29 mm dan lama gempa 1.570 detik.",
+            "pemantauan kegempaan selama oktober 2018 merekam 23 kali gempa hembusan dengan amplitudo 29 mm dan lama gempa 1.570 detik. selain itu, terjadi pula 11 kali gempa vulkanik dangkal dengan amplitudo 210 mm dan lama gempa 823 detik. dalam rekaman gempa pada rabu, 10 oktober hingga pukul 20.00 wib, tidak teramati adanya peningkatan kegempaan di gunung salak. selain itu, tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman baik di wilayah puncak gunung maupun di sekitar lerengnya, seperti di wilayah taman nasional cidaun. sebelumnya, banyak beredar isu soal erupsi gunung salak yang menyebabkan penerbangan di bandara internasional soekarno-hatta terganggu. informasi ini menyebar bermula dari volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang.",
+            "namun, vaac darwin telah mengoreksi hal itu dan menyatakan tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan pun ditegaskan aman.",
+            "passage: republika.co.id, jakarta - badan nasional penanggulangan bencana (bnpb) mengklarifikasi beredarnya isu meletusnya gunung salak yang menyebabkan terganggunya penerbangan di bandara internasional soekarno-hatta pada hari ini, 10 oktober. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga menyatakan bahwa berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, tidak ada aktivitas vulkanik yang menunjukkan letusan gunung salak. selain itu, dari gempa vulkanik dangkal, gempa tektonik lokal, dan gempa tektonik jauh, tidak menunjukkan adanya peningkatan aktivitas vulkanik gunung salak. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu.",
+            "\"sekali lagi saya sampaikan bahwa gunung salak tidak meletus, aman, dan status normal,\" ujar kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. sutopo mengungkapkan bahwa informasi tersebut menyebar berawal dari adanya volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi hal itu bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan aman, dan ia pun mengimbau masyarakat untuk tetap tenang dan tidak terpengaruh oleh informasi-informasi di luar yang tidak akurat. sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba.",
+            "sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba. lagipula, dari 127 gunung api di indonesia, saat ini ada satu gunung api dengan status awas level iv, yaitu gunung sinabung; dua gunung api dengan status siaga level iii, yaitu gunung soputan dan gunung agung; serta 18 gunung api dengan status waspada level ii. sisanya berstatus normal level i. jadi, masyarakat diimbau untuk tetap tenang. pvmbg pasti akan memberikan informasi kepada masyarakat, bnpb, dan bpbd jika ada peningkatan status gunung api. masyarakat tidak usah takut, aktivitas vulkanik gunung api dapat dikenali tanda-tandanya sebelum meletus,\" kata sutopo.",
+            "passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat.",
+            "hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak menunjukkan tidak teramati adanya hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu. status gunung salak masih normal level i, tidak ada letusan dari gunung salak, dan gunung salak aman. sutopo menjelaskan bahwa gejala gunung api yang melakukan erupsi dipastikan akan memberikan tanda-tanda sebelumnya yang dapat ditangkap indikasinya. berdasarkan pengamatan visual, instrumentasi, dan observasi di lapangan, tidak seperti gempa bumi yang terjadi tiba-tiba tanpa tanda-tanda, letusan gunung api dapat diprediksi. masyarakat diimbau untuk tetap tenang. pvmbg, bnpb, dan bpbd akan terus mengupdate dan memberikan informasi kepada masyarakat jika ada peningkatan status gunung api. masyarakat dapat memantau aktivitas gunung api melalui sumber resmi.",
+            "pvmbg, bnpb, dan bpbd akan terus mengupdate dan memberikan informasi kepada masyarakat jika ada peningkatan status gunung api. masyarakat dapat memantau aktivitas gunung api melalui sumber resmi. untuk diketahui, dari 127 gunung api di indonesia, saat ini ada 1 gunung api dengan status awas level iv, yaitu gunung sinabung; 2 gunung api dengan status siaga level iii, yaitu gunung soputan dan gunung agung; serta 18 gunung api dengan status waspada level ii. sisanya berstatus normal level i."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 14
+            },
+            {
+                "original_id": 14,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 14
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "original_id": 14
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 14,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 3,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 4,
+                "original_id": 14
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 4,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 4,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 4,
+                "evidence_id": 4,
+                "original_id": 14
+            },
+            {
+                "chunk_id": 5,
+                "evidence_id": 4,
+                "original_id": 14
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 5,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 5,
+                "chunk_id": 2,
+                "original_id": 14
+            },
+            {
+                "original_id": 14,
+                "chunk_id": 3,
+                "evidence_id": 5
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 6,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 6,
+                "original_id": 14,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 14,
+                "evidence_id": 6,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 7,
+                "original_id": 14
+            },
+            {
+                "evidence_id": 7,
+                "original_id": 14,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 14,
+                "evidence_id": 7
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-10-11\n\n\n<claim>\nKlaim Teks: klarifikasi tentang isu erupsi gunung salak.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: gunung salak dikabarkan mengalami erupsi. pvmbg memberikan penjelasan bahwa tim redaksi kompas.com, darwin dari volcanic ash recovery center, menerbitkan peringatan mengenai erupsi gunung salak pada rabu, 10 oktober 2018. menurut mereka, tanda erupsi itu berupa asap setinggi 50.000 kaki dari puncak. sejauh ini, lembaga tersebut masih menyatakan bahwa apa yang mereka deteksi mungkin bisa jadi false alarm. jika terbukti benar, maka itu akan menjadi erupsi pertama gunung salak dalam 80 tahun. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) menyatakan bahwa sejauh ini instrumen di pos gunung salak belum mendeteksi aktivitas yang mencolok. tidak ada suara apapun yang terdengar, kata kepala pvmbg, kasbani. rekaman seismik tidak menunjukkan adanya aktivitas tersebut. \"ini terus kami cek lagi, tapi belum ada data yang menunjukkan erupsi di sana,\" imbuhnya. dia mengatakan bahwa apa yang dideteksi sebagai erupsi bisa jadi fenomena cuaca.\n[1.2] passage: pusat vulkanologi dan mitigasi bencana geologi (pvmbg) kementerian energi dan sumber daya mineral membantah kabar yang menyebutkan bahwa pada rabu, 10 oktober hingga saat ini, gunung salak tidak mengalami erupsi. gunung salak saat ini masih berada pada tingkat aktivitas level i (normal). demikian pernyataan pvmbg melalui siaran pers yang diterima cnn indonesia. pvmbg pun meminta warga tetap tenang dan tidak terpancing isu-isu yang belum jelas sumbernya. isu ini bermula dari pemberitaan sejumlah media, salah satunya volcano discovery, yang melaporkan bahwa pusat pemantau abu vulkanik darwin mendeteksi ledakan besar dengan kepulan asap hingga 50 ribu kaki di gunung salak pada pagi hari. membantah pemberitaan tersebut, pvmbg melaporkan bahwa berdasarkan pengamatan visual mereka, cuaca di gunung salak cerah hingga hujan dengan embusan angin lemah ke arah selatan dan utara. rekaman gempa pada hari ini hingga pukul 20.00 wib pun tidak teramati kegempaan di gunung salak.\n[1.3] passage: republika.co.id, jakarta - badan nasional penanggulangan bencana (bnpb) mengklarifikasi beredarnya isu meletusnya gunung salak yang menyebabkan terganggunya penerbangan di bandara internasional soekarno-hatta pada hari ini, 10 oktober. pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga menyatakan bahwa berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, tidak ada aktivitas vulkanik yang menunjukkan letusan gunung salak. selain itu, dari gempa vulkanik dangkal, gempa tektonik lokal, dan gempa tektonik jauh, tidak menunjukkan adanya peningkatan aktivitas vulkanik gunung salak. hasil observasi lapangan yang dilakukan secara langsung oleh pengamat gunung salak hingga pukul 20.00 wib tidak teramati adanya jatuhan hujan abu vulkanik dan tidak terdengar suara dentuman, baik di wilayah puncak gunung salak maupun di sekitar lerengnya, seperti di wilayah taman nasional cidahu.\n[1.4] passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat.\n[1.5] \"sekali lagi saya sampaikan bahwa gunung salak tidak meletus, aman, dan status normal,\" ujar kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. sutopo mengungkapkan bahwa informasi tersebut menyebar berawal dari adanya volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi hal itu bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan aman, dan ia pun mengimbau masyarakat untuk tetap tenang dan tidak terpengaruh oleh informasi-informasi di luar yang tidak akurat. sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the physical context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

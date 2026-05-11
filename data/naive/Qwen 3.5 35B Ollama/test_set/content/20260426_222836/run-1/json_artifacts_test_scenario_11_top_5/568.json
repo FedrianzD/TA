@@ -1,0 +1,129 @@
+{
+    "id": 568,
+    "date": "2019-07-05",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: kayu gelondongan impor dari china berisi amunisi.\n\nKonten Klaim: sebuah video beredar melalui pesan berantai whatsapp. penyebaran video tersebut disertai narasi yang menyebutkan bahwa isi dari video tersebut merupakan penyelundupan amunisi peluru dari china melalui kayu gelondongan impor ke indonesia. berikut kutipan narasinya: \"kayu gelondongan impor dari china, padahal indonesia tidak kekurangan kayu. ternyata isinya amunisi. jelas ini ilegal dan untuk niat jahat. bukan mustahil itu untuk orang-orang china yang masuk ke indonesia, karena sesungguhnya mereka adalah tentara yang menyamar sebagai turis dan tenaga kerja.\"",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar pesan berantai yang berisi klaim bahwa kayu gelondongan impor dari Tiongkok yang masuk ke Indonesia sebenarnya berisi amunisi. Narasi tersebut disertai dengan video yang menampilkan tumpukan kayu gelondongan dan menggunakan framing emosional dengan kata-kata seperti \"JAHAT\" dan \"ILEGAL\" untuk menegaskan tuduhan penyelundupan senjata. Teks utama dalam gambar berbunyi: \"Kayu gelondongan import dari China (padahal Indonesia tidak kekurangan kayu) ternyata isinya AMUNISI. Jelas ini ilegal dan untuk niat JAHAT.. Bukan mustahil itu untuk orang2 China yg masuk Indonesia karena sesungguhnya mereka adalah tentara yg menyamar jd turis dan tenaga kerja...!!!\"\n",
+    "explanation": "Klaim bahwa video menunjukkan penyelundupan amunisi dari Tiongkok ke Indonesia telah dibantah oleh bukti yang menunjukkan bahwa video tersebut adalah rekaman tahun 2013 dari Rumania yang mengungkap penyelundupan 70.000 bungkus rokok dari Ukraina, bukan amunisi dari Tiongkok.",
+    "retrieved_original_ids": [
+        568
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 568,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/568_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar yang membandingkan video yang beredar di WhatsApp dengan sumber aslinya dari YouTube. Teks penunjuk pada gambar mengidentifikasi video tersebut sebagai \"Video tentang penyelundupan rokok dari Rumania ke Ukraina\" dan menampilkan judul asli video YouTube yang berbunyi \"Smuggling: 70,000 packs of cigarettes hidden inside tree trunks\". Selain itu, teks di bagian atas layar YouTube menunjukkan logo \"POLITIA DE FRONTIERA - AUTORITATEA NATIONALA A VAMILOR\", yang mengindikasikan lokasi kejadian di Rumania.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 5 juli 2019, muhammad khairil mengungkapkan bahwa video yang beredar bukanlah tentang kayu impor dari china ke indonesia, melainkan kayu yang berasal dari ukraina ke rumania. isi di dalam kayu tersebut bukanlah amunisi, melainkan selundupan rokok dari ukraina. isu ini merupakan varian dari isu kayu gelondongan yang berisikan sabu, yang telah diperiksa faktanya dengan judul \"salah selundupan sabu dari china\" pada 20 juni 2019 dan dikategorikan sebagai konteks yang salah. sumber media aplikasi pesan whatsapp menyebutkan bahwa kayu gelondongan diimpor dari china, padahal indonesia tidak kekurangan kayu. ternyata isinya adalah amunisi yang jelas ilegal dan memiliki niat jahat. tidak mustahil itu untuk orang-orang china yang masuk ke indonesia karena sesungguhnya mereka adalah tentara yang menyamar sebagai turis dan tenaga kerja. penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp. penyebaran video itu disertai narasi yang menyebutkan bahwa isi dari video tersebut merupakan penyelundupan amunisi peluru dari china melalui kayu gelondongan impor ke indonesia. setelah dilakukan pemeriksaan fakta, diketahui bahwa video itu bukanlah tentang penyelundupan amunisi di dalam gelondongan kayu dari china. video tersebut merupakan video penyelundupan rokok dari ukraina ke rumania. hal ini diketahui dari video yang tersebar di whatsapp tersebut yang sama dengan video yang sudah pernah diperiksa faktanya pada tanggal 20 juni 2019 dengan judul \"salah selundupan sabu dari china\". narasi sebelumnya menyebutkan bahwa yang diselundupkan adalah sabu dari china. faktanya, video yang digunakan berasal dari akun silvan500 di youtube. dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania. berikut kutipan dari penjelasan akun tersebut: \"smuggling in romania 70,000 packs of ukrainian cigarettes hidden inside tree trunks,\" yang artinya \"penyelundupan 70.000 bungkus rokok disembunyikan di dalam batang pohon.\" video yang diunggah oleh akun silvan500 di youtube itu pun terlihat tahun pengunggahannya pada 2013, artinya kejadian dalam video itu bukan baru saja terjadi. dapat diketahui bahwa kejadian tersebut di rumania bisa dilihat pada tulisan di bagian atas video, di mana tertulis \"poliția de frontieră română.\" nama tersebut merupakan penyebutan untuk otoritas polisi perbatasan di rumania. untuk lebih jelasnya mengenai polisi perbatasan rumania, bisa dilihat di laman berikut. dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar. dengan demikian, video beserta narasi itu masuk kategori konteks yang salah."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 568,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/568_picture2.png",
+            "image_caption": "Gambar ini merupakan tangkapan layar yang membandingkan video yang beredar di WhatsApp dengan sumber aslinya dari YouTube. Teks penunjuk pada gambar mengidentifikasi video tersebut sebagai \"Video tentang penyelundupan rokok dari Rumania ke Ukraina\" dan menampilkan judul asli video YouTube yang berbunyi \"Smuggling: 70,000 packs of cigarettes hidden inside tree trunks\". Selain itu, teks di bagian atas layar YouTube menunjukkan logo \"POLITIA DE FRONTIERA - AUTORITATEA NATIONALA A VAMILOR\", yang mengindikasikan lokasi kejadian di Rumania.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 20 juni 2019 aribowo sasmito video yang dibagikan adalah unggahan tahun 2013 yang mendokumentasikan pengungkapan penyelundupan rokok dari ukraina oleh polisi penjaga perbatasan rumania. konten ini termasuk dalam kategori informasi yang salah. sumber akun mohammed indra di facebook telah membagikan video ini sebanyak 15.898 kali. tangkapan layar menunjukkan narasi penyelundupan sabu dari cina dengan volume satu ton. penjelasan mengenai konten yang salah: ketika konten asli dipadankan dengan konteks informasi yang salah, salah satu sumber video tersebut adalah \"smuggling 70,000 packs of cigarettes hidden inside tree trunks\" yang dipublikasikan pada 30 juni 2013. video ini menjelaskan penyelundupan 70.000 bungkus rokok dari ukraina yang disembunyikan di dalam batang pohon di rumania."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d5e7f7e2-12af-4569-bd0d-caa0e1c88555",
+            "84554644-8af2-4e16-b857-8d031e25ab04",
+            "0d34f76e-a99c-4ea9-8fb7-3426cf61f37f",
+            "e4d19cc0-2642-48d0-9699-2ef4490f1027",
+            "b6afb3b6-da15-4aaa-87d2-c9a6cef7dd72",
+            "d189c500-0513-47ff-9c31-f5a2f3bdf4fd"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 20 juni 2019 aribowo sasmito video yang dibagikan adalah unggahan tahun 2013 yang mendokumentasikan pengungkapan penyelundupan rokok dari ukraina oleh polisi penjaga perbatasan rumania. konten ini termasuk dalam kategori informasi yang salah. sumber akun mohammed indra di facebook telah membagikan video ini sebanyak 15.898 kali. tangkapan layar menunjukkan narasi penyelundupan sabu dari cina dengan volume satu ton. penjelasan mengenai konten yang salah: ketika konten asli dipadankan dengan konteks informasi yang salah, salah satu sumber video tersebut adalah \"smuggling 70,000 packs of cigarettes hidden inside tree trunks\" yang dipublikasikan pada 30 juni 2013. video ini menjelaskan penyelundupan 70.000 bungkus rokok dari ukraina yang disembunyikan di dalam batang pohon di rumania.",
+            "video ini menjelaskan penyelundupan 70.000 bungkus rokok dari ukraina yang disembunyikan di dalam batang pohon di rumania. referensi mengenai polisi penjaga perbatasan rumania, atau poliia de frontier, adalah struktur dari kementerian administrasi dan dalam negeri rumania yang bertanggung jawab terhadap keamanan perbatasan dan pengendalian paspor di titik-titik garis perbatasan, bandara, dan pelabuhan.",
+            "passage: pada 5 juli 2019, muhammad khairil mengungkapkan bahwa video yang beredar bukanlah tentang kayu impor dari china ke indonesia, melainkan kayu yang berasal dari ukraina ke rumania. isi di dalam kayu tersebut bukanlah amunisi, melainkan selundupan rokok dari ukraina. isu ini merupakan varian dari isu kayu gelondongan yang berisikan sabu, yang telah diperiksa faktanya dengan judul \"salah selundupan sabu dari china\" pada 20 juni 2019 dan dikategorikan sebagai konteks yang salah. sumber media aplikasi pesan whatsapp menyebutkan bahwa kayu gelondongan diimpor dari china, padahal indonesia tidak kekurangan kayu. ternyata isinya adalah amunisi yang jelas ilegal dan memiliki niat jahat. tidak mustahil itu untuk orang-orang china yang masuk ke indonesia karena sesungguhnya mereka adalah tentara yang menyamar sebagai turis dan tenaga kerja. penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp.",
+            "penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp. penyebaran video itu disertai narasi yang menyebutkan bahwa isi dari video tersebut merupakan penyelundupan amunisi peluru dari china melalui kayu gelondongan impor ke indonesia. setelah dilakukan pemeriksaan fakta, diketahui bahwa video itu bukanlah tentang penyelundupan amunisi di dalam gelondongan kayu dari china. video tersebut merupakan video penyelundupan rokok dari ukraina ke rumania. hal ini diketahui dari video yang tersebar di whatsapp tersebut yang sama dengan video yang sudah pernah diperiksa faktanya pada tanggal 20 juni 2019 dengan judul \"salah selundupan sabu dari china\". narasi sebelumnya menyebutkan bahwa yang diselundupkan adalah sabu dari china. faktanya, video yang digunakan berasal dari akun silvan500 di youtube. dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania.",
+            "dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania. berikut kutipan dari penjelasan akun tersebut: \"smuggling in romania 70,000 packs of ukrainian cigarettes hidden inside tree trunks,\" yang artinya \"penyelundupan 70.000 bungkus rokok disembunyikan di dalam batang pohon.\" video yang diunggah oleh akun silvan500 di youtube itu pun terlihat tahun pengunggahannya pada 2013, artinya kejadian dalam video itu bukan baru saja terjadi. dapat diketahui bahwa kejadian tersebut di rumania bisa dilihat pada tulisan di bagian atas video, di mana tertulis \"poliția de frontieră română.\" nama tersebut merupakan penyebutan untuk otoritas polisi perbatasan di rumania. untuk lebih jelasnya mengenai polisi perbatasan rumania, bisa dilihat di laman berikut. dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar.",
+            "dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar. dengan demikian, video beserta narasi itu masuk kategori konteks yang salah."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 568,
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "568_picture2.png"
+                ]
+            },
+            {
+                "original_id": 568,
+                "picture2_path": [
+                    "568_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 568,
+                "picture2_path": [
+                    "568_picture2.png"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "568_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 568
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "568_picture2.png"
+                ],
+                "original_id": 568,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 568,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "568_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2019-07-05\n\n\n<claim>\nKlaim Teks: kayu gelondongan impor dari china berisi amunisi.\n\nKonten Klaim: sebuah video beredar melalui pesan berantai whatsapp. penyebaran video tersebut disertai narasi yang menyebutkan bahwa isi dari video tersebut merupakan penyelundupan amunisi peluru dari china melalui kayu gelondongan impor ke indonesia. berikut kutipan narasinya: \"kayu gelondongan impor dari china, padahal indonesia tidak kekurangan kayu. ternyata isinya amunisi. jelas ini ilegal dan untuk niat jahat. bukan mustahil itu untuk orang-orang china yang masuk ke indonesia, karena sesungguhnya mereka adalah tentara yang menyamar sebagai turis dan tenaga kerja.\"\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar pesan berantai yang berisi klaim bahwa kayu gelondongan impor dari Tiongkok yang masuk ke Indonesia sebenarnya berisi amunisi. Narasi tersebut disertai dengan video yang menampilkan tumpukan kayu gelondongan dan menggunakan framing emosional dengan kata-kata seperti \"JAHAT\" dan \"ILEGAL\" untuk menegaskan tuduhan penyelundupan senjata. Teks utama dalam gambar berbunyi: \"Kayu gelondongan import dari China (padahal Indonesia tidak kekurangan kayu) ternyata isinya AMUNISI. Jelas ini ilegal dan untuk niat JAHAT.. Bukan mustahil itu untuk orang2 China yg masuk Indonesia karena sesungguhnya mereka adalah tentara yg menyamar jd turis dan tenaga kerja...!!!\"\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar yang membandingkan video yang beredar di WhatsApp dengan sumber aslinya dari YouTube. Teks penunjuk pada gambar mengidentifikasi video tersebut sebagai \"Video tentang penyelundupan rokok dari Rumania ke Ukraina\" dan menampilkan judul asli video YouTube yang berbunyi \"Smuggling: 70,000 packs of cigarettes hidden inside tree trunks\". Selain itu, teks di bagian atas layar YouTube menunjukkan logo \"POLITIA DE FRONTIERA - AUTORITATEA NATIONALA A VAMILOR\", yang mengindikasikan lokasi kejadian di Rumania.\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: pada 5 juli 2019, muhammad khairil mengungkapkan bahwa video yang beredar bukanlah tentang kayu impor dari china ke indonesia, melainkan kayu yang berasal dari ukraina ke rumania. isi di dalam kayu tersebut bukanlah amunisi, melainkan selundupan rokok dari ukraina. isu ini merupakan varian dari isu kayu gelondongan yang berisikan sabu, yang telah diperiksa faktanya dengan judul \"salah selundupan sabu dari china\" pada 20 juni 2019 dan dikategorikan sebagai konteks yang salah. sumber media aplikasi pesan whatsapp menyebutkan bahwa kayu gelondongan diimpor dari china, padahal indonesia tidak kekurangan kayu. ternyata isinya adalah amunisi yang jelas ilegal dan memiliki niat jahat. tidak mustahil itu untuk orang-orang china yang masuk ke indonesia karena sesungguhnya mereka adalah tentara yang menyamar sebagai turis dan tenaga kerja. penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp.</chunk>\n    <chunk id='1.2'>penjelasan lengkapnya, sebuah video beredar melalui pesan berantai whatsapp. penyebaran video itu disertai narasi yang menyebutkan bahwa isi dari video tersebut merupakan penyelundupan amunisi peluru dari china melalui kayu gelondongan impor ke indonesia. setelah dilakukan pemeriksaan fakta, diketahui bahwa video itu bukanlah tentang penyelundupan amunisi di dalam gelondongan kayu dari china. video tersebut merupakan video penyelundupan rokok dari ukraina ke rumania. hal ini diketahui dari video yang tersebar di whatsapp tersebut yang sama dengan video yang sudah pernah diperiksa faktanya pada tanggal 20 juni 2019 dengan judul \"salah selundupan sabu dari china\". narasi sebelumnya menyebutkan bahwa yang diselundupkan adalah sabu dari china. faktanya, video yang digunakan berasal dari akun silvan500 di youtube. dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania.</chunk>\n    <chunk id='1.3'>dalam narasi video di youtube, disebutkan bahwa video itu menampilkan pengungkapan penyelundupan 70 ribu pak rokok dari ukraina ke rumania. berikut kutipan dari penjelasan akun tersebut: \"smuggling in romania 70,000 packs of ukrainian cigarettes hidden inside tree trunks,\" yang artinya \"penyelundupan 70.000 bungkus rokok disembunyikan di dalam batang pohon.\" video yang diunggah oleh akun silvan500 di youtube itu pun terlihat tahun pengunggahannya pada 2013, artinya kejadian dalam video itu bukan baru saja terjadi. dapat diketahui bahwa kejadian tersebut di rumania bisa dilihat pada tulisan di bagian atas video, di mana tertulis \"poliția de frontieră română.\" nama tersebut merupakan penyebutan untuk otoritas polisi perbatasan di rumania. untuk lebih jelasnya mengenai polisi perbatasan rumania, bisa dilihat di laman berikut. dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar.</chunk>\n    <chunk id='1.4'>dari hasil pemeriksaan fakta tersebut, klaim adanya penyelundupan amunisi dalam gelondongan kayu dari china ke indonesia tidak benar. dengan demikian, video beserta narasi itu masuk kategori konteks yang salah.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar yang membandingkan video yang beredar di WhatsApp dengan sumber aslinya dari YouTube. Teks penunjuk pada gambar mengidentifikasi video tersebut sebagai \"Video tentang penyelundupan rokok dari Rumania ke Ukraina\" dan menampilkan judul asli video YouTube yang berbunyi \"Smuggling: 70,000 packs of cigarettes hidden inside tree trunks\". Selain itu, teks di bagian atas layar YouTube menunjukkan logo \"POLITIA DE FRONTIERA - AUTORITATEA NATIONALA A VAMILOR\", yang mengindikasikan lokasi kejadian di Rumania.\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: 20 juni 2019 aribowo sasmito video yang dibagikan adalah unggahan tahun 2013 yang mendokumentasikan pengungkapan penyelundupan rokok dari ukraina oleh polisi penjaga perbatasan rumania. konten ini termasuk dalam kategori informasi yang salah. sumber akun mohammed indra di facebook telah membagikan video ini sebanyak 15.898 kali. tangkapan layar menunjukkan narasi penyelundupan sabu dari cina dengan volume satu ton. penjelasan mengenai konten yang salah: ketika konten asli dipadankan dengan konteks informasi yang salah, salah satu sumber video tersebut adalah \"smuggling 70,000 packs of cigarettes hidden inside tree trunks\" yang dipublikasikan pada 30 juni 2013. video ini menjelaskan penyelundupan 70.000 bungkus rokok dari ukraina yang disembunyikan di dalam batang pohon di rumania.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

@@ -1,0 +1,198 @@
+{
+    "id": 195,
+    "date": "2018-07-15",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: kementerian pekerjaan umum dan perumahan rakyat (pupr) memberikan klarifikasi terkait isu pengambilalihan proyek enam ruas tol di dki jakarta.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang menampilkan seorang pejabat pria sebagai fokus utama, yang dikaitkan dengan pernyataan resmi terkait isu infrastruktur. Narasi klaim disajikan melalui judul berita yang tegas dan provokatif, yang secara eksplisit menyatakan penyangkalan terhadap isu pengambilalihan proyek tol. Teks headline yang menjadi inti klaim tersebut berbunyi: \"PUPR bantah ambil alih enam tol DKI\".\n",
+    "explanation": "Bukti yang disediakan secara jelas mengonfirmasi bahwa Kementerian PUPR melalui Menteri Basuki Hadimuljono telah memberikan klarifikasi (dalam bentuk bantahan) terkait isu pengambilalihan enam ruas tol di DKI Jakarta pada tanggal 14 Juli 2018, yang sesuai dengan klaim dan konteks visual yang diberikan.",
+    "retrieved_original_ids": [
+        195
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 195,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/195_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli 2018. lanjutnya, siapa pun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn), kata basuki. mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 195,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/195_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: lebih cepat paham rangkuman informasi berbasis ai. menteri basuki bantah pernyataan anies mengenai enam ruas tol dki yang diambil alih. kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. sebab, sejak awal, proyek pembangunan sudah menjadi kewenangan pemerintah pusat. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono, seperti dikutip dari antara, saat ditemui ketika kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli. menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn). mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019, kata menteri basuki. ia menegaskan, jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. \"nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. menteri basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata menteri basuki."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 195,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/195_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: palembang, antara news - kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu. sebelumnya, gubernur dki jakarta anies baswedan mengungkapkan bahwa enam proyek tol dalam kota telah diambil alih oleh pemerintah pusat dua bulan setelah pelaksanaan pemilihan gubernur (pilgub) dki jakarta 2017. \"kami di dalam kampanye kemarin menegaskan tidak akan meneruskan enam proyek tol dalam kota. kampanye selesai 15 april, kami menang, lalu proyek ini diambil alih oleh pemerintah pusat,\" kata anies di masjid fatahillah, tanah abang, jakarta pusat."
+                },
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "\"jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 km dan nilai investasi rp 41,17 triliun. tol ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "869ee11f-2a0b-434d-a899-555aa693df70",
+            "be9dead5-a5b8-4b67-99bd-43e9f20fd57a",
+            "7f691947-829b-4309-afaa-c5d517306117",
+            "7d9c8c1b-dfb7-443f-af31-71a3156c2dfe",
+            "b43b4ffb-97e7-47ca-b7ec-6112d82101a5",
+            "720c38ed-b0ca-4d57-a9c5-e300a450f50a",
+            "56430efe-61dd-422c-9b5f-d3f55fad34fc",
+            "b0c04fe2-ab4e-4087-9f64-9817d245cc01",
+            "db0a0ab7-76d8-4553-aede-b67be6db25a0",
+            "ac302db3-a953-44d7-b904-c392b6c87a03",
+            "aa503deb-9573-4774-b0f5-0dc0e4d09d82",
+            "6c3199ca-a9cd-4d8c-a096-a150717716d1"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: lebih cepat paham rangkuman informasi berbasis ai. menteri basuki bantah pernyataan anies mengenai enam ruas tol dki yang diambil alih. kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. sebab, sejak awal, proyek pembangunan sudah menjadi kewenangan pemerintah pusat. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono, seperti dikutip dari antara, saat ditemui ketika kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli. menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr.",
+            "menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn). mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019, kata menteri basuki. ia menegaskan, jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. \"nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. menteri basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata menteri basuki.",
+            "\"ini mungkin adalah salah pengertian,\" kata menteri basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 kilometer (km) dengan nilai investasi rp 41,17 triliun. proyek ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer. kepala badan pengatur jalan tol (bpjt) herry trisaputra zuna mengatakan, keenam ruas tol tersebut seluruhnya akan dibangun melayang. elevated tol ini dibangun untuk menampung lalu lintas jakarta di masa mendatang yang diperkirakan terus bertambah.",
+            "elevated tol ini dibangun untuk menampung lalu lintas jakarta di masa mendatang yang diperkirakan terus bertambah. meski sempat diisukan batal dikerjakan, proyek ini terus berjalan dan saat ini sudah masuk tahap konstruksi pada seksi kelapa gading-pulo gebang sepanjang 9 km. di tempat terpisah, wakil gubernur dki jakarta sandiaga uno meyakini sejumlah mantan gubernur dki juga merasa dilema dengan adanya program enam ruas jalan dalam kota. ia beralasan proyek tersebut hanya menambah kemacetan. \"kalau tidak salah, pak foke sempat menolak, pak ahok juga menolak, semua menolak, termasuk saya juga,\" kata sandi di kantor walikota jakarta barat. ia menyebut seharusnya pemerintah membangun transportasi publik, namun sandi mengatakan pihaknya akan tetap melakukan pengawasan. \"kita harus pastikan bahwa ini tidak menimbulkan permasalahan baru,\" ucapnya.",
+            "\"kita harus pastikan bahwa ini tidak menimbulkan permasalahan baru,\" ucapnya. sebelumnya, gubernur dki jakarta anies baswedan mengungkapkan enam proyek tol dalam kota telah diambil alih oleh pemerintah pusat dua bulan usai pelaksanaan pemilihan gubernur (pilgub) dki jakarta 2017. \"kami di dalam kampanye kemarin menegaskan tidak akan meneruskan enam proyek tol dalam kota. kampanye selesai 15 april, kami menang, lalu proyek ini diambil alih oleh pemerintah pusat,\" kata anies di masjid fatahillah, tanah abang.",
+            "passage: palembang, antara news - kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu. sebelumnya, gubernur dki jakarta anies baswedan mengungkapkan bahwa enam proyek tol dalam kota telah diambil alih oleh pemerintah pusat dua bulan setelah pelaksanaan pemilihan gubernur (pilgub) dki jakarta 2017. \"kami di dalam kampanye kemarin menegaskan tidak akan meneruskan enam proyek tol dalam kota. kampanye selesai 15 april, kami menang, lalu proyek ini diambil alih oleh pemerintah pusat,\" kata anies di masjid fatahillah, tanah abang, jakarta pusat.",
+            "kampanye selesai 15 april, kami menang, lalu proyek ini diambil alih oleh pemerintah pusat,\" kata anies di masjid fatahillah, tanah abang, jakarta pusat. basuki melanjutkan, siapa pun yang hendak membuat jalan tol, yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. \"jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn),\" kata basuki. \"mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019,\" basuki menegaskan. \"jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya.",
+            "\"jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 km dan nilai investasi rp 41,17 triliun. tol ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer.",
+            "kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer. kepala badan pengatur jalan tol (bpjt) herry trisaputra zuna mengatakan, keenam ruas tol tersebut seluruhnya akan dibangun melayang (elevated). tol ini dibangun untuk mengakomodir kepadatan lalu lintas jakarta di masa mendatang yang diperkirakan terus bertambah. meskipun sempat diisukan batal dikerjakan, proyek ini terus berjalan dan saat ini sudah masuk tahap konstruksi pada seksi kelapa gading-pulo gebang sepanjang 9 km. pewarta: edy sujatmiko editor: fitri supratiwi copyright: antara 2018",
+            "passage: kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli 2018. lanjutnya, siapa pun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn), kata basuki. mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019.",
+            "mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019. basuki menegaskan, jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. \"nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata basuki. sebelumnya, gubernur dki jakarta anies baswedan mengungkapkan bahwa enam proyek tol dalam kota telah diambil alih oleh pemerintah pusat dua bulan setelah pelaksanaan pemilihan gubernur (pilgub) dki jakarta 2017. ia tidak tahu apakah ada hubungannya karena waktu itu gubernurnya baru dan pandangannya berbeda, sehingga dianggap tidak perlu meneruskan proyek enam ruas jalan tol. \"lalu ini naik menjadi proyek strategis nasional.",
+            "\"lalu ini naik menjadi proyek strategis nasional. kita lihat saja, tapi wewenangnya kemudian diambil pemerintah pusat, jadi tidak lagi ada di pemerintah daerah,\" kata anies di masjid fatahillah, tanah abang, jakarta pusat, jumat, 13 juli 2018."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "original_id": 195
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 195,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "195_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "original_id": 195
+            },
+            {
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "original_id": 195
+            },
+            {
+                "original_id": 195,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 195,
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "195_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "original_id": 195,
+                "evidence_id": 2,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "original_id": 195
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "original_id": 195,
+                "chunk_id": 4
+            },
+            {
+                "original_id": 195,
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "195_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 195,
+                "picture2_path": [
+                    "195_picture2.png"
+                ]
+            },
+            {
+                "original_id": 195,
+                "picture2_path": [
+                    "195_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-07-15\n\n\n<claim>\nKlaim Teks: kementerian pekerjaan umum dan perumahan rakyat (pupr) memberikan klarifikasi terkait isu pengambilalihan proyek enam ruas tol di dki jakarta.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang menampilkan seorang pejabat pria sebagai fokus utama, yang dikaitkan dengan pernyataan resmi terkait isu infrastruktur. Narasi klaim disajikan melalui judul berita yang tegas dan provokatif, yang secara eksplisit menyatakan penyangkalan terhadap isu pengambilalihan proyek tol. Teks headline yang menjadi inti klaim tersebut berbunyi: \"PUPR bantah ambil alih enam tol DKI\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.\nPotongan Teks Bukti 1:\n    <chunk id='1.1'>passage: kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli 2018. lanjutnya, siapa pun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn), kata basuki. mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019.</chunk>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.\nPotongan Teks Bukti 2:\n    <chunk id='2.1'>passage: lebih cepat paham rangkuman informasi berbasis ai. menteri basuki bantah pernyataan anies mengenai enam ruas tol dki yang diambil alih. kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. sebab, sejak awal, proyek pembangunan sudah menjadi kewenangan pemerintah pusat. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono, seperti dikutip dari antara, saat ditemui ketika kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu, 14 juli. menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr.</chunk>\n    <chunk id='2.2'>menteri basuki melanjutkan, siapapun yang hendak membuat jalan tol yang juga merupakan bagian dari jalan nasional, regulasinya berurusan dengan badan pengatur jalan tol (bpjt) kementerian pupr. jika terkait dengan enam ruas tol dki jakarta, perkembangan terakhir sesuai perpres nomor 58 tahun 2017 tanggal 15 juni 2017, termasuk salah satu proyek strategis nasional (psn). mengapa masuk psn? antara lain supaya ada dana talangan pemerintah untuk pembebasan lahan dan akan dimulai proyeknya pada 2018-2019, kata menteri basuki. ia menegaskan, jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. \"nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. menteri basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata menteri basuki.</chunk>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Judul artikel yang tertera secara jelas berbunyi \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\". Foto utama menampilkan Menteri Basuki dan rombongan lainnya mengenakan helm proyek dan rompi keselamatan saat berada di lokasi konstruksi jembatan atau jalan tol.\nPotongan Teks Bukti 3:\n    <chunk id='3.1'>passage: palembang, antara news - kementerian pekerjaan umum dan perumahan rakyat (pupr) membantah telah mengambil alih proyek enam ruas tol dalam kota dki jakarta. \"tidak ada itu ambil alih, mohon dicek lagi apa bahasanya seperti itu. tol itu urusannya dari dulu bpjt dan pupr, bukan dengan pemda,\" kata menteri pupr basuki hadimuljono menjawab pers di sela kunjungan presiden jokowi ke jakabaring sport city center, palembang, sabtu. sebelumnya, gubernur dki jakarta anies baswedan mengungkapkan bahwa enam proyek tol dalam kota telah diambil alih oleh pemerintah pusat dua bulan setelah pelaksanaan pemilihan gubernur (pilgub) dki jakarta 2017. \"kami di dalam kampanye kemarin menegaskan tidak akan meneruskan enam proyek tol dalam kota. kampanye selesai 15 april, kami menang, lalu proyek ini diambil alih oleh pemerintah pusat,\" kata anies di masjid fatahillah, tanah abang, jakarta pusat.</chunk>\n    <chunk id='3.3'>\"jika ada pemda yang menolak jalan tol, harusnya ada surat resmi kepada bpjt pupr. nah, hal itu tidak ada karena urusan tol memang dengan pusat, dalam hal ini bpjt,\" katanya. basuki menambahkan, pihaknya mendapatkan informasi bahwa penanggung jawab proyek itu akan memberikan klarifikasi ke publik pekan depan. \"ini mungkin adalah salah pengertian,\" kata basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 km dan nilai investasi rp 41,17 triliun. tol ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer.</chunk>\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

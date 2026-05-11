@@ -1,0 +1,150 @@
+{
+    "id": 71,
+    "date": "2018-09-09",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: tangkapan layar berita di detik, republika, dan kompas hasil suntingan.\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menyajikan klaim berupa tiga tangkapan layar berita dari situs detiknews, Kompas, dan Republika yang disusun berdampingan untuk membandingkan pemberitaan. Teks yang ditampilkan mencakup judul berita mengenai Banser yang \"bukan lawan\" dan \"lebih cocok jaga gereja\", laporan mengenai anggota Banser yang meninggal akibat stres, serta pernyataan Gus Sholah tentang dukungan warga NU bagi Prabowo-Sandi. Seluruh tampilan ini dibingkai oleh watermark besar bertuliskan \"SINAR\" yang menutupi sebagian konten visual.\n",
+    "explanation": "Bukti yang disediakan membahas kasus manipulasi gambar dari sumber lain (Tempo.co, Wartaplus, dan foto Presiden Chechnya) yang tidak terkait dengan klaim spesifik mengenai tangkapan layar berita dari detik, Republika, dan Kompas yang disebutkan dalam konteks visual.",
+    "retrieved_original_ids": [
+        716,
+        617,
+        715,
+        532
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 617,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Artikel-artikel tersebut ditulis oleh reporter Fajar Pebrianto dan editor Rahma Tri, dengan judul-judul yang terlihat jelas seperti \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+            "image_caption": "Berdasarkan visualisasi yang disediakan, gambar ini membandingkan sebuah tangkapan layar postingan Facebook dari akun \"Ackhmad Al Khatiri\" dengan artikel berita asli dari situs \"wartaplus.com\" yang menampilkan foto kejadian yang sama. Kedua gambar tersebut menampilkan adegan kerusuhan dengan asap tebal dan sekelompok orang yang duduk di tanah, yang ditandai dengan lingkaran kuning dan kotak merah untuk menunjukkan kesamaan visual. Teks yang terlihat pada artikel asli mencantumkan judul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan menyebutkan lokasi \"Rakyat Papua di Manokwari\" serta tanggal \"17 Agustus 2019\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 21 agustus 2019, muhammad khairil. foto yang diposting merupakan hasil suntingan dari media wartaplus.com yang berkantor pusat di papua. foto aslinya diambil oleh bagian redaksi wartaplus.com bernama albert yang bertugas di manokwari. media wartaplus.com merupakan media yang sudah terdaftar di dewan pers dalam kategori konten yang dimanipulasi. sumber media sosial facebook archive. narasi pada postingan menyatakan, \"alhamdulillah, menjawab semua tuntutan, akhirnya banser telah tiba di papua.\" pesan moral dari gambar ini adalah siap mati dalam keadaan kenyang. narasi dalam gambar tersebut mengungkapkan bahwa banser sudah tiba di tanah papua dan ini membuktikan bahwa banser memang paling nkri. penjelasan beredar foto dalam sebuah postingan yang dikatakan sebagai foto banser (barisan ansor serbaguna nahdlatul ulama) sudah tiba di papua. foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 715,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/715_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama Dian Alkarna pada tanggal 27 Maret pukul 7:36 PM. Konten visual utama menampilkan dua pria yang sedang berpose di dalam ruangan dengan latar belakang poster wajah Vladimir Putin dan seorang tokoh lainnya, sementara salah satu pria memegang sebuah majalah. Teks judul di atas gambar berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\", dan di bagian bawah terdapat logo \"TIU\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 716,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Konten utama postingan tersebut berupa foto seorang pria berpakaian putih sedang berdiri dengan kedua tangan dilipat di dada, yang dilingkari dengan garis hijau tebal. Teks dalam postingan tersebut berisi klaim bahwa cara shalat pria tersebut \"tidak lazim dan salah\" serta menyebutkan bahwa \"lengan kiri yg di dekapan sama lengan kanan, bukan sebaliknya\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "55827c78-67c0-4a13-a582-2da855254d7a",
+            "5d0993e0-b6a0-4682-99b8-89ca01cabb34",
+            "5d79d642-a590-4483-83f0-7e72fdf5b344",
+            "39034b9d-c5d1-45a1-b330-91ceececa978",
+            "4eda5b29-14cb-41e5-ad50-30ffa1b7b503",
+            "812b4f08-c315-4b55-a3c0-9abdd879200f"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pengacara roy suryo, tigor simatupang, terus mempertanyakan penagihan barang milik negara aset kemenpora kepada kliennya. pengacara menyebut bahwa belanja barang yang menggunakan uang negara bukan dilakukan oleh roy, melainkan oleh anak buahnya saat menjabat sebagai menpora. \"bapak sebetulnya tahu bahwa yang mengeluarkan uang bukan pak roy. yang belanja siapa, tapi dimasukkan ke belanja dia. roy suryo itu catatan belanja orang kemenpora, bukan roy suryo,\" ujar tigor saat dihubungi pada kamis, 6 september 2018. tigor menegaskan kliennya tidak pernah melakukan belanja langsung semasa menjabat menpora. segala urusan kebutuhan terkait posisinya sebagai menteri dilakukan oleh bawahan. \"jelas kok, ini ada aturannya. duit dari mana ke mana itu jelas. harusnya tidak bisa dikaitkan ke roy suryo. apa iya ngurusin gitu? belanja menteri yang ngerjain melakukan pembelanjaan kan kabag-kabag,\" sambung tigor. \"pak roy sendiri tidak memegang apa-apa, kok dimasukkan ke belanja dia,\" imbuhnya.",
+            "apa iya ngurusin gitu? belanja menteri yang ngerjain melakukan pembelanjaan kan kabag-kabag,\" sambung tigor. \"pak roy sendiri tidak memegang apa-apa, kok dimasukkan ke belanja dia,\" imbuhnya. kemenpora menyurati roy suryo agar mengembalikan barang-barang milik negara. total barang negara yang diminta untuk dikembalikan sebanyak 3.226 unit. surat tertanggal 1 mei 2018 disebutkan kemenpora dikirimkan pada tanggal 3 mei, namun pihak roy suryo mengaku belum menerima surat yang dimaksud. surat ketiga yang dikirim ke roy suryo dilayangkan berdasarkan hasil pemeriksaan tim badan pemeriksa keuangan (bpk) yang menemukan barang-barang milik negara yang belum kembali. \"apa yang dilakukan kemenpora adalah menindaklanjuti temuan bpk ri,\" kata anggota iii bpk ri, ahsanul qosasi, lewat akun twitternya pada rabu, 5 september. dalam cuitannya, ahsanul mengaku sebagai penanggung jawab pemeriksaan kemenpora. dia mengatakan sudah menyampaikan kepada roy daftar barang yang mesti dikembalikan.",
+            "dalam cuitannya, ahsanul mengaku sebagai penanggung jawab pemeriksaan kemenpora. dia mengatakan sudah menyampaikan kepada roy daftar barang yang mesti dikembalikan. \"saya sebagai teman pak roy dan penanggung jawab pemeriksaan kemenpora telah menyampaikan kepada beliau berikut daftar lampiran barang untuk dikembalikan,\" ujarnya.",
+            "passage: ditolak, dprd provinsi dki jakarta ngotot usulkan uang transport pendamping rw. tim redaksi jakarta kompas.com melaporkan bahwa pemerintah provinsi dki jakarta kembali meminta badan anggaran (banggar) dprd dki jakarta untuk menyetujui usulan perekrutan pendamping rembuk rw dan musyawarah rencana pembangunan (musrenbang) beserta uang transportnya. usulan anggaran tersebut sebelumnya sudah ditolak oleh banggar dprd dki dalam rapat pembahasan kebijakan umum perubahan anggaran (kupa) dan prioritas plafon anggaran sementara (ppas) 2018 pada kamis, 6 september 2018 malam. \"mohon berkenan kiranya pimpinan menyetujui anggaran pendampingan tingkat rw. tahun ini akan diadakan tujuh hari pelatihan dan hasilnya akan dipakai pada 2019 untuk musrenbang,\" kata sekretaris daerah dki jakarta, saefullah, dalam rapat pembahasan kupa ppas di gedung dprd dki jakarta, jumat. saefullah menyampaikan bahwa pelatihan akan diberikan kepada satu orang di tiap rw.",
+            "saefullah menyampaikan bahwa pelatihan akan diberikan kepada satu orang di tiap rw. mereka yang dilatih nantinya akan mendampingi rembuk rw dan musrenbang. pendamping rw diharapkan bisa menghasilkan pola kerja musrenbang yang lebih baik sehingga perencanaan pembangunan tahun 2019 disusun lebih akurat. menurut saefullah, badan perencanaan pembangunan (bappeda) dki jakarta menilai kendala musrenbang selama ini adalah banyak peserta yang kurang terampil. pemprov dki meyakinkan dprd dki tetap menolak usulan uang transport pendamping rw. bappeda ingin perencanaan dari tahun ke tahun lebih baik dan lebih akurat sehingga salah perencanaan ini dapat dihindari. saat mendengar penjelasan saefullah, ketua dprd dki jakarta, prasetio edi marsudi, menegaskan bahwa anggaran itu telah ditolak dan tidak dimasukkan ke dalam rancangan apbd perubahan 2018. \"kemarin sudah saya ketok, pak. itu sudah kami putuskan, tidak terima,\" ucap prasetio.",
+            "\"kemarin sudah saya ketok, pak. itu sudah kami putuskan, tidak terima,\" ucap prasetio. anggota komisi a dprd dki, gembong warsono, juga menegaskan bahwa usulan itu sudah ditolak sejak pembahasan di komisi a. perekrutan pendamping rw dinilai tidak bermanfaat. \"dicoret, pak. enggak ada manfaatnya untuk rakyat,\" ujar gembong. setelah itu, saefullah meminta anggota dprd dki untuk mendengarkan penjelasan anak buahnya terlebih dahulu. kepala bagian perencanaan dan pendanaan pembangunan dki, agus sanyoto, menyebutkan bahwa peran pendamping rw penting untuk meningkatkan serapan anggaran. pendampingan rw di 17 kelurahan percontohan berhasil meningkatkan serapan anggaran hasil rembuk rw. \"serapan kita 45 persen tahun kemarin. percontohan di 17 kelurahan ketika dievaluasi itu meningkatkan serapan menjadi 69 persen. berangkat dari situ, kami berencana menerapkan di 267 kelurahan, basisnya satu rw satu pendamping,\" ujar agus."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "71_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 71,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "71_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 71,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "71_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 71,
+                "chunk_id": 3
+            },
+            {
+                "original_id": 71,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "71_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 71,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "71_picture2.png"
+                ]
+            },
+            {
+                "original_id": 71,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "71_picture2.png"
+                ],
+                "evidence_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2018-09-09\n\n\n<claim>\nKlaim Teks: tangkapan layar berita di detik, republika, dan kompas hasil suntingan.\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menyajikan klaim berupa tiga tangkapan layar berita dari situs detiknews, Kompas, dan Republika yang disusun berdampingan untuk membandingkan pemberitaan. Teks yang ditampilkan mencakup judul berita mengenai Banser yang \"bukan lawan\" dan \"lebih cocok jaga gereja\", laporan mengenai anggota Banser yang meninggal akibat stres, serta pernyataan Gus Sholah tentang dukungan warga NU bagi Prabowo-Sandi. Seluruh tampilan ini dibingkai oleh watermark besar bertuliskan \"SINAR\" yang menutupi sebagian konten visual.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Artikel-artikel tersebut ditulis oleh reporter Fajar Pebrianto dan editor Rahma Tri, dengan judul-judul yang terlihat jelas seperti \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\".\nPotongan Teks Bukti 1:\n[1.2] postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota.\n[1.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Berdasarkan visualisasi yang disediakan, gambar ini membandingkan sebuah tangkapan layar postingan Facebook dari akun \"Ackhmad Al Khatiri\" dengan artikel berita asli dari situs \"wartaplus.com\" yang menampilkan foto kejadian yang sama. Kedua gambar tersebut menampilkan adegan kerusuhan dengan asap tebal dan sekelompok orang yang duduk di tanah, yang ditandai dengan lingkaran kuning dan kotak merah untuk menunjukkan kesamaan visual. Teks yang terlihat pada artikel asli mencantumkan judul \"Dihina Dengan Kata-Monyet-Massa-Lakukan-Aksi-Manokwari-Ricuh\" dan menyebutkan lokasi \"Rakyat Papua di Manokwari\" serta tanggal \"17 Agustus 2019\".\nPotongan Teks Bukti 2:\n[2.1] passage: 21 agustus 2019, muhammad khairil. foto yang diposting merupakan hasil suntingan dari media wartaplus.com yang berkantor pusat di papua. foto aslinya diambil oleh bagian redaksi wartaplus.com bernama albert yang bertugas di manokwari. media wartaplus.com merupakan media yang sudah terdaftar di dewan pers dalam kategori konten yang dimanipulasi. sumber media sosial facebook archive. narasi pada postingan menyatakan, \"alhamdulillah, menjawab semua tuntutan, akhirnya banser telah tiba di papua.\" pesan moral dari gambar ini adalah siap mati dalam keadaan kenyang. narasi dalam gambar tersebut mengungkapkan bahwa banser sudah tiba di tanah papua dan ini membuktikan bahwa banser memang paling nkri. penjelasan beredar foto dalam sebuah postingan yang dikatakan sebagai foto banser (barisan ansor serbaguna nahdlatul ulama) sudah tiba di papua. foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama Dian Alkarna pada tanggal 27 Maret pukul 7:36 PM. Konten visual utama menampilkan dua pria yang sedang berpose di dalam ruangan dengan latar belakang poster wajah Vladimir Putin dan seorang tokoh lainnya, sementara salah satu pria memegang sebuah majalah. Teks judul di atas gambar berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\", dan di bagian bawah terdapat logo \"TIU\".\nPotongan Teks Bukti 3:\n[3.1] passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Abraham Manulang pada tanggal 21 Maret pukul 5:32 PM. Konten utama postingan tersebut berupa foto seorang pria berpakaian putih sedang berdiri dengan kedua tangan dilipat di dada, yang dilingkari dengan garis hijau tebal. Teks dalam postingan tersebut berisi klaim bahwa cara shalat pria tersebut \"tidak lazim dan salah\" serta menyebutkan bahwa \"lengan kiri yg di dekapan sama lengan kanan, bukan sebaliknya\".\nPotongan Teks Bukti 4:\n[4.1] passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+}

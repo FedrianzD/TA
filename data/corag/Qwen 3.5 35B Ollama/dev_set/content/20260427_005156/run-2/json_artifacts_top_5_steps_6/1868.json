@@ -1,0 +1,303 @@
+{
+    "id": 1868,
+    "date": "2020-03-20",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ganja mampu menangkal covid-19.\n\nKonten Klaim: berita yang beredar menyatakan bahwa seorang peneliti ganja bernama prof. dr. musri masman mengatakan bahwa senyawa dalam ganja yang bernama cbd (cannabidiol) mampu menangkal covid-19. dari beberapa sumber yang saya baca, cbd merupakan fraksi dari ekstrak kanabis. dalam artikel tersebut juga disebutkan bahwa cbd memiliki sifat antiinflamasi yang sangat baik pada kasus-kasus penyakit paru-paru.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang mengaitkan Prof. Dr. Musri Masman, M.Sc dengan klaim bahwa ganja dapat menangkal Corona. Unggahan tersebut menggunakan teks provokatif yang menuduh Musri Masman sebagai \"peneliti ganja\" dan menyertakan kutipan langsung yang menyatakan \"Kemungkinan Ganja Mampu Menangkal #Corona\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini telah diverifikasi sebagai informasi yang tidak benar.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa Prof. Dr. Musri Masman menyatakan CBD mampu menangkal Corona dibantah oleh bukti yang menunjukkan tidak ada kutipan spesifik darinya yang mendukung klaim tersebut, serta artikel yang dirujuk justru menegaskan tidak adanya bukti klinis dan memperingatkan adanya informasi keliru.",
+    "QA_pairs": [
+        {
+            "question": "Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?",
+            "answer": "Tidak ada bukti dalam teks yang menyatakan bahwa Prof. Dr. Musri Masman mengklaim CBD mampu menangkal Corona. Bukti yang tersedia hanya menyebutkan judul artikel yang mengklaim \"Guru Besar Unsyiah\" menyebut senyawa dalam ganja mampu menangkal Covid-19, tanpa mengutip pernyataan spesifik dari Prof. Dr. Musri Masman. Selain itu, artikel tersebut justru menegaskan bahwa tidak ada bukti klinis yang mendukung klaim tersebut dan memperingatkan adanya informasi keliru mengenai CBD dan virus corona."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            1868
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 1868,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1868_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"acehsatu.com\" pada tanggal 18 Maret 2020. Judul artikel tersebut menyatakan \"Guru Besar Unsyiah Sebut Senyawa dalam Ganja Mampu Menangkal Covid-19\", dan di bawahnya terdapat foto seorang pria yang sedang dikelilingi oleh para wartawan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: cannabidiol (cbd) telah mendapatkan reputasi sebagai obat yang serba guna. sifat antioksidan, antiinflamasi, dan analgesiknya telah membuat cannabinoid ini, serta tanaman ganja, sering direkomendasikan sebagai pengobatan untuk berbagai penyakit, mulai dari nyeri kronis hingga kecemasan. tidak mengherankan jika, seiring penyebaran virus corona di seluruh dunia, informasi keliru mengenai cbd juga muncul. salah satu merek cbd yang tidak terlisensi di kanada mengklaim dapat membantu melawan virus corona, sementara penjual cbd di idaho menghapus pesan dari situs e-commerce mereka yang menyebutkan virus corona setelah mendapatkan peringatan dari regulator federal as. bukti klinis untuk cbd sebagai antivirus cukup terbatas. meskipun ada beberapa studi praklinis yang menunjukkan cannabinoid ini bisa berguna dalam pengobatan hepatitis virus c dan sarkoma kaposi, tidak ada bukti bahwa senyawa ini bisa membantu dalam mengatasi covid-19."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi. komisi obat manusia inggris telah mengonfirmasi bahwa tidak ada bukti jelas yang menunjukkan bahwa penggunaan ibuprofen untuk mengobati gejala seperti suhu tinggi dapat memperburuk covid-19. namun, penting untuk diakui bahwa saat ini tidak ada penelitian ilmiah atau bukti klinis yang menunjukkan bahwa cbd dapat efektif dalam mengelola gejala spesifik dari covid-19. saat ini, tidak ada bukti yang menunjukkan bahwa cbd bisa berperan dalam mengubah jalannya penyakit virus corona. dr. andy yates, pemimpin sains di asosiasi industri cannabinoid, menegaskan untuk menghindari saran sekecil apa pun bahwa cbd dapat membantu. minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "beberapa pakar percaya bahwa produk cbd mungkin mengalami peningkatan penjualan saat ini karena mereka yang akrab dengan produk tersebut menyertakannya dalam belanja untuk persediaan selama masa isolasi diri. dengan covid-19 yang menyebabkan gejala mirip pneumonia, seperti demam, ada logika di balik ide bahwa cbd bisa bermanfaat, terutama karena efek antiinflamasi cbd cukup terdokumentasi. obat antiinflamasi nonsteroid (nsaid) sering direkomendasikan untuk mengelola demam serta nyeri terkait. cbd yang diberikan secara oral juga telah terbukti meningkatkan kondisi pasien dengan beberapa gangguan autoimun, memberikan dukungan pada ide bahwa cbd dapat memberikan dorongan pada fungsi sistem kekebalan tubuh. pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal. dalam hal ini, fda as mengeluarkan surat peringatan resmi meminta agar informasi menyesatkan tersebut dihapus. komisioner fda, stephen hahn, menyatakan bahwa agensi akan secara agresif memantau dan mengejar bisnis yang dinilai membahayakan kesehatan masyarakat. menurut yates, industri perlu menunjukkan kepemimpinan dan moral yang kuat serta melakukan hal yang benar. jika perusahaan tertarik untuk meneliti potensi efek antiinflamasi atau efek lainnya dari cbd dalam kaitannya dengan covid-19 atau penyakit lain, maka mereka perlu berinvestasi dalam penelitian yang tepat untuk menghasilkan data dan mempublikasikannya di jurnal ilmiah atau klinis yang peer-reviewed."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1868,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1868_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"acehsatu.com\" pada tanggal 18 Maret 2020. Judul artikel tersebut menyatakan \"Guru Besar Unsyiah Sebut Senyawa dalam Ganja Mampu Menangkal Covid-19\", dan di bawahnya terdapat foto seorang pria yang sedang dikelilingi oleh para wartawan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.4",
+                        "text": "anggota komunitas cbd lainnya berusaha menjauhkan diri dari saran bahwa cbd dapat diuntungkan oleh pandemi covid-19. dr. andy yates, kepala ilmiah di asosiasi untuk industri kanabinoid, sebuah badan industri baru yang berkomitmen untuk mempromosikan pasar cbd yang aman, legal, dan teratur di inggris, menyatakan bahwa saat ini tidak ada bukti bahwa cbd dapat berperan dalam mengubah jalannya penyakit coronavirus covid-19 dan menyerukan industri cbd untuk tidak membuat klaim apapun, sehalus apapun, bahwa cbd memiliki efek tersebut. mark driscoll, pendiri konsultan keberlanjutan tasting the future, sepakat bahwa ada perhatian yang meningkat terhadap hemp karena kredensial kesehatan dan keberlanjutannya. ia berpendapat bahwa saat ini kesehatan berada di benak banyak orang. namun, henry braham, pendiri good hemp yang berbasis di inggris, tidak yakin bahwa pandemi coronavirus akan menguntungkannya."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: ganja mampu menangkal covid-19.\n\nKonten Klaim: berita yang beredar menyatakan bahwa seorang peneliti ganja bernama prof. dr. musri masman mengatakan bahwa senyawa dalam ganja yang bernama cbd (cannabidiol) mampu menangkal covid-19. dari beberapa sumber yang saya baca, cbd merupakan fraksi dari ekstrak kanabis. dalam artikel tersebut juga disebutkan bahwa cbd memiliki sifat antiinflamasi yang sangat baik pada kasus-kasus penyakit paru-paru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang mengaitkan Prof. Dr. Musri Masman, M.Sc dengan klaim bahwa ganja dapat menangkal Corona. Unggahan tersebut menggunakan teks provokatif yang menuduh Musri Masman sebagai \"peneliti ganja\" dan menyertakan kutipan langsung yang menyatakan \"Kemungkinan Ganja Mampu Menangkal #Corona\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini telah diverifikasi sebagai informasi yang tidak benar.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-03-20\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"acehsatu.com\" pada tanggal 18 Maret 2020. Judul artikel tersebut menyatakan \"Guru Besar Unsyiah Sebut Senyawa dalam Ganja Mampu Menangkal Covid-19\", dan di bawahnya terdapat foto seorang pria yang sedang dikelilingi oleh para wartawan.\nPotongan Teks Bukti 1:\n[1.1] passage: cannabidiol (cbd) telah mendapatkan reputasi sebagai obat yang serba guna. sifat antioksidan, antiinflamasi, dan analgesiknya telah membuat cannabinoid ini, serta tanaman ganja, sering direkomendasikan sebagai pengobatan untuk berbagai penyakit, mulai dari nyeri kronis hingga kecemasan. tidak mengherankan jika, seiring penyebaran virus corona di seluruh dunia, informasi keliru mengenai cbd juga muncul. salah satu merek cbd yang tidak terlisensi di kanada mengklaim dapat membantu melawan virus corona, sementara penjual cbd di idaho menghapus pesan dari situs e-commerce mereka yang menyebutkan virus corona setelah mendapatkan peringatan dari regulator federal as. bukti klinis untuk cbd sebagai antivirus cukup terbatas. meskipun ada beberapa studi praklinis yang menunjukkan cannabinoid ini bisa berguna dalam pengobatan hepatitis virus c dan sarkoma kaposi, tidak ada bukti bahwa senyawa ini bisa membantu dalam mengatasi covid-19.\n[1.3] pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi. komisi obat manusia inggris telah mengonfirmasi bahwa tidak ada bukti jelas yang menunjukkan bahwa penggunaan ibuprofen untuk mengobati gejala seperti suhu tinggi dapat memperburuk covid-19. namun, penting untuk diakui bahwa saat ini tidak ada penelitian ilmiah atau bukti klinis yang menunjukkan bahwa cbd dapat efektif dalam mengelola gejala spesifik dari covid-19. saat ini, tidak ada bukti yang menunjukkan bahwa cbd bisa berperan dalam mengubah jalannya penyakit virus corona. dr. andy yates, pemimpin sains di asosiasi industri cannabinoid, menegaskan untuk menghindari saran sekecil apa pun bahwa cbd dapat membantu. minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal.\n[1.2] beberapa pakar percaya bahwa produk cbd mungkin mengalami peningkatan penjualan saat ini karena mereka yang akrab dengan produk tersebut menyertakannya dalam belanja untuk persediaan selama masa isolasi diri. dengan covid-19 yang menyebabkan gejala mirip pneumonia, seperti demam, ada logika di balik ide bahwa cbd bisa bermanfaat, terutama karena efek antiinflamasi cbd cukup terdokumentasi. obat antiinflamasi nonsteroid (nsaid) sering direkomendasikan untuk mengelola demam serta nyeri terkait. cbd yang diberikan secara oral juga telah terbukti meningkatkan kondisi pasien dengan beberapa gangguan autoimun, memberikan dukungan pada ide bahwa cbd dapat memberikan dorongan pada fungsi sistem kekebalan tubuh. pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi.\n[1.4] minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal. dalam hal ini, fda as mengeluarkan surat peringatan resmi meminta agar informasi menyesatkan tersebut dihapus. komisioner fda, stephen hahn, menyatakan bahwa agensi akan secara agresif memantau dan mengejar bisnis yang dinilai membahayakan kesehatan masyarakat. menurut yates, industri perlu menunjukkan kepemimpinan dan moral yang kuat serta melakukan hal yang benar. jika perusahaan tertarik untuk meneliti potensi efek antiinflamasi atau efek lainnya dari cbd dalam kaitannya dengan covid-19 atau penyakit lain, maka mereka perlu berinvestasi dalam penelitian yang tepat untuk menghasilkan data dan mempublikasikannya di jurnal ilmiah atau klinis yang peer-reviewed.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs \"acehsatu.com\" pada tanggal 18 Maret 2020. Judul artikel tersebut menyatakan \"Guru Besar Unsyiah Sebut Senyawa dalam Ganja Mampu Menangkal Covid-19\", dan di bawahnya terdapat foto seorang pria yang sedang dikelilingi oleh para wartawan.\nPotongan Teks Bukti 2:\n[2.4] anggota komunitas cbd lainnya berusaha menjauhkan diri dari saran bahwa cbd dapat diuntungkan oleh pandemi covid-19. dr. andy yates, kepala ilmiah di asosiasi untuk industri kanabinoid, sebuah badan industri baru yang berkomitmen untuk mempromosikan pasar cbd yang aman, legal, dan teratur di inggris, menyatakan bahwa saat ini tidak ada bukti bahwa cbd dapat berperan dalam mengubah jalannya penyakit coronavirus covid-19 dan menyerukan industri cbd untuk tidak membuat klaim apapun, sehalus apapun, bahwa cbd memiliki efek tersebut. mark driscoll, pendiri konsultan keberlanjutan tasting the future, sepakat bahwa ada perhatian yang meningkat terhadap hemp karena kredensial kesehatan dan keberlanjutannya. ia berpendapat bahwa saat ini kesehatan berada di benak banyak orang. namun, henry braham, pendiri good hemp yang berbasis di inggris, tidak yakin bahwa pandemi coronavirus akan menguntungkannya.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyatakan bahwa Prof. Dr. Musri Masman mengklaim CBD mampu menangkal Corona. Bukti yang tersedia hanya menyebutkan judul artikel yang mengklaim \"Guru Besar Unsyiah\" menyebut senyawa dalam ganja mampu menangkal Covid-19, tanpa mengutip pernyataan spesifik dari Prof. Dr. Musri Masman. Selain itu, artikel tersebut justru menegaskan bahwa tidak ada bukti klinis yang mendukung klaim tersebut dan memperingatkan adanya informasi keliru mengenai CBD dan virus corona."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: ganja mampu menangkal covid-19.\n\nKonten Klaim: berita yang beredar menyatakan bahwa seorang peneliti ganja bernama prof. dr. musri masman mengatakan bahwa senyawa dalam ganja yang bernama cbd (cannabidiol) mampu menangkal covid-19. dari beberapa sumber yang saya baca, cbd merupakan fraksi dari ekstrak kanabis. dalam artikel tersebut juga disebutkan bahwa cbd memiliki sifat antiinflamasi yang sangat baik pada kasus-kasus penyakit paru-paru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang mengaitkan Prof. Dr. Musri Masman, M.Sc dengan klaim bahwa ganja dapat menangkal Corona. Unggahan tersebut menggunakan teks provokatif yang menuduh Musri Masman sebagai \"peneliti ganja\" dan menyertakan kutipan langsung yang menyatakan \"Kemungkinan Ganja Mampu Menangkal #Corona\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini telah diverifikasi sebagai informasi yang tidak benar.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?', 'Tidak ada bukti dalam teks yang menyatakan bahwa Prof. Dr. Musri Masman mengklaim CBD mampu menangkal Corona. Bukti yang tersedia hanya menyebutkan judul artikel yang mengklaim \"Guru Besar Unsyiah\" menyebut senyawa dalam ganja mampu menangkal Covid-19, tanpa mengutip pernyataan spesifik dari Prof. Dr. Musri Masman. Selain itu, artikel tersebut justru menegaskan bahwa tidak ada bukti klinis yang mendukung klaim tersebut dan memperingatkan adanya informasi keliru mengenai CBD dan virus corona.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-03-20\n\n\n<claim>\nKlaim Teks: ganja mampu menangkal covid-19.\n\nKonten Klaim: berita yang beredar menyatakan bahwa seorang peneliti ganja bernama prof. dr. musri masman mengatakan bahwa senyawa dalam ganja yang bernama cbd (cannabidiol) mampu menangkal covid-19. dari beberapa sumber yang saya baca, cbd merupakan fraksi dari ekstrak kanabis. dalam artikel tersebut juga disebutkan bahwa cbd memiliki sifat antiinflamasi yang sangat baik pada kasus-kasus penyakit paru-paru.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan media sosial yang mengaitkan Prof. Dr. Musri Masman, M.Sc dengan klaim bahwa ganja dapat menangkal Corona. Unggahan tersebut menggunakan teks provokatif yang menuduh Musri Masman sebagai \"peneliti ganja\" dan menyertakan kutipan langsung yang menyatakan \"Kemungkinan Ganja Mampu Menangkal #Corona\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini telah diverifikasi sebagai informasi yang tidak benar.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Prof. Dr. Musri Masman menyatakan bahwa CBD mampu menangkal Corona?\nAnswer 1: Tidak ada bukti dalam teks yang menyatakan bahwa Prof. Dr. Musri Masman mengklaim CBD mampu menangkal Corona. Bukti yang tersedia hanya menyebutkan judul artikel yang mengklaim \"Guru Besar Unsyiah\" menyebut senyawa dalam ganja mampu menangkal Covid-19, tanpa mengutip pernyataan spesifik dari Prof. Dr. Musri Masman. Selain itu, artikel tersebut justru menegaskan bahwa tidak ada bukti klinis yang mendukung klaim tersebut dan memperingatkan adanya informasi keliru mengenai CBD dan virus corona.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa Prof. Dr. Musri Masman menyatakan CBD mampu menangkal Corona dibantah oleh bukti yang menunjukkan tidak ada kutipan spesifik darinya yang mendukung klaim tersebut, serta artikel yang dirujuk justru menegaskan tidak adanya bukti klinis dan memperingatkan adanya informasi keliru."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b2e8b6d0-c359-4242-8afc-44d7b0cd9a64",
+            "41763f4c-e3d7-4b14-b62b-d46911fe02be",
+            "f3dd5d93-f85f-4885-beb6-839035127c52",
+            "be758c2f-f049-4b53-95cd-136e5397b8b4",
+            "e45f8e91-77c0-4e1f-8c03-7ee0bfd720d7",
+            "2cfa9ca1-9fe3-4f4e-9701-b1e70dec0657",
+            "775b97e3-ff64-4f58-ad9e-8a1c4be59095",
+            "267298cc-2c0d-47d0-a344-f1f48413f78e",
+            "9f22e54d-a218-40cc-ad6c-ea1e112da921",
+            "308558ac-42b8-4ec8-8a26-cbdc8cc4064d",
+            "b659d11b-c0f5-4fbe-8237-ae7fcfb34467",
+            "cac9e375-7dda-42ef-b853-2c9f7a137188",
+            "3b278539-a3f4-4019-a1aa-e9e246772ffe",
+            "81fef77e-9de6-4de6-ba97-0fbf0eeab782",
+            "bfad7129-8d70-4eaa-a532-391891c01915",
+            "e108e87e-50c5-4324-ae52-6a466f36d1fa",
+            "29f12e9b-ffa4-489a-a2e8-12c84de7bd2d",
+            "c7df1d3d-74fd-414e-a5a4-44d6b8aa5439",
+            "c4fa71b7-f39d-46c4-808d-caab5c4b0ec0"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: sebuah postingan di instagram mengklaim bahwa ganja dapat membunuh virus corona baru, namun itu tidak benar. gambar tersebut menyerupai berita terbaru dengan latar belakang gambar bunga ganja, mirip dengan klaim lain bahwa kokain bisa membunuh virus corona. gambar ini dibuat menggunakan generator berita terbaru. tidak ada bukti bahwa ganja dapat mengobati virus corona baru. cdc masih melaporkan bahwa saat ini tidak ada vaksin untuk mencegah dan tidak ada pengobatan antiviral spesifik yang direkomendasikan untuk virus corona baru atau covid-19. organisasi kesehatan dunia secara khusus menyatakan bahwa merokok dan pengobatan sendiri tidak direkomendasikan sebagai pengobatan untuk coronavirus. meskipun ganja kadang-kadang digunakan untuk mengobati nyeri kronis, cdc mengatakan bahwa hal itu dapat menyebabkan masalah jangka pendek dengan perhatian, memori, dan pembelajaran, serta dapat berbahaya bagi otak yang sedang berkembang. jadi, mungkin tidak membantu untuk virus corona.",
+            "jadi, mungkin tidak membantu untuk virus corona. meskipun penggunaan ganja secara rekreasi legal di 11 negara bagian as, kami tidak merekomendasikan untuk mencoba mengobati virus corona baru dengan cara itu. kami menilai klaim ini sangat tidak benar.",
+            "passage: selama musim flu biasa, para perokok ganja seringkali tahu apa yang harus dilakukan. mereka lebih memperhatikan pola batuk orang-orang saat sesi merokok. mereka pun berhenti menerima blunt basah dari orang asing, dan jika merasa mulai tidak enak badan, mereka akan melayangkan pemantik di bawah mulut pipa sebelum melewatkannya. tahun ini, situasinya jelas lebih serius. kita menghadapi banyak karantina di seluruh kota, gangguan ekonomi global, dan sebuah pandemi yang, dibandingkan dengan flu spanyol, cukup untuk membuat para pecinta ganja yang memiliki harga diri mempertimbangkan kembali isi lemari obat mereka dan mendiversifikasi kotak stash mereka. meskipun belum ada penelitian yang dapat diandalkan mengenai efek cbd atau thc terhadap covid-19, kita tahu beberapa hal tentang ganja dan kesehatan secara umum.",
+            "meskipun belum ada penelitian yang dapat diandalkan mengenai efek cbd atau thc terhadap covid-19, kita tahu beberapa hal tentang ganja dan kesehatan secara umum. dalam penelitian mengenai flu biasa, cbd terbukti dapat membantu mendukung sistem kekebalan, meredakan gejala, dan menggantikan penghilang rasa sakit, obat tidur, serta salep obat yang saat ini memenuhi lemari obat kita. namun, tidak semua cbd cocok, dan cbd saja tidak bisa menyelesaikan semuanya. tentu saja, langkah terbaik saat ini adalah terus mencuci tangan dengan rajin, memperhatikan batuk, menghindari keramaian, dan sedikit lebih berhati-hati dengan pipa dan rokok. namun, jika anda merasa tidak enak badan, berikut beberapa hal yang perlu diketahui tentang bagaimana ganja dapat membantu meredakan gejala.",
+            "namun, jika anda merasa tidak enak badan, berikut beberapa hal yang perlu diketahui tentang bagaimana ganja dapat membantu meredakan gejala. masih diperlukan banyak penelitian untuk memetakan dengan akurat hubungan antara sistem kekebalan dan sistem endocannabinoid, tetapi sudah dipahami bahwa cbd membantu mengurangi respons autoimun dan inflamasi yang merugikan diri sendiri. cbd telah ditemukan dapat berfungsi sebagai modulator sistem kekebalan. menurut anna symonds, direktur program cbd bersertifikat east fork cultivars, ini berarti cbd bisa berfungsi seperti thermostat yang dapat mengatur tingkat aktivitas ke bawah atau ke atas, tergantung pada kebutuhan tubuh. mintalah kepada budtender anda minyak cbd spektrum penuh yang dapat ditambahkan ke kopi, teh, atau jus pagi hari sebagai bagian dari rutinitas kesehatan yang biasa. menurut symonds, ganja dapat bertindak sebagai bronkodilator, obat yang membuka saluran udara paru-paru dengan merelaksasi otot bronkial.",
+            "menurut symonds, ganja dapat bertindak sebagai bronkodilator, obat yang membuka saluran udara paru-paru dengan merelaksasi otot bronkial. ini bukan saran untuk merokok blunt besar jika anda sudah menderita iritasi bronkial. namun, jika anda terhalang oleh dahak, menggunakan vaporizer meja untuk menghirup bunga dengan konsentrasi tinggi alpha-pinene, yang dikenal sebagai bronkodilator, dapat membantu pernapasan lebih mudah. mintalah kepada budtender anda bunga cbd kaya yang beraroma segar seperti pohon konifer dan mengandung alpha-pinene dalam profil terpenenya. telah dilakukan penelitian tentang aktivitas antibakteri dari lima kanabinoid utama, tetapi studi pada februari yang dipimpin oleh profesor eric brown dari universitas mcmaster menemukan bahwa cannabigerol efektif dalam mengatasi staphylococcus aureus yang resisten terhadap antibiotik atau mrsa. cbg terbukti luar biasa dalam menghadapi bakteri patogen.",
+            "cbg terbukti luar biasa dalam menghadapi bakteri patogen. kata brown, temuan ini menunjukkan potensi terapeutik nyata bagi kanabinoid sebagai antibiotik. mintalah kepada budtender anda untuk menyentuh siku dengan bersih sebagai perayaan atas penemuan baru ini. cbd populer karena efektivitasnya sebagai penghilang rasa sakit, sebagian besar karena efek antiinflamasi. namun, siapa pun yang membeli cbd, baik dari dispensari yang terhormat maupun dari konter pompa bensin, dapat membuktikan bahwa efektivitasnya sangat bervariasi dari produk ke produk. efektivitas isolat cbd mencapai puncaknya pada dosis sedang dan umumnya kurang praktis dibandingkan produk spektrum penuh yang terbuat dari seluruh tanaman dengan seluruh rangkaian kanabinoid, termasuk kadar rendah thc dan terpen yang tetap utuh.",
+            "penelitian menunjukkan bahwa produk yang diformulasikan dari seluruh tanaman jauh lebih efektif, sehingga anda dapat mengonsumsi dosis lebih kecil dibandingkan dengan isolat untuk mendapatkan efek yang serupa, jika tidak lebih kuat. mintalah kepada budtender anda cokelat, permen karet, dan topikal cbd spesifik strain yang berspektrum penuh.",
+            "passage: dalam sebuah tweet, koki terkenal raymond blanc mengemukakan bahwa epidemi yang kini dinyatakan sebagai pandemi global oleh organisasi kesehatan dunia (who) memberikan kesempatan bagi kita untuk terhubung kembali, menciptakan kembali, dan mengembangkan makanan kita. para penggemar hemp, sebuah tanaman yang berhubungan dengan nilai-nilai asal dan keterhubungan dengan alam, berpendapat lebih jauh. rebekka shaman, ketua british hemp alliance yang melobi untuk mempromosikan industri hemp di inggris, meyakini bahwa penjualan cbd, bahan yang diekstrak dari hemp, bisa meningkat karena orang-orang tertarik pada kualitasnya yang dapat meningkatkan sistem kekebalan tubuh. di eropa, cbd diklasifikasikan sebagai makanan baru dan oleh karena itu memerlukan otorisasi sebelum dipasarkan. badan keamanan pangan eropa (efsa) belum menyetujui bahan cbd apapun, namun produk cbd tetap muncul di pasaran.",
+            "badan keamanan pangan eropa (efsa) belum menyetujui bahan cbd apapun, namun produk cbd tetap muncul di pasaran. di inggris, misalnya, otoritas standar pangan telah menyatakan bahwa produsen perlu mengajukan permohonan izin makanan baru sebelum tahun 2021. sementara itu, para petani di inggris dapat memanen biji hemp yang digunakan dalam suplemen makanan, tetapi tidak dapat mengambil minyak dari bunga tempat cbd ditemukan dalam konsentrasi tinggi. produk cbd di inggris dibuat dengan minyak yang diimpor, meskipun biji hemp sangat bergizi dan bermanfaat untuk kesehatan. menurut data dari usda, biji tersebut merupakan sumber protein lengkap yang menyediakan semua sembilan asam amino esensial, serta sumber asam lemak esensial seperti asam alfa-linolenat omega-3, dan juga vitamin e, magnesium, fosfor, dan kalium. shaman mengklaim bahwa cbd memiliki potensi yang lebih baik dalam meningkatkan kekebalan tubuh.",
+            "shaman mengklaim bahwa cbd memiliki potensi yang lebih baik dalam meningkatkan kekebalan tubuh. oleh karena itu, lanskap regulasi saat ini dianggap sangat aneh di saat kita perlu meningkatkan sistem kekebalan tubuh lebih dari sebelumnya. ia menambahkan bahwa lanskap regulasi yang ada tidak lagi memenuhi kebutuhan kehidupan abad ke-21, di mana kita paling membutuhkannya, karena sistem kekebalan kita sangat terganggu dan kita tidak dapat memanfaatkan kekuatan tanaman hemp karena dianggap sebagai zat terkontrol. anggota komunitas cbd lainnya berusaha menjauhkan diri dari saran bahwa cbd dapat diuntungkan oleh pandemi covid-19. dr.",
+            "anggota komunitas cbd lainnya berusaha menjauhkan diri dari saran bahwa cbd dapat diuntungkan oleh pandemi covid-19. dr. andy yates, kepala ilmiah di asosiasi untuk industri kanabinoid, sebuah badan industri baru yang berkomitmen untuk mempromosikan pasar cbd yang aman, legal, dan teratur di inggris, menyatakan bahwa saat ini tidak ada bukti bahwa cbd dapat berperan dalam mengubah jalannya penyakit coronavirus covid-19 dan menyerukan industri cbd untuk tidak membuat klaim apapun, sehalus apapun, bahwa cbd memiliki efek tersebut. mark driscoll, pendiri konsultan keberlanjutan tasting the future, sepakat bahwa ada perhatian yang meningkat terhadap hemp karena kredensial kesehatan dan keberlanjutannya. ia berpendapat bahwa saat ini kesehatan berada di benak banyak orang. namun, henry braham, pendiri good hemp yang berbasis di inggris, tidak yakin bahwa pandemi coronavirus akan menguntungkannya.",
+            "ia berpendapat bahwa saat ini kesehatan berada di benak banyak orang. namun, henry braham, pendiri good hemp yang berbasis di inggris, tidak yakin bahwa pandemi coronavirus akan menguntungkannya. menurutnya, makanan manis akan tetap menjadi pilihan saat krisis, dan selama masa resesi, orang cenderung beralih ke makanan yang manis dan nyaman. clare thornton-wood, ahli gizi terdaftar dan juru bicara asosiasi ahli gizi inggris, menyarankan bahwa produk kesehatan usus mungkin lebih siap untuk mendapatkan perhatian di masa ini. ia mencatat bahwa sebagian besar sistem kekebalan tubuh berada di usus, dan menjaga kesehatan usus dapat meningkatkan kekebalan. namun, ia mengingatkan agar berhati-hati terhadap mitos, teori konspirasi, dan klaim yang tidak berdasar yang beredar di media sosial.",
+            "namun, ia mengingatkan agar berhati-hati terhadap mitos, teori konspirasi, dan klaim yang tidak berdasar yang beredar di media sosial. menurut harvard health publishing, klaim palsu yang beredar untuk melawan coronavirus termasuk penggunaan minyak oregano, vitamin c dan d, serta menghindari minuman dingin, milkshake, es krim, dan makanan pedas. pesan intinya adalah memiliki pola makan yang bervariasi dengan banyak buah dan sayuran segar serta serat larut adalah cara terbaik untuk meningkatkan kekebalan tubuh.",
+            "passage: cannabidiol (cbd) telah mendapatkan reputasi sebagai obat yang serba guna. sifat antioksidan, antiinflamasi, dan analgesiknya telah membuat cannabinoid ini, serta tanaman ganja, sering direkomendasikan sebagai pengobatan untuk berbagai penyakit, mulai dari nyeri kronis hingga kecemasan. tidak mengherankan jika, seiring penyebaran virus corona di seluruh dunia, informasi keliru mengenai cbd juga muncul. salah satu merek cbd yang tidak terlisensi di kanada mengklaim dapat membantu melawan virus corona, sementara penjual cbd di idaho menghapus pesan dari situs e-commerce mereka yang menyebutkan virus corona setelah mendapatkan peringatan dari regulator federal as. bukti klinis untuk cbd sebagai antivirus cukup terbatas. meskipun ada beberapa studi praklinis yang menunjukkan cannabinoid ini bisa berguna dalam pengobatan hepatitis virus c dan sarkoma kaposi, tidak ada bukti bahwa senyawa ini bisa membantu dalam mengatasi covid-19.",
+            "beberapa pakar percaya bahwa produk cbd mungkin mengalami peningkatan penjualan saat ini karena mereka yang akrab dengan produk tersebut menyertakannya dalam belanja untuk persediaan selama masa isolasi diri. dengan covid-19 yang menyebabkan gejala mirip pneumonia, seperti demam, ada logika di balik ide bahwa cbd bisa bermanfaat, terutama karena efek antiinflamasi cbd cukup terdokumentasi. obat antiinflamasi nonsteroid (nsaid) sering direkomendasikan untuk mengelola demam serta nyeri terkait. cbd yang diberikan secara oral juga telah terbukti meningkatkan kondisi pasien dengan beberapa gangguan autoimun, memberikan dukungan pada ide bahwa cbd dapat memberikan dorongan pada fungsi sistem kekebalan tubuh. pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi.",
+            "pada bulan maret tahun ini, muncul beberapa klaim bahwa obat pereda nyeri antiinflamasi, seperti ibuprofen, dapat memperburuk kasus covid-19. namun, kekhawatiran ini sebagian besar telah diatasi. komisi obat manusia inggris telah mengonfirmasi bahwa tidak ada bukti jelas yang menunjukkan bahwa penggunaan ibuprofen untuk mengobati gejala seperti suhu tinggi dapat memperburuk covid-19. namun, penting untuk diakui bahwa saat ini tidak ada penelitian ilmiah atau bukti klinis yang menunjukkan bahwa cbd dapat efektif dalam mengelola gejala spesifik dari covid-19. saat ini, tidak ada bukti yang menunjukkan bahwa cbd bisa berperan dalam mengubah jalannya penyakit virus corona. dr. andy yates, pemimpin sains di asosiasi industri cannabinoid, menegaskan untuk menghindari saran sekecil apa pun bahwa cbd dapat membantu. minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal.",
+            "minggu lalu, salah satu penjual cbd di idaho menghapus pesan di situs e-commerce mereka yang menyebutkan covid-19 setelah mendapat peringatan dari regulator federal. dalam hal ini, fda as mengeluarkan surat peringatan resmi meminta agar informasi menyesatkan tersebut dihapus. komisioner fda, stephen hahn, menyatakan bahwa agensi akan secara agresif memantau dan mengejar bisnis yang dinilai membahayakan kesehatan masyarakat. menurut yates, industri perlu menunjukkan kepemimpinan dan moral yang kuat serta melakukan hal yang benar. jika perusahaan tertarik untuk meneliti potensi efek antiinflamasi atau efek lainnya dari cbd dalam kaitannya dengan covid-19 atau penyakit lain, maka mereka perlu berinvestasi dalam penelitian yang tepat untuk menghasilkan data dan mempublikasikannya di jurnal ilmiah atau klinis yang peer-reviewed.",
+            "artikel ini diperbarui pada 23 november 2020 untuk menyertakan saran yang direvisi tentang penggunaan obat pereda nyeri antiinflamasi dalam mengobati gejala virus corona."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 1868,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "original_id": 1868
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "original_id": 1868,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 1868
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 1868
+            },
+            {
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868,
+                "chunk_id": 5,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 1868,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 6
+            },
+            {
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868,
+                "evidence_id": 3,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 1868,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868,
+                "evidence_id": 3
+            },
+            {
+                "original_id": 1868,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868,
+                "chunk_id": 5
+            },
+            {
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "chunk_id": 6,
+                "original_id": 1868,
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 4,
+                "original_id": 1868,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 1868,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 1868,
+                "evidence_id": 4,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "evidence_id": 4,
+                "original_id": 1868,
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 5,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "1868_picture2.jpg"
+                ],
+                "original_id": 1868
+            }
+        ]
+    },
+    "reasoning": null
+}

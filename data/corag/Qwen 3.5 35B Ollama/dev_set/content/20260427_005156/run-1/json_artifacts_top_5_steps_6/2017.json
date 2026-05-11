@@ -1,0 +1,173 @@
+{
+    "id": 2017,
+    "date": "2020-01-02",
+    "true_label": "Impostor Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam\n\nKonten Klaim: nan",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang memuat artikel berita dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul besar \"Nama Muhammad dan Ali Dilarang Terbang, Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\" dan disertai stiker peringatan \"TURN BACK HOAX\" dari MAFINDO.",
+    "step_count": 1,
+    "followUpNeededList": [
+        false
+    ],
+    "explanation": "Klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali terbang telah dibantah secara resmi oleh Direktorat Jenderal Imigrasi sebagai hoaks, karena sistem autogate tidak didesain untuk menolak nama tertentu, sehingga bukti yang tersedia secara langsung menyangkal fakta inti klaim tersebut.",
+    "QA_pairs": [
+        {
+            "question": "Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?",
+            "answer": "Tidak, kebijakan imigrasi Indonesia tidak melarang penumpang bernama Muhammad dan Ali untuk terbang; klaim tersebut adalah hoaks tahun 2015 yang telah dibantah oleh Direktorat Jenderal Imigrasi karena sistem autogate tidak didesain untuk menolak nama tertentu."
+        }
+    ],
+    "retrieved_original_ids": [
+        [
+            16,
+            2017
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 2017,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2017_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari situs web Republika.co.id yang diterbitkan pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Judul artikel tersebut menyatakan \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\", sementara teks pembuka mengonfirmasi bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama tersebut saat mendaftar autogate di Bandara Soekarno Hatta. Gambar ilustrasi di dalam artikel menampilkan suasana pelayanan di salah satu kantor imigrasi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 16,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/16_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Judul artikel yang tertera adalah \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\", dan gambar utama menampilkan logo \"Royal Oman Police\" beserta teks Arab di bawahnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 9 oktober 2018, kementerian luar negeri (kemenlu) mengklarifikasi isu mengenai pelarangan anak habieb rizieq untuk masuk ke yaman. dilansir dari detikcom, vivacoid, wartaekonomi, merdekacom, dan okezonecom, direktur perlindungan wni kemenlu, muhammad iqbal, mengatakan bahwa larangan bagi warga negara asing untuk keluar atau masuk perbatasan oman dari dan ke yaman sudah dikeluarkan oleh pemerintah oman sejak mei 2018. semua warga negara asing dilarang menyeberang perbatasan, dan yang melarang mereka adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, kata iqbal. menurut iqbal, alasan pelarangan dari oman adalah karena pertimbangan keamanan nasional oman, mengingat yaman tengah dikecamuk perang. iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015. bahkan, wakil menteri luar negeri (wamenlu) langsung mendatangi pesantren-pesantren. ada yang memahami dan mengikuti, lalu berpindah ke negara tujuan belajar lain, tetapi banyak juga yang tidak mempedulikan, ujarnya. iqbal membenarkan bahwa ada 200 orang wni yang terdiri dari mahasiswa dan santri yang tidak bisa menyeberang ke yaman. \"benar, ada sekitar 200 pelajar. kami tidak tahu satu per satu siapa mereka. mereka kesulitan menyeberang,\" kata iqbal. ia juga menjelaskan bahwa karena pelarangan ini adalah kebijakan kesultanan oman, maka hanya mereka yang bisa merumuskan toleransi atas kebijakan itu. jadi, pelarangan ini bukan dilakukan oleh pihak pemerintah indonesia; kbri sama sekali tidak punya wewenang melarang, tutur iqbal."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 16,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/16_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Judul artikel yang tertera adalah \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\", dan gambar utama menampilkan logo \"Royal Oman Police\" beserta teks Arab di bawahnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: putri habib rizieq syihab, syarifah najwa rizieq syihab, bersama 200 mahasiswa indonesia, dilaporkan oleh fpi tengah dihadang di oman saat hendak menyeberang ke yaman. direktur perlindungan wni kementerian luar negeri, muhammad iqbal, mengatakan bahwa oman tidak memperbolehkan warga negara asing (wna) di wilayahnya untuk menyeberang ke yaman. semua wna dilarang, dan yang melarang mereka menyeberang perbatasan adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, ujarnya di jakarta, senin, 8 oktober 2018. larangan menyeberang ke yaman dari pemerintah oman ini sudah disosialisasikan sejak lima bulan lalu. alasan larangan dari oman adalah karena pertimbangan keamanan nasional, mengingat oman sedang dikecamuk perang. bahkan, pemerintah indonesia menyampaikan larangan dari oman ini lewat situs safe travel."
+                    }
+                ]
+            }
+        ]
+    ],
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n\n    <claim>\n    Klaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang memuat artikel berita dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul besar \"Nama Muhammad dan Ali Dilarang Terbang, Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\" dan disertai stiker peringatan \"TURN BACK HOAX\" dari MAFINDO.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2020-01-02\n\n    </date_info>\n\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    Question:",
+            "response": "Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nQuestion: Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar artikel berita dari situs web Republika.co.id yang diterbitkan pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Judul artikel tersebut menyatakan \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\", sementara teks pembuka mengonfirmasi bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama tersebut saat mendaftar autogate di Bandara Soekarno Hatta. Gambar ilustrasi di dalam artikel menampilkan suasana pelayanan di salah satu kantor imigrasi.\n  <text_chunks>\n    <chunk id='1.1'>passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam.</chunk>\n    <chunk id='1.2'>ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Judul artikel yang tertera adalah \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\", dan gambar utama menampilkan logo \"Royal Oman Police\" beserta teks Arab di bawahnya.\n  <text_chunks>\n    <chunk id='2.1'>passage: pada 9 oktober 2018, kementerian luar negeri (kemenlu) mengklarifikasi isu mengenai pelarangan anak habieb rizieq untuk masuk ke yaman. dilansir dari detikcom, vivacoid, wartaekonomi, merdekacom, dan okezonecom, direktur perlindungan wni kemenlu, muhammad iqbal, mengatakan bahwa larangan bagi warga negara asing untuk keluar atau masuk perbatasan oman dari dan ke yaman sudah dikeluarkan oleh pemerintah oman sejak mei 2018. semua warga negara asing dilarang menyeberang perbatasan, dan yang melarang mereka adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, kata iqbal. menurut iqbal, alasan pelarangan dari oman adalah karena pertimbangan keamanan nasional oman, mengingat yaman tengah dikecamuk perang. iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015.</chunk>\n    <chunk id='2.2'>iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015. bahkan, wakil menteri luar negeri (wamenlu) langsung mendatangi pesantren-pesantren. ada yang memahami dan mengikuti, lalu berpindah ke negara tujuan belajar lain, tetapi banyak juga yang tidak mempedulikan, ujarnya. iqbal membenarkan bahwa ada 200 orang wni yang terdiri dari mahasiswa dan santri yang tidak bisa menyeberang ke yaman. \"benar, ada sekitar 200 pelajar. kami tidak tahu satu per satu siapa mereka. mereka kesulitan menyeberang,\" kata iqbal. ia juga menjelaskan bahwa karena pelarangan ini adalah kebijakan kesultanan oman, maka hanya mereka yang bisa merumuskan toleransi atas kebijakan itu. jadi, pelarangan ini bukan dilakukan oleh pihak pemerintah indonesia; kbri sama sekali tidak punya wewenang melarang, tutur iqbal.</chunk>\n  </text_chunks>\n</evidence>\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Judul artikel yang tertera adalah \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\", dan gambar utama menampilkan logo \"Royal Oman Police\" beserta teks Arab di bawahnya.\n  <text_chunks>\n    <chunk id='3.1'>passage: putri habib rizieq syihab, syarifah najwa rizieq syihab, bersama 200 mahasiswa indonesia, dilaporkan oleh fpi tengah dihadang di oman saat hendak menyeberang ke yaman. direktur perlindungan wni kementerian luar negeri, muhammad iqbal, mengatakan bahwa oman tidak memperbolehkan warga negara asing (wna) di wilayahnya untuk menyeberang ke yaman. semua wna dilarang, dan yang melarang mereka menyeberang perbatasan adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, ujarnya di jakarta, senin, 8 oktober 2018. larangan menyeberang ke yaman dari pemerintah oman ini sudah disosialisasikan sejak lima bulan lalu. alasan larangan dari oman adalah karena pertimbangan keamanan nasional, mengingat oman sedang dikecamuk perang. bahkan, pemerintah indonesia menyampaikan larangan dari oman ini lewat situs safe travel.</chunk>\n  </text_chunks>\n</evidence>\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Do not talk about what is available as evidence. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n5. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n6. Answer in Indonesian. Be concise. Answers in 1-2 sentences.\n\nAnswer:",
+            "response": "Tidak, kebijakan imigrasi Indonesia tidak melarang penumpang bernama Muhammad dan Ali untuk terbang; klaim tersebut adalah hoaks tahun 2015 yang telah dibantah oleh Direktorat Jenderal Imigrasi karena sistem autogate tidak didesain untuk menolak nama tertentu."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    <claim>\n    Klaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam\n\nKonten Klaim: nan\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang memuat artikel berita dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul besar \"Nama Muhammad dan Ali Dilarang Terbang, Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\" dan disertai stiker peringatan \"TURN BACK HOAX\" dari MAFINDO.\n    </visual_context>\n\n    <qa_pairs>\n    [('Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?', 'Tidak, kebijakan imigrasi Indonesia tidak melarang penumpang bernama Muhammad dan Ali untuk terbang; klaim tersebut adalah hoaks tahun 2015 yang telah dibantah oleh Direktorat Jenderal Imigrasi karena sistem autogate tidak didesain untuk menolak nama tertentu.')]\n    </qa_pairs>\n\n    Based on the question-answer pairs above, do you have sufficient information to make a verdict on the claim?\n\n    Respond in JSON with a single field:\n    {\"needs_more_info\": false} if you have enough information and can make a verdict right now.\n    {\"needs_more_info\": true} if you are missing details and need to ask more follow-up questions.",
+            "response": "False"
+        },
+        {
+            "step": "final",
+            "type": "predict_veracity",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\nKlaim dibuat sebelum tanggal: 2020-01-02\n\n\n<claim>\nKlaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam\n\nKonten Klaim: nan\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan media sosial yang memuat artikel berita dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul besar \"Nama Muhammad dan Ali Dilarang Terbang, Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\" dan disertai stiker peringatan \"TURN BACK HOAX\" dari MAFINDO.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang?\nAnswer 1: Tidak, kebijakan imigrasi Indonesia tidak melarang penumpang bernama Muhammad dan Ali untuk terbang; klaim tersebut adalah hoaks tahun 2015 yang telah dibantah oleh Direktorat Jenderal Imigrasi karena sistem autogate tidak didesain untuk menolak nama tertentu.\n</evidence>\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali terbang telah dibantah secara resmi oleh Direktorat Jenderal Imigrasi sebagai hoaks, karena sistem autogate tidak didesain untuk menolak nama tertentu, sehingga bukti yang tersedia secara langsung menyangkal fakta inti klaim tersebut."
+            }
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "e13f6ade-c866-45a7-ab84-ddbef49182c1",
+            "c9504c79-1c59-46b7-bc0d-861e55091e09",
+            "cf7707bd-89ad-4f94-bd86-cccd2730eb06",
+            "99d486a6-0fe4-4005-bf09-1e35c1b3548c",
+            "d968a414-36e6-4a59-938a-641e87151a0f"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam.",
+            "ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian.",
+            "pada jumat, 20 maret 2015, kepala biro humas ditjen imigrasi kemenkumham, heriyanto, menyebutkan bahwa semua orang tidak akan dipersulit sepanjang mereka telah membawa kelengkapan dokumen yang berlaku dan sah secara hukum. mengenai kasus yang terjadi di bandara soekarno-hatta beberapa waktu lalu, heriyanto menjelaskan bahwa itu merupakan prosedur standar untuk pemeriksaan dalam registrasi. ada nama-nama yang threshold-nya tinggi sehingga mungkin mengalami keterlambatan, namun nama siapapun bisa digunakan asal tidak masuk dalam daftar pencarian. jelas heriyanto, nama-nama yang masuk dalam daftar pencarian berasal dari pusat data keimigrasian yang bersumber dari berbagai instansi berkepentingan, termasuk kepolisian, kementerian keuangan, dan komisi pemberantasan korupsi (kpk). berikut penjelasan lengkap mengenai autogate: 1.",
+            "berikut penjelasan lengkap mengenai autogate: 1. autogate merupakan perangkat yang dirancang untuk melaksanakan perekaman data perlintasan di tempat pemeriksaan imigrasi bagi wni pemegang paspor ri elektronik dan paspor ri non-elektronik. 2. untuk dapat menggunakan fasilitas autogate, pemegang paspor ri non-elektronik harus melakukan proses pendaftaran di tpi yang dalam pelaksanaannya akan dibantu dan dipandu oleh petugas imigrasi. saat ini, direktorat jenderal imigrasi sedang mengembangkan sistem yang memungkinkan pemegang paspor ri non-elektronik menggunakan fasilitas autogate tanpa harus melakukan proses pendaftaran. 3. dalam proses pendaftaran di autogate, akan dilakukan proses verifikasi data pemegang paspor secara real-time ke pusat data keimigrasian terhadap data kepemilikan paspor, data pencegahan dan penangkalan, serta data keimigrasian lainnya. 4.",
+            "4. proses verifikasi data membutuhkan waktu, khususnya untuk nama yang oleh sistem ditemukan adanya kemiripan atau kesesuaian yang memenuhi tingkat kemiripan yang telah ditentukan dengan data pencegahan dan penangkalan maupun data keimigrasian yang telah diinput sebelumnya. 5. sistem dalam autogate tidak didesain untuk mengakomodir secara khusus penolakan terhadap nama-nama yang mengandung kata muhammad atau ali. yang terjadi adalah sistem akan menampilkan hasil proses verifikasi data yang terindikasi memiliki tingkat kemiripan dan atau kesesuaian yang sangat tinggi terhadap data pencegahan dan penangkalan maupun data keimigrasian yang telah diinput sebelumnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "original_id": 2017
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "original_id": 2017,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 2017,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 2017,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 2017,
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ]
+            }
+        ]
+    },
+    "reasoning": null
+}
