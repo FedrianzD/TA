@@ -172,7 +172,8 @@ async def corag(
     top_k: int = 5,
     date_info: str = "",
     no_of_steps: int = 3,
-) -> list:
+    disable_early_stopping: bool = False,
+) -> tuple:
     """
     Chain of RAG (CoRAG) – Algorithm 1.
  
@@ -248,17 +249,21 @@ async def corag(
             "evidences": evidences
         })
  
-        followUpNeeded, followup_check_prompt = await followup_needed(text_claim, claim_image_caption, QAPairs)
-        followUpNeededList.append(followUpNeeded)
+        followUpNeeded_LLM, followup_check_prompt = await followup_needed(text_claim, claim_image_caption, QAPairs)
+        followUpNeededList.append(followUpNeeded_LLM)
         llm_logs.append({
             "step": counter + 1,
             "type": "followup_needed",
             "prompt": followup_check_prompt,
-            "response": str(followUpNeeded)
+            "response": str(followUpNeeded_LLM)
         })
 
+        if disable_early_stopping:
+            actual_followUpNeeded = True # Force it to keep going
+        else:
+            actual_followUpNeeded = followUpNeeded_LLM
  
-        if followUpNeeded:
+        if actual_followUpNeeded and (counter + 1 < no_of_steps):
             Question, followup_question_prompt = await FollowupQuestion(text_claim, claim_image_caption, QAPairs)
             llm_logs.append({
                 "step": counter + 1,
@@ -300,14 +305,25 @@ async def predict_veracity(text_claim: str, claim_image_caption: str, corag_step
  
     return await veracity_llm.ainvoke(prompt, row_id=row_id), prompt
 
-async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
-    if is_content:
-        text_claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
+async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, DISABLE_EARLY_STOPPING=False):
+    # 1. Safely Handle Title and Content
+    title = getattr(row, "title", "")
+    content = getattr(row, "content", None)
+    
+    text_claim = f"Klaim Teks: {title}"
+    if is_content and pd.notna(content):
+        content_str = str(content).strip()
+        if content_str and content_str.lower() != "nan":
+            text_claim += f"\n\nKonten Klaim: {content_str}"
+            
+    # 2. Safely Handle Date
+    raw_date = getattr(row, "date", None)
+    if pd.notna(raw_date) and str(raw_date).strip() and str(raw_date).lower() != "nan":
+        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}\n"
     else:
-        text_claim = f"Klaim Teks: {row.title}"
-    date = str(row.date)
-    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
+        date_info = ""
 
+    # 3. Handle Visuals
     claim_image_path = resolve_image_path(getattr(row, "picture1_path", None), "picture-1")
     claim_visual_section = ""
     
@@ -316,10 +332,12 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
         if caption:
             claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
     
+    # 4. Fetch Gold Evidence safely using int casting
     gold_evidence = vector_store.get(
         where={"original_id": int(row.id)}
     )
 
+    # 5. Execute CoRAG
     steps, all_evidences, followUpNeededList, llm_logs = await corag(
         text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
@@ -328,6 +346,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
         no_of_steps=NO_OF_STEPS,
     )
 
+    # 6. Final Veracity Prediction
     final_result, veracity_prompt = await predict_veracity(
         text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
@@ -347,9 +366,10 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
         }
     })
 
+    # 7. Package Results
     result_row = {
         "id":                  row.id,
-        "date":                getattr(row, "date", None),
+        "date":                raw_date,
         "true_label":          getattr(row, "label", None),
         "binary_label":        getattr(row, "binary_label", None),
         "pred_label":          final_result['parsed'].label,
@@ -359,7 +379,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
         "step_count":          len(steps),
         "evidences":           json.dumps([step.get("evidences", []) for step in steps], ensure_ascii=False),
         "retrieved_original_ids":        json.dumps([step.get("original_ids", []) for step in steps], ensure_ascii=False),
-        "reasoning":           final_result['reasoning'],
+        "reasoning":           final_result.get('reasoning', ''),
         "explanation":         final_result['parsed'].explanation,
     }
 
@@ -390,34 +410,44 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False):
 async def main():
     parser = argparse.ArgumentParser(description="Run CoRAG pipeline.")
     parser.add_argument("--run_id", type=int, default=1, help="Trial run number")
-    parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
     parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
     parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
+    
+    # --- NEW ABLATION ARGUMENTS ---
+    parser.add_argument("--no_of_steps", type=int, default=6, help="Maximum number of QA iterations")
+    parser.add_argument("--disable_early_stopping", action="store_true", help="Force loop to run exactly no_of_steps times")
     args = parser.parse_args()
 
+    NO_OF_STEPS = args.no_of_steps
+    DISABLE_EARLY_STOPPING = args.disable_early_stopping
     TOP_K = 5
-    NO_OF_STEPS = 6
     BATCH_SIZE = 4
     INPUT_CSV  = args.data
     MAX_RETRIES = 3
     is_content = args.is_content.lower() == "true"
     dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
     safe_model_name = args.model_name.replace("/", "-")
-    base_folder = "content" if is_content else "no_content"
-    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/{base_folder}/{args.batch_timestamp}/run-{args.run_id}"
+    
+    # Folder structure simplified: purely run-based
+    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/run-{args.run_id}"
     os.makedirs(FOLDER, exist_ok=True)
     
     OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
     ARTIFACTS_DIR = f"{FOLDER}/json_artifacts_top_{TOP_K}_steps_{NO_OF_STEPS}"
+    os.makedirs(ARTIFACTS_DIR, exist_ok=True)
     LIMIT = None
 
     df = pd.read_csv(INPUT_CSV)
     # df = df[df["id"].isin([240, 324, 14])]
 
-    if os.path.exists(OUTPUT_CSV):
-        done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
-        print(f"[Resume] Found {len(done_ids)} already-processed rows. Skipping them.")
+    # Resume Logic (Handle Empty File Error safely)
+    if os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0:
+        try:
+            done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
+            print(f"[Resume] Found {len(done_ids)} already-processed rows. Skipping them.")
+        except Exception:
+            done_ids = set()
     else:
         done_ids = set()
 
@@ -438,7 +468,7 @@ async def main():
 
         while current_batch and attempts < MAX_RETRIES:
             tasks = [
-                process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content)
+                process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content, DISABLE_EARLY_STOPPING)
                 for row in current_batch
             ]
             results = await asyncio.gather(*tasks, return_exceptions=True)
