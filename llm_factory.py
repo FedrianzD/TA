@@ -27,12 +27,12 @@ OLLAMA_PORT = 11435
 
 # --- SHARED SCHEMAS ---
 class VerificationResult(BaseModel):
-    label: Literal["Supported", "Refuted", "Not Enough Information"] = Field(
-        description="The final verdict based on the evidence."
-    )
     explanation: str = Field(
         description="A short, direct explanation of the verdict.",
         validation_alias=AliasChoices('explanation', 'description')
+    )
+    label: Literal["Supported", "Refuted", "Not Enough Information"] = Field(
+        description="The final verdict based on the evidence."
     )
 
 class InformationCheckResult(BaseModel):
