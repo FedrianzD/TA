@@ -409,7 +409,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
 
 async def main():
     parser = argparse.ArgumentParser(description="Run CoRAG pipeline.")
-    parser.add_argument("--run_id", type=int, default=1, help="Trial run number")
+    parser.add_argument("--run_name", type=str, default="run-1", help="Name of the trial run")
     parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
     parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
@@ -430,7 +430,7 @@ async def main():
     safe_model_name = args.model_name.replace("/", "-")
     
     # Folder structure simplified: purely run-based
-    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/run-{args.run_id}"
+    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/{args.run_name}"
     os.makedirs(FOLDER, exist_ok=True)
     
     OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
