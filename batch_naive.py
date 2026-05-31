@@ -219,8 +219,7 @@ async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=
 async def main():
     # 1. Parse Arguments
     parser = argparse.ArgumentParser(description="Run Naive RAG pipeline.")
-    parser.add_argument("--run_id", type=int, default=1, help="Trial run number")
-    parser.add_argument("--batch_timestamp", type=str, required=True, help="Shared timestamp for the experiment batch")
+    parser.add_argument("--run_name", type=str, default="run-1", help="Name of the trial run")
     parser.add_argument("--model_name", type=str, default="default-model", help="Name of the model being evaluated")
     parser.add_argument("--is_content", type=str, default="False", help="Whether to use content in the claim")
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
@@ -234,14 +233,14 @@ async def main():
     MAX_RETRIES = 3
 
     # 2. Update Folder Structure
-    is_content = args.is_content.lower() == "true"
     dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
     safe_model_name = args.model_name.replace("/", "-")
-    base_folder = "content" if is_content else "no_content"
-    FOLDER = f"data/naive/{safe_model_name}/{dataset_name}/{base_folder}/{args.batch_timestamp}/run-{args.run_id}"
+    
+    FOLDER = f"data/naive/{safe_model_name}/{dataset_name}/{args.run_name}"
     os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
+    is_content = args.is_content.lower() == "true"
 
     for scenario_num in SCENARIOS:
         # 3. Streamlined output paths (No need for timestamp in filename anymore)
