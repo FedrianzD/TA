@@ -197,8 +197,6 @@ async def corag(
     counter = 0
     followUpNeeded = True
     followUpNeededList = []
-    seen_chunk_keys = set()   # (original_id, evidence_id, chunk_id)
-    all_evidences = []  
     llm_logs = [
         {
             "step": 0,
@@ -217,29 +215,6 @@ async def corag(
             "prompt": vectorqa_prompt,
             "response": Answer
         })
-
-        # Deduplicate evidence chunks across steps
-        for ev in evidences:
-            orig_id = ev["original_id"]
-            ev_id = ev["evidence_id"]
-            fresh_chunks = []
- 
-            for chunk in ev.get("chunks", []):
-                key = (orig_id, ev_id, chunk["chunk_id"])
-                if key not in seen_chunk_keys:
-                    seen_chunk_keys.add(key)
-                    fresh_chunks.append(chunk)
- 
-            if fresh_chunks:
-                existing = next(
-                    (e for e in all_evidences
-                     if e["original_id"] == orig_id and e["evidence_id"] == ev_id),
-                    None
-                )
-                if existing:
-                    existing["chunks"].extend(fresh_chunks)
-                else:
-                    all_evidences.append({**ev, "chunks": fresh_chunks})
 
         QAPairs.append((Question, Answer))
         steps.append({
@@ -274,9 +249,9 @@ async def corag(
  
         counter += 1
  
-    return steps, all_evidences, followUpNeededList, llm_logs
+    return steps, followUpNeededList, llm_logs
 
-async def predict_veracity(text_claim: str, claim_image_caption: str, corag_steps: list, all_evidences: list, date_info: str = "", row_id: str = "Unknown"):
+async def predict_veracity(text_claim: str, claim_image_caption: str, corag_steps: list, date_info: str = "", row_id: str = "Unknown"):
     """
     Formats the CoRAG QA history and raw deduplicated evidence, then calls the Veracity LLM.
     Returns 
@@ -289,17 +264,10 @@ async def predict_veracity(text_claim: str, claim_image_caption: str, corag_step
         evidence_pairs += f"Question {idx}: {step['question']}\n"
         evidence_pairs += f"Answer {idx}: {step['answer']}\n\n"
  
-    # Raw deduplicated evidence as ground truth
-    raw_evidences = ""
-    for ev in all_evidences:
-        for chunk in ev.get("chunks", []):
-            raw_evidences += f"- {chunk['text']}\n"
- 
     prompt = get_veracity_prompt_robust(
         text_claim=text_claim,
         claim_image_caption=claim_image_caption,
         evidences=evidence_pairs.strip(),
-        raw_evidences=raw_evidences.strip(),
         date_info=date_info
     )
  
@@ -338,7 +306,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
     )
 
     # 5. Execute CoRAG
-    steps, all_evidences, followUpNeededList, llm_logs = await corag(
+    steps, followUpNeededList, llm_logs = await corag(
         text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
         top_k=TOP_K,
@@ -351,7 +319,6 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         text_claim=text_claim,
         claim_image_caption=claim_visual_section.strip(),
         corag_steps=steps,
-        all_evidences=all_evidences,
         date_info=date_info,
         row_id=str(row.id)
     )

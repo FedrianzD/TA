@@ -81,7 +81,7 @@ def get_followup_query_prompt(text_claim, claim_image_caption, answers_list):
 
     Question:"""
 
-def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, raw_evidences, date_info=""):
+def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_info=""):
         # prompt = (
     #     "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n"
     #     f"{date_info}"
