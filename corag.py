@@ -346,7 +346,6 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         "step_count":          len(steps),
         "evidences":           json.dumps([step.get("evidences", []) for step in steps], ensure_ascii=False),
         "retrieved_original_ids":        json.dumps([step.get("original_ids", []) for step in steps], ensure_ascii=False),
-        "reasoning":           final_result.get('reasoning', ''),
         "explanation":         final_result['parsed'].explanation,
     }
 
@@ -366,7 +365,6 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         "evidences":           [step.get("evidences", []) for step in steps],
         "llm_logs":            llm_logs,
         "gold_evidence":       gold_evidence,
-        "reasoning":           result_row["reasoning"],
     }
 
     save_row_artifacts(output_dir=ARTIFACTS_DIR, row_id=row.id, result_row=artifact)
