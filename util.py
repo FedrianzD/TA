@@ -214,35 +214,28 @@ def get_scenario_config(scenario: int) -> dict:
     """Returns the config for Claim Cap, Retrieval, and Evidence Cap Context."""
     config = {
         "use_claim_cap": False,
-        "retrieval_mode": "text_only",  # 'text_only' or 'multimodal'
-        "ev_cap_context": "off"         # 'off', 'text_only', or 'rich'
+        "retrieval_mode": "text_only",  # 'text_only', 'multimodal', or 'parallel'
+        "ev_cap_context": "off"         # 'off' or 'text_only'
     }
     
-    if scenario == 8:
-        pass # Pure text baseline (Defaults apply)
-    elif scenario == 5:
+    if scenario == 1:
+        # Pure text baseline
+        pass 
+    elif scenario == 2:
+        # Use claim caption and no evidence caption
         config["use_claim_cap"] = True
-    elif scenario == 6:
-        config["ev_cap_context"] = "text_only"
-    elif scenario == 1:
-        config["use_claim_cap"] = True
-        config["ev_cap_context"] = "text_only"
+        config["ev_cap_context"] = "off"
     elif scenario == 3:
-        config["use_claim_cap"] = True
-        config["ev_cap_context"] = "rich"
-    elif scenario == 9:
+        # Use evidence caption and no claim caption
+        config["use_claim_cap"] = False
+        config["ev_cap_context"] = "text_only"
+    elif scenario == 4:
+        # Multimodal retrieval and ev cap context text only
         config["use_claim_cap"] = True
         config["retrieval_mode"] = "multimodal"
         config["ev_cap_context"] = "text_only"
-    elif scenario == 11:
-        config["use_claim_cap"] = True
-        config["retrieval_mode"] = "multimodal"
-        config["ev_cap_context"] = "rich"
-    elif scenario == 14:
-        config["use_claim_cap"] = True
-        config["retrieval_mode"] = "parallel"
-        config["ev_cap_context"] = "rich"
-    elif scenario == 15:
+    elif scenario == 5:
+        # Paralel and ev cap context text only
         config["use_claim_cap"] = True
         config["retrieval_mode"] = "parallel"
         config["ev_cap_context"] = "text_only"

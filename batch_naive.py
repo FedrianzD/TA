@@ -1,12 +1,9 @@
-from datetime import datetime
 import os
 import json
 from dotenv import load_dotenv
 import pandas as pd
 import asyncio
-from tqdm.auto import tqdm
 from vector_store import vector_store
-# from robust_llm_handler import VeracityLLMHandler, VerificationResult
 from llm_factory import VeracityLLMHandler, VerificationResult
 from prompt_template import get_veracity_prompt_robust
 from util import resolve_image_path, get_scenario_config, save_row_artifacts
@@ -17,20 +14,12 @@ from cache_manager import ImageCacheManager
 load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
 llm = VeracityLLMHandler() 
-# cache_manager = ImageCacheManager(
-#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json",
-#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4.json"
-# )
-# cache_manager = ImageCacheManager(
-#     claim_cache_file="data/claim_caption_cache_gemma4_e4b.json",
-#     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b.json"
-# )
 cache_manager = ImageCacheManager(
     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama.json",
     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama.json"
 )
 
-async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, scenario: int, top_k: int = 5) -> dict:
+async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: str, scenario: int, top_k: int = 5, row_id=None) -> dict:
     config = get_scenario_config(scenario)
 
     # --- RETRIEVAL STRATEGY (Tetap Sync karena vector_store biasanya cepat) ---
@@ -42,19 +31,28 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         
         docs = []
         seen_content = set()
-        for doc_t, doc_i in zip(docs_text, docs_img):
-            if len(docs) >= top_k: 
+
+        # Loop through the full depth of the retrieved items
+        for i in range(max(len(docs_text), len(docs_img))):
+            if len(docs) >= top_k:
                 break
-            if doc_t.page_content not in seen_content:
-                docs.append(doc_t); seen_content.add(doc_t.page_content)
-            if len(docs) >= top_k: 
+                
+            if i < len(docs_text) and docs_text[i].page_content not in seen_content:
+                docs.append(docs_text[i])
+                seen_content.add(docs_text[i].page_content)
+                
+            if len(docs) >= top_k:
                 break
-            if doc_i.page_content not in seen_content:
-                docs.append(doc_i); seen_content.add(doc_i.page_content)
+                
+            if i < len(docs_img) and docs_img[i].page_content not in seen_content:
+                docs.append(docs_img[i])
+                seen_content.add(docs_img[i].page_content)
+
     elif config["retrieval_mode"] == "multimodal":
         search_target = f"{text_claim}\nImage Captioning: {claim_image_caption}".strip()
         query = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{search_target}"
         docs = vector_store.similarity_search(query, k=top_k)
+        
     else:
         query = f"Instruct: Retrieve evidence helpful to verify the claim.\n\nQuery:\n{text_claim}"
         docs = vector_store.similarity_search(query, k=top_k)
@@ -63,7 +61,6 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
     for doc in docs:
         original_id = doc.metadata.get("original_id")
         evidence_id = doc.metadata.get("evidence_id")
-        # Ensure we get the picture list we embedded during ingestion
         pic_paths = doc.metadata.get("picture2_path", []) 
 
         # The Composite Key: Group only if both match
@@ -100,17 +97,15 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
             "chunks": []
         }
 
-        # Start XML Tag
-        # section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
         section_parts = [f"=== BUKTI {evidence_counter} ==="]
 
         # Image Captioning
         if config.get("ev_cap_context") != "off" and pic_paths:
-            pic_path = resolve_image_path(pic_paths, "picture-2") # Handles list or str
+            pic_path = resolve_image_path(pic_paths, "picture-2")
             evidence_json["resolved_image_path"] = pic_path
             
             if pic_path:
-                ev_context = f"{text_claim}\n{claim_image_caption}".strip() if config["ev_cap_context"] == "rich" else text_claim
+                ev_context = text_claim
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
                 
                 if caption:
@@ -119,43 +114,23 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
                     evidence_json["image_caption"] = caption
 
         # Text Chunks
-        # section_parts.append("  <text_chunks>")
         section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
         for chunk_item in chunks_data:
             # We use the internal chunk_id for the sub-index
             display_id = f"{evidence_counter}.{chunk_item['chunk_id']}"
-            # section_parts.append(f"    <chunk id='{display_id}'>{chunk_item['text']}</chunk>")
             section_parts.append(f"[{display_id}] {chunk_item['text']}")
             
             evidence_json["chunks"].append({
                 "chunk_id": display_id,
                 "text_content": chunk_item['text']
             })
-        
-        # section_parts.append("  </text_chunks>")
-        # section_parts.append("</evidence>")
             
         evidence_sections.append("\n".join(section_parts))
         evidence_sections_json.append(evidence_json) 
         evidence_counter += 1
 
     evidence_combined = "\n\n".join(evidence_sections)
-    date_info = f"Klaim dibuat sebelum tanggal: {date}\n" if date else ""
-    # prompt = (
-    #     f"Anda adalah seorang pemeriksa fakta profesional. Tugas Anda adalah memverifikasi klaim dengan membandingkan input klaim terhadap bukti yang tersedia.\n\n"
-    #     f"{date_info}"
-    #     f"--- DATA KLAIM ---\n"
-    #     f"Teks Klaim: {text_claim}\n"
-    #     f"{claim_image_caption}\n\n"
-    #     f"--- DATA BUKTI ---\n"
-    #     f"{evidence_combined}\n\n"
-    #     "--- INSTRUKSI ---\n"
-    #     "1. Jika teks klaim dan deskripsi visual klaim tidak relevan, gunakan label 'Refuted'.\n"
-    #     "2. Jika bukti mendukung klaim, gunakan label 'Supported'. Jika bukti menolak klaim, gunakan label 'Refuted'.\n"
-    #     "3. Jika tidak cukup informasi untuk memverifikasi klaim, gunakan label 'Not Enough Information'.\n"
-    #     "4. Berikan explanation singkat berdasarkan poin-poin bukti yang disediakan. Penjelasan harus mengacu pada bukti yang diberikan.\n"
-    #     "5. Respond ONLY with a JSON object with keys 'label' (one of: Supported, Refuted, Not Enough Information) and 'explanation'."
-    # )
+
     prompt = get_veracity_prompt_robust(
         text_claim=text_claim,
         claim_image_caption=claim_image_caption,
@@ -163,8 +138,8 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
         raw_evidences=None,
         date_info=date_info,
     )
-    # PAKAI AWAIT UNTUK FINAL PREDICTION
-    result: VerificationResult = await llm.ainvoke(prompt)
+
+    result: VerificationResult = await llm.ainvoke(prompt, row_id=row_id)
     
     return {
         "text_claim": text_claim,
@@ -180,20 +155,33 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date: str, 
 # --- 2. WRAPPER PER ROW ---
 async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=False):
     config = get_scenario_config(scenario_num)
-    if is_content:
-        claim = f"Klaim Teks: {row.title}\n\nKonten Klaim: {row.content}"
+
+    # 1. Safely Handle Title and Content
+    title = getattr(row, "title", "")
+    content = getattr(row, "content", None)
+    
+    text_claim = f"Klaim Teks: {title}"
+    if is_content and pd.notna(content):
+        content_str = str(content).strip()
+        if content_str and content_str.lower() != "nan":
+            text_claim += f"\n\nKonten Klaim: {content_str}"
+    
+    # Robust date handling
+    raw_date = getattr(row, "date", None)
+    if pd.notna(raw_date) and str(raw_date).strip() and str(raw_date).lower() != "nan":
+        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}\n"
     else:
-        claim = f"Klaim Teks: {row.title}"
-    date = str(row.date)
-    claim_image_path = resolve_image_path(row.picture1_path, "picture-1")
+        date_info = ""
+
+    claim_image_path = resolve_image_path(getattr(row, "picture1_path", None), "picture-1")
 
     claim_visual_section = ""
     if config["use_claim_cap"] and claim_image_path:
-        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, claim)
+        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
         claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
 
-    out = await naive_rag_async(claim, claim_visual_section, date, scenario_num, TOP_K)
-    gold_evidence = vector_store.get(where={"original_id": row.id})
+    out = await naive_rag_async(text_claim, claim_visual_section, date_info, scenario_num, TOP_K, row_id=str(row.id))
+    gold_evidence = vector_store.get(where={"original_id": int(row.id)})
     result_row =  {
         "id":                  row.id,
         "date":                getattr(row, "date", None),
@@ -227,7 +215,7 @@ async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=
     save_row_artifacts(output_dir=ARTIFACTS_DIR, row_id=row.id, result_row=artifact)
     return result_row
 
-# --- 3. MAIN LOOP DENGAN BATCHING ---
+
 async def main():
     # 1. Parse Arguments
     parser = argparse.ArgumentParser(description="Run Naive RAG pipeline.")
@@ -238,12 +226,11 @@ async def main():
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
     args = parser.parse_args()
 
-    # SCENARIOS = [1, 3, 5, 6, 8, 9, 11, 14, 15]
-    SCENARIOS = [1, 8, 11]
+    SCENARIOS = [1, 2, 3, 4, 5]
     INPUT_CSV = args.data
     TOP_K = 5
     LIMIT = None 
-    BATCH_SIZE = 4 # (A100 Sweet Spot)
+    BATCH_SIZE = 4
     MAX_RETRIES = 3
 
     # 2. Update Folder Structure
@@ -255,8 +242,6 @@ async def main():
     os.makedirs(FOLDER, exist_ok=True)
 
     df = pd.read_csv(INPUT_CSV)
-    # df = df[df["id"].isin([36])]
-    # df = df[df["id"].isin([36, 813, 197, 78, 392, 191, 179, 127, 874, 13, 868, 188, 5, 4162, 3719, 132, 154, 99, 28, 1598, 3727, 131, 31, 32, 423, 34, 4067, 829, 427, 58, 10, 3896, 44, 830, 820, 2012, 111, 838, 1, 146, 89, 273, 697, 124, 72])]
 
     for scenario_num in SCENARIOS:
         # 3. Streamlined output paths (No need for timestamp in filename anymore)
