@@ -27,14 +27,14 @@ stance_llm = StanceLLMHandler()
 #     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json",
 #     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json"
 # )
-# cache_manager = ImageCacheManager(
-#     claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
-#     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
-# )
 cache_manager = ImageCacheManager(
-    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
-    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+    claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
+    evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
 )
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
+#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+# )
 
 
 # ---------------------------------------------------------------------------
@@ -314,6 +314,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         top_k=TOP_K,
         date_info=date_info,
         no_of_steps=NO_OF_STEPS,
+        disable_early_stopping=DISABLE_EARLY_STOPPING
     )
 
     # 6. Calculate LLM Stop Step
@@ -445,11 +446,10 @@ async def main():
     
     # --- NEW ABLATION ARGUMENTS ---
     parser.add_argument("--no_of_steps", type=int, default=6, help="Maximum number of QA iterations")
-    parser.add_argument("--disable_early_stopping", action="store_true", help="Force loop to run exactly no_of_steps times")
     args = parser.parse_args()
 
     NO_OF_STEPS = args.no_of_steps
-    DISABLE_EARLY_STOPPING = args.disable_early_stopping
+    DISABLE_EARLY_STOPPING = True
     TOP_K = 5
     BATCH_SIZE = 4
     INPUT_CSV  = args.data
@@ -459,7 +459,7 @@ async def main():
     safe_model_name = args.model_name.replace("/", "-")
     
     # Folder structure simplified: purely run-based
-    FOLDER = f"data/corag/{safe_model_name}/{dataset_name}/{args.run_name}"
+    FOLDER = f"data/corag_ablation/{safe_model_name}/{dataset_name}/{args.run_name}"
     os.makedirs(FOLDER, exist_ok=True)
     
     OUTPUT_CSV = f"{FOLDER}/corag_results_top_{TOP_K}_steps_{NO_OF_STEPS}.csv"
@@ -467,8 +467,7 @@ async def main():
     os.makedirs(ARTIFACTS_DIR, exist_ok=True)
     LIMIT = None
 
-    df = pd.read_csv(INPUT_CSV)
-    # df = df[df["id"].isin([240, 324, 14])]
+    df = pd.read_csv(INPUT_CSV, nrows=5)
 
     # Resume Logic (Handle Empty File Error safely)
     if os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0:
