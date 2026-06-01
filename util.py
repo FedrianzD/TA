@@ -3,6 +3,7 @@ import json
 import os
 import base64
 import pandas as pd
+from collections import Counter
 from llm_factory import RobustVisionHandler
 
 
@@ -243,3 +244,27 @@ def get_scenario_config(scenario: int) -> dict:
         raise ValueError(f"Scenario {scenario} is not defined in the matrix.")
         
     return config
+
+def get_majority_stance(stances: list[str]) -> str:
+    """Calculates the majority stance from a list of turn-by-turn stance labels with defensive tie-breaking logic."""
+    if not stances:
+        return "Neutral"
+        
+    counts = Counter(stances)
+    most_common = counts.most_common()
+    
+    # Check if there is a tie for the highest frequency
+    highest_count = most_common[0][1]
+    top_labels = [label for label, count in most_common if count == highest_count]
+    
+    # --- FACT-CHECKING TIE-BREAKING RULE ---
+    if len(top_labels) > 1:
+        # Rule A: If conflicting turns contain a Refuted signal, default to Refuted (safer for fact-checking)
+        if "Refuted" in top_labels:
+            return "Refuted"
+        # Rule B: If Supported ties with Neutral, pick Supported (signal wins over noise)
+        if "Supported" in top_labels:
+            return "Supported"
+        return "Neutral"
+        
+    return top_labels[0]
