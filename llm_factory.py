@@ -35,6 +35,15 @@ class VerificationResult(BaseModel):
         description="The final verdict based on the evidence."
     )
 
+class StanceResult(BaseModel):
+    explanation: str = Field(
+        description="A short, direct explanation of the stance.",
+        validation_alias=AliasChoices('explanation', 'description')
+    )
+    label: Literal["Supported", "Refuted", "Neutral"] = Field(
+        description="The stance label indicating agreement, disagreement, or neutrality with the claim."
+    )
+
 class InformationCheckResult(BaseModel):
     needs_more_info: bool = Field(
         description="True if more follow-up questions are needed to verify the claim. False if there is already enough information to make a verdict."
@@ -104,6 +113,39 @@ class VLLMVeracityHandler(BaseStructuredHandler):
                 return self._parse(response)
             except openai.RateLimitError: await asyncio.sleep(5)
             except Exception as e: print(f"[Veracity Async Error] Row {row_id} - {e}"); raise e
+
+class VLLMStanceHandler(BaseStructuredHandler):
+    def __init__(self, model_name=TEXT_MODEL_VLLM, temperature=0.0, port=VLLM_PORT):
+        self.model_name = model_name
+        self.client, self.aclient = _make_vllm_clients(port)
+        self._common = dict(
+            temperature=temperature, max_tokens=1536, seed=42, top_p=0.95,
+            response_format={
+                "type": "json_schema",
+                "json_schema": {"name": "StanceResult", "schema": StanceResult.model_json_schema()}
+            },
+            extra_body={"top_k": 20, "min_p": 0.05, "repetition_penalty": 1.05, "presence_penalty": 1.5, "thinking_token_budget": 1024, "chat_template_kwargs": {"enable_thinking": False}}
+        )
+
+    def _parse(self, response) -> dict:
+        parsed = StanceResult.model_validate_json(response.choices[0].message.content)
+        return {"parsed": parsed, "reasoning": response.choices[0].message.reasoning}
+
+    def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
+        while True:
+            try:
+                response = self.client.chat.completions.create(model=self.model_name, messages=[{"role": "user", "content": prompt}], **self._common)
+                return self._parse(response)
+            except openai.RateLimitError: time.sleep(5)
+            except Exception as e: print(f"[Stance Sync Error] Row {row_id} - {e}"); raise e
+
+    async def ainvoke(self, prompt: str, row_id: str = "Unknown") -> dict:
+        while True:
+            try:
+                response = await self.aclient.chat.completions.create(model=self.model_name, messages=[{"role": "user", "content": prompt}], **self._common)
+                return self._parse(response)
+            except openai.RateLimitError: await asyncio.sleep(5)
+            except Exception as e: print(f"[Stance Async Error] Row {row_id} - {e}"); raise e
 
 class VLLMFollowUpHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_VLLM, temperature=0.0, port=VLLM_PORT):
@@ -196,6 +238,9 @@ from langchain_ollama import ChatOllama
 from langchain_core.messages import HumanMessage
 
 def _make_ollama_client(model: str, temperature: float, port: int, **kwargs) -> ChatOllama:
+    # Dynamically extract 'format' if passed, otherwise default to None (clean text)
+    format_type = kwargs.pop("format", None)
+
     return ChatOllama(
         model=model,
         base_url=f"http://localhost:{port}",
@@ -205,7 +250,7 @@ def _make_ollama_client(model: str, temperature: float, port: int, **kwargs) -> 
         top_k=20,
         repeat_penalty=1.05,
         num_predict=kwargs.pop("num_predict", 1536),
-        format="json",
+        format=format_type,  # <-- Now dynamically assigned
         reasoning=False,  # was think=False — correct param name per docs
         **kwargs,
     )
@@ -213,7 +258,7 @@ def _make_ollama_client(model: str, temperature: float, port: int, **kwargs) -> 
 class OllamaVeracityHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=1536
+            model_name, temperature, port, num_predict=1536, format="json"
         ).with_structured_output(VerificationResult, method="json_mode")
 
     def _parse(self, result: VerificationResult) -> dict:
@@ -233,9 +278,34 @@ class OllamaVeracityHandler(BaseStructuredHandler):
                 if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): await asyncio.sleep(5)
                 else: print(f"[Veracity Async Error] Row {row_id} - {e}"); raise e
 
+class OllamaStanceHandler(BaseStructuredHandler):
+    def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
+        self.llm = _make_ollama_client(
+            model_name, temperature, port, num_predict=1536, format="json"
+        ).with_structured_output(StanceResult, method="json_mode")
+
+    def _parse(self, result: StanceResult) -> dict:
+        return {"parsed": result, "reasoning": None}
+
+    def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
+        while True:
+            try: return self._parse(self.llm.invoke(prompt))
+            except Exception as e:
+                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): time.sleep(5)
+                else: print(f"[Stance Sync Error] Row {row_id} - {e}"); raise e
+
+    async def ainvoke(self, prompt: str, row_id: str = "Unknown") -> dict:
+        while True:
+            try: return self._parse(await self.llm.ainvoke(prompt))
+            except Exception as e:
+                if "connection refused" in str(e).lower() or "timeout" in str(e).lower(): await asyncio.sleep(5)
+                else: print(f"[Stance Async Error] Row {row_id} - {e}"); raise e
+
 class OllamaFollowUpHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
-        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=256).with_structured_output(InformationCheckResult)
+        self.llm = _make_ollama_client(
+            model_name, temperature, port, num_predict=256, format="json"
+        ).with_structured_output(InformationCheckResult, method="json_mode")
 
     def _parse(self, result: InformationCheckResult) -> dict:
         return {"parsed": result, "reasoning": None}
@@ -376,6 +446,17 @@ class VeracityLLMHandler:
             self._handler = VLLMVeracityHandler(temperature=temperature)
         else:
             self._handler = OllamaVeracityHandler(temperature=temperature)
+
+    def invoke(self, prompt: str, row_id: str = "Unknown"): return self._handler.invoke(prompt, row_id)
+    async def ainvoke(self, prompt: str, row_id: str = "Unknown"): return await self._handler.ainvoke(prompt, row_id)
+
+class StanceLLMHandler:
+    """Wrapper class that routes to the correct backend based on the BACKEND config."""
+    def __init__(self, temperature=0.0):
+        if BACKEND == "vllm":
+            self._handler = VLLMStanceHandler(temperature=temperature)
+        else:
+            self._handler = OllamaStanceHandler(temperature=temperature)
 
     def invoke(self, prompt: str, row_id: str = "Unknown"): return self._handler.invoke(prompt, row_id)
     async def ainvoke(self, prompt: str, row_id: str = "Unknown"): return await self._handler.ainvoke(prompt, row_id)
