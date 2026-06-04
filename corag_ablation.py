@@ -27,14 +27,14 @@ stance_llm = StanceLLMHandler()
 #     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json",
 #     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B-A3B-GPTQ-Int4_CORAG.json"
 # )
-cache_manager = ImageCacheManager(
-    claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
-    evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
-)
 # cache_manager = ImageCacheManager(
-#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
-#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+#     claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
+#     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
 # )
+cache_manager = ImageCacheManager(
+    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
+    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+)
 
 
 # ---------------------------------------------------------------------------
@@ -467,7 +467,7 @@ async def main():
     os.makedirs(ARTIFACTS_DIR, exist_ok=True)
     LIMIT = None
 
-    df = pd.read_csv(INPUT_CSV, nrows=5)
+    df = pd.read_csv(INPUT_CSV)
 
     # Resume Logic (Handle Empty File Error safely)
     if os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0:

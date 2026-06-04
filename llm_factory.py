@@ -252,17 +252,23 @@ def _make_ollama_client(model: str, temperature: float, port: int, **kwargs) -> 
         num_predict=kwargs.pop("num_predict", 1536),
         format=format_type,  # <-- Now dynamically assigned
         reasoning=False,  # was think=False — correct param name per docs
+
+        # --- ENABLE LOGPROBS NATIVELY ---
+        logprobs=kwargs.pop("logprobs", True),
+        top_logprobs=kwargs.pop("top_logprobs", 3), 
         **kwargs,
     )
 
 class OllamaVeracityHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=1536, format="json"
-        ).with_structured_output(VerificationResult, method="json_mode")
+            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=3
+        ).with_structured_output(VerificationResult, method="json_mode", include_raw=True)
 
-    def _parse(self, result: VerificationResult) -> dict:
-        return {"parsed": result, "reasoning": None}
+    def _parse(self, result: dict) -> dict:
+        raw      = result["raw"]                              # AIMessage
+        logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
+        return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
         while True:
@@ -281,11 +287,13 @@ class OllamaVeracityHandler(BaseStructuredHandler):
 class OllamaStanceHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=1536, format="json"
-        ).with_structured_output(StanceResult, method="json_mode")
+            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=3
+        ).with_structured_output(StanceResult, method="json_mode", include_raw=True)
 
-    def _parse(self, result: StanceResult) -> dict:
-        return {"parsed": result, "reasoning": None}
+    def _parse(self, result: dict) -> dict:
+        raw      = result["raw"]                              # AIMessage
+        logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
+        return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
         while True:
@@ -304,11 +312,13 @@ class OllamaStanceHandler(BaseStructuredHandler):
 class OllamaFollowUpHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=256, format="json"
-        ).with_structured_output(InformationCheckResult, method="json_mode")
+            model_name, temperature, port, num_predict=256, format="json", logprobs=True, top_logprobs=3
+        ).with_structured_output(InformationCheckResult, method="json_mode", include_raw=True)
 
-    def _parse(self, result: InformationCheckResult) -> dict:
-        return {"parsed": result, "reasoning": None}
+    def _parse(self, result: dict) -> dict:
+        raw      = result["raw"]                              # AIMessage
+        logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
+        return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
         while True:
