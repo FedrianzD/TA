@@ -1,5 +1,6 @@
 import ast
 import json
+import math
 import os
 import base64
 import pandas as pd
@@ -79,6 +80,87 @@ def get_evidences_from_row(row):
     ]
 
     return evidence_list
+
+import math
+
+def extract_label_distribution(logprobs: list, valid_labels: list) -> dict:
+    """Scans the logprobs stream to find the decision junction for a classification
+
+    task and extracts the relative probability distribution across ALL expected valid labels.
+    """
+    def normalize(text: str) -> str:
+        return "".join(c for c in text.lower() if c.isalnum())
+
+    normalized_targets = {normalize(label): label for label in valid_labels}
+    distribution = {label: 0.0 for label in valid_labels}
+
+    for i, entry in enumerate(logprobs):
+        clean_token = normalize(entry.token)
+        if not clean_token:
+            continue
+
+        matched_label = None
+        for norm_target in normalized_targets:
+            if not norm_target.startswith(clean_token):
+                continue
+            if clean_token == norm_target:
+                matched_label = normalized_targets[norm_target]
+                break
+                
+            # Lookahead window for multi-token targets
+            accumulated = clean_token
+            for j in range(i + 1, min(i + 6, len(logprobs))):
+                accumulated += normalize(logprobs[j].token)
+                if accumulated == norm_target:
+                    matched_label = normalized_targets[norm_target]
+                    break
+                if len(accumulated) > len(norm_target):
+                    break
+            if matched_label:
+                break
+
+        if not matched_label:
+            continue
+
+        # --- SAFE INITIALIZATION ---
+        # Seed the distribution with the actual chosen token's mass. 
+        # This acts as an absolute fail-safe if top_logprobs returns empty.
+        distribution[matched_label] = math.exp(entry.logprob)
+
+        if not (hasattr(entry, "top_logprobs") and entry.top_logprobs):
+            # Normalize the single seeded token to 1.0 and return safely
+            total = sum(distribution.values())
+            return {k: v / total for k, v in distribution.items()} if total > 0 else distribution
+
+        for alt in entry.top_logprobs:
+            alt_clean = normalize(alt.token)
+            if not alt_clean:
+                continue
+
+            best_label  = None
+            best_length = 0
+            for norm_target, original_label in normalized_targets.items():
+                if norm_target.startswith(alt_clean) and len(alt_clean) > best_length:
+                    best_label  = original_label
+                    best_length = len(alt_clean)
+
+            if best_label:
+                if best_label == matched_label:
+                    # Use max() for the winner to prevent double-counting 
+                    # between the fail-safe seed and its mirror inside entry.top_logprobs
+                    distribution[best_label] = max(distribution[best_label], math.exp(alt.logprob))
+                else:
+                    # Accumulate runner-up variants cleanly using +=
+                    distribution[best_label] += math.exp(alt.logprob)
+
+        # Relative normalization to scale all discovered classes to a perfect 1.0 distribution
+        total = sum(distribution.values())
+        if total > 0:
+            distribution = {k: v / total for k, v in distribution.items()}
+
+        return distribution
+
+    return distribution
 
 
 async def generate_image_captions_for_evidence_async(evidence_image_path, optional_context=""):
@@ -246,25 +328,46 @@ def get_scenario_config(scenario: int) -> dict:
     return config
 
 def get_majority_stance(stances: list[str]) -> str:
-    """Calculates the majority stance from a list of turn-by-turn stance labels with defensive tie-breaking logic."""
+    """
+    Calculates the consensus stance across a multi-turn fact-checking lifecycle.
+    
+    Operational Rules:
+      1. Active signals (Supported, Refuted) ALWAYS override Neutral background noise, 
+         regardless of raw frequency counts.
+      2. If both active signals are present, they fight head-to-head based strictly on volume.
+      3. If there is a perfect volume deadlock between them, it defaults securely to "Refuted".
+    """
     if not stances:
         return "Neutral"
         
-    counts = Counter(stances)
-    most_common = counts.most_common()
+    # Standardize string tokens and clean loose whitespace strings
+    clean_stances = [str(s).strip() for s in stances]
     
-    # Check if there is a tie for the highest frequency
-    highest_count = most_common[0][1]
-    top_labels = [label for label, count in most_common if count == highest_count]
+    # 1. NOISE FILTER: Completely strip out uninformative Neutral padding
+    active_signals = [s for s in clean_stances if s in ["Supported", "Refuted"]]
     
-    # --- FACT-CHECKING TIE-BREAKING RULE ---
-    if len(top_labels) > 1:
-        # Rule A: If conflicting turns contain a Refuted signal, default to Refuted (safer for fact-checking)
-        if "Refuted" in top_labels:
-            return "Refuted"
-        # Rule B: If Supported ties with Neutral, pick Supported (signal wins over noise)
-        if "Supported" in top_labels:
-            return "Supported"
+    # 2. BASELINE FALLBACK: If the lifecycle returned nothing but Neutral noise, output Neutral
+    if not active_signals:
         return "Neutral"
         
-    return top_labels[0]
+    # 3. ABSOLUTE DOMINANCE: If only one active signal type exists, it wins instantly 
+    # (e.g., 4 Neutrals + 1 Supported -> Supported wins)
+    has_supported = "Supported" in active_signals
+    has_refuted = "Refuted" in active_signals
+    
+    if has_supported and not has_refuted:
+        return "Supported"
+    if has_refuted and not has_supported:
+        return "Refuted"
+        
+    # 4. ACTIVE HEAD-TO-HEAD: Both signals are present; count ONLY their relative volume
+    counts = Counter(active_signals)
+    sup_count = counts["Supported"]
+    ref_count = counts["Refuted"]
+    
+    # If Refuted has higher volume, OR if there is a perfect volume tie (e.g., 1 vs 1),
+    # the tie-breaker rule securely defaults to "Refuted".
+    if ref_count >= sup_count:
+        return "Refuted"
+    else:
+        return "Supported"
