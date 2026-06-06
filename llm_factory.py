@@ -21,21 +21,21 @@ OLLAMA_PORT = 11435
 
 # --- SHARED SCHEMAS ---
 class VerificationResult(BaseModel):
+    label: Literal["Supported", "Refuted", "Not Enough Information"] = Field(
+        description="The final verdict based on the evidence."
+    )
     explanation: str = Field(
         description="A short, direct explanation of the verdict.",
         validation_alias=AliasChoices('explanation', 'description')
     )
-    label: Literal["Supported", "Refuted", "Not Enough Information"] = Field(
-        description="The final verdict based on the evidence."
-    )
 
 class StanceResult(BaseModel):
+    label: Literal["Supported", "Refuted", "Neutral"] = Field(
+        description="The stance label indicating agreement, disagreement, or neutrality with the claim."
+    )
     explanation: str = Field(
         description="A short, direct explanation of the stance.",
         validation_alias=AliasChoices('explanation', 'description')
-    )
-    label: Literal["Supported", "Refuted", "Neutral"] = Field(
-        description="The stance label indicating agreement, disagreement, or neutrality with the claim."
     )
 
 class InformationCheckResult(BaseModel):
@@ -88,18 +88,21 @@ def _make_ollama_client(model: str, temperature: float, port: int, **kwargs) -> 
         reasoning=False,  # was think=False — correct param name per docs
 
         # --- ENABLE LOGPROBS NATIVELY ---
-        logprobs=kwargs.pop("logprobs", True),
-        top_logprobs=kwargs.pop("top_logprobs", 3), 
+        logprobs=kwargs.pop("logprobs", False),
+        top_logprobs=kwargs.pop("top_logprobs", None), 
         **kwargs,
     )
 
 class OllamaVeracityHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=3
+            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=10
         ).with_structured_output(VerificationResult, method="json_mode", include_raw=True)
 
     def _parse(self, result: dict) -> dict:
+        if result["parsing_error"] is not None:
+            print(f"[Parsing Error] {result['parsing_error']}")
+            raise ValueError(f"Failed to parse LLM response: {result['raw'].content}")
         raw      = result["raw"]                              # AIMessage
         logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
         return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
@@ -121,10 +124,13 @@ class OllamaVeracityHandler(BaseStructuredHandler):
 class OllamaStanceHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=3
+            model_name, temperature, port, num_predict=1536, format="json", logprobs=True, top_logprobs=10
         ).with_structured_output(StanceResult, method="json_mode", include_raw=True)
 
     def _parse(self, result: dict) -> dict:
+        if result["parsing_error"] is not None:
+            print(f"[Parsing Error] {result['parsing_error']}")
+            raise ValueError(f"Failed to parse LLM response: {result['raw'].content}")
         raw      = result["raw"]                              # AIMessage
         logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
         return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
@@ -146,13 +152,11 @@ class OllamaStanceHandler(BaseStructuredHandler):
 class OllamaFollowUpHandler(BaseStructuredHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
         self.llm = _make_ollama_client(
-            model_name, temperature, port, num_predict=256, format="json", logprobs=True, top_logprobs=3
-        ).with_structured_output(InformationCheckResult, method="json_mode", include_raw=True)
+            model_name, temperature, port, num_predict=256, format="json"
+        ).with_structured_output(InformationCheckResult, method="json_mode")
 
-    def _parse(self, result: dict) -> dict:
-        raw      = result["raw"]                              # AIMessage
-        logprobs = raw.response_metadata.get("logprobs")     # dict → safe .get()
-        return {"parsed": result["parsed"], "reasoning": None, "logprobs": logprobs}
+    def _parse(self, result: InformationCheckResult) -> dict:
+        return {"parsed": result, "reasoning": None}
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> dict:
         while True:
