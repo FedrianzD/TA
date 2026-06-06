@@ -6,7 +6,7 @@ from tqdm.auto import tqdm
 from dotenv import load_dotenv
 from vector_store import vector_store
 from llm_factory import VeracityLLMHandler, RobustLLMHandler, FollowUpLLMHandler, StanceLLMHandler
-from util import resolve_image_path, save_row_artifacts, get_majority_stance
+from util import extract_label_distribution, resolve_image_path, save_row_artifacts, get_majority_stance
 from prompt_template import (
     get_initial_prompt,
     get_followup_check_prompt,
@@ -133,8 +133,6 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
     prompt = (
         f"You are an information retrieval system for an automated fact-checking pipeline. "
         f"Your task is to answer the question factually based solely on the provided evidence.\n\n"
-        f"Question: {question}\n\n"
-        f"Evidence:\n{evidence_combined}\n\n"
         f"Instructions:\n"
         f"1. Answer the question directly using relevant evidence.\n"
         f"2. Only answer what is asked.\n"
@@ -143,6 +141,8 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
         f"5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n"
         f"6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n"
         f"7. Answer in Indonesian, concise, maximum 3 sentences.\n\n"
+        f"Question: {question}\n\n"
+        f"Evidence:\n{evidence_combined}\n\n"
         f"Answer:"
     )
     answer = await llm.ainvoke(prompt)
@@ -150,7 +150,7 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
     return answer, evidence_sections_json, list(original_ids), prompt
 
 
-async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: list) -> tuple:
+async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: str) -> tuple:
     """Returns True if more follow-up questions are needed, False if there is enough information. Also returns the prompt used for logging."""
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
@@ -161,7 +161,7 @@ async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: l
     return needs_more_info, prompt
 
 
-async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: list) -> tuple:
+async def FollowupQuestion(text_claim: str, claim_image_caption: str, qa_pairs: str) -> tuple:
     """Generate the next follow-up question based on QA history. Also returns the prompt used for logging."""
     prompt = get_followup_query_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await llm.ainvoke(prompt)
@@ -199,6 +199,8 @@ async def corag(
     counter = 0
     followUpNeeded = True
     followUpNeededList = []
+
+    qa_history_string = ""
     llm_logs = [
         {
             "step": 0,
@@ -225,8 +227,11 @@ async def corag(
             "original_ids": original_ids,
             "evidences": evidences
         })
+
+        step_idx = counter + 1
+        qa_history_string += f"Question {step_idx}: {Question}\nAnswer {step_idx}: {Answer}\n\n"
  
-        followUpNeeded_LLM, followup_check_prompt = await followup_needed(text_claim, claim_image_caption, QAPairs)
+        followUpNeeded_LLM, followup_check_prompt = await followup_needed(text_claim, claim_image_caption, qa_history_string)
         followUpNeededList.append(followUpNeeded_LLM)
         llm_logs.append({
             "step": counter + 1,
@@ -241,7 +246,7 @@ async def corag(
             actual_followUpNeeded = followUpNeeded_LLM
  
         if actual_followUpNeeded and (counter + 1 < no_of_steps):
-            Question, followup_question_prompt = await FollowupQuestion(text_claim, claim_image_caption, QAPairs)
+            Question, followup_question_prompt = await FollowupQuestion(text_claim, claim_image_caption, qa_history_string)
             llm_logs.append({
                 "step": counter + 1,
                 "type": "FollowupQuestion",
@@ -334,15 +339,23 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         
         stance_result = await stance_llm.ainvoke(stance_prompt, row_id=f"{row.id}_stance_turn_{idx}")
         
-        # Capture and map to wide-format labels per turn
-        stance_results[f"stance_label_step_{idx}"] = stance_result['parsed'].label
+        # Capture and map to wide-format labels per turn (for csv)
+        chosen_label = stance_result['parsed'].label
+        stance_results[f"stance_label_step_{idx}"] = chosen_label
         stance_results[f"stance_explain_step_{idx}"] = stance_result['parsed'].explanation
+  
+        turn_stance_confidence = None
+        stance_logprobs = stance_result.get('logprobs', None)
+        if stance_logprobs is not None:
+            turn_stance_confidence = extract_label_distribution(stance_logprobs, ["Supported", "Refuted", "Neutral"])
+            stance_results[f"stance_label_step_{idx}_confidence"] = turn_stance_confidence
         
         # Inline append to steps list so it automatically saves inside your deep JSON artifact
-        step["stance_label"] = stance_result['parsed'].label
+        step["stance_label"] = chosen_label
         step["stance_explanation"] = stance_result['parsed'].explanation
+        step["stance_confidence"] = turn_stance_confidence
 
-    target_steps = sorted(list(set([LLM_stop_step, 3, NO_OF_STEPS])))
+    target_steps = [1, 2, 3, 4, 5]
     QA_length_ablation_results = {}
 
     # 7. Step Length Ablation Loop
@@ -361,8 +374,14 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
             row_id=f"{row.id}_step_{k}"
         )
         
-        QA_length_ablation_results[f"pred_label_step_{k}"] = final_result['parsed'].label
+        veracity_label = final_result['parsed'].label
+        QA_length_ablation_results[f"pred_label_step_{k}"] = veracity_label
         QA_length_ablation_results[f"explanation_step_{k}"] = final_result['parsed'].explanation
+        turn_veracity_confidence = None
+        veracity_logprobs = final_result.get('logprobs', None)
+        if veracity_logprobs is not None:
+            turn_veracity_confidence = extract_label_distribution(veracity_logprobs, ["Supported", "Refuted", "Not Enough Information"])
+            QA_length_ablation_results[f"pred_label_step_{k}_confidence"] = turn_veracity_confidence
 
         historical_stances = [stance_results[f"stance_label_step_{idx}"] for idx in range(1, k + 1)]
         QA_length_ablation_results[f"majority_stance_step_{k}"] = get_majority_stance(historical_stances)
@@ -372,8 +391,9 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
             "type": "predict_veracity_ablation",
             "prompt": veracity_prompt,
             "response": {
-                "label": final_result['parsed'].label,
-                "explanation": final_result['parsed'].explanation
+                "label": veracity_label,
+                "explanation": final_result['parsed'].explanation,
+                "confidence": turn_veracity_confidence,
             }
         })
 
@@ -416,7 +436,8 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
                 "answer": s["answer"], 
                 "original_ids": s.get("original_ids", []), 
                 "stance": s.get("stance_label", ""),
-                "stance_explanation": s.get("stance_explanation", "")
+                "stance_explanation": s.get("stance_explanation", ""),
+                "stance_confidence": s.get("stance_confidence", None)
             } for s in steps
         ],
         "followUpNeededList":  followUpNeededList,
@@ -427,8 +448,8 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         "retrieved_original_ids":        [step.get("original_ids", []) for step in steps],
         "evidences":           [step.get("evidences", []) for step in steps],
 
-        "llm_logs":            llm_logs,
         "gold_evidence":       gold_evidence,
+        "llm_logs":            llm_logs,
 
     }
 
@@ -451,7 +472,7 @@ async def main():
     NO_OF_STEPS = args.no_of_steps
     DISABLE_EARLY_STOPPING = True
     TOP_K = 5
-    BATCH_SIZE = 4
+    BATCH_SIZE = 1
     INPUT_CSV  = args.data
     MAX_RETRIES = 3
     is_content = args.is_content.lower() == "true"
