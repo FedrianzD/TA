@@ -93,7 +93,6 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
             "chunks": []
         }
  
-        # section_parts = [f"<evidence index='{evidence_counter}' source_id='{original_id}' sub_id='{evidence_id}'>"]
         section_parts = [f"=== BUKTI {evidence_counter} ==="]
         # Evidence image captioning
         if pic_paths:
@@ -104,25 +103,19 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
                 caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
  
                 if caption:
-                    # section_parts.append(f"  <visual_description>{caption}</visual_description>")
                     section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
                     evidence_json["image_caption"] = caption
  
         # Text chunks
-        # section_parts.append("  <text_chunks>")
         section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
         for chunk in chunks:
             display_id = f"{evidence_counter}.{chunk['chunk_id']}"
-            # section_parts.append(f"    <chunk id='{display_id}'>{chunk['text']}</chunk>")
             section_parts.append(f"[{display_id}] {chunk['text']}")
             
             evidence_json["chunks"].append({
                 "chunk_id": display_id,
                 "text": chunk['text']
             })
- 
-        # section_parts.append("  </text_chunks>")
-        # section_parts.append("</evidence>")
         
         evidence_sections_formatted.append("\n".join(section_parts))
         evidence_sections_json.append(evidence_json)
@@ -155,7 +148,6 @@ async def followup_needed(text_claim: str, claim_image_caption: str, qa_pairs: s
     prompt = get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs)
     response = await follow_llm.ainvoke(prompt)
     
-    # Clean, direct boolean assignment
     needs_more_info = response["parsed"].needs_more_info
     
     return needs_more_info, prompt
@@ -194,7 +186,7 @@ async def corag(
         - llm_logs: list of {step, type, prompt, response} for all
     """
     Question, first_question_prompt = await GenerateFirstQuestion(text_claim, claim_image_caption, date_info)
-    QAPairs = []   # list of (question, answer) — used for prompt context
+    QAPairs = []   # list of (question, answer)
     steps = []     # full detail: {question, evidences, answer}
     counter = 0
     followUpNeeded = True
@@ -479,7 +471,6 @@ async def main():
     dataset_name = os.path.splitext(os.path.basename(INPUT_CSV))[0]
     safe_model_name = args.model_name.replace("/", "-")
     
-    # Folder structure simplified: purely run-based
     FOLDER = f"data/corag_ablation/{safe_model_name}/{dataset_name}/{args.run_name}"
     os.makedirs(FOLDER, exist_ok=True)
     
@@ -490,7 +481,6 @@ async def main():
 
     df = pd.read_csv(INPUT_CSV)
 
-    # Resume Logic (Handle Empty File Error safely)
     if os.path.exists(OUTPUT_CSV) and os.path.getsize(OUTPUT_CSV) > 0:
         try:
             done_ids = set(pd.read_csv(OUTPUT_CSV)["id"].tolist())
