@@ -174,15 +174,9 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
     evidence_ext = os.path.splitext(evidence_image_path)[-1].lower()
     evidence_mime_type = mime_map.get(evidence_ext, "image/jpeg")
 
-    context_instr = (
-        f"Investigation Context: \"{optional_context}\"\n"
-        "Use this context to identify which parts of this image are most relevant to the claim being verified."
-    ) if optional_context else ""
-
     prompt_text = (
         "You are an image captioning system for an automated fact-checking pipeline. "
         "Your task is to describe this 'Evidence Image' to provide factual grounding for a downstream system.\n\n"
-        f"{context_instr}\n"
         "Create a concise 2-3 sentence description in Bahasa Indonesia covering:\n"
         "1. Identify the medium e.g., news article, official document, social media post and the specific source/platform.\n"
         "2. Highlight specific dates, names, locations, or numrical data points that serve as evidence.\n"
@@ -194,6 +188,12 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
         "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
         "- Do not translate the text found within the image; quote it verbatim."
     )
+    if optional_context and str(optional_context).strip().lower() != "nan":
+        clean_context = str(optional_context).strip()
+        prompt_text += (
+            f"Investigation Context: \"{clean_context}\"\n"
+            "Use this context to identify which parts of this image are most relevant to the claim being verified."
+        )
 
     messages = [
         {
@@ -227,16 +227,11 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
                 ".gif": "image/gif", ".webp": "image/webp"}
     mime_type = mime_map.get(ext, "image/jpeg")
 
-    context_instr = (
-        f"Investigation Context: \"{optional_context}\"\n"
-        "Use this context to focus on the elements that represent the core claim."
-    ) if optional_context else ""
 
     prompt_text = (
         "You are an image captioning system for an automated fact-checking pipeline. "
         "Your task is to describe this 'Claim Image' (the image making an assertion) "
         "so a downstream system can understand the message being presented.\n\n"
-        f"{context_instr}\n"
         "Create a concise 2-3 sentence description in Bahasa Indonesia covering:\n"
         "1. Who or what is the main focus, and what narrative or claim is being presented?\n"
         "2. Describe any provocative text overlays or emotional framing.\n"
@@ -247,6 +242,12 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
         "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
         "- Do not translate the text found within the image; quote it verbatim."
     )
+    if optional_context and str(optional_context).strip().lower() != "nan":
+        clean_context = str(optional_context).strip()
+        prompt_text += (
+            f"\n\nInvestigation Context: \"{clean_context}\"\n"
+            "Use this context to focus on the elements that represent the core claim."
+        )
     messages = [
         {
             "role": "user",
