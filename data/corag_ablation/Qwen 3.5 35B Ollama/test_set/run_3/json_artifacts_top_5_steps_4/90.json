@@ -1,0 +1,603 @@
+{
+    "id": 90,
+    "date": "2018-08-31",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "text_claim": "Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.",
+    "total_step_count": 4,
+    "LLM_stop_step": 3,
+    "full_generated_steps": [
+        {
+            "question": "Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?",
+            "answer": "Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.",
+            "original_ids": [
+                90
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa Erick Thohir (ketuaINASGOC) membantah tuduhan kecurangan wasit pencak silat pada Asian Games 2018, yang selaras dengan klaim bahwa ketua INASGOC membantah tuduhan tersebut.",
+            "stance_confidence": {
+                "Supported": 0.5868655754197638,
+                "Refuted": 0.32460093156229164,
+                "Neutral": 0.08853349301794462
+            }
+        },
+        {
+            "question": "Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?",
+            "answer": "Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.",
+            "original_ids": [
+                90
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan membahas siapa yang bertanggung jawab atas pemilihan juri dan menyangkal peran Erick Thohir sebagai penanggung jawab, namun tidak secara eksplisit memverifikasi atau menyangkal klaim bahwa Ketua Inasgoc membantah tuduhan kecurangan Indonesia dalam cabang pencak silat pada Asian Games 2018.",
+            "stance_confidence": {
+                "Supported": 0.28313516718829523,
+                "Refuted": 0.24933496792308865,
+                "Neutral": 0.46752986488861614
+            }
+        },
+        {
+            "question": "Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?",
+            "answer": "Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura.",
+            "original_ids": [
+                90
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan membahas identitas presiden federasi pencak silat Asia dan tidak menyebutkan pernyataan Erick Tahir atau klaim penyangkalan kecurangan pada Asian Games 2018, sehingga tidak relevan untuk memverifikasi klaim tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0001552914088248423,
+                "Refuted": 0.08552694562211816,
+                "Neutral": 0.914317762969057
+            }
+        },
+        {
+            "question": "Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?",
+            "answer": "Sheik Alauddin Yacoob Marican berasal dari Malaysia karena ia menjabat sebagai presiden federasi pencak silat Asia Malaysia. Bukti ini tercantum dalam laporan berita mengenai tuduhan kecurangan pada Asian Games 2018.",
+            "original_ids": [
+                90,
+                357,
+                1599
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan membahas asal negara Sheik Alauddin Yacoob Marican dan tidak menyebutkan pernyataan atau bantahan dari ketua INASGOC Erick Tahir terkait tuduhan kecurangan, sehingga tidak relevan untuk memverifikasi klaim tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0061486936891424334,
+                "Refuted": 0.23163039013390363,
+                "Neutral": 0.762220916176954
+            }
+        }
+    ],
+    "followUpNeededList": [
+        true,
+        true,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Supported",
+        "explanation_step_4": "Bukti secara langsung mengonfirmasi bahwa Erick Thohir (ketuaINASGOC) membantah tuduhan kecurangan wasit pencak silat pada Asian Games 2018, yang selaras dengan klaim bahwa ketua INASGOC membantah tuduhan tersebut.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.6670225165608616,
+            "Refuted": 0.27039168130526203,
+            "Not Enough Information": 0.06258580213387623
+        },
+        "majority_stance_step_4": "Supported"
+    },
+    "retrieved_original_ids": [
+        [
+            90
+        ],
+        [
+            90
+        ],
+        [
+            90
+        ],
+        [
+            90,
+            357,
+            1599
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 90,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 90,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "\"ini yang saya rasa menolak ketika dibilang curang. di situ jelas penjuriannya ada di televisi terbuka,\" kata erick. di mapolda metro jaya, kamis, 30 agustus, erick mengatakan banyak pihak memantau langsung jalannya pertandingan, termasuk para panitia. selain itu, erick menyebut juri juga bukan dipilih oleh indonesia. \"kita memantau langsung dan seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat tetapi semua,\" kata erick. karena itu, erick menyayangkan jika ada negara yang menuding indonesia curang pada cabang silat. menurutnya, adalah wajar banyak atlet yang menyabet medali emas jika cabang tersebut memang berasal dari negara asal. \"kita lihat dominasi negara tertentu, ada contoh judo, karate, taekwondo, pasti ada dominasi dari negara. lucunya, ketika indonesia berprestasi luar biasa, kenapa kita dikeluhkan?\" terang erick. dalam kesempatan itu, ia juga meminta kepada semua atlet untuk dapat menerima kekalahan dalam suatu pertandingan tanpa emosi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 90,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: pertandingan jelas terlihat di televisi secara terbuka, kata erick usai rapat koordinasi upacara penutupan asian games 2018 di polda metro jaya, kamis. erick menegaskan bahwa pertandingan seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang terjadi kecurangan. erick mengungkapkan bahwa banyak pihak yang mengawasi setiap cabang olahraga asian games yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang olahraga. erick menegaskan bahwa seluruh negara harus menerima kemenangan maupun kekalahan, serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 90,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: deputi game and sport inasgoc, harry warganegara, membantah tudingan presiden pencak silat asia, sheikh alauddin yacoob marican, mengenai kecurangan di asian games 2018. pihak penyelenggara inasgoc menolak tudingan curang di cabang olahraga pencak silat yang dilontarkan oleh alauddin. ia sempat menyebut adanya kecurangan dari wasit dan juri pencak silat yang dinilainya berat sebelah. alauddin meminta agar perangkat pertandingan harus konsisten dan transparan. harry warganegara menganggap tudingan yang disampaikan alauddin tidak mendasar. \"semua sudah kami serahkan ke federasi pencak silat asia untuk pertandingan. delegasi teknis juga berasal dari asia. saya tidak bisa banyak berkomentar karena saya tidak mengerti apa yang dimaksud dengan curang dan tidak itu yang mana,\" ujar harry. harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 90,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 90,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018"
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pertandingan jelas terlihat di televisi secara terbuka, kata erick usai rapat koordinasi upacara penutupan asian games 2018 di polda metro jaya, kamis. erick menegaskan bahwa pertandingan seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang terjadi kecurangan. erick mengungkapkan bahwa banyak pihak yang mengawasi setiap cabang olahraga asian games yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang olahraga. erick menegaskan bahwa seluruh negara harus menerima kemenangan maupun kekalahan, serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 90,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 90,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018"
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 90,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation."
+                    },
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 90,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 90,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: deputi game and sport inasgoc, harry warganegara, membantah tudingan presiden pencak silat asia, sheikh alauddin yacoob marican, mengenai kecurangan di asian games 2018. pihak penyelenggara inasgoc menolak tudingan curang di cabang olahraga pencak silat yang dilontarkan oleh alauddin. ia sempat menyebut adanya kecurangan dari wasit dan juri pencak silat yang dinilainya berat sebelah. alauddin meminta agar perangkat pertandingan harus konsisten dan transparan. harry warganegara menganggap tudingan yang disampaikan alauddin tidak mendasar. \"semua sudah kami serahkan ke federasi pencak silat asia untuk pertandingan. delegasi teknis juga berasal dari asia. saya tidak bisa banyak berkomentar karena saya tidak mengerti apa yang dimaksud dengan curang dan tidak itu yang mana,\" ujar harry. harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 90,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "kalau dari kita, indonesia, kami serahkan kepada mereka untuk menyeleksi jurinya. juri juga banyak dari singapura, thailand, dan mungkin juga ada malaysia. kalau alauddin berkata begitu, ada kecurangan harus dibuktikan,\" ucap harry."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 90,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018"
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 357,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/357_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Artikel tersebut berjudul \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan memuat foto hitam putih bersejarah yang menampilkan empat pria, termasuk Presiden Sukarno. Keterangan foto di bagian bawah mengidentifikasi para tokoh tersebut dari kiri ke kanan sebagai M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.5",
+                        "text": "apb resmi berdiri 19 hari setelah proklamasi kemerdekaan, atau pada 2 september 1945. kata \"arabian\" menurut wartawan senior solichin salam di koran angkatan bersenjata terbitan 1 september 1993, sengaja digunakan untuk menarik perhatian dunia islam serta negara-negara di timur tengah. hal itu juga sekaligus dimaksudkan untuk mengelabui sekutu dan belanda. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa pria di samping bung karno yang dilingkari biru dalam foto di atas adalah ayah rizieq shihab, hussein bin muhammad shihab, keliru. pria di sebelah presiden sukarno itu bernama muhammad asad shahab, seorang jurnalis yang merupakan pendiri kantor berita arabian press board (apb). melalui apb, asad dan rekan-rekannya menyebarkan berita proklamasi ri ke dunia internasional, khususnya negara-negara timur tengah."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1599,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1599_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari dua postingan media sosial yang memuat foto banjir di area perkotaan, yang diposting oleh pengguna Facebook bernama \"M. Laha Solekhan\" dan akun Twitter \"@redwallpusher\". Foto tersebut menampilkan pemandangan jalan raya yang tergenang air dan mobil-mobil yang terparkir di tengah banjir, dengan teks \"Guangzhou hari ini\" dan \"Diterjemahkan dari bahasa Tonghua oleh Google\" yang terlihat pada postingan Twitter. Tanggal pada postingan Twitter menunjukkan waktu posting pada \"10:13 AM - 22 Mei 2020\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "akun ini menuliskan narasi \"singapura banjir\". hingga artikel ini dimuat, cuitan itu telah diretweet lebih dari 700 kali dan disukai lebih dari 1.700 kali. apa benar foto tersebut adalah foto banjir di singapura pada 23 juni 2020? untuk memverifikasi klaim di atas, tim cek fakta tempo menelusuri asal usul foto tersebut dengan alat pencarian gambar terbalik google. hasilnya ditemukan bahwa foto itu telah beredar sejak 22 mei 2020, sebelum terjadinya banjir di singapura pada 23 juni 2020. foto itu merupakan foto banjir yang terjadi di guangzhou, guangdong, cina. salah satu akun di twitter, redwallpusher, pernah mengunggah foto tersebut pada 22 mei 2020. akun ini juga membagikan tiga foto lain yang memperlihatkan banjir di guangzhou saat itu. akun tersebut memberikan keterangan \"guangzhou today\". sebuah akun di weibo, situs microblogging cina yang serupa dengan twitter, juga pernah membagikan foto tersebut pada 23 mei 2020."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 90,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.2",
+                        "text": "bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat. pertandingan sangat terbuka dan disiarkan televisi dengan sangat jelas,\" ujar erick, seperti dilansir scmp. \"kami juga mengawasi ketat para juri. juri itu sendiri dipilih oleh federasi asia masing-masing olahraga,\" katanya. ia menambahkan, lagipula negara lain juga mendominasi di judo, taekwondo, dan karate. \"lucunya, saat indonesia mendominasi, kenapa orang baru mengeluh?\" erick juga kecewa karena keluhan justru datang dari negara tetangga. \"ya, tentu saya kecewa, apalagi keluhan datang dari negara yang punya hubungan dekat dengan kami. kami juga selalu berkompetisi di luar negeri dan tak pernah mengeluh jika tuan rumah menang,\" kata erick. atlet pencak silat, hanifan yudani kusumah, membuat kehebohan seusai meraih medali emas nomor 55-60 kg."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "59406a5b-436b-43ee-9c26-aa8468dfbd99",
+            "a9ee8b81-1292-4ab2-810c-0bfed5ed84ec",
+            "48ae6690-03f8-4873-8647-fbd9a436b8bc",
+            "b2267b1e-4275-4192-b2ff-cb7b86de577a",
+            "0ccd0aa6-77e0-41d7-9efe-ada5cd93a8d0",
+            "36ca9d06-9a63-454d-935a-eac2768879ea",
+            "b16b974f-2eb6-46c9-9c99-b2e39576c949",
+            "7e78541c-a058-41b0-bccf-a327be67052b",
+            "cf3ea5d6-3d93-4712-90c0-2bf7dba1b062",
+            "4a4a4132-c170-4381-b459-11f57c89ce07",
+            "354b68b6-af13-40d0-b7a1-f61f634aadc3",
+            "95c7d00e-fdc3-4071-903a-e2771dfbf012",
+            "e25917ec-bf8b-49d3-89ab-9624845c0284",
+            "2316c5b9-66a1-49a1-825e-c2fdcc175679",
+            "a838ef56-73ee-4567-a4ce-d5a7f69934c8",
+            "501e2e68-a60d-491c-9ab4-51c2cc566a93"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: deputi game and sport inasgoc, harry warganegara, membantah tudingan presiden pencak silat asia, sheikh alauddin yacoob marican, mengenai kecurangan di asian games 2018. pihak penyelenggara inasgoc menolak tudingan curang di cabang olahraga pencak silat yang dilontarkan oleh alauddin. ia sempat menyebut adanya kecurangan dari wasit dan juri pencak silat yang dinilainya berat sebelah. alauddin meminta agar perangkat pertandingan harus konsisten dan transparan. harry warganegara menganggap tudingan yang disampaikan alauddin tidak mendasar. \"semua sudah kami serahkan ke federasi pencak silat asia untuk pertandingan. delegasi teknis juga berasal dari asia. saya tidak bisa banyak berkomentar karena saya tidak mengerti apa yang dimaksud dengan curang dan tidak itu yang mana,\" ujar harry. harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung.",
+            "harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung. merah putih total meraih 14 medali emas dari 16 nomor yang dipertandingkan di cabang pencak silat. \"apa maksud nomor tanding curang? kalau begitu, mereka evaluasi lah. kalau seni subjektif, pertanyaan saya berapa komposisi medali tanding dan seni dari indonesia?\" tegas harry, dengan maksud membandingkan lebih banyak nomor tanding dibandingkan seni. \"saya rasa juri juga punya standar, bukan karena kita indonesia sendiri. kalau dilihat, nomor ini olahraga kita. pertanyaannya, kelihatan tidak kecurangan itu?\" harry pun menegaskan bahwa semua penyelenggaraan cabang olahraga asian games 2018 secara teknis berdasarkan persetujuan federasi asia. \"kami tidak lihat delegasi teknis ini dari negara mana. kalau dari kita, indonesia, kami serahkan kepada mereka untuk menyeleksi jurinya. juri juga banyak dari singapura, thailand, dan mungkin juga ada malaysia.",
+            "kalau dari kita, indonesia, kami serahkan kepada mereka untuk menyeleksi jurinya. juri juga banyak dari singapura, thailand, dan mungkin juga ada malaysia. kalau alauddin berkata begitu, ada kecurangan harus dibuktikan,\" ucap harry.",
+            "passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia.",
+            "total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia. berkat torehan tersebut, indonesia meraih 30 medali emas dan berada di peringkat keempat, sementara iran saat ini masih berada di posisi kelima dengan raihan 19 medali emas. erick meminta agar semua negara bisa menjaga sportivitas dalam menerima kemenangan maupun kekalahan. ia menegaskan indonesia pun akan menerima setiap keputusan juri jika bertanding di negara lain. \"kita indonesia juga banyak bertanding di negara lain. ketika tuan rumah menjadi negara pemenang, bangsa kita tidak pernah mengeluh. ini yang saya sayangkan jika ada beberapa negara lain yang mengeluh, apalagi negara islam yang sangat berhubungan baik dengan kita,\" tuturnya. ia mengatakan pertandingan bersifat terbuka dan bisa ditonton banyak pihak, sehingga sulit diterima logika jika terjadi kecurangan. \"ini yang saya rasa menolak ketika dibilang curang. di situ jelas penjuriannya ada di televisi terbuka,\" kata erick.",
+            "\"ini yang saya rasa menolak ketika dibilang curang. di situ jelas penjuriannya ada di televisi terbuka,\" kata erick. di mapolda metro jaya, kamis, 30 agustus, erick mengatakan banyak pihak memantau langsung jalannya pertandingan, termasuk para panitia. selain itu, erick menyebut juri juga bukan dipilih oleh indonesia. \"kita memantau langsung dan seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat tetapi semua,\" kata erick. karena itu, erick menyayangkan jika ada negara yang menuding indonesia curang pada cabang silat. menurutnya, adalah wajar banyak atlet yang menyabet medali emas jika cabang tersebut memang berasal dari negara asal. \"kita lihat dominasi negara tertentu, ada contoh judo, karate, taekwondo, pasti ada dominasi dari negara. lucunya, ketika indonesia berprestasi luar biasa, kenapa kita dikeluhkan?\" terang erick. dalam kesempatan itu, ia juga meminta kepada semua atlet untuk dapat menerima kekalahan dalam suatu pertandingan tanpa emosi.",
+            "dalam kesempatan itu, ia juga meminta kepada semua atlet untuk dapat menerima kekalahan dalam suatu pertandingan tanpa emosi. hal tersebut menanggapi aksi perusakan yang dilakukan pesilat malaysia, mohd al jufferi, yang mengamuk usai kalah dari pesilat indonesia, komang harik adi putra, di final asian games 2018 kelas e putra 65-70 kg di padepokan pencak silat taman mini indonesia indah, senin, 27 agustus. erick mengatakan seharusnya setiap atlet dapat menerima setiap hasil pertandingan, apalagi al jufferi termasuk salah satu juara dunia pencak silat. \"biasa kalau kalah. kalau kelas dunia, jangan emosi, apalagi juara dunia,\" ujarnya. erick menilai apa yang dilakukan oleh al jufferi tidak mencerminkan sikap moral yang seharusnya dimiliki atlet kelas dunia. \"mungkin juara dunia secara pertandingan, tetapi secara moral kebangsaan belum juara dunia,\" tuturnya.",
+            "\"mungkin juara dunia secara pertandingan, tetapi secara moral kebangsaan belum juara dunia,\" tuturnya. diketahui, usai kalah dari komang harik, al jufferi yang sedang dirundung emosi kedapatan mengamuk dengan memukul pembatas ruangan di belakang area pertandingan hingga jebol. al jufferi kecewa dengan sejumlah keputusan juri pertandingan.",
+            "passage: pertandingan jelas terlihat di televisi secara terbuka, kata erick usai rapat koordinasi upacara penutupan asian games 2018 di polda metro jaya, kamis. erick menegaskan bahwa pertandingan seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang terjadi kecurangan. erick mengungkapkan bahwa banyak pihak yang mengawasi setiap cabang olahraga asian games yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang olahraga. erick menegaskan bahwa seluruh negara harus menerima kemenangan maupun kekalahan, serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta.",
+            "sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018",
+            "passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut.",
+            "presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation.",
+            "erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. ia menekankan bahwa seluruh negara harus dapat menerima kemenangan maupun kekalahan serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. indonesia juga banyak bertanding di negara lain, dan ketika tuan rumah menjadi negara pemenang, bangsa kita tidak pernah mengeluh. ini yang saya sayangkan jika ada beberapa negara lain yang mengeluh, apalagi, mohon maaf, negara islam yang sangat berhubungan baik dengan kita.",
+            "passage: indonesia meraih 14 medali emas dari cabang olahraga pencak silat pada asian games 2018. ketua panitia penyelenggara asian games 2018, inasgoc, erick thohir, menyesalkan keluhan negara lain terkait dominasi indonesia di cabang pencak silat. ia menyebut tuduhan kecurangan tidak adil bagi kontingen tuan rumah. indonesia memang merajai cabang pencak silat dengan 14 medali emas dari 16 medali emas yang diperebutkan dalam asian games tahun ini. keluhan disampaikan oleh ketua federasi pencak silat asia, sheik alauddin. ia menyebut juri bertindak curang sehingga banyak atlet tuan rumah yang meraih medali emas. alauddin, yang juga menjabat manajer tim singapura, menyampaikan keluhan yang sama dirasakan oleh tim malaysia. bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat.",
+            "bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat. pertandingan sangat terbuka dan disiarkan televisi dengan sangat jelas,\" ujar erick, seperti dilansir scmp. \"kami juga mengawasi ketat para juri. juri itu sendiri dipilih oleh federasi asia masing-masing olahraga,\" katanya. ia menambahkan, lagipula negara lain juga mendominasi di judo, taekwondo, dan karate. \"lucunya, saat indonesia mendominasi, kenapa orang baru mengeluh?\" erick juga kecewa karena keluhan justru datang dari negara tetangga. \"ya, tentu saya kecewa, apalagi keluhan datang dari negara yang punya hubungan dekat dengan kami. kami juga selalu berkompetisi di luar negeri dan tak pernah mengeluh jika tuan rumah menang,\" kata erick. atlet pencak silat, hanifan yudani kusumah, membuat kehebohan seusai meraih medali emas nomor 55-60 kg.",
+            "atlet pencak silat, hanifan yudani kusumah, membuat kehebohan seusai meraih medali emas nomor 55-60 kg. pada final, hanifan mengalahkan pesilat vietnam, thai linh nguyen, dengan skor 32."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 90
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "original_id": 90
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "original_id": 90
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 90
+            },
+            {
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 90,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "original_id": 90,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 90,
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 90,
+                "chunk_id": 5
+            },
+            {
+                "original_id": 90,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 3
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "original_id": 90,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "original_id": 90,
+                "chunk_id": 1,
+                "evidence_id": 4
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 4,
+                "original_id": 90
+            },
+            {
+                "original_id": 90,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 4
+            },
+            {
+                "original_id": 90,
+                "evidence_id": 5,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 5,
+                "original_id": 90,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 90,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "90_picture2.jpg"
+                ],
+                "evidence_id": 5
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-08-31\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut.\n[1.2] presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.\nPotongan Teks Bukti 2:\n[2.3] \"ini yang saya rasa menolak ketika dibilang curang. di situ jelas penjuriannya ada di televisi terbuka,\" kata erick. di mapolda metro jaya, kamis, 30 agustus, erick mengatakan banyak pihak memantau langsung jalannya pertandingan, termasuk para panitia. selain itu, erick menyebut juri juga bukan dipilih oleh indonesia. \"kita memantau langsung dan seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat tetapi semua,\" kata erick. karena itu, erick menyayangkan jika ada negara yang menuding indonesia curang pada cabang silat. menurutnya, adalah wajar banyak atlet yang menyabet medali emas jika cabang tersebut memang berasal dari negara asal. \"kita lihat dominasi negara tertentu, ada contoh judo, karate, taekwondo, pasti ada dominasi dari negara. lucunya, ketika indonesia berprestasi luar biasa, kenapa kita dikeluhkan?\" terang erick. dalam kesempatan itu, ia juga meminta kepada semua atlet untuk dapat menerima kekalahan dalam suatu pertandingan tanpa emosi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.\nPotongan Teks Bukti 3:\n[3.1] passage: pertandingan jelas terlihat di televisi secara terbuka, kata erick usai rapat koordinasi upacara penutupan asian games 2018 di polda metro jaya, kamis. erick menegaskan bahwa pertandingan seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang terjadi kecurangan. erick mengungkapkan bahwa banyak pihak yang mengawasi setiap cabang olahraga asian games yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang olahraga. erick menegaskan bahwa seluruh negara harus menerima kemenangan maupun kekalahan, serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut, yang dikategorikan di bawah topik \"Asian Games 2018\", memiliki judul utama \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\". Foto yang menyertai artikel menampilkan Erick Thohir berdiri di samping seorang pejabat lain yang sedang berpidato di sebuah podium.\nPotongan Teks Bukti 4:\n[4.1] passage: deputi game and sport inasgoc, harry warganegara, membantah tudingan presiden pencak silat asia, sheikh alauddin yacoob marican, mengenai kecurangan di asian games 2018. pihak penyelenggara inasgoc menolak tudingan curang di cabang olahraga pencak silat yang dilontarkan oleh alauddin. ia sempat menyebut adanya kecurangan dari wasit dan juri pencak silat yang dinilainya berat sebelah. alauddin meminta agar perangkat pertandingan harus konsisten dan transparan. harry warganegara menganggap tudingan yang disampaikan alauddin tidak mendasar. \"semua sudah kami serahkan ke federasi pencak silat asia untuk pertandingan. delegasi teknis juga berasal dari asia. saya tidak bisa banyak berkomentar karena saya tidak mengerti apa yang dimaksud dengan curang dan tidak itu yang mana,\" ujar harry. harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung.\n\nAnswer:",
+            "response": "Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\n\n    </qa_pairs>\n    ",
+            "response": "True"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut.\n[1.2] presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.\nPotongan Teks Bukti 2:\n[2.2] sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018\n[2.1] passage: pertandingan jelas terlihat di televisi secara terbuka, kata erick usai rapat koordinasi upacara penutupan asian games 2018 di polda metro jaya, kamis. erick menegaskan bahwa pertandingan seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang terjadi kecurangan. erick mengungkapkan bahwa banyak pihak yang mengawasi setiap cabang olahraga asian games yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang olahraga. erick menegaskan bahwa seluruh negara harus menerima kemenangan maupun kekalahan, serta keputusan wasit dan juri pertandingan cabang olahraga sebagai bentuk sportivitas. sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan Erick Thohir berdiri di samping seorang pejabat yang sedang berpidato di podium pada acara Asian Games 2018.\nPotongan Teks Bukti 3:\n[3.1] passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\n\n    </qa_pairs>\n    ",
+            "response": "True"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.\nPotongan Teks Bukti 1:\n[1.2] sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.\nPotongan Teks Bukti 2:\n[2.2] presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut. selain malaysia, presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan di asian games 2018. protes iran terkait keberhasilan indonesia meraih 14 dari 16 medali emas yang disediakan untuk cabang olahraga pencak silat di ajang tersebut. menanggapi tudingan kecurangan, panitia penyelenggara asian games 2018 (inasgoc) kembali angkat bicara. erick thohir menegaskan bahwa pertandingan dan penjuriannya disiarkan di televisi secara terbuka. selain itu, ia menekankan bahwa seluruh cabang olahraga, termasuk pencak silat, digelar secara terbuka dan banyak ditonton, sehingga tidak ada peluang untuk terjadi kecurangan. erick juga mengungkapkan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation.\n[2.1] passage: pada 31 agustus 2018, muhammad khairil menanggapi tudingan bahwa indonesia bermain curang dalam cabang pencak silat di asian games 2018 dengan menggunakan wasit dan juri dari panitia penyelenggara asian games 2018 (inasgoc). dilansir dari antara news, cnn indonesia, dan elshinta, erick thohir, ketua inasgoc, membantah bahwa indonesia bermain curang dalam cabang olahraga pencak silat yang menjadi lumbung pengumpul medali emas terbanyak. ia juga menyatakan bahwa banyak pihak mengawasi setiap cabang olahraga yang dipertandingkan, termasuk panitia dan juri yang dipilih oleh asian federation. seluruh juri dipilih oleh asian federation, tidak hanya di cabang pencak silat, tetapi juga di semua cabang lainnya. presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, sempat menuding telah terjadi kecurangan wasit dalam ajang tersebut.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.\nPotongan Teks Bukti 3:\n[3.1] passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan membahas isu terkait Asian Games 2018. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, didampingi oleh seorang pejabat lain yang mengenakan jas.\nPotongan Teks Bukti 4:\n[4.1] passage: deputi game and sport inasgoc, harry warganegara, membantah tudingan presiden pencak silat asia, sheikh alauddin yacoob marican, mengenai kecurangan di asian games 2018. pihak penyelenggara inasgoc menolak tudingan curang di cabang olahraga pencak silat yang dilontarkan oleh alauddin. ia sempat menyebut adanya kecurangan dari wasit dan juri pencak silat yang dinilainya berat sebelah. alauddin meminta agar perangkat pertandingan harus konsisten dan transparan. harry warganegara menganggap tudingan yang disampaikan alauddin tidak mendasar. \"semua sudah kami serahkan ke federasi pencak silat asia untuk pertandingan. delegasi teknis juga berasal dari asia. saya tidak bisa banyak berkomentar karena saya tidak mengerti apa yang dimaksud dengan curang dan tidak itu yang mana,\" ujar harry. harry menilai tidak benar jika ada kecurangan, karena terbukti indonesia bisa menang bukan hanya di nomor seni, tetapi juga di nomor tarung.\n\nAnswer:",
+            "response": "Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\nQuestion 3: Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?\nAnswer 3: Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\nQuestion 3: Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?\nAnswer 3: Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.\nPotongan Teks Bukti 1:\n[1.3] kalau dari kita, indonesia, kami serahkan kepada mereka untuk menyeleksi jurinya. juri juga banyak dari singapura, thailand, dan mungkin juga ada malaysia. kalau alauddin berkata begitu, ada kecurangan harus dibuktikan,\" ucap harry.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.\nPotongan Teks Bukti 2:\n[2.2] sebelumnya, presiden federasi pencak silat asia, malaysia, sheik alauddin yacoob marican, menyampaikan tudingan kecurangan wasit dan juri pencak silat pada asian games 2018 di jakarta. presiden komite olimpiade nasional iran (noc), reza salehi amiri, juga memprotes pencak silat yang dipertandingkan pada asian games 2018. protes tersebut terkait dengan indonesia yang mampu meraih 14 dari 16 medali emas yang disediakan pada cabang olahraga pencak silat di asian games jakarta. pewarta: taufik ridwan editor: ruslan burhani copyright: antara 2018\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Artikel tersebut berjudul \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan memuat foto hitam putih bersejarah yang menampilkan empat pria, termasuk Presiden Sukarno. Keterangan foto di bagian bawah mengidentifikasi para tokoh tersebut dari kiri ke kanan sebagai M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.\nPotongan Teks Bukti 3:\n[3.5] apb resmi berdiri 19 hari setelah proklamasi kemerdekaan, atau pada 2 september 1945. kata \"arabian\" menurut wartawan senior solichin salam di koran angkatan bersenjata terbitan 1 september 1993, sengaja digunakan untuk menarik perhatian dunia islam serta negara-negara di timur tengah. hal itu juga sekaligus dimaksudkan untuk mengelabui sekutu dan belanda. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa pria di samping bung karno yang dilingkari biru dalam foto di atas adalah ayah rizieq shihab, hussein bin muhammad shihab, keliru. pria di sebelah presiden sukarno itu bernama muhammad asad shahab, seorang jurnalis yang merupakan pendiri kantor berita arabian press board (apb). melalui apb, asad dan rekan-rekannya menyebarkan berita proklamasi ri ke dunia internasional, khususnya negara-negara timur tengah.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari dua postingan media sosial yang memuat foto banjir di area perkotaan, yang diposting oleh pengguna Facebook bernama \"M. Laha Solekhan\" dan akun Twitter \"@redwallpusher\". Foto tersebut menampilkan pemandangan jalan raya yang tergenang air dan mobil-mobil yang terparkir di tengah banjir, dengan teks \"Guangzhou hari ini\" dan \"Diterjemahkan dari bahasa Tonghua oleh Google\" yang terlihat pada postingan Twitter. Tanggal pada postingan Twitter menunjukkan waktu posting pada \"10:13 AM - 22 Mei 2020\".\nPotongan Teks Bukti 4:\n[4.2] akun ini menuliskan narasi \"singapura banjir\". hingga artikel ini dimuat, cuitan itu telah diretweet lebih dari 700 kali dan disukai lebih dari 1.700 kali. apa benar foto tersebut adalah foto banjir di singapura pada 23 juni 2020? untuk memverifikasi klaim di atas, tim cek fakta tempo menelusuri asal usul foto tersebut dengan alat pencarian gambar terbalik google. hasilnya ditemukan bahwa foto itu telah beredar sejak 22 mei 2020, sebelum terjadinya banjir di singapura pada 23 juni 2020. foto itu merupakan foto banjir yang terjadi di guangzhou, guangdong, cina. salah satu akun di twitter, redwallpusher, pernah mengunggah foto tersebut pada 22 mei 2020. akun ini juga membagikan tiga foto lain yang memperlihatkan banjir di guangzhou saat itu. akun tersebut memberikan keterangan \"guangzhou today\". sebuah akun di weibo, situs microblogging cina yang serupa dengan twitter, juga pernah membagikan foto tersebut pada 23 mei 2020.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai berita menampilkan seorang pejabat yang sedang berpidato di podium, yang diidentifikasi sebagai Sheik Alauddin Yacoob Marican, bersama dengan seorang pejabat lain yang berdiri di sampingnya.\nPotongan Teks Bukti 5:\n[5.2] bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat. pertandingan sangat terbuka dan disiarkan televisi dengan sangat jelas,\" ujar erick, seperti dilansir scmp. \"kami juga mengawasi ketat para juri. juri itu sendiri dipilih oleh federasi asia masing-masing olahraga,\" katanya. ia menambahkan, lagipula negara lain juga mendominasi di judo, taekwondo, dan karate. \"lucunya, saat indonesia mendominasi, kenapa orang baru mengeluh?\" erick juga kecewa karena keluhan justru datang dari negara tetangga. \"ya, tentu saya kecewa, apalagi keluhan datang dari negara yang punya hubungan dekat dengan kami. kami juga selalu berkompetisi di luar negeri dan tak pernah mengeluh jika tuan rumah menang,\" kata erick. atlet pencak silat, hanifan yudani kusumah, membuat kehebohan seusai meraih medali emas nomor 55-60 kg.\n\nAnswer:",
+            "response": "Sheik Alauddin Yacoob Marican berasal dari Malaysia karena ia menjabat sebagai presiden federasi pencak silat Asia Malaysia. Bukti ini tercantum dalam laporan berita mengenai tuduhan kecurangan pada Asian Games 2018."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\nQuestion 3: Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?\nAnswer 3: Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura.\n\nQuestion 4: Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?\nAnswer 4: Sheik Alauddin Yacoob Marican berasal dari Malaysia karena ia menjabat sebagai presiden federasi pencak silat Asia Malaysia. Bukti ini tercantum dalam laporan berita mengenai tuduhan kecurangan pada Asian Games 2018.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-31\n\n\n<claim>\nKlaim Teks: ketua inasgoc membantah bahwa indonesia bermain curang dalam cabang pencak silat pada asian games 2018.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari ANTARAnews.com yang memuat pernyataan dari Erick Tahir terkait kontroversi wasit pada Asian Games 2018. Narasi utama disajikan melalui judul besar yang berbunyi \"Erick Tahir bantah tuduhan kecurangan wasit pencak silat\", yang menegaskan penyangkalan terhadap isu tersebut. Di bawah judul, terdapat foto Erick Tahir sedang berbicara di podium, yang secara visual mendukung konteks pernyataan yang dikutip dalam teks.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi pernyataan resmi Erick Tahir terkait tuduhan kecurangan wasit pencak silat?\nAnswer 1: Erick Thohir membantah tuduhan kecurangan wasit pencak silat di Asian Games 2018 dengan menegaskan bahwa seluruh pertandingan dan penjuriannya disiarkan secara terbuka di televisi sehingga tidak ada peluang untuk kecurangan. Ia juga menjelaskan bahwa seluruh juri dipilih oleh Federasi Pencak Silat Asia, bukan oleh Indonesia, dan bahwa banyak pihak mengawasi jalannya pertandingan. Erick menyayangkan tuduhan tersebut dan menekankan bahwa semua negara harus menerima keputusan wasit sebagai bentuk sportivitas.\n\nQuestion 2: Siapa nama federasi pencak silat Asia yang ditunjuk Erick Tahir sebagai penanggung jawab pemilihan juri?\nAnswer 2: Tidak ada bukti dalam teks yang menyebutkan Erick Thohir ditunjuk sebagai penanggung jawab pemilihan juri. Justru, Erick Thohir menegaskan bahwa seluruh juri, termasuk di cabang pencak silat, dipilih oleh federasi pencak silat Asia. Federasi pencak silat Asia yang dimaksud dalam konteks tersebut adalah federasi yang dipimpin oleh Sheik Alauddin Yacoob Marican.\n\nQuestion 3: Siapa nama federasi pencak silat Asia yang dipimpin Sheik Alauddin Yacoob Marican?\nAnswer 3: Sheik Alauddin Yacoob Marican adalah presiden Federasi Pencak Silat Asia yang berasal dari Malaysia. Namun, terdapat inkonsistensi dalam bukti yang menyebutkan asalnya dari Singapura.\n\nQuestion 4: Apakah Sheik Alauddin Yacoob Marican berasal dari Malaysia atau Singapura?\nAnswer 4: Sheik Alauddin Yacoob Marican berasal dari Malaysia karena ia menjabat sebagai presiden federasi pencak silat Asia Malaysia. Bukti ini tercantum dalam laporan berita mengenai tuduhan kecurangan pada Asian Games 2018.\n</evidence>\n\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa Erick Thohir (ketuaINASGOC) membantah tuduhan kecurangan wasit pencak silat pada Asian Games 2018, yang selaras dengan klaim bahwa ketua INASGOC membantah tuduhan tersebut.",
+                "confidence": {
+                    "Supported": 0.6670225165608616,
+                    "Refuted": 0.27039168130526203,
+                    "Not Enough Information": 0.06258580213387623
+                }
+            }
+        }
+    ]
+}

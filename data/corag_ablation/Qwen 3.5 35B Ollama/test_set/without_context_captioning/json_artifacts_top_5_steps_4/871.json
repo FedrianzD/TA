@@ -1,0 +1,505 @@
+{
+    "id": 871,
+    "date": "2019-01-07",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "text_claim": "Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?",
+            "answer": "BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.",
+            "original_ids": [
+                4269,
+                14,
+                871
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa BMKG Wilayah V Jayapura, Papua, telah mengeluarkan pernyataan klarifikasi yang menyangkal isu tsunami yang beredar, sehingga sesuai dengan klaim bahwa BMKG Papua mengklarifikasi isu tersebut.",
+            "stance_confidence": {
+                "Supported": 0.9989983754833447,
+                "Refuted": 0.000217384622510551,
+                "Neutral": 0.0007842398941447715
+            }
+        },
+        {
+            "question": "Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?",
+            "answer": "Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.",
+            "original_ids": [
+                1928,
+                14,
+                871
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa Kepala BMKG Wilayah V Jayapura, Petrus Demon Sili, telah memberikan klarifikasi yang menyangkal isu tsunami, yang selaras dengan klaim bahwa BMKG Papua mengklarifikasi isu tersebut.",
+            "stance_confidence": {
+                "Supported": 0.9968273962830989,
+                "Refuted": 0.00034345851633365556,
+                "Neutral": 0.0028291452005674467
+            }
+        },
+        {
+            "question": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?",
+            "answer": "Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik.",
+            "original_ids": [
+                4084,
+                4388,
+                871
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan hanya mengonfirmasi bahwa BMKG Wilayah V Jayapura mengeluarkan imbauan waspada terhadap gelombang tinggi di perairan Sarmi, namun tidak memuat informasi spesifik mengenai klarifikasi atau penyangkalan isu tsunami yang disebutkan dalam klaim.",
+            "stance_confidence": {
+                "Supported": 0.03367747804507841,
+                "Refuted": 0.20430698118726248,
+                "Neutral": 0.7620155407676591
+            }
+        },
+        {
+            "question": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?",
+            "answer": "Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik. Imbauan ini disampaikan oleh Kepala BMKG Wilayah V, Petrus Demon Sili, pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik. Imbauan tersebut terutama ditujukan bagi nelayan atau masyarakat yang beraktivitas di sekitar pantai.",
+            "original_ids": [
+                4084,
+                4388,
+                871
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Bukti yang tersedia hanya mengonfirmasi bahwa BMKG Wilayah V Jayapura mengeluarkan imbauan waspada terhadap gelombang tinggi, bukan mengklarifikasi atau menyangkal isu tsunami, sehingga klaim bahwa BMKG melakukan klarifikasi mengenai tsunami tidak didukung oleh bukti yang ada.",
+            "stance_confidence": {
+                "Supported": 0.024339315845170788,
+                "Refuted": 0.517550294142675,
+                "Neutral": 0.4581103900121542
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Supported",
+        "explanation_step_4": "Bukti secara langsung mengonfirmasi bahwa BMKG Wilayah V Jayapura, Papua, telah mengeluarkan pernyataan klarifikasi pada 7 Januari 2019 yang membantah isu tsunami sebagai informasi tidak benar yang disebarkan oleh oknum tidak bertanggung jawab.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.9998618965771182,
+            "Refuted": 2.8598199725254987e-05,
+            "Not Enough Information": 0.00010950522315658517
+        },
+        "majority_stance_step_4": "Supported"
+    },
+    "retrieved_original_ids": [
+        [
+            4269,
+            14,
+            871
+        ],
+        [
+            1928,
+            14,
+            871
+        ],
+        [
+            4084,
+            4388,
+            871
+        ],
+        [
+            4084,
+            4388,
+            871
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 871,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4269,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam artikel menyebutkan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dengan magnitudo 5,1, dan menyatakan bahwa BMKG menyatakan gempa tidak berpotensi tsunami.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: bmkg mengimbau masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi setelah gempa di kabupaten malang, jawa timur. diperbarui pada 18 januari 2023 pukul 06.14 wib, gempa kembali mengguncang kabupaten malang pada selasa, 17 januari 2023. namun, badan meteorologi, klimatologi, dan geofisika (bmkg) menyatakan bahwa gempa tersebut tidak berpotensi tsunami. gempa bumi terjadi pada 125 km barat data kabupaten malang pada selasa, 17 januari 2023 pukul 11.36.12 wib dengan kekuatan magnitudo 5,1. meski demikian, bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami dan berkedalaman 17 kilometer. bmkg juga mengingatkan masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi. warga fukushima merekam detik-detik gempa bumi berkekuatan magnitudo 7,3 yang mengguncang jepang pada hari rabu, 16 maret. sedikitnya 2 orang meninggal akibat musibah ini."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 4269,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam artikel menyebutkan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dengan magnitudo 5,1, dan menyatakan bahwa BMKG menyatakan gempa tidak berpotensi tsunami.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023. gempa bumi terjadi di 125 kilometer barat data kabupaten malang dengan kekuatan magnitudo 5.1 dan kedalaman 17 kilometer. bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami. dalam artikel juga dituliskan beberapa hal yang harus dilakukan sebelum dan sesudah gempa, seperti yang disampaikan pada narasi video."
+                    },
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 14,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/14_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 871,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar. petrus juga mengatakan bahwa hasil pemantauan kondisi iklim di wilayah kota jayapura dan sekitarnya menunjukkan bahwa kota jayapura sudah memasuki musim hujan sejak oktober dasarian ke-3 dan diprakirakan akan berlangsung hingga maret 2019. puncak hujan diperkirakan terjadi pada januari-februari 2019. hal ini menyebabkan frekuensi kejadian hujan di kota jayapura meningkat. hasil evaluasi kondisi cuaca menunjukkan adanya gangguan pola angin berupa terbentuknya daerah belokan angin di wilayah utara papua yang disebabkan oleh tumbuhnya siklon tropis penny dan mona yang terbentuk di wilayah tenggara papua nugini dan bergerak menuju pasifik barat."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 14,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/14_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "\"sekali lagi saya sampaikan bahwa gunung salak tidak meletus, aman, dan status normal,\" ujar kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. sutopo mengungkapkan bahwa informasi tersebut menyebar berawal dari adanya volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi hal itu bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan aman, dan ia pun mengimbau masyarakat untuk tetap tenang dan tidak terpengaruh oleh informasi-informasi di luar yang tidak akurat. sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 14,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/14_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1928,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1928_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Bisnis.com pada tanggal 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan ditulis oleh Anita Widya Puspa. Foto utama menampilkan kapal kargo besar bernama \"CMA CGM TAGE\" yang sedang bersandar di dermaga JICT, dengan keterangan di bawah gambar menyebutkan bahwa kapal ini melayani pelayaran langsung Jakarta-Los Angeles.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "penjelasan kementerian perhubungan memastikan bahwa informasi mengenai nakhoda kapal cma cgm virginia di pelabuhan tanjung priok yang terindikasi virus corona covid-19 adalah tidak benar. informasi simpang siur yang beredar melalui percakapan di aplikasi whatsapp yang menyebutkan adanya nakhoda kapal berkewarganegaraan ukraina terindikasi virus corona adalah informasi yang tidak benar dan menyesatkan, tegas direktur kplp kemenhub, ahmad, pada jumat, 6 maret 2020. ahmad juga menegaskan bahwa sandarnya kapal tersebut di tanjung priok, jakarta utara, tidak mengikuti standar dan prosedur pemeriksaan kapal asing terkait antisipasi virus corona. dia juga menepis kabar bahwa anak buah kapal (abk) dari kapal tersebut terindikasi virus corona. ahmad menjelaskan kronologi kejadian tersebut berawal dari adanya pergantian nakhoda kapal sebelum kapal tersebut bertolak ke tanjung perak, surabaya."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 4388,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4388_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.5",
+                        "text": "sedangkan pada gelombang yang lebih tinggi di kisaran 2,5-4,0 meter berpeluang terjadi di perairan utara sabang, perairan barat kepulauan mentawai, perairan enggano, perairan barat lampung, samudra hindia barat sumatra, selat sunda bagian barat-selatan, perairan selatan pulau jawa, pulau sumbawa, samudra hindia selatan jawa, ntt, perairan timur kepulauan wakatobi, laut banda timur sulawesi tenggara, laut banda bagian barat, perairan selatan kepulauan sermata, kepulauan tanimbar, dan laut arafuru. bmkg mengingatkan bahwa potensi gelombang tinggi di beberapa wilayah tersebut dapat berisiko terhadap keselamatan pelayaran."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "secara terpisah, kemarin bmkg mengeluarkan peringatan dini gelombang tinggi yang berpotensi terjadi di beberapa wilayah perairan pada 28-29 juni 2022. dalam laporannya, bmkg menyebutkan pola angin di wilayah indonesia bagian utara dominan bergerak dari tenggara-barat daya dengan kecepatan angin berkisar 4-15 knot, sedangkan di wilayah indonesia bagian selatan dominan bergerak dari timur-tenggara dengan kecepatan angin berkisar 5-25 knot. kecepatan angin tertinggi terpantau di selat sunda bagian selatan, perairan kupang, laut banda, dan perairan merauke. kondisi ini menyebabkan terjadinya peluang peningkatan gelombang setinggi 1,25-2,5 meter di selat malaka bagian utara, perairan barat aceh, kepulauan nias, perairan timur pulau simeulue, perairan bengkulu, teluk lampung bagian selatan, selat bali, dan lombok alas bagian selatan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 871,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: monitoring terakhir yang dilakukan oleh petrus pada 6 januari 2019 pagi menunjukkan bahwa tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. namun, bmkg menghimbau agar masyarakat tetap waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, maupun samudera pasifik, terutama bagi nelayan atau mereka yang ingin beraktivitas di sekitar pantai."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 4084,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4084_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Artikel tersebut memuat judul peringatan \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\" yang ditulis oleh FITRI. Di bawah judul, terdapat gambar ilustrasi ombak besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: tinggi gelombang 4 sampai 6 meter berpotensi terjadi di beberapa lokasi, antara lain: 1. selat sunda bagian barat dan selatan, 2. perairan selatan pulau jawa, 3. samudra hindia selatan jawa sampai bali, 4. laut natuna utara, 5. perairan kepulauan anambas sampai kepulauan natuna. dalam peringatan dini tersebut, bmkg pusat mengimbau masyarakat, terutama yang tinggal di sekitar perairan yang berpotensi diterjang gelombang tinggi, untuk waspada. harap diperhatikan risiko tinggi terhadap keselamatan pelayaran: - perahu nelayan: kecepatan angin lebih dari 15 knot dan gelombang tinggi di atas 1,25 meter. - kapal tongkang: kecepatan angin lebih dari 16 knot dan gelombang tinggi di atas 1,5 meter. - kapal ferry: kecepatan angin lebih dari 21 knot dan gelombang tinggi di atas 2,5 meter. - kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 871,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar. petrus juga mengatakan bahwa hasil pemantauan kondisi iklim di wilayah kota jayapura dan sekitarnya menunjukkan bahwa kota jayapura sudah memasuki musim hujan sejak oktober dasarian ke-3 dan diprakirakan akan berlangsung hingga maret 2019. puncak hujan diperkirakan terjadi pada januari-februari 2019. hal ini menyebabkan frekuensi kejadian hujan di kota jayapura meningkat. hasil evaluasi kondisi cuaca menunjukkan adanya gangguan pola angin berupa terbentuknya daerah belokan angin di wilayah utara papua yang disebabkan oleh tumbuhnya siklon tropis penny dan mona yang terbentuk di wilayah tenggara papua nugini dan bergerak menuju pasifik barat."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 871,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: monitoring terakhir yang dilakukan oleh petrus pada 6 januari 2019 pagi menunjukkan bahwa tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. namun, bmkg menghimbau agar masyarakat tetap waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, maupun samudera pasifik, terutama bagi nelayan atau mereka yang ingin beraktivitas di sekitar pantai."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4388,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4388_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.5",
+                        "text": "sedangkan pada gelombang yang lebih tinggi di kisaran 2,5-4,0 meter berpeluang terjadi di perairan utara sabang, perairan barat kepulauan mentawai, perairan enggano, perairan barat lampung, samudra hindia barat sumatra, selat sunda bagian barat-selatan, perairan selatan pulau jawa, pulau sumbawa, samudra hindia selatan jawa, ntt, perairan timur kepulauan wakatobi, laut banda timur sulawesi tenggara, laut banda bagian barat, perairan selatan kepulauan sermata, kepulauan tanimbar, dan laut arafuru. bmkg mengingatkan bahwa potensi gelombang tinggi di beberapa wilayah tersebut dapat berisiko terhadap keselamatan pelayaran."
+                    },
+                    {
+                        "chunk_id": "2.3",
+                        "text": "secara terpisah, kemarin bmkg mengeluarkan peringatan dini gelombang tinggi yang berpotensi terjadi di beberapa wilayah perairan pada 28-29 juni 2022. dalam laporannya, bmkg menyebutkan pola angin di wilayah indonesia bagian utara dominan bergerak dari tenggara-barat daya dengan kecepatan angin berkisar 4-15 knot, sedangkan di wilayah indonesia bagian selatan dominan bergerak dari timur-tenggara dengan kecepatan angin berkisar 5-25 knot. kecepatan angin tertinggi terpantau di selat sunda bagian selatan, perairan kupang, laut banda, dan perairan merauke. kondisi ini menyebabkan terjadinya peluang peningkatan gelombang setinggi 1,25-2,5 meter di selat malaka bagian utara, perairan barat aceh, kepulauan nias, perairan timur pulau simeulue, perairan bengkulu, teluk lampung bagian selatan, selat bali, dan lombok alas bagian selatan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 4084,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4084_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Artikel tersebut memuat judul peringatan \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\" yang ditulis oleh FITRI. Di bawah judul, terdapat gambar ilustrasi ombak besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: tinggi gelombang 4 sampai 6 meter berpotensi terjadi di beberapa lokasi, antara lain: 1. selat sunda bagian barat dan selatan, 2. perairan selatan pulau jawa, 3. samudra hindia selatan jawa sampai bali, 4. laut natuna utara, 5. perairan kepulauan anambas sampai kepulauan natuna. dalam peringatan dini tersebut, bmkg pusat mengimbau masyarakat, terutama yang tinggal di sekitar perairan yang berpotensi diterjang gelombang tinggi, untuk waspada. harap diperhatikan risiko tinggi terhadap keselamatan pelayaran: - perahu nelayan: kecepatan angin lebih dari 15 knot dan gelombang tinggi di atas 1,25 meter. - kapal tongkang: kecepatan angin lebih dari 16 knot dan gelombang tinggi di atas 1,5 meter. - kapal ferry: kecepatan angin lebih dari 21 knot dan gelombang tinggi di atas 2,5 meter. - kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 871,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/871_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "cc68eafb-805d-4669-895c-a35e0b792f42",
+            "5fe43084-4c1d-442f-a1e6-9023a059165d",
+            "bd3e6147-d85f-4c24-8c2b-6bffc4b70845",
+            "d00b8e55-20cd-45fc-bd9e-24b7c8054aa1",
+            "6652a619-aea3-41bc-8f30-eca0c704d031"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: monitoring terakhir yang dilakukan oleh petrus pada 6 januari 2019 pagi menunjukkan bahwa tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. namun, bmkg menghimbau agar masyarakat tetap waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, maupun samudera pasifik, terutama bagi nelayan atau mereka yang ingin beraktivitas di sekitar pantai.",
+            "passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar.",
+            "meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar. petrus juga mengatakan bahwa hasil pemantauan kondisi iklim di wilayah kota jayapura dan sekitarnya menunjukkan bahwa kota jayapura sudah memasuki musim hujan sejak oktober dasarian ke-3 dan diprakirakan akan berlangsung hingga maret 2019. puncak hujan diperkirakan terjadi pada januari-februari 2019. hal ini menyebabkan frekuensi kejadian hujan di kota jayapura meningkat. hasil evaluasi kondisi cuaca menunjukkan adanya gangguan pola angin berupa terbentuknya daerah belokan angin di wilayah utara papua yang disebabkan oleh tumbuhnya siklon tropis penny dan mona yang terbentuk di wilayah tenggara papua nugini dan bergerak menuju pasifik barat.",
+            "selain itu, hasil evaluasi suhu muka laut di perairan utara papua terpantau hangat, dan kondisi kelembaban relatif pada lapisan atas terpantau cukup basah, yaitu berkisar antara 75-100 persen. kondisi-kondisi tersebut mendukung terbentuknya awan-awan hujan. awan-awan hujan yang terbentuk tersebut adalah jenis awan konvektif cumulonimbus yang dapat menyebabkan hujan dengan intensitas sedang hingga sangat lebat dalam beberapa hari ke depan. terkait tinggi gelombang air laut, petrus memperkirakan tinggi gelombang di wilayah jayapura dan sarmi sekitar 1,5-2,5 meter untuk tiga hari ke depan. hal ini disebabkan saat ini sedang mengalami fase bulan baru yang sangat berpengaruh terhadap pasang surut air laut. petrus menjelaskan bahwa ketika terjadi fase bulan baru atau bulan purnama, secara bersamaan, belahan bumi yang terdekat dengan bulan akan mengalami pasang.",
+            "petrus menjelaskan bahwa ketika terjadi fase bulan baru atau bulan purnama, secara bersamaan, belahan bumi yang terdekat dengan bulan akan mengalami pasang. saat salah satu sisi belahan bumi mengalami pasang, sisi lainnya yang massa air lautnya telah tertarik karena gravitasi bulan akan mengalami surut. saat ini kita sedang mengalami fase bulan baru, sehingga sangat berpengaruh terhadap pasang dan surut air laut, seperti yang terjadi di pantai sekitar pesisir kota jayapura."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 871,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "871_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "871_picture2.jpg"
+                ],
+                "original_id": 871,
+                "chunk_id": 1,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "871_picture2.jpg"
+                ],
+                "original_id": 871
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "871_picture2.jpg"
+                ],
+                "original_id": 871
+            },
+            {
+                "original_id": 871,
+                "picture2_path": [
+                    "871_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 2
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-01-07\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 1:\n[1.1] passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam artikel menyebutkan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dengan magnitudo 5,1, dan menyatakan bahwa BMKG menyatakan gempa tidak berpotensi tsunami.\nPotongan Teks Bukti 2:\n[2.1] passage: bmkg mengimbau masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi setelah gempa di kabupaten malang, jawa timur. diperbarui pada 18 januari 2023 pukul 06.14 wib, gempa kembali mengguncang kabupaten malang pada selasa, 17 januari 2023. namun, badan meteorologi, klimatologi, dan geofisika (bmkg) menyatakan bahwa gempa tersebut tidak berpotensi tsunami. gempa bumi terjadi pada 125 km barat data kabupaten malang pada selasa, 17 januari 2023 pukul 11.36.12 wib dengan kekuatan magnitudo 5,1. meski demikian, bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami dan berkedalaman 17 kilometer. bmkg juga mengingatkan masyarakat untuk berhati-hati terhadap gempa bumi susulan yang mungkin terjadi. warga fukushima merekam detik-detik gempa bumi berkekuatan magnitudo 7,3 yang mengguncang jepang pada hari rabu, 16 maret. sedikitnya 2 orang meninggal akibat musibah ini.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam artikel menyebutkan bahwa gempa mengguncang kabupaten Malang, Jawa Timur pada Selasa, (17/1/2023), dengan magnitudo 5,1, dan menyatakan bahwa BMKG menyatakan gempa tidak berpotensi tsunami.\nPotongan Teks Bukti 3:\n[3.2] artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023. gempa bumi terjadi di 125 kilometer barat data kabupaten malang dengan kekuatan magnitudo 5.1 dan kedalaman 17 kilometer. bmkg menyatakan bahwa gempa tersebut tidak berpotensi tsunami. dalam artikel juga dituliskan beberapa hal yang harus dilakukan sebelum dan sesudah gempa, seperti yang disampaikan pada narasi video.\n[3.1] passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.\nPotongan Teks Bukti 4:\n[4.1] passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat.\n\nAnswer:",
+            "response": "BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 1:\n[1.1] passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar.\n[1.2] meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar. petrus juga mengatakan bahwa hasil pemantauan kondisi iklim di wilayah kota jayapura dan sekitarnya menunjukkan bahwa kota jayapura sudah memasuki musim hujan sejak oktober dasarian ke-3 dan diprakirakan akan berlangsung hingga maret 2019. puncak hujan diperkirakan terjadi pada januari-februari 2019. hal ini menyebabkan frekuensi kejadian hujan di kota jayapura meningkat. hasil evaluasi kondisi cuaca menunjukkan adanya gangguan pola angin berupa terbentuknya daerah belokan angin di wilayah utara papua yang disebabkan oleh tumbuhnya siklon tropis penny dan mona yang terbentuk di wilayah tenggara papua nugini dan bergerak menuju pasifik barat.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.\nPotongan Teks Bukti 2:\n[2.2] \"sekali lagi saya sampaikan bahwa gunung salak tidak meletus, aman, dan status normal,\" ujar kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho. sutopo mengungkapkan bahwa informasi tersebut menyebar berawal dari adanya volcanic ash advisory centre (vaac) darwin yang menyatakan gunung salak meletus berdasarkan pantauan satelit himawari, sehingga akan mengganggu penerbangan pesawat terbang. namun, vaac darwin telah mengoreksi hal itu bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak. penerbangan aman, dan ia pun mengimbau masyarakat untuk tetap tenang dan tidak terpengaruh oleh informasi-informasi di luar yang tidak akurat. sutopo menambahkan bahwa gunung api pasti mengeluarkan tanda-tandanya sebelum meletus, tidak seperti gempa bumi yang terjadi tiba-tiba.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"6NEWS\" pada tanggal 10 Oktober 2018 pukul 23:21 WIB. Artikel tersebut ditulis oleh Muhammad Ali dengan judul utama \"BNPB: Gunung Salak Tidak Meletus, Tetap Normal dan Aman\". Di dalam gambar terdapat foto seorang pejabat yang sedang berbicara di depan mikrofon dengan lencana bertuliskan \"BNPB\" di seragamnya.\nPotongan Teks Bukti 3:\n[3.1] passage: badan nasional penanggulangan bencana (bnpb) memastikan bahwa keadaan gunung salak di bogor berada dalam status level satu atau aman. kepala pusat data, informasi, dan humas bnpb, sutopo purwo nugroho, mengklarifikasi informasi dari darwin volcanic ash advisory centre (vaac) melalui pantauan satelit himawari yang menyatakan bahwa gunung salak meletus dan mengganggu penerbangan pesawat. vaac darwin telah mengoreksi informasi tersebut, menyatakan bahwa tidak ada sebaran abu vulkanik dari daerah di sekitar gunung salak dan penerbangan aman. sutopo dalam keterangan tertulisnya pada kamis, 11 oktober, mengatakan bahwa pusat vulkanologi dan mitigasi bencana geologi (pvmbg) juga telah memberikan tanggapan terkait informasi tersebut. berdasarkan pantauan visual, instrumentasi, dan observasi lapangan, menunjukkan tidak ada aktivitas vulkanik yang mengindikasikan adanya letusan gunung salak yang berada di kabupaten bogor dan kabupaten sukabumi, provinsi jawa barat.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Bisnis.com pada tanggal 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan ditulis oleh Anita Widya Puspa. Foto utama menampilkan kapal kargo besar bernama \"CMA CGM TAGE\" yang sedang bersandar di dermaga JICT, dengan keterangan di bawah gambar menyebutkan bahwa kapal ini melayani pelayaran langsung Jakarta-Los Angeles.\nPotongan Teks Bukti 4:\n[4.3] penjelasan kementerian perhubungan memastikan bahwa informasi mengenai nakhoda kapal cma cgm virginia di pelabuhan tanjung priok yang terindikasi virus corona covid-19 adalah tidak benar. informasi simpang siur yang beredar melalui percakapan di aplikasi whatsapp yang menyebutkan adanya nakhoda kapal berkewarganegaraan ukraina terindikasi virus corona adalah informasi yang tidak benar dan menyesatkan, tegas direktur kplp kemenhub, ahmad, pada jumat, 6 maret 2020. ahmad juga menegaskan bahwa sandarnya kapal tersebut di tanjung priok, jakarta utara, tidak mengikuti standar dan prosedur pemeriksaan kapal asing terkait antisipasi virus corona. dia juga menepis kabar bahwa anak buah kapal (abk) dari kapal tersebut terindikasi virus corona. ahmad menjelaskan kronologi kejadian tersebut berawal dari adanya pergantian nakhoda kapal sebelum kapal tersebut bertolak ke tanjung perak, surabaya.\n\nAnswer:",
+            "response": "Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".\nPotongan Teks Bukti 1:\n[1.5] sedangkan pada gelombang yang lebih tinggi di kisaran 2,5-4,0 meter berpeluang terjadi di perairan utara sabang, perairan barat kepulauan mentawai, perairan enggano, perairan barat lampung, samudra hindia barat sumatra, selat sunda bagian barat-selatan, perairan selatan pulau jawa, pulau sumbawa, samudra hindia selatan jawa, ntt, perairan timur kepulauan wakatobi, laut banda timur sulawesi tenggara, laut banda bagian barat, perairan selatan kepulauan sermata, kepulauan tanimbar, dan laut arafuru. bmkg mengingatkan bahwa potensi gelombang tinggi di beberapa wilayah tersebut dapat berisiko terhadap keselamatan pelayaran.\n[1.3] secara terpisah, kemarin bmkg mengeluarkan peringatan dini gelombang tinggi yang berpotensi terjadi di beberapa wilayah perairan pada 28-29 juni 2022. dalam laporannya, bmkg menyebutkan pola angin di wilayah indonesia bagian utara dominan bergerak dari tenggara-barat daya dengan kecepatan angin berkisar 4-15 knot, sedangkan di wilayah indonesia bagian selatan dominan bergerak dari timur-tenggara dengan kecepatan angin berkisar 5-25 knot. kecepatan angin tertinggi terpantau di selat sunda bagian selatan, perairan kupang, laut banda, dan perairan merauke. kondisi ini menyebabkan terjadinya peluang peningkatan gelombang setinggi 1,25-2,5 meter di selat malaka bagian utara, perairan barat aceh, kepulauan nias, perairan timur pulau simeulue, perairan bengkulu, teluk lampung bagian selatan, selat bali, dan lombok alas bagian selatan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 2:\n[2.1] passage: monitoring terakhir yang dilakukan oleh petrus pada 6 januari 2019 pagi menunjukkan bahwa tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. namun, bmkg menghimbau agar masyarakat tetap waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, maupun samudera pasifik, terutama bagi nelayan atau mereka yang ingin beraktivitas di sekitar pantai.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Artikel tersebut memuat judul peringatan \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\" yang ditulis oleh FITRI. Di bawah judul, terdapat gambar ilustrasi ombak besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"\nPotongan Teks Bukti 3:\n[3.1] passage: tinggi gelombang 4 sampai 6 meter berpotensi terjadi di beberapa lokasi, antara lain: 1. selat sunda bagian barat dan selatan, 2. perairan selatan pulau jawa, 3. samudra hindia selatan jawa sampai bali, 4. laut natuna utara, 5. perairan kepulauan anambas sampai kepulauan natuna. dalam peringatan dini tersebut, bmkg pusat mengimbau masyarakat, terutama yang tinggal di sekitar perairan yang berpotensi diterjang gelombang tinggi, untuk waspada. harap diperhatikan risiko tinggi terhadap keselamatan pelayaran: - perahu nelayan: kecepatan angin lebih dari 15 knot dan gelombang tinggi di atas 1,25 meter. - kapal tongkang: kecepatan angin lebih dari 16 knot dan gelombang tinggi di atas 1,5 meter. - kapal ferry: kecepatan angin lebih dari 21 knot dan gelombang tinggi di atas 2,5 meter. - kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 4:\n[4.2] meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar. petrus juga mengatakan bahwa hasil pemantauan kondisi iklim di wilayah kota jayapura dan sekitarnya menunjukkan bahwa kota jayapura sudah memasuki musim hujan sejak oktober dasarian ke-3 dan diprakirakan akan berlangsung hingga maret 2019. puncak hujan diperkirakan terjadi pada januari-februari 2019. hal ini menyebabkan frekuensi kejadian hujan di kota jayapura meningkat. hasil evaluasi kondisi cuaca menunjukkan adanya gangguan pola angin berupa terbentuknya daerah belokan angin di wilayah utara papua yang disebabkan oleh tumbuhnya siklon tropis penny dan mona yang terbentuk di wilayah tenggara papua nugini dan bergerak menuju pasifik barat.\n\nAnswer:",
+            "response": "Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\nQuestion 3: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?\nAnswer 3: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\nQuestion 3: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?\nAnswer 3: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 1:\n[1.1] passage: monitoring terakhir yang dilakukan oleh petrus pada 6 januari 2019 pagi menunjukkan bahwa tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. namun, bmkg menghimbau agar masyarakat tetap waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, maupun samudera pasifik, terutama bagi nelayan atau mereka yang ingin beraktivitas di sekitar pantai.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".\nPotongan Teks Bukti 2:\n[2.5] sedangkan pada gelombang yang lebih tinggi di kisaran 2,5-4,0 meter berpeluang terjadi di perairan utara sabang, perairan barat kepulauan mentawai, perairan enggano, perairan barat lampung, samudra hindia barat sumatra, selat sunda bagian barat-selatan, perairan selatan pulau jawa, pulau sumbawa, samudra hindia selatan jawa, ntt, perairan timur kepulauan wakatobi, laut banda timur sulawesi tenggara, laut banda bagian barat, perairan selatan kepulauan sermata, kepulauan tanimbar, dan laut arafuru. bmkg mengingatkan bahwa potensi gelombang tinggi di beberapa wilayah tersebut dapat berisiko terhadap keselamatan pelayaran.\n[2.3] secara terpisah, kemarin bmkg mengeluarkan peringatan dini gelombang tinggi yang berpotensi terjadi di beberapa wilayah perairan pada 28-29 juni 2022. dalam laporannya, bmkg menyebutkan pola angin di wilayah indonesia bagian utara dominan bergerak dari tenggara-barat daya dengan kecepatan angin berkisar 4-15 knot, sedangkan di wilayah indonesia bagian selatan dominan bergerak dari timur-tenggara dengan kecepatan angin berkisar 5-25 knot. kecepatan angin tertinggi terpantau di selat sunda bagian selatan, perairan kupang, laut banda, dan perairan merauke. kondisi ini menyebabkan terjadinya peluang peningkatan gelombang setinggi 1,25-2,5 meter di selat malaka bagian utara, perairan barat aceh, kepulauan nias, perairan timur pulau simeulue, perairan bengkulu, teluk lampung bagian selatan, selat bali, dan lombok alas bagian selatan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Artikel tersebut memuat judul peringatan \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\" yang ditulis oleh FITRI. Di bawah judul, terdapat gambar ilustrasi ombak besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"\nPotongan Teks Bukti 3:\n[3.1] passage: tinggi gelombang 4 sampai 6 meter berpotensi terjadi di beberapa lokasi, antara lain: 1. selat sunda bagian barat dan selatan, 2. perairan selatan pulau jawa, 3. samudra hindia selatan jawa sampai bali, 4. laut natuna utara, 5. perairan kepulauan anambas sampai kepulauan natuna. dalam peringatan dini tersebut, bmkg pusat mengimbau masyarakat, terutama yang tinggal di sekitar perairan yang berpotensi diterjang gelombang tinggi, untuk waspada. harap diperhatikan risiko tinggi terhadap keselamatan pelayaran: - perahu nelayan: kecepatan angin lebih dari 15 knot dan gelombang tinggi di atas 1,25 meter. - kapal tongkang: kecepatan angin lebih dari 16 knot dan gelombang tinggi di atas 1,5 meter. - kapal ferry: kecepatan angin lebih dari 21 knot dan gelombang tinggi di atas 2,5 meter. - kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"tabloidjubi.com\" pada tanggal 06 Januari 2019 pukul 12:09. Artikel tersebut berjudul \"BMKG Papua bantah soal isu Tsunami, ini penjelasannya\" dan menyertakan sebuah diagram ilustrasi yang menjelaskan fenomena \"Spring Tide\" yang melibatkan posisi Matahari, Bulan, dan Bumi.\nPotongan Teks Bukti 4:\n[4.1] passage: pada tanggal 7 januari 2019, muhammad khairil dari badan meteorologi, klimatologi, dan geofisika (bmkg) wilayah v jayapura, papua, mengklarifikasi isu tsunami yang menyebar di masyarakat. pada minggu ke-61 dini hari, kepala bmkg wilayah v, petrus demon sili, menegaskan bahwa isu tsunami tersebut tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab. ia mengimbau masyarakat untuk tidak langsung percaya pada isu-isu tersebut. monitoring terakhir pada 6 januari 2019 pagi menunjukkan tidak terjadi gempa dengan kekuatan besar 7,0 sr yang dapat membangkitkan potensi tsunami di wilayah jayapura. meski begitu, petrus mengimbau masyarakat agar waspada terhadap potensi gelombang tinggi di perairan jayapura, sarmi, ataupun samudera pasifik, khususnya bagi para nelayan yang akan berlayar.\n\nAnswer:",
+            "response": "Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik. Imbauan ini disampaikan oleh Kepala BMKG Wilayah V, Petrus Demon Sili, pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik. Imbauan tersebut terutama ditujukan bagi nelayan atau masyarakat yang beraktivitas di sekitar pantai."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\nQuestion 3: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?\nAnswer 3: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik.\n\nQuestion 4: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?\nAnswer 4: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik. Imbauan ini disampaikan oleh Kepala BMKG Wilayah V, Petrus Demon Sili, pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik. Imbauan tersebut terutama ditujukan bagi nelayan atau masyarakat yang beraktivitas di sekitar pantai.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-01-07\n\n\n<claim>\nKlaim Teks: bmkg papua mengklarifikasi isu mengenai kemungkinan terjadinya tsunami di papua.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"kumparan\" yang memuat klaim penyangkalan dari BMKG mengenai isu tsunami. Narasi disajikan melalui judul utama yang provokatif, \"BMKG Jayapura Bantah Isu Tsunami,\" yang didukung oleh gambar ilustrasi gelombang besar yang menghantam kawasan pemukiman. Teks tambahan di bawah gambar mengidentifikasi sumber visual tersebut sebagai \"Ilustrasi tsunami. (Dok: Kumparan)\" dan menyebutkan Badan Meteorologi, Klimatologi dan Geofisika (BMKG) sebagai narasumber.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi pernyataan klarifikasi BMKG mengenai isu tsunami di Papua?\nAnswer 1: BMKG Wilayah V Jayapura, Papua, mengklarifikasi bahwa isu tsunami yang beredar pada 7 Januari 2019 adalah tidak benar dan disebarkan oleh oknum tidak bertanggung jawab. Kepala BMKG Wilayah V, Petrus Demon Sili, menegaskan tidak terjadi gempa berkekuatan 7,0 SR yang berpotensi membangkitkan tsunami di wilayah tersebut. Namun, BMKG tetap mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik.\n\nQuestion 2: Siapa nama Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut?\nAnswer 2: Kepala BMKG Wilayah V Jayapura yang memberikan klarifikasi tersebut adalah Petrus Demon Sili. Ia menegaskan bahwa isu tsunami yang beredar adalah tidak benar dan disebarkan oleh oknum yang tidak bertanggung jawab.\n\nQuestion 3: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi?\nAnswer 3: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di perairan Sarmi. Imbauan ini dikeluarkan pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, maupun Samudera Pasifik.\n\nQuestion 4: Apakah BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik?\nAnswer 4: Ya, BMKG Wilayah V Jayapura mengimbau masyarakat untuk waspada terhadap potensi gelombang tinggi di Samudera Pasifik. Imbauan ini disampaikan oleh Kepala BMKG Wilayah V, Petrus Demon Sili, pada 6 Januari 2019 terkait peringatan dini gelombang tinggi di perairan Jayapura, Sarmi, dan Samudera Pasifik. Imbauan tersebut terutama ditujukan bagi nelayan atau masyarakat yang beraktivitas di sekitar pantai.\n</evidence>\n\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa BMKG Wilayah V Jayapura, Papua, telah mengeluarkan pernyataan klarifikasi pada 7 Januari 2019 yang membantah isu tsunami sebagai informasi tidak benar yang disebarkan oleh oknum tidak bertanggung jawab.",
+                "confidence": {
+                    "Supported": 0.9998618965771182,
+                    "Refuted": 2.8598199725254987e-05,
+                    "Not Enough Information": 0.00010950522315658517
+                }
+            }
+        }
+    ]
+}

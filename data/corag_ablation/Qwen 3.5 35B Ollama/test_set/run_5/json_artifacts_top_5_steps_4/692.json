@@ -1,0 +1,602 @@
+{
+    "id": 692,
+    "date": "2019-04-10",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "text_claim": "Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?",
+            "answer": "Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.",
+            "original_ids": [
+                1786,
+                692
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa para tahanan menyambut penembak Masjid Christchurch telah dibantah oleh bukti yang menunjukkan bahwa video tersebut sebenarnya merekam pemukulan terhadap pelaku terorisme lain di penjara Ottawa pada tahun 2015, bukan peristiwa sambutan di Selandia Baru.",
+            "stance_confidence": {
+                "Supported": 0.00017135243809228572,
+                "Refuted": 0.998931616449109,
+                "Neutral": 0.00089703111279876
+            }
+        },
+        {
+            "question": "Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?",
+            "answer": "Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.",
+            "original_ids": [
+                692
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim merujuk pada insiden di Selandia Baru, namun bukti yang disediakan membahas insiden pemukulan di penjara Ottawa, Kanada pada tahun 2015 yang melibatkan nama-nama berbeda, sehingga terjadi ketidakcocokan fakta yang jelas mengenai lokasi, pelaku, dan konteks peristiwa.",
+            "stance_confidence": {
+                "Supported": 0.00013831057450055842,
+                "Refuted": 0.6493514937271432,
+                "Neutral": 0.3505101956983563
+            }
+        },
+        {
+            "question": "Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?",
+            "answer": "Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut.",
+            "original_ids": [
+                692
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan membahas insiden pemukulan di penjara Ottawa pada tahun 2015 yang melibatkan Terrence Wilson dan Michael Clarke, yang sama sekali tidak terkait dengan klaim mengenai sambutan para tahanan terhadap penembak Masjid Christchurch di Selandia Baru.",
+            "stance_confidence": {
+                "Supported": 0.0,
+                "Refuted": 0.029019407994789675,
+                "Neutral": 0.9709805920052104
+            }
+        },
+        {
+            "question": "Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?",
+            "answer": "Tidak ada bukti dalam teks yang menyatakan Carlos Larmond dipindahkan ke penjara di Selandia Baru. Bukti yang tersedia hanya menyebutkan bahwa ia dan kakaknya telah dipindahkan ke fasilitas penjara yang berbeda di Kanada setelah insiden di Ottawa.",
+            "original_ids": [
+                692
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan membahas perpindahan tahanan bernama Carlos Larmond di Kanada dan tidak menyebutkan insiden penembakan di Masjid Christchurch, Selandia Baru, maupun reaksi para tahanan terhadap pelaku tersebut, sehingga tidak relevan untuk memverifikasi klaim.",
+            "stance_confidence": {
+                "Supported": 0.00015063402624600832,
+                "Refuted": 0.037267094091192006,
+                "Neutral": 0.962582271882562
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Refuted",
+        "explanation_step_4": "Klaim yang menyatakan bahwa video tersebut menampilkan sambutan para tahanan terhadap penembak Masjid Christchurch di Selandia Baru adalah salah karena bukti menunjukkan video tersebut sebenarnya merekam pemukulan terhadap narapidana lain, Carlos Larmond, di penjara Ottawa, Kanada pada tahun 2015.",
+        "pred_label_step_4_confidence": {
+            "Supported": 2.3018039944392702e-05,
+            "Refuted": 0.9997535681441467,
+            "Not Enough Information": 0.00022341381590878145
+        },
+        "majority_stance_step_4": "Refuted"
+    },
+    "retrieved_original_ids": [
+        [
+            1786,
+            692
+        ],
+        [
+            692
+        ],
+        [
+            692
+        ],
+        [
+            692
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 692,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"NATIONAL POST\". Artikel tersebut menampilkan judul utama \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan sub-judul yang menyebutkan bahwa rekaman video tersebut dirilis oleh seorang hakim kepada pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan raw dari insiden pemukulan terhadap Carlos Larmond di dalam sel tahanan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris. berita menyebutkan bahwa sebuah video yang diklaim sebagai peristiwa pemukulan terhadap pelaku terorisme masjid christchurch, selandia baru, brenton tarrant, dalam narasi video tersebut disebutkan bahwa peristiwa dalam video diambil saat tarrant baru masuk penjara dan dipukuli oleh narapidana lainnya. berdasarkan penelusuran, klaim video tersebut tidak benar, sebab video tersebut aslinya merupakan rekaman peristiwa pemukulan terhadap narapidana di penjara ottawa, kanada. narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1786,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1786_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.4",
+                        "text": "kebiasaan islam mengharuskan jenazah dikuburkan secepat mungkin, tetapi ada penundaan dalam prosesnya saat pejabat berusaha untuk mengidentifikasi semua korban secara resmi. zaid mustafa, yang terluka dalam serangan, menghadiri shalat di taman hagley. meskipun awalnya ada frustrasi dari komunitas, semua pemakaman telah berlangsung sejak otoritas mulai melepaskan jenazah pada hari rabu. petinju australia anthony mundine datang ke selandia baru untuk menghadiri shalat jumat setelah mengunjungi beberapa dari 50 orang yang dirawat di rumah sakit akibat serangan pada 15 maret. \"hanya mendengar cerita mereka sungguh sangat emosional,\" katanya. \"merupakan kewajiban saya sebagai saudara muslim untuk datang dan mendukung serta membantu keluarga korban tragedi ini.\" ia juga memuji ardern atas penanganan tragedi tersebut. \"saya ingin memberikan pujian besar kepada jacinda ardern. dia memimpin dari depan dengan belas kasih, empati, dan kelas. dia tidak bisa melakukan lebih dari ini,\" katanya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1786,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1786_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: jumat lalu, panggilan untuk berdoa disiarkan di seluruh selandia baru, diikuti dengan dua menit hening untuk memperingati 50 muslim yang dibunuh seminggu sebelumnya oleh seorang ekstremis australia di dua masjid di christchurch. ribuan orang, termasuk perdana menteri jacinda ardern, berkumpul dalam hening di sebuah taman di depan masjid al nour, yang menjadi target pertama pada 15 maret oleh pelaku pembantaian yang disiarkan langsung di facebook. ini mengejutkan negara yang dikenal akan toleransi, tingkat kejahatan yang rendah, dan tradisi menyambut orang lain. selama seminggu terakhir, warga selandia baru menunjukkan solidaritas dengan mengadakan acara peringatan dan perayaan haka maori yang tradisional. pada hari jumat, beberapa warga bahkan mencium warga muslim sebagai bentuk dukungan yang menyentuh hati. pada pukul 13:30 gmt, muadzin melantunkan panggilan untuk berdoa yang didengar oleh ribuan orang yang berkumpul di taman hagley dekat masjid al nour."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1786,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1786_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: sumber gambar: reuters. selandia baru menyiarkan suara azan diikuti dengan dua menit hening dalam upacara memperingati sepekan sejak serangan christchurch. perdana menteri jacinda ardern bergabung dengan ribuan warga yang berduka di dekat masjid al noor, salah satu dari dua tempat ibadah yang menjadi sasaran penembakan pada jumat lalu. dalam pidato yang ditujukan kepada komunitas muslim, ia berkata, \"selandia baru berduka bersama anda. kita adalah satu.\" sebanyak 50 orang tewas dan puluhan lainnya terluka dalam serangan tersebut. warga australia brenton tarrant, yang menyebut dirinya pegiat supremasi kulit putih, telah dikenai satu dakwaan pembunuhan dan diperkirakan akan menghadapi dakwaan lainnya pada 21 maret. ardern mengumumkan larangan bagi semua jenis senjata semiotomatis. ribuan orang berkumpul di hagley park dekat masjid al noor untuk menandai hari berkabung nasional bagi para korban."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 692,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris. berita menyebutkan bahwa sebuah video yang diklaim sebagai peristiwa pemukulan terhadap pelaku terorisme masjid christchurch, selandia baru, brenton tarrant, dalam narasi video tersebut disebutkan bahwa peristiwa dalam video diambil saat tarrant baru masuk penjara dan dipukuli oleh narapidana lainnya. berdasarkan penelusuran, klaim video tersebut tidak benar, sebab video tersebut aslinya merupakan rekaman peristiwa pemukulan terhadap narapidana di penjara ottawa, kanada. narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 692,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 692,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: video dramatis yang muncul menunjukkan momen ketika seorang terduga teroris dipukuli secara brutal oleh narapidana setelah diduga mengancam akan membunuh salah satu dari mereka jika dia tidak mau memeluk islam. rekaman dari cctv penjara memperlihatkan saat terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre. menurut paolo giancaterino, pengacara yang mewakili wilson, serangan itu terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi prajurit islam. giancaterino mengatakan bahwa larmond telah mencoba mengubah keyakinan wilson selama beberapa minggu dengan permintaan yang bersahabat, tetapi situasinya segera berubah menjadi ancaman ketika wilson menolak. dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 692,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 692,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 692,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang. pengacara wilson, paolo giancaterino, yang mengajukan video sebagai bukti, mengatakan bahwa larmond telah mencoba mengubah keyakinan kliennya ke islam beberapa kali, namun upaya tersebut berubah dari yang bersahabat menjadi agresif. pada akhirnya, larmond memberi tahu wilson bahwa ia akan membunuhnya di selnya. giancaterino mengatakan bahwa larmond tidak mengajukan pernyataan dampak korban selama persidangan wilson. carlos dan kakaknya, ashton larmond, ditangkap oleh rcmp pada awal januari. carlos larmond menghadapi satu tuduhan berpartisipasi dalam aktivitas kelompok teroris dan satu tuduhan mencoba meninggalkan kanada untuk berpartisipasi dalam aktivitas terorisme di luar negeri. keduanya telah dipindahkan dari penjara ottawa sejak saat itu."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 692,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 692,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: video dramatis yang muncul menunjukkan momen ketika seorang terduga teroris dipukuli secara brutal oleh narapidana setelah diduga mengancam akan membunuh salah satu dari mereka jika dia tidak mau memeluk islam. rekaman dari cctv penjara memperlihatkan saat terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre. menurut paolo giancaterino, pengacara yang mewakili wilson, serangan itu terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi prajurit islam. giancaterino mengatakan bahwa larmond telah mencoba mengubah keyakinan wilson selama beberapa minggu dengan permintaan yang bersahabat, tetapi situasinya segera berubah menjadi ancaman ketika wilson menolak. dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 692,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang. pengacara wilson, paolo giancaterino, yang mengajukan video sebagai bukti, mengatakan bahwa larmond telah mencoba mengubah keyakinan kliennya ke islam beberapa kali, namun upaya tersebut berubah dari yang bersahabat menjadi agresif. pada akhirnya, larmond memberi tahu wilson bahwa ia akan membunuhnya di selnya. giancaterino mengatakan bahwa larmond tidak mengajukan pernyataan dampak korban selama persidangan wilson. carlos dan kakaknya, ashton larmond, ditangkap oleh rcmp pada awal januari. carlos larmond menghadapi satu tuduhan berpartisipasi dalam aktivitas kelompok teroris dan satu tuduhan mencoba meninggalkan kanada untuk berpartisipasi dalam aktivitas terorisme di luar negeri. keduanya telah dipindahkan dari penjara ottawa sejak saat itu."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 692,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 692,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.3",
+                        "text": "narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre."
+                    },
+                    {
+                        "chunk_id": "3.7",
+                        "text": "larmond ditangkap pada januari setelah mendaftar di bandara trudeau di montreal saat mencoba naik pesawat ke frankfurt, sementara ashton ditangkap di ottawa. meskipun rincian tuduhan terhadap mereka tidak jelas, pihak berwenang mengatakan bukti mereka berasal dari percakapan telepon yang dilakukan pasangan tersebut antara 1 agustus tahun lalu dan 9 januari. larmond dituduh berpartisipasi dalam kelompok teroris dan melakukan perjalanan ke luar negeri untuk berpartisipasi dalam kegiatan teror, sementara ashton dituduh memfasilitasi kegiatan teroris, berpartisipasi dalam kelompok teroris, dan menginstruksikan orang untuk melakukan kegiatan untuk kelompok teroris. pasangan yang harus dipisahkan di penjara sesuai perintah pengadilan kini telah dipindahkan ke fasilitas yang berbeda. diketahui pula bahwa kejadian sebenarnya dari peristiwa tersebut adalah pada bulan maret 2015, sedangkan video pemukulan tersebut viral dan menjadi pembahasan di berbagai media dunia pada bulan september 2015."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d7513048-7fd4-4856-a7a8-5802239a7263",
+            "b3fdf8f5-2c7f-4f87-99cd-d35251a3c588",
+            "57142252-f39a-4ef5-a088-845a3f336741",
+            "5cda357b-22b9-44cc-830c-96e07e56412a",
+            "16399549-c58d-4578-a86a-0958abaf1a97",
+            "02b93151-314f-41be-82ce-f5f4f86846f8",
+            "766fcef1-0d23-45a5-9135-3c523aa5a54f",
+            "556d2474-5989-4b50-907f-b6ea97d5005f",
+            "972924ef-bf27-4b25-94a6-156974fd63db",
+            "41818dc0-56f4-4896-bdc7-f9822cc0706f",
+            "d5f52e7f-cec8-4342-b52b-86d0e9de08f2",
+            "9b6e48e1-745e-4ca0-9037-392f5d292d98",
+            "e14b3059-127a-490a-9b5f-87fab477e768",
+            "ffb3d0d9-278f-4870-ae89-15a099b94e10",
+            "175ec7e2-9bae-4bd9-8d29-5c9dea36f642",
+            "46960111-97bb-4080-a8ee-dfc644153724",
+            "279165c5-8db4-4479-8b9e-9d104da98c1d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang.",
+            "narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang. pengacara wilson, paolo giancaterino, yang mengajukan video sebagai bukti, mengatakan bahwa larmond telah mencoba mengubah keyakinan kliennya ke islam beberapa kali, namun upaya tersebut berubah dari yang bersahabat menjadi agresif. pada akhirnya, larmond memberi tahu wilson bahwa ia akan membunuhnya di selnya. giancaterino mengatakan bahwa larmond tidak mengajukan pernyataan dampak korban selama persidangan wilson. carlos dan kakaknya, ashton larmond, ditangkap oleh rcmp pada awal januari. carlos larmond menghadapi satu tuduhan berpartisipasi dalam aktivitas kelompok teroris dan satu tuduhan mencoba meninggalkan kanada untuk berpartisipasi dalam aktivitas terorisme di luar negeri. keduanya telah dipindahkan dari penjara ottawa sejak saat itu.",
+            "passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan.",
+            "dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan. pada satu titik, ia dipukul dengan teko kopi. setelah serangan itu, wilson terlihat memberi tepuk tangan kepada narapidana lainnya.",
+            "passage: video dramatis yang muncul menunjukkan momen ketika seorang terduga teroris dipukuli secara brutal oleh narapidana setelah diduga mengancam akan membunuh salah satu dari mereka jika dia tidak mau memeluk islam. rekaman dari cctv penjara memperlihatkan saat terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre. menurut paolo giancaterino, pengacara yang mewakili wilson, serangan itu terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi prajurit islam. giancaterino mengatakan bahwa larmond telah mencoba mengubah keyakinan wilson selama beberapa minggu dengan permintaan yang bersahabat, tetapi situasinya segera berubah menjadi ancaman ketika wilson menolak. dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak.",
+            "dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak. situasi meningkat hingga ancaman mulai dilayangkan bahwa kliennya akan dibunuh di selnya jika dia tidak mau memeluk islam. di awal rekaman, larmond terlihat di sudut kanan bawah berbicara dengan seseorang di luar kamera di area umum penjara yang dikenal sebagai \"range\". tiba-tiba, dia dihantam dengan serangan bertubi-tubi saat wilson dan clarke melancarkan serangan. pada saat serangan terjadi, clarke sedang menjalani hukuman 141 hari karena serangan yang mengakibatkan cedera fisik, sementara wilson menunggu vonis atas serangan. larmond kemudian terjatuh ke lantai di mana dia dipukul dan diinjak-injak, berusaha bangkit kembali hanya untuk kemudian dilemparkan ke dinding.",
+            "larmond kemudian terjatuh ke lantai di mana dia dipukul dan diinjak-injak, berusaha bangkit kembali hanya untuk kemudian dilemparkan ke dinding. clarke mengambil sebuah kotak besar yang digunakan untuk menyimpan teh bagi narapidana dan memukul larmond dengan benda tersebut, sementara wilson melayangkan beberapa tendangan ke arah kepala larmond. akhirnya, larmond berhasil melarikan diri ke arah pintu keamanan di mana petugas pemasyarakatan yang mengawasi melalui kaca membawanya ke tempat yang aman. dia kemudian dibawa ke rumah sakit untuk dirawat akibat memar di mata dan tangan yang patah. wilson dijatuhi hukuman tambahan 60 hari penjara karena serangan tersebut, sementara clarke dijadwalkan akan diadili minggu depan dengan tuduhan menyerang menggunakan senjata. saat serangan ini terjadi, wilson tengah berada dalam tahanan menunggu dakwaan atas serangan berat yang telah dia akui. clarke saat ini sedang menjalani hukuman 141 hari karena serangan yang mengakibatkan cedera fisik.",
+            "clarke saat ini sedang menjalani hukuman 141 hari karena serangan yang mengakibatkan cedera fisik. larmond sendiri sebelumnya telah dihukum atas tuduhan pembunuhan dan menjalani enam bulan penjara setelah terlibat dalam kasus seorang pria yang ditusuk 18 kali sebelum ditinggalkan untuk mati. sementara itu, larmond ditahan menunggu persidangan atas tuduhan terorisme bersama dengan saudara kembarnya, ashton, dan seorang pria lain, awso peshdary. larmond ditangkap pada januari setelah mencoba naik ke pesawat di bandara trudeau di montreal menuju frankfurt, sedangkan ashton ditangkap di ottawa. meskipun rincian tentang dakwaan terhadap mereka tidak jelas, pihak berwenang mengatakan bahwa bukti mereka berasal dari percakapan telepon yang dilakukan pasangan tersebut antara 1 agustus tahun lalu dan 9 januari.",
+            "larmond menghadapi tuduhan berpartisipasi dalam kelompok teroris dan melakukan perjalanan ke luar negeri untuk berpartisipasi dalam kegiatan teroris, sementara ashton menghadapi tuduhan memfasilitasi aktivitas teroris, berpartisipasi dalam kelompok teroris, dan menginstruksikan orang untuk melakukan aktivitas bagi kelompok teroris. keduanya, yang harus dipisahkan di penjara sesuai perintah pengadilan, kini telah dipindahkan ke fasilitas yang berbeda.",
+            "passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris.",
+            "narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris. berita menyebutkan bahwa sebuah video yang diklaim sebagai peristiwa pemukulan terhadap pelaku terorisme masjid christchurch, selandia baru, brenton tarrant, dalam narasi video tersebut disebutkan bahwa peristiwa dalam video diambil saat tarrant baru masuk penjara dan dipukuli oleh narapidana lainnya. berdasarkan penelusuran, klaim video tersebut tidak benar, sebab video tersebut aslinya merupakan rekaman peristiwa pemukulan terhadap narapidana di penjara ottawa, kanada. narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015.",
+            "narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre.",
+            "menurut paolo giancaterino, pengacara yang mewakili wilson, serangan tersebut terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi tentara islam. giancaterino mengatakan larmond mulai mencoba mengonversi wilson beberapa minggu sebelumnya dengan permintaan yang bersahabat, tetapi segera berubah menjadi ancaman ketika wilson menolak. ia mengatakan, \"awalnya dimulai dengan beberapa permintaan bersahabat untuknya memeluk islam dan menjadi tentara islam, dan klien saya tidak mau. itu meningkat ke titik di mana ancaman mulai dibuat bahwa klien saya akan dibunuh di selnya jika ia tidak memeluk islam. itu diikuti dengan ancaman lain bahwa keluarga klien saya akan dibunuh oleh seseorang di luar jika ia tidak memeluk islam.\" saat rekaman dimulai, larmond dapat dilihat di sisi kanan bawah bingkai, berbicara dengan seseorang di luar kamera di area bersama penjara yang dikenal sebagai \"range\".",
+            "tiba-tiba, ia dihantam dengan serangan pukulan ketika wilson, di sebelah kiri tanpa janggut, dan clarke melancarkan serangan. ia kemudian terjatuh ke lantai di mana ia dipukul dan diinjak-injak. berhasil bangkit hanya untuk sesaat sebelum dilemparkan ke dinding dan kembali ke lantai. clarke kemudian mengambil sebuah peti besar yang digunakan untuk menyimpan teh bagi narapidana sebelum memukuli larmond dengan peti tersebut, sementara wilson melancarkan beberapa tendangan brutal ke kepalanya. akhirnya, larmond berhasil melarikan diri ke pintu dekat di mana petugas pemasyarakatan yang telah mengawasi melalui kaca mengawalnya ke tempat aman. ia kemudian dibawa ke rumah sakit untuk dirawat akibat memar di mata dan tangan yang patah. wilson kini telah dijatuhi hukuman 60 hari penjara atas serangan tersebut, sementara clarke akan diadili minggu depan dengan tuduhan menyerang menggunakan senjata.",
+            "wilson kini telah dijatuhi hukuman 60 hari penjara atas serangan tersebut, sementara clarke akan diadili minggu depan dengan tuduhan menyerang menggunakan senjata. pada saat serangan ini, wilson sedang dalam tahanan menunggu dakwaan atas serangan berat yang telah ia akui. menurut ottawa sun, clarke saat ini menjalani hukuman 141 hari karena serangan yang menyebabkan cedera tubuh yang ia terima bulan lalu. ia juga sebelumnya dijatuhi hukuman pembunuhan tidak sengaja dan menjalani enam bulan penjara setelah seorang pria ditusuk 18 kali sebelum ditinggalkan untuk mati. rekan terdakwanya mendapat hukuman 10 tahun. sementara itu, larmond ditahan menunggu persidangan untuk tuduhan terorisme bersama saudara kembarnya, ashton, dan seorang pria lainnya, awso peshdary. larmond ditangkap pada januari setelah mendaftar di bandara trudeau di montreal saat mencoba naik pesawat ke frankfurt, sementara ashton ditangkap di ottawa.",
+            "larmond ditangkap pada januari setelah mendaftar di bandara trudeau di montreal saat mencoba naik pesawat ke frankfurt, sementara ashton ditangkap di ottawa. meskipun rincian tuduhan terhadap mereka tidak jelas, pihak berwenang mengatakan bukti mereka berasal dari percakapan telepon yang dilakukan pasangan tersebut antara 1 agustus tahun lalu dan 9 januari. larmond dituduh berpartisipasi dalam kelompok teroris dan melakukan perjalanan ke luar negeri untuk berpartisipasi dalam kegiatan teror, sementara ashton dituduh memfasilitasi kegiatan teroris, berpartisipasi dalam kelompok teroris, dan menginstruksikan orang untuk melakukan kegiatan untuk kelompok teroris. pasangan yang harus dipisahkan di penjara sesuai perintah pengadilan kini telah dipindahkan ke fasilitas yang berbeda. diketahui pula bahwa kejadian sebenarnya dari peristiwa tersebut adalah pada bulan maret 2015, sedangkan video pemukulan tersebut viral dan menjadi pembahasan di berbagai media dunia pada bulan september 2015.",
+            "jika mengacu kepada penjelasan tersebut, maka tidak mungkin video tersebut merupakan video pemukulan kepada tarrant, sebab pelaku terorisme masjid christchurch tersebut baru dipenjara pada bulan maret 2019. dengan demikian, antara klaim narasi dengan konten video tidak bersambung."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 692,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 692,
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "original_id": 692
+            },
+            {
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 692
+            },
+            {
+                "original_id": 692,
+                "evidence_id": 3,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "chunk_id": 5,
+                "original_id": 692,
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 692,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 692,
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 692,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 4
+            },
+            {
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692,
+                "chunk_id": 4,
+                "evidence_id": 4
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692,
+                "chunk_id": 5
+            },
+            {
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "original_id": 692,
+                "chunk_id": 6,
+                "evidence_id": 4
+            },
+            {
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ],
+                "evidence_id": 4,
+                "original_id": 692,
+                "chunk_id": 7
+            },
+            {
+                "original_id": 692,
+                "evidence_id": 4,
+                "chunk_id": 8,
+                "picture2_path": [
+                    "692_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-04-10\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"NATIONAL POST\". Artikel tersebut menampilkan judul utama \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan sub-judul yang menyebutkan bahwa rekaman video tersebut dirilis oleh seorang hakim kepada pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan raw dari insiden pemukulan terhadap Carlos Larmond di dalam sel tahanan.\nPotongan Teks Bukti 1:\n[1.2] narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris. berita menyebutkan bahwa sebuah video yang diklaim sebagai peristiwa pemukulan terhadap pelaku terorisme masjid christchurch, selandia baru, brenton tarrant, dalam narasi video tersebut disebutkan bahwa peristiwa dalam video diambil saat tarrant baru masuk penjara dan dipukuli oleh narapidana lainnya. berdasarkan penelusuran, klaim video tersebut tidak benar, sebab video tersebut aslinya merupakan rekaman peristiwa pemukulan terhadap narapidana di penjara ottawa, kanada. narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015.\n[1.1] passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.\nPotongan Teks Bukti 2:\n[2.4] kebiasaan islam mengharuskan jenazah dikuburkan secepat mungkin, tetapi ada penundaan dalam prosesnya saat pejabat berusaha untuk mengidentifikasi semua korban secara resmi. zaid mustafa, yang terluka dalam serangan, menghadiri shalat di taman hagley. meskipun awalnya ada frustrasi dari komunitas, semua pemakaman telah berlangsung sejak otoritas mulai melepaskan jenazah pada hari rabu. petinju australia anthony mundine datang ke selandia baru untuk menghadiri shalat jumat setelah mengunjungi beberapa dari 50 orang yang dirawat di rumah sakit akibat serangan pada 15 maret. \"hanya mendengar cerita mereka sungguh sangat emosional,\" katanya. \"merupakan kewajiban saya sebagai saudara muslim untuk datang dan mendukung serta membantu keluarga korban tragedi ini.\" ia juga memuji ardern atas penanganan tragedi tersebut. \"saya ingin memberikan pujian besar kepada jacinda ardern. dia memimpin dari depan dengan belas kasih, empati, dan kelas. dia tidak bisa melakukan lebih dari ini,\" katanya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.\nPotongan Teks Bukti 3:\n[3.1] passage: jumat lalu, panggilan untuk berdoa disiarkan di seluruh selandia baru, diikuti dengan dua menit hening untuk memperingati 50 muslim yang dibunuh seminggu sebelumnya oleh seorang ekstremis australia di dua masjid di christchurch. ribuan orang, termasuk perdana menteri jacinda ardern, berkumpul dalam hening di sebuah taman di depan masjid al nour, yang menjadi target pertama pada 15 maret oleh pelaku pembantaian yang disiarkan langsung di facebook. ini mengejutkan negara yang dikenal akan toleransi, tingkat kejahatan yang rendah, dan tradisi menyambut orang lain. selama seminggu terakhir, warga selandia baru menunjukkan solidaritas dengan mengadakan acara peringatan dan perayaan haka maori yang tradisional. pada hari jumat, beberapa warga bahkan mencium warga muslim sebagai bentuk dukungan yang menyentuh hati. pada pukul 13:30 gmt, muadzin melantunkan panggilan untuk berdoa yang didengar oleh ribuan orang yang berkumpul di taman hagley dekat masjid al nour.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan Facebook dari pengguna bernama \"Andi\" dengan artikel berita dari situs web \"rtbf.be\". Postingan Facebook tersebut, yang diposting pada 21 April, mengklaim bahwa \"150 pemuda dan wanita di Selandia baru... baru masuk Islam bergetar dan menangis mendengar suara panggilan doa\". Artikel berita yang ditampilkan di sebelah kanan memiliki judul \"Call to Prayer Released Across the Country: New Zealand Pays Tribute to Victims of Christchurch\" dan menyertakan video yang menampilkan adegan serupa dengan para wanita berhijab.\nPotongan Teks Bukti 4:\n[4.1] passage: sumber gambar: reuters. selandia baru menyiarkan suara azan diikuti dengan dua menit hening dalam upacara memperingati sepekan sejak serangan christchurch. perdana menteri jacinda ardern bergabung dengan ribuan warga yang berduka di dekat masjid al noor, salah satu dari dua tempat ibadah yang menjadi sasaran penembakan pada jumat lalu. dalam pidato yang ditujukan kepada komunitas muslim, ia berkata, \"selandia baru berduka bersama anda. kita adalah satu.\" sebanyak 50 orang tewas dan puluhan lainnya terluka dalam serangan tersebut. warga australia brenton tarrant, yang menyebut dirinya pegiat supremasi kulit putih, telah dikenai satu dakwaan pembunuhan dan diperkirakan akan menghadapi dakwaan lainnya pada 21 maret. ardern mengumumkan larangan bagi semua jenis senjata semiotomatis. ribuan orang berkumpul di hagley park dekat masjid al noor untuk menandai hari berkabung nasional bagi para korban.\n\nAnswer:",
+            "response": "Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.\nPotongan Teks Bukti 1:\n[1.3] narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre.\n[1.2] narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris. berita menyebutkan bahwa sebuah video yang diklaim sebagai peristiwa pemukulan terhadap pelaku terorisme masjid christchurch, selandia baru, brenton tarrant, dalam narasi video tersebut disebutkan bahwa peristiwa dalam video diambil saat tarrant baru masuk penjara dan dipukuli oleh narapidana lainnya. berdasarkan penelusuran, klaim video tersebut tidak benar, sebab video tersebut aslinya merupakan rekaman peristiwa pemukulan terhadap narapidana di penjara ottawa, kanada. narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.\nPotongan Teks Bukti 2:\n[2.1] passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.\nPotongan Teks Bukti 3:\n[3.1] passage: video dramatis yang muncul menunjukkan momen ketika seorang terduga teroris dipukuli secara brutal oleh narapidana setelah diduga mengancam akan membunuh salah satu dari mereka jika dia tidak mau memeluk islam. rekaman dari cctv penjara memperlihatkan saat terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre. menurut paolo giancaterino, pengacara yang mewakili wilson, serangan itu terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi prajurit islam. giancaterino mengatakan bahwa larmond telah mencoba mengubah keyakinan wilson selama beberapa minggu dengan permintaan yang bersahabat, tetapi situasinya segera berubah menjadi ancaman ketika wilson menolak. dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa rekaman keamanan mengenai pemukulan terhadap Carlos Larmond dirilis oleh seorang hakim kepada pers pada hari Kamis.\nPotongan Teks Bukti 4:\n[4.1] passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang.\n\nAnswer:",
+            "response": "Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.\nPotongan Teks Bukti 1:\n[1.3] narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.\nPotongan Teks Bukti 2:\n[2.1] passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang.\n[2.2] narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang. pengacara wilson, paolo giancaterino, yang mengajukan video sebagai bukti, mengatakan bahwa larmond telah mencoba mengubah keyakinan kliennya ke islam beberapa kali, namun upaya tersebut berubah dari yang bersahabat menjadi agresif. pada akhirnya, larmond memberi tahu wilson bahwa ia akan membunuhnya di selnya. giancaterino mengatakan bahwa larmond tidak mengajukan pernyataan dampak korban selama persidangan wilson. carlos dan kakaknya, ashton larmond, ditangkap oleh rcmp pada awal januari. carlos larmond menghadapi satu tuduhan berpartisipasi dalam aktivitas kelompok teroris dan satu tuduhan mencoba meninggalkan kanada untuk berpartisipasi dalam aktivitas terorisme di luar negeri. keduanya telah dipindahkan dari penjara ottawa sejak saat itu.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.\nPotongan Teks Bukti 3:\n[3.1] passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul utama artikel tersebut berbunyi \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\", dengan subjudul yang menyatakan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pemutar video yang menampilkan rekaman keamanan dengan label \"Raw: Security video of Carlos Larmond beating\" yang menunjukkan seorang pria berambut afro di dalam sel penjara.\nPotongan Teks Bukti 4:\n[4.1] passage: video dramatis yang muncul menunjukkan momen ketika seorang terduga teroris dipukuli secara brutal oleh narapidana setelah diduga mengancam akan membunuh salah satu dari mereka jika dia tidak mau memeluk islam. rekaman dari cctv penjara memperlihatkan saat terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre. menurut paolo giancaterino, pengacara yang mewakili wilson, serangan itu terjadi pada 3 maret setelah larmond mulai meminta wilson untuk menjadi prajurit islam. giancaterino mengatakan bahwa larmond telah mencoba mengubah keyakinan wilson selama beberapa minggu dengan permintaan yang bersahabat, tetapi situasinya segera berubah menjadi ancaman ketika wilson menolak. dia menjelaskan bahwa ini dimulai dengan beberapa permintaan ramah agar wilson memeluk islam dan menjadi prajurit islam, namun kliennya menolak.\n\nAnswer:",
+            "response": "Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\nQuestion 3: Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?\nAnswer 3: Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\nQuestion 3: Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?\nAnswer 3: Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.\nPotongan Teks Bukti 1:\n[1.1] passage: video penyerangan carlos larmond yang terjadi di penjara baru-baru ini dirilis di pengadilan. dalam video tersebut, larmond, salah satu dari kembar ottawa yang menghadapi tuduhan terkait terorisme, diserang setelah ia diduga mencoba mengubah keyakinan seorang narapidana lain ke islam. video itu menunjukkan dua pria menyerang larmond pada tanggal 3 maret di area umum di pusat penahanan ottawa-carleton, sementara narapidana lain mengelilingi mereka. salah satu pelaku, terrence wilson yang berusia 24 tahun, dijatuhi hukuman 60 hari penjara pada hari kamis karena melakukan penyerangan yang mengakibatkan cedera tubuh terkait dengan serangan di penjara tersebut. narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang.\n[1.2] narapidana lainnya yang berusia 29 tahun dijadwalkan untuk hadir di pengadilan untuk dijatuhi hukuman pada waktu yang akan datang. pengacara wilson, paolo giancaterino, yang mengajukan video sebagai bukti, mengatakan bahwa larmond telah mencoba mengubah keyakinan kliennya ke islam beberapa kali, namun upaya tersebut berubah dari yang bersahabat menjadi agresif. pada akhirnya, larmond memberi tahu wilson bahwa ia akan membunuhnya di selnya. giancaterino mengatakan bahwa larmond tidak mengajukan pernyataan dampak korban selama persidangan wilson. carlos dan kakaknya, ashton larmond, ditangkap oleh rcmp pada awal januari. carlos larmond menghadapi satu tuduhan berpartisipasi dalam aktivitas kelompok teroris dan satu tuduhan mencoba meninggalkan kanada untuk berpartisipasi dalam aktivitas terorisme di luar negeri. keduanya telah dipindahkan dari penjara ottawa sejak saat itu.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.\nPotongan Teks Bukti 2:\n[2.1] passage: rekaman video dari dalam penjara yang menunjukkan penganiayaan brutal terhadap teroris yang didakwa, carlos larmond, kini dapat disaksikan setelah seorang hakim merilisnya kepada pers pada hari kamis. terence wilson dan seorang narapidana lainnya melancarkan penganiayaan di ottawa carleton detention centre pada 3 maret sekitar pukul 11.30 pagi saat makan siang hendak disajikan. kamera pengawas di penjara innes road menangkap serangan tersebut, yang kemudian dijadikan bukti dalam persidangan wilson. pada hari yang sama, wilson, yang berusia 24 tahun, mengaku bersalah atas tuduhan menyerang yang mengakibatkan cedera tubuh. dia dijatuhi denda sebesar 13 dolar dan divonis 60 hari penjara. seperti yang dilaporkan sebelumnya oleh ottawa citizen, larmond juga berusia 24 tahun dan diserang setelah diduga mengancam wilson karena menolak untuk memeluk islam. dalam video tersebut, larmond tampak berusaha menjaga posisi tangan sebagai perlindungan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Judul artikel tersebut menyatakan: \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa,\" dengan subjudul yang menyebutkan bahwa rekaman tersebut dirilis ke pers pada hari Kamis. Di bawah teks, terdapat pratinjau video keamanan yang diberi label \"Raw: Security video of Carlos Larmond beating\" yang menampilkan seorang pria berkulit hitam di dalam sel penjara.\nPotongan Teks Bukti 3:\n[3.3] narapidana yang dihantam oleh narapidana lainnya dalam video merupakan carlos larmond, salah satu pelaku terorisme di ottawa, kanada. kejadian tersebut pun terjadi pada tahun 2015. dilansir dari daily mail, pemukulan kepada larmond terjadi karena yang bersangkutan memaksakan narapidana lain, yakni terrence wilson, untuk menjadi mualaf dan mengajaknya menjadi tentara islam di bawah naungannya. atas pemaksaan tersebut, wilson melawan dan terjadilah kerusuhan di penjara tersebut. berikut kutipan pemberitaan dari daily mail: \"video dramatis menunjukkan tersangka terorisme yang dipukuli secara brutal di dalam penjara kanada setelah mengancam akan membunuh narapidana lain jika ia tidak mau memeluk islam.\" rekaman dari cctv penjara menunjukkan momen ketika terrence wilson, 24 tahun, dan michael clarke, 29 tahun, mulai menyerang carlos larmond di dalam ottawa carleton detention centre.\n[3.7] larmond ditangkap pada januari setelah mendaftar di bandara trudeau di montreal saat mencoba naik pesawat ke frankfurt, sementara ashton ditangkap di ottawa. meskipun rincian tuduhan terhadap mereka tidak jelas, pihak berwenang mengatakan bukti mereka berasal dari percakapan telepon yang dilakukan pasangan tersebut antara 1 agustus tahun lalu dan 9 januari. larmond dituduh berpartisipasi dalam kelompok teroris dan melakukan perjalanan ke luar negeri untuk berpartisipasi dalam kegiatan teror, sementara ashton dituduh memfasilitasi kegiatan teroris, berpartisipasi dalam kelompok teroris, dan menginstruksikan orang untuk melakukan kegiatan untuk kelompok teroris. pasangan yang harus dipisahkan di penjara sesuai perintah pengadilan kini telah dipindahkan ke fasilitas yang berbeda. diketahui pula bahwa kejadian sebenarnya dari peristiwa tersebut adalah pada bulan maret 2015, sedangkan video pemukulan tersebut viral dan menjadi pembahasan di berbagai media dunia pada bulan september 2015.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam teks yang menyatakan Carlos Larmond dipindahkan ke penjara di Selandia Baru. Bukti yang tersedia hanya menyebutkan bahwa ia dan kakaknya telah dipindahkan ke fasilitas penjara yang berbeda di Kanada setelah insiden di Ottawa."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\nQuestion 3: Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?\nAnswer 3: Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut.\n\nQuestion 4: Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?\nAnswer 4: Tidak ada bukti dalam teks yang menyatakan Carlos Larmond dipindahkan ke penjara di Selandia Baru. Bukti yang tersedia hanya menyebutkan bahwa ia dan kakaknya telah dipindahkan ke fasilitas penjara yang berbeda di Kanada setelah insiden di Ottawa.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-04-10\n\n\n<claim>\nKlaim Teks: video pemukulan pelaku terorisme di masjid christchurch, selandia baru, di penjara.\n\nKonten Klaim: sambutan para tahanan saat kedatangan penembak umat muslim di masjid selandia baru.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang menyajikan klaim berupa video sambutan para tahanan terhadap kedatangan penembak Masjid Christchurch. Narasi provokatif disajikan melalui teks Arab yang tertera di atas video, yang secara harfiah berarti \"Menyambut penjahat Selandia Baru\". Teks tersebut berfungsi sebagai judul utama yang membingkai peristiwa tersebut sebagai bentuk penerimaan atau penghormatan terhadap pelaku tersebut.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch?\nAnswer 1: Tidak ada pernyataan resmi yang menyatakan bahwa para tahanan menyambut kedatangan penembak Masjid Christchurch; klaim tersebut adalah informasi yang salah. Bukti menunjukkan bahwa video yang beredar sebenarnya merekam pemukulan terhadap pelaku terorisme lain, Carlos Larmond, di penjara Ottawa pada tahun 2015, bukan Brenton Tarrant di Selandia Baru.\n\nQuestion 2: Siapa nama tahanan yang dipukul di penjara Ottawa pada tahun 2015?\nAnswer 2: Nama tahanan yang dipukul di penjara Ottawa pada tahun 2015 adalah Carlos Larmond. Ia diserang secara brutal oleh narapidana lain, Terrence Wilson dan Michael Clarke, di Ottawa Carleton Detention Centre pada 3 Maret 2015.\n\nQuestion 3: Siapa nama narapidana yang menyerang Carlos Larmond di penjara Ottawa pada tahun 2015?\nAnswer 3: Narapidana yang menyerang Carlos Larmond di Penjara Ottawa pada tahun 2015 adalah Terrence Wilson dan Michael Clarke. Serangan tersebut terjadi pada 3 Maret 2015 di Ottawa Carleton Detention Centre setelah Larmond memaksa Wilson untuk memeluk Islam. Wilson, yang berusia 24 tahun, kemudian dijatuhi hukuman 60 hari penjara atas serangan tersebut.\n\nQuestion 4: Apakah Carlos Larmond pernah dipindahkan ke penjara di Selandia Baru setelah insiden di Ottawa?\nAnswer 4: Tidak ada bukti dalam teks yang menyatakan Carlos Larmond dipindahkan ke penjara di Selandia Baru. Bukti yang tersedia hanya menyebutkan bahwa ia dan kakaknya telah dipindahkan ke fasilitas penjara yang berbeda di Kanada setelah insiden di Ottawa.\n</evidence>\n\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim yang menyatakan bahwa video tersebut menampilkan sambutan para tahanan terhadap penembak Masjid Christchurch di Selandia Baru adalah salah karena bukti menunjukkan video tersebut sebenarnya merekam pemukulan terhadap narapidana lain, Carlos Larmond, di penjara Ottawa, Kanada pada tahun 2015.",
+                "confidence": {
+                    "Supported": 2.3018039944392702e-05,
+                    "Refuted": 0.9997535681441467,
+                    "Not Enough Information": 0.00022341381590878145
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,604 @@
+{
+    "id": 18,
+    "date": "2018-10-07",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "text_claim": "Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?",
+            "answer": "Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.",
+            "original_ids": [
+                18
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim tersebut dibantah secara langsung oleh KPK yang menyatakan tidak ada bukti rekening besar di luar negeri atas nama Jokowi, sehingga fakta yang diklaim tidak sesuai dengan temuan resmi.",
+            "stance_confidence": {
+                "Supported": 0.00016193170401724642,
+                "Refuted": 0.9996047690054577,
+                "Neutral": 0.00023329929052504428
+            }
+        },
+        {
+            "question": "Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?",
+            "answer": "Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.",
+            "original_ids": [
+                197,
+                167,
+                1872,
+                18,
+                405
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang tersedia hanya menyatakan bahwa tidak ada informasi mengenai pemilik akun Facebook 'Ingusan Channel', sehingga tidak dapat memverifikasi atau menyangkal klaim faktual mengenai keberadaan rekening Presiden Jokowi di luar negeri.",
+            "stance_confidence": {
+                "Supported": 0.0003280488053682232,
+                "Refuted": 0.012232513071650776,
+                "Neutral": 0.9874394381229811
+            }
+        },
+        {
+            "question": "Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?",
+            "answer": "Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98.",
+            "original_ids": [
+                18,
+                746
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa Presiden Jokowi memiliki rekening gendut di luar negeri yang tidak dilaporkan telah dibantah secara resmi oleh KPK pada tahun 2014, yang secara langsung menyangkal fakta inti dari klaim tersebut.",
+            "stance_confidence": {
+                "Supported": 0.008962803881645788,
+                "Refuted": 0.9879649756644107,
+                "Neutral": 0.0030722204539436484
+            }
+        },
+        {
+            "question": "Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyebutkan logo katak hijau sebagai simbol LSM Progres 98. Bukti yang tersedia hanya mengaitkan LSM Progres 98 dengan tuduhan terkait rekening luar negeri Jokowi dan logo bintang kejora yang dikaitkan dengan OPM. Oleh karena itu, klaim bahwa logo katak hijau adalah simbol LSM Progres 98 tidak dapat dibuktikan berdasarkan informasi yang diberikan.",
+            "original_ids": [
+                18,
+                498,
+                197,
+                103
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan hanya membahas ketidakmampuan mengonfirmasi hubungan antara logo katak hijau dan LSM Progres 98, namun sama sekali tidak memberikan informasi faktual untuk memverifikasi atau menyangkal klaim inti mengenai keberadaan rekening besar Presiden Jokowi di luar negeri yang tidak dilaporkan.",
+            "stance_confidence": {
+                "Supported": 9.265225387402768e-05,
+                "Refuted": 0.009133938583907925,
+                "Neutral": 0.9907734091622181
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Refuted",
+        "explanation_step_4": "Klaim tersebut dibantah secara langsung oleh Komisi Pemberantasan Korupsi (KPK) yang menyatakan tidak ada bukti Presiden Jokowi memiliki rekening besar di luar negeri, sehingga fakta yang diklaim tidak sesuai dengan temuan resmi.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.00012664593736580858,
+            "Refuted": 0.9997854405054104,
+            "Not Enough Information": 8.791355722376742e-05
+        },
+        "majority_stance_step_4": "Refuted"
+    },
+    "retrieved_original_ids": [
+        [
+            18
+        ],
+        [
+            197,
+            167,
+            1872,
+            18,
+            405
+        ],
+        [
+            18,
+            746
+        ],
+        [
+            18,
+            498,
+            197,
+            103
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 18,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: finansial makro katadata menyatakan bahwa tudingan bahwa presiden terpilih joko widodo (jokowi) memiliki rekening di luar negeri tidak terbukti kebenarannya. kesimpulan itu disampaikan oleh komisi pemberantasan korupsi (kpk) setelah melakukan penelusuran berdasarkan laporan masyarakat yang masuk ke lembaga tersebut. wakil ketua kpk, adnan pandu praja, mengatakan lembaganya juga sudah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). hasilnya sama, tidak ada bukti jokowi menyembunyikan harta di luar negeri. \"jadi untuk rekening clear,\" kata adnan. tuduhan jokowi menyembunyikan harta di luar negeri pertama kali disampaikan oleh ketua progres 98, faizal assegaf, pada 22 juli lalu. faizal, yang dikenal sebagai pendukung calon presiden prabowo subianto, mengaku memiliki bukti bahwa jokowi dan istrinya, iriana widodo, memiliki sejumlah rekening lain di hong kong, singapura, filipina, yordania, mongolia, kepulauan solomon, dan lebanon."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "jumlahnya 20 rekening dengan total mencapai usd 8 juta. sejumlah rekening tersebut, menurut faizal, tidak dilaporkan kepada komisi pemilihan umum (kpu) dan kpk. faizal sebelumnya juga pernah menyebarkan transkrip percakapan telepon yang ia sebut terjadi antara megawati dan jaksa agung basrief arief. faizal mengatakan dalam percakapan itu, megawati melobi jaksa agung agar tidak memeriksa jokowi dalam kasus dugaan korupsi pengadaan bus trans jakarta. megawati dan basrief arief membantah transkrip itu, bahkan megawati kemudian melaporkan faizal ke polisi. tudingan kepemilikan rekening luar negeri juga dilontarkan oleh rachmawati soekarnoputri, putri presiden soekarno. ia bahkan melaporkan soal rekening dan dugaan korupsi bus trans jakarta ke dpr dan meminta pelantikan jokowi pada 20 oktober ditunda. atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 18,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "temuan yang dimaksud berupa sejumlah kepemilikan nomor rekening atas nama joko widodo beserta iriana widodo di beberapa bank di luar negeri yang jumlahnya mencapai 8 juta dolar as. jumpa pers itu juga diberitakan oleh sejumlah media lainnya, seperti jpnn.com, yang menurunkan berita berjudul \"lsm beber 32 rekening jokowi di luar negeri\" pada 23 juli 2014. isinya juga sama seperti dalam video aktual bahwa lsm progres 98 menuding ada dana senilai 8 juta dolar as milik jokowi dan iriana widodo yang belum dilaporkan ke kpk. ketua progres 98, faisal assegaf, menyebut ada 32 rekening, masing-masing 20 rekening milik jokowi dan 12 milik iriana yang tersebar di luar negeri. komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri."
+                    },
+                    {
+                        "chunk_id": "2.4",
+                        "text": "komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata wakil ketua kpk saat itu, adnan pandu praja, di kantor kpk pada 14 oktober 2014. penyelidik kpk, menurut pandu, sudah mengklarifikasi ke pusat pelaporan dan analisis transaksi keuangan soal laporan itu. jokowi juga pernah membantah kepemilikan rekening gendut di luar negeri atas namanya dan iriana. \"saya ini eksportir 24 tahun, kita tidak pernah punya rekening di luar negeri,\" kata jokowi, seperti ditulis kantor berita antara pada 22 juli 2014. kesimpulan berdasarkan pemeriksaan fakta tersebut, video pernyataan faisal assegaf tentang kepemilikan 32 rekening gendut joko widodo dan iriana widodo di luar negeri adalah video lama yang tidak terkait dengan pilpres 2019."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 18,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: komisi pemberantasan korupsi (kpk) menyatakan tidak ada satu pun rekening di luar negeri atas nama presiden terpilih joko widodo (jokowi). menurut wakil ketua kpk adnan pandu praja, kpk telah melakukan penelusuran mengenai laporan masyarakat yang menyebutkan adanya rekening jokowi di luar negeri yang terkait dengan indikasi tindak pidana korupsi. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata adnan di jakarta, selasa, 14 oktober 2014. kpk juga telah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). \"jadi untuk rekening jokowi clear juga,\" sambung adnan. ia menyampaikan informasi ini sebagai tanggapan atas rencana dewan perwakilan rakyat (dpr) memanggil kpk dan kejaksaan agung. pemanggilan tersebut bertujuan mengklarifikasi soal dugaan korupsi proyek pengadaan transjakarta. pemanggilan kpk dan dpr ini juga terkait dengan laporan rachmawati soekarnoputri yang diterima pimpinan dpr."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 167,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/167_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy yang menampilkan halaman toko bernama \"babycreatures\" dengan peringkat bintang 5 dan 331 ulasan. Halaman tersebut memuat daftar produk berupa boneka bayi dan hewan kecil dengan label harga dalam USD, seperti \"baby Nina\" seharga USD 78.68 dan \"mini monkey Capuchin\" seharga USD 418.84.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 1872,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Facebook bernama \"Acho Acho\" yang diposting 18 jam sebelum tangkapan layar diambil. Unggahan tersebut berisi klaim teks yang menyatakan \"Di Tanya soal virus Corona KORLAP FPI: Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\" dan menyertakan foto seorang pria yang diidentifikasi sebagai \"KORLAP FPI\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO di atasnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 405,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Video tersebut memiliki judul \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\" dan menampilkan teks grafis \"TODAY PROFIT\" serta nama \"KANG-HYUN LEE\". Di pojok kanan bawah layar video terdapat stempel air (watermark) berbentuk perisai dengan tulisan \"HOAX\" dan \"MAFINDO\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.4",
+                        "text": "salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 197,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/197_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Pos Kota News\" pada Rabu, 11 Januari 2017 pukul 22:35 WIB. Artikel tersebut berjudul \"Kibarkan Bendera RRC, Warga Koja Ini Berurusan dengan Polisi\" dan memuat foto bendera Merah Putih bersama bendera Republik Rakyat China (RRC) yang disita oleh anggota Polsek Koja. Teks dalam artikel menyebutkan lokasi kejadian di Jalan Raya Pelabuhan, Koja, Jakarta Utara, serta nama warga yang bersangkutan, Edy Supriyadi.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: tulisan akun facebook arief cahyono mendadak viral dengan bahasa kasar. dia memprotes sebuah papan informasi proyek yang ditulis dengan huruf mandarin. ada juga keterangan singkat berbahasa inggris, tetapi tidak ada yang berbahasa indonesia. tampaknya, dia tersinggung karena tidak ada bahasa indonesia di papan itu. status yang diunggah pada 29 desember itu dilengkapi dengan sebuah foto lokasi proyek dan peralatan berat. tulisan berbahasa inggris di papan tersebut berbunyi \"toll road development of solokertosono project phase\". unggahan arief tersebut menyebar di media sosial dengan sangat cepat. mereka yang selama ini menyuarakan sentimen anti-china berlomba untuk membagikan ulang. hingga berita ini diturunkan, unggahan arief sudah dibagikan ulang hingga 1.537 kali. selain menyebar di facebook, foto papan proyek berbahasa mandarin tersebut juga banyak dibagikan di grup-grup whatsapp."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 18,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik akun dengan nomor rekening 78292143117865.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.2",
+                        "text": "di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk)."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 18,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"katadata.co.id\" pada tanggal 14/10/2014. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.4",
+                        "text": "komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata wakil ketua kpk saat itu, adnan pandu praja, di kantor kpk pada 14 oktober 2014. penyelidik kpk, menurut pandu, sudah mengklarifikasi ke pusat pelaporan dan analisis transaksi keuangan soal laporan itu. jokowi juga pernah membantah kepemilikan rekening gendut di luar negeri atas namanya dan iriana. \"saya ini eksportir 24 tahun, kita tidak pernah punya rekening di luar negeri,\" kata jokowi, seperti ditulis kantor berita antara pada 22 juli 2014. kesimpulan berdasarkan pemeriksaan fakta tersebut, video pernyataan faisal assegaf tentang kepemilikan 32 rekening gendut joko widodo dan iriana widodo di luar negeri adalah video lama yang tidak terkait dengan pilpres 2019."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk)."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 746,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel yang tertera secara jelas adalah \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", dan foto utama menampilkan Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pernyataan yang benar disampaikan oleh febri agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. pada 5 maret 2019, pukul 05.25 wib, liputan6.com melaporkan dari jakarta bahwa komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah bertanya kepada pak agus, ketua kpk agus rahardjo, dan tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk jakarta, senin, 4 maret 2019. jadi, kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 746,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/746_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel yang tertera secara jelas adalah \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", dan foto utama menampilkan Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: pada 5 maret 2019, ketua komisi pemberantasan korupsi (kpk) agus rahardjo mengusulkan penghapusan laporan harta kekayaan penyelenggara negara (lhkpn). menanggapi isu tersebut, pihak kpk memberikan klarifikasi. juru bicara kpk, febri diansyah, menyatakan bahwa isu tersebut tidak benar. usulan kpk sebenarnya adalah sinkronisasi antara lhkpn dengan pelaporan pajak. kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, mereka sangat antusias menyambut ini, tutur febri. febri juga menjelaskan bahwa dirinya sudah bertanya langsung kepada agus, dan ternyata tidak benar. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 18,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"katadata.co.id\" pada tanggal 14/10/2014. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "kami juga sudah memberikan jawaban dengan detail. ada rumor bahwa kami akan diminta datang oleh pak fadli zon. kami pikir penjelasan ini membuat publik jadi jelas,\" ucap adnan. hari ini, ia juga menegaskan bahwa jokowi tidak terindikasi melakukan tindak pidana korupsi terkait dengan pengelolaan dana bantuan pendidikan masyarakat kota surakarta (bpmks) 2010. kpk telah melakukan penelusuran atas laporan masyarakat yang menuduh jokowi korupsi. menurut adnan, kpk menyimpulkan hasil penelusuran bahwa laporan masyarakat terkait bpmks yang pernah masuk ke kpk sekitar 2012 tidak disertai data yang benar. menurut laporan tersebut, anggaran bpmks 2010 sebesar rp 23 miliar, sedangkan data kpk menunjukkan bahwa anggaran untuk bantuan pendidikan tersebut sebesar rp 21,101 miliar. laporan tersebut juga menggunakan data yang salah mengenai jumlah siswa."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 103,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/103_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada Senin, 13 Agustus 2018, dengan judul \"Ini klarifikasi Uncen terkait yel-yel 'Papua Merdeka' untuk mahasiswa baru\". Artikel tersebut menampilkan foto tiga pria yang diidentifikasi sebagai Rektor Uncen, Apolo Safanpo, dan Dekan FISIP Uncen, Septinus Saa, yang sedang duduk di dalam ruangan bersama bendera Merah Putih dan bendera kuning bergambar logo. Teks tambahan di bawah foto menyebutkan nama editor Syam Terrajana dan kontak redaksi tabloidjubi.com.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: tampak pengikat kepala yang dipakai bermotif seperti bendera bintang kejora. foto wilpret siagian, detikcom. gelang yang dipakai juga bermotif bintang kejora. penggunaan atribut organisasi papua merdeka (opm) ditemukan dalam orientasi studi dan pengenalan kampus (ospek) di universitas cenderawasih, jayapura, papua. dalam acara tersebut ditemukan simbol-simbol opm, seperti bendera bintang kejora yang dibuat sebagai gelang dan ikat kepala. suasana di kampus uncen, selasa, 14 agustus 2018, tidak seperti biasanya yang tidak ramai. sejak pagi hari, mahasiswa baru datang dengan pakaian hitam-putih. bagi wanita, diberi ikat rambut dari pita sesuai dengan warna khas fakultas masing-masing, sedangkan mahasiswa baru laki-laki mengenakan dasi hitam. sementara di fakultas teknik, tampak ada seorang mahasiswa yang mengenakan gelang bintang kejora di tangannya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 18,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Jokowi disampaikan oleh \"Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu\". Di bagian bawah artikel, terdapat gambar dokumen yang menampilkan logo \"HSBC\" dan rincian rekening bank yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk)."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 498,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/498_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar artikel, terdapat stiker verifikasi berwarna kuning dari \"MAFINDO\" dengan tulisan \"TURN BACK HOAX\" yang menimpa foto seorang wanita.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 197,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/197_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"POSKOTA NEWS\" pada Rabu, 11 Januari 2017 pukul 22:35 WIB. Artikel tersebut berjudul \"Kibarkan Bendera RRC, Warga Koja Ini Berurusan dengan Polisi\" dan memuat foto seorang warga bernama Edy Supriyadi yang sedang memegang bendera merah bertuliskan bintang kuning di halaman rumahnya di Jalan Raya Pelabuhan, Koja, Jakarta Utara.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "foto tersebut ramai di media sosial. \"saya perlu menjelaskan semua kepada masyarakat supaya tidak terjadi kesalahpahaman tentang hal tersebut,\" kata sunario dalam video yang beredar hari ini. sunario menjelaskan bahwa plakat tersebut merupakan contoh yang dibawa oleh kepolisian suzhou saat berkunjung ke salah satu perusahaan di ketapang, kalimantan barat. plakat itu sebagai bukti terjalinnya kerja sama antara kepolisian. plakat tersebut, kata sunario, berada di polres ketapang karena belum adanya kesepakatan antara kedua belah pihak. ia pun menyayangkan foto plakat itu yang kini ramai beredar di media sosial, seolah-olah sudah menjadi viral dan dimonumenkan. \"plakat ini ada di polres ketapang. kami menolaknya, kami tidak membenarkan. maka plakat ini kami bawa ke polres ketapang dan kami amankan karena takut disalahartikan atau disalahgunakan oleh pihak-pihak yang tidak bertanggung jawab,\" ucap sunario."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 103,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/103_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada Senin, 13 Agustus 2018, dengan judul \"Ini klarifikasi Uncen terkait yel-yel 'Papua Merdeka' untuk mahasiswa baru\". Artikel tersebut menampilkan foto tiga pria yang diidentifikasi sebagai Rektor Uncen, Apolo Safanpo, dan Dekan FISIP Uncen, Septinus Saa, yang sedang duduk di dalam ruangan bersama bendera Merah Putih dan bendera kuning bergambar logo. Teks tambahan di bawah foto menyebutkan nama editor Syam Terrajana dan kontak redaksi tabloidjubi.com.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: pada 26 agustus 2018, aribowo sasmito mengklarifikasi bahwa yelyel mahasiswa tersebut sebenarnya dimaksudkan agar orang papua bangkit dari kebodohan, kemiskinan, dan keterbelakangan. ia menegaskan bahwa maksud mahasiswa itu bukan untuk mendukung papua merdeka. ketua bem fisip, luranus waum, menambahkan bahwa ada tiga unsur pengertian yang terkandung dalam yelyel papua merdeka, yaitu kemiskinan, kebodohan, dan ketertinggalan. ia meminta agar tidak ada lagi yang menyesatkan masyarakat luas bahwa fisip adalah basis papua merdeka. universitas cenderawasih (uncen) jayapura mengklarifikasi beredarnya selebaran yang disebut sebagai salah satu persyaratan orientasi perkenalan kampus (ospek) fakultas ilmu sosial dan politik (fisip). selebaran yang beredar di media sosial itu mencantumkan sejumlah syarat yang harus dipenuhi mahasiswa baru, antara lain mengenakan gelang bintang kejora dan membawa papan berukuran 30 x 20 cm yang bertuliskan identitas diri ditambah dengan kata referendum."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "2468e402-8417-49bb-b759-dd74eb3caa84",
+            "3be7548c-8003-4f07-bfff-309b2d3c6a35",
+            "4d59a781-02ba-41e1-b336-a9f94bf05b4e",
+            "6ed4fd34-17ee-47c9-9a48-f3cc4f8a57f5",
+            "9fd51450-f083-4e95-ba65-c127ca1b98b6",
+            "1e0a36b8-51f0-46be-b789-65643b2c0714",
+            "2b46ef5d-e5f3-4e00-8dc0-b5b311232957",
+            "9270d2fd-10ff-49e0-ad4e-66225e2d1b38",
+            "ba8a9a5f-4856-4aff-bd1d-24cccb22be7c",
+            "54ec82ee-a6a0-4778-b86d-7b121edee65b",
+            "a6a13b9f-b899-4efd-bf5e-578efb939389",
+            "35b32100-8f17-4041-a221-9b37ae340cf2",
+            "26440932-1266-4455-95ce-0ed062198641",
+            "dbfad789-3e10-4c2f-b279-c939a5797d53"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: finansial makro katadata menyatakan bahwa tudingan bahwa presiden terpilih joko widodo (jokowi) memiliki rekening di luar negeri tidak terbukti kebenarannya. kesimpulan itu disampaikan oleh komisi pemberantasan korupsi (kpk) setelah melakukan penelusuran berdasarkan laporan masyarakat yang masuk ke lembaga tersebut. wakil ketua kpk, adnan pandu praja, mengatakan lembaganya juga sudah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). hasilnya sama, tidak ada bukti jokowi menyembunyikan harta di luar negeri. \"jadi untuk rekening clear,\" kata adnan. tuduhan jokowi menyembunyikan harta di luar negeri pertama kali disampaikan oleh ketua progres 98, faizal assegaf, pada 22 juli lalu. faizal, yang dikenal sebagai pendukung calon presiden prabowo subianto, mengaku memiliki bukti bahwa jokowi dan istrinya, iriana widodo, memiliki sejumlah rekening lain di hong kong, singapura, filipina, yordania, mongolia, kepulauan solomon, dan lebanon.",
+            "jumlahnya 20 rekening dengan total mencapai usd 8 juta. sejumlah rekening tersebut, menurut faizal, tidak dilaporkan kepada komisi pemilihan umum (kpu) dan kpk. faizal sebelumnya juga pernah menyebarkan transkrip percakapan telepon yang ia sebut terjadi antara megawati dan jaksa agung basrief arief. faizal mengatakan dalam percakapan itu, megawati melobi jaksa agung agar tidak memeriksa jokowi dalam kasus dugaan korupsi pengadaan bus trans jakarta. megawati dan basrief arief membantah transkrip itu, bahkan megawati kemudian melaporkan faizal ke polisi. tudingan kepemilikan rekening luar negeri juga dilontarkan oleh rachmawati soekarnoputri, putri presiden soekarno. ia bahkan melaporkan soal rekening dan dugaan korupsi bus trans jakarta ke dpr dan meminta pelantikan jokowi pada 20 oktober ditunda. atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk.",
+            "atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk. sebelumnya, katadata pernah mencoba melakukan pengecekan terhadap rekening yang diduga dimiliki oleh joko widodo di hsbc hong kong. dari hasil penelusuran, ditemukan ada beberapa keanehan terkait dokumen rekening itu. salah satu yang tampak jelas adalah kesalahan dalam penulisan nama bank. seharusnya nama bank adalah hong kong and shanghai banking corporation limited, tetapi dalam dokumen yang tersebar di media sosial, penulisan \"shanghai\" salah dan menjadi \"shangai\". selain itu, katadata juga mencoba melakukan transfer ke nomor rekening yang tercantum di dokumen, namun ditolak dengan notifikasi bahwa informasi bank penerima tidak ditemukan. customer support hsbc yang dihubungi katadata menjelaskan bahwa swift code atau kode bank yang dicantumkan dalam daftar transfer salah. seharusnya, transfer ke bank hsbc hong kong menggunakan swift code hsbchkhhkh, bukan hsbchkhhedb.",
+            "seharusnya, transfer ke bank hsbc hong kong menggunakan swift code hsbchkhhkh, bukan hsbchkhhedb. \"satu bank di satu negara, kodenya harusnya sama, tidak berbeda,\" kata petugas hsbc yang dihubungi katadata. rekening atas nama jokowi di hsbc diduga palsu.",
+            "passage: komisi pemberantasan korupsi (kpk) menyatakan tidak ada satu pun rekening di luar negeri atas nama presiden terpilih joko widodo (jokowi). menurut wakil ketua kpk adnan pandu praja, kpk telah melakukan penelusuran mengenai laporan masyarakat yang menyebutkan adanya rekening jokowi di luar negeri yang terkait dengan indikasi tindak pidana korupsi. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata adnan di jakarta, selasa, 14 oktober 2014. kpk juga telah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). \"jadi untuk rekening jokowi clear juga,\" sambung adnan. ia menyampaikan informasi ini sebagai tanggapan atas rencana dewan perwakilan rakyat (dpr) memanggil kpk dan kejaksaan agung. pemanggilan tersebut bertujuan mengklarifikasi soal dugaan korupsi proyek pengadaan transjakarta. pemanggilan kpk dan dpr ini juga terkait dengan laporan rachmawati soekarnoputri yang diterima pimpinan dpr.",
+            "pemanggilan kpk dan dpr ini juga terkait dengan laporan rachmawati soekarnoputri yang diterima pimpinan dpr. dalam laporannya, rachmawati menduga bahwa jokowi terkait dengan kasus dugaan korupsi tersebut dan kepemilikan rekening di luar negeri. putri presiden soekarno itu juga meminta agar pelantikan jokowi sebagai presiden ditunda selama kasus dugaan korupsi itu belum dituntaskan. menurut adnan, penegasan tidak adanya rekening jokowi di luar negeri ini disampaikan agar tidak menimbulkan spekulasi. adnan membantah adanya permintaan dari pihak jokowi kepada kpk agar lembaga antikorupsi itu menyampaikan klarifikasinya. \"kpk independen dari pengaruh pihak mana pun. kami juga sudah memberikan jawaban dengan detail. ada rumor bahwa kami akan diminta datang oleh pak fadli zon. kami pikir penjelasan ini membuat publik jadi jelas,\" ucap adnan.",
+            "kami juga sudah memberikan jawaban dengan detail. ada rumor bahwa kami akan diminta datang oleh pak fadli zon. kami pikir penjelasan ini membuat publik jadi jelas,\" ucap adnan. hari ini, ia juga menegaskan bahwa jokowi tidak terindikasi melakukan tindak pidana korupsi terkait dengan pengelolaan dana bantuan pendidikan masyarakat kota surakarta (bpmks) 2010. kpk telah melakukan penelusuran atas laporan masyarakat yang menuduh jokowi korupsi. menurut adnan, kpk menyimpulkan hasil penelusuran bahwa laporan masyarakat terkait bpmks yang pernah masuk ke kpk sekitar 2012 tidak disertai data yang benar. menurut laporan tersebut, anggaran bpmks 2010 sebesar rp 23 miliar, sedangkan data kpk menunjukkan bahwa anggaran untuk bantuan pendidikan tersebut sebesar rp 21,101 miliar. laporan tersebut juga menggunakan data yang salah mengenai jumlah siswa.",
+            "laporan tersebut juga menggunakan data yang salah mengenai jumlah siswa. menurut laporan, jumlah siswa yang menerima bantuan bpmks sebanyak 110.000 orang, sedangkan data kpk menunjukkan bahwa jumlah penerima bpmks sebanyak 54.626 siswa pada semester pertama dan 65.057 siswa pada semester kedua, atau total 119.683 siswa. data kpk juga menunjukkan bahwa tidak ada nama penerima bpmks yang digandakan atau fiktif. penerima bantuan sesuai dengan proposal pengajuan dari sekolah. dana bpmks yang disalurkan dari pemerintah kota solo telah diterima melalui transfer ke rekening bpmks di tiap sekolah. data jumlah penerimaan bpmks di sekolah menunjukkan kesesuaian dan tidak ditemukan data yang ganda atau fiktif, kata adnan. penelusuran dari rekening koran kreditur sementara di bpd jateng ke rekening tiap sekolah dengan jumlah sampel transaksi sebanyak rp 4 miliar menemukan adanya penerima fiktif.",
+            "penelusuran dari rekening koran kreditur sementara di bpd jateng ke rekening tiap sekolah dengan jumlah sampel transaksi sebanyak rp 4 miliar menemukan adanya penerima fiktif. ia juga menyebutkan hasil penelusuran kpk memperlihatkan bahwa realisasi anggaran bpmks untuk tahun 2010 sebesar rp 188 miliar dengan sisa dana yang belum terealisasi sebesar rp 221 miliar yang masuk ke sisa lebih perhitungan anggaran (silpa). penelusuran oleh kpk dilakukan melalui diskusi dengan wali kota solo dan jajaran terkait 2010-2014, meminta data terkait bpmks, melakukan uji sampling kegiatan penyaluran bpmks di beberapa sekolah, dan mencocokkan data antara lain pengajuan penerima, data bpmks dari sekolah, jumlah kartu yang dicetak, serta bukti transfer dari rekening kas umum daerah ke rekening tiap sekolah.",
+            "passage: rabu, 8 mei 2019, pukul 17.32 wib, sebuah video berisi pernyataan ketua progres 98, faisal assegaf, yang menyatakan bahwa joko widodo dan istrinya, iriana widodo, memiliki 32 rekening gendut di luar negeri beredar di dunia maya. dalam video berdurasi 1 menit 41 detik itu terdapat logo aktual tv di bagian pojok kiri atas. isinya menampilkan faisal assegaf saat melakukan siaran pers. dia mengatakan bahwa 32 rekening jokowi itu berisi uang senilai 8 juta dolar amerika serikat. ia pun mempertanyakan mengapa kpk tidak memverifikasi keberadaan rekening-rekening itu saat pencalonan jokowi sebagai calon presiden. video ini adalah peristiwa lama pada 2014 yang isinya sudah dibantah oleh komisi pemberantasan korupsi. di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali.",
+            "di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).",
+            "temuan yang dimaksud berupa sejumlah kepemilikan nomor rekening atas nama joko widodo beserta iriana widodo di beberapa bank di luar negeri yang jumlahnya mencapai 8 juta dolar as. jumpa pers itu juga diberitakan oleh sejumlah media lainnya, seperti jpnn.com, yang menurunkan berita berjudul \"lsm beber 32 rekening jokowi di luar negeri\" pada 23 juli 2014. isinya juga sama seperti dalam video aktual bahwa lsm progres 98 menuding ada dana senilai 8 juta dolar as milik jokowi dan iriana widodo yang belum dilaporkan ke kpk. ketua progres 98, faisal assegaf, menyebut ada 32 rekening, masing-masing 20 rekening milik jokowi dan 12 milik iriana yang tersebar di luar negeri. komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri.",
+            "komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata wakil ketua kpk saat itu, adnan pandu praja, di kantor kpk pada 14 oktober 2014. penyelidik kpk, menurut pandu, sudah mengklarifikasi ke pusat pelaporan dan analisis transaksi keuangan soal laporan itu. jokowi juga pernah membantah kepemilikan rekening gendut di luar negeri atas namanya dan iriana. \"saya ini eksportir 24 tahun, kita tidak pernah punya rekening di luar negeri,\" kata jokowi, seperti ditulis kantor berita antara pada 22 juli 2014. kesimpulan berdasarkan pemeriksaan fakta tersebut, video pernyataan faisal assegaf tentang kepemilikan 32 rekening gendut joko widodo dan iriana widodo di luar negeri adalah video lama yang tidak terkait dengan pilpres 2019.",
+            "kpk pun telah menyatakan bahwa kepemilikan 8 juta dolar as di puluhan rekening luar negeri atas nama jokowi adalah tidak benar."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 18
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 18,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "18_picture2.png"
+                ]
+            },
+            {
+                "original_id": 18,
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "18_picture2.png"
+                ]
+            },
+            {
+                "original_id": 18,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 18,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 18,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "original_id": 18
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 18
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "original_id": 18,
+                "chunk_id": 5
+            },
+            {
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "original_id": 18,
+                "chunk_id": 1,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "original_id": 18
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 18,
+                "picture2_path": [
+                    "18_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 18,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 18,
+                "picture2_path": [
+                    "18_picture2.png"
+                ],
+                "chunk_id": 5
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-10-07\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.\nPotongan Teks Bukti 1:\n[1.1] passage: finansial makro katadata menyatakan bahwa tudingan bahwa presiden terpilih joko widodo (jokowi) memiliki rekening di luar negeri tidak terbukti kebenarannya. kesimpulan itu disampaikan oleh komisi pemberantasan korupsi (kpk) setelah melakukan penelusuran berdasarkan laporan masyarakat yang masuk ke lembaga tersebut. wakil ketua kpk, adnan pandu praja, mengatakan lembaganya juga sudah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). hasilnya sama, tidak ada bukti jokowi menyembunyikan harta di luar negeri. \"jadi untuk rekening clear,\" kata adnan. tuduhan jokowi menyembunyikan harta di luar negeri pertama kali disampaikan oleh ketua progres 98, faizal assegaf, pada 22 juli lalu. faizal, yang dikenal sebagai pendukung calon presiden prabowo subianto, mengaku memiliki bukti bahwa jokowi dan istrinya, iriana widodo, memiliki sejumlah rekening lain di hong kong, singapura, filipina, yordania, mongolia, kepulauan solomon, dan lebanon.\n[1.2] jumlahnya 20 rekening dengan total mencapai usd 8 juta. sejumlah rekening tersebut, menurut faizal, tidak dilaporkan kepada komisi pemilihan umum (kpu) dan kpk. faizal sebelumnya juga pernah menyebarkan transkrip percakapan telepon yang ia sebut terjadi antara megawati dan jaksa agung basrief arief. faizal mengatakan dalam percakapan itu, megawati melobi jaksa agung agar tidak memeriksa jokowi dalam kasus dugaan korupsi pengadaan bus trans jakarta. megawati dan basrief arief membantah transkrip itu, bahkan megawati kemudian melaporkan faizal ke polisi. tudingan kepemilikan rekening luar negeri juga dilontarkan oleh rachmawati soekarnoputri, putri presiden soekarno. ia bahkan melaporkan soal rekening dan dugaan korupsi bus trans jakarta ke dpr dan meminta pelantikan jokowi pada 20 oktober ditunda. atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.\nPotongan Teks Bukti 2:\n[2.3] temuan yang dimaksud berupa sejumlah kepemilikan nomor rekening atas nama joko widodo beserta iriana widodo di beberapa bank di luar negeri yang jumlahnya mencapai 8 juta dolar as. jumpa pers itu juga diberitakan oleh sejumlah media lainnya, seperti jpnn.com, yang menurunkan berita berjudul \"lsm beber 32 rekening jokowi di luar negeri\" pada 23 juli 2014. isinya juga sama seperti dalam video aktual bahwa lsm progres 98 menuding ada dana senilai 8 juta dolar as milik jokowi dan iriana widodo yang belum dilaporkan ke kpk. ketua progres 98, faisal assegaf, menyebut ada 32 rekening, masing-masing 20 rekening milik jokowi dan 12 milik iriana yang tersebar di luar negeri. komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri.\n[2.4] komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata wakil ketua kpk saat itu, adnan pandu praja, di kantor kpk pada 14 oktober 2014. penyelidik kpk, menurut pandu, sudah mengklarifikasi ke pusat pelaporan dan analisis transaksi keuangan soal laporan itu. jokowi juga pernah membantah kepemilikan rekening gendut di luar negeri atas namanya dan iriana. \"saya ini eksportir 24 tahun, kita tidak pernah punya rekening di luar negeri,\" kata jokowi, seperti ditulis kantor berita antara pada 22 juli 2014. kesimpulan berdasarkan pemeriksaan fakta tersebut, video pernyataan faisal assegaf tentang kepemilikan 32 rekening gendut joko widodo dan iriana widodo di luar negeri adalah video lama yang tidak terkait dengan pilpres 2019.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan tuduhan yang disampaikan oleh Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.\nPotongan Teks Bukti 3:\n[3.1] passage: komisi pemberantasan korupsi (kpk) menyatakan tidak ada satu pun rekening di luar negeri atas nama presiden terpilih joko widodo (jokowi). menurut wakil ketua kpk adnan pandu praja, kpk telah melakukan penelusuran mengenai laporan masyarakat yang menyebutkan adanya rekening jokowi di luar negeri yang terkait dengan indikasi tindak pidana korupsi. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata adnan di jakarta, selasa, 14 oktober 2014. kpk juga telah melakukan klarifikasi kepada pusat pelaporan dan analisis transaksi keuangan (ppatk). \"jadi untuk rekening jokowi clear juga,\" sambung adnan. ia menyampaikan informasi ini sebagai tanggapan atas rencana dewan perwakilan rakyat (dpr) memanggil kpk dan kejaksaan agung. pemanggilan tersebut bertujuan mengklarifikasi soal dugaan korupsi proyek pengadaan transjakarta. pemanggilan kpk dan dpr ini juga terkait dengan laporan rachmawati soekarnoputri yang diterima pimpinan dpr.\n\nAnswer:",
+            "response": "Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy yang menampilkan halaman toko bernama \"babycreatures\" dengan peringkat bintang 5 dan 331 ulasan. Halaman tersebut memuat daftar produk berupa boneka bayi dan hewan kecil dengan label harga dalam USD, seperti \"baby Nina\" seharga USD 78.68 dan \"mini monkey Capuchin\" seharga USD 418.84.\nPotongan Teks Bukti 1:\n[1.2] fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Facebook bernama \"Acho Acho\" yang diposting 18 jam sebelum tangkapan layar diambil. Unggahan tersebut berisi klaim teks yang menyatakan \"Di Tanya soal virus Corona KORLAP FPI: Hanya Imam Besar kami yg punya Penangkal virus Corona, karna Imam besar kami cucu Nabi\" dan menyertakan foto seorang pria yang diidentifikasi sebagai \"KORLAP FPI\". Di sebelah kanan, terdapat gambar perbandingan yang menampilkan Presiden Joko Widodo dengan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO di atasnya.\nPotongan Teks Bukti 2:\n[2.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Video tersebut memiliki judul \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\" dan menampilkan teks grafis \"TODAY PROFIT\" serta nama \"KANG-HYUN LEE\". Di pojok kanan bawah layar video terdapat stempel air (watermark) berbentuk perisai dengan tulisan \"HOAX\" dan \"MAFINDO\".\nPotongan Teks Bukti 3:\n[3.4] salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Pos Kota News\" pada Rabu, 11 Januari 2017 pukul 22:35 WIB. Artikel tersebut berjudul \"Kibarkan Bendera RRC, Warga Koja Ini Berurusan dengan Polisi\" dan memuat foto bendera Merah Putih bersama bendera Republik Rakyat China (RRC) yang disita oleh anggota Polsek Koja. Teks dalam artikel menyebutkan lokasi kejadian di Jalan Raya Pelabuhan, Koja, Jakarta Utara, serta nama warga yang bersangkutan, Edy Supriyadi.\nPotongan Teks Bukti 4:\n[4.1] passage: tulisan akun facebook arief cahyono mendadak viral dengan bahasa kasar. dia memprotes sebuah papan informasi proyek yang ditulis dengan huruf mandarin. ada juga keterangan singkat berbahasa inggris, tetapi tidak ada yang berbahasa indonesia. tampaknya, dia tersinggung karena tidak ada bahasa indonesia di papan itu. status yang diunggah pada 29 desember itu dilengkapi dengan sebuah foto lokasi proyek dan peralatan berat. tulisan berbahasa inggris di papan tersebut berbunyi \"toll road development of solokertosono project phase\". unggahan arief tersebut menyebar di media sosial dengan sangat cepat. mereka yang selama ini menyuarakan sentimen anti-china berlomba untuk membagikan ulang. hingga berita ini diturunkan, unggahan arief sudah dibagikan ulang hingga 1.537 kali. selain menyebar di facebook, foto papan proyek berbahasa mandarin tersebut juga banyak dibagikan di grup-grup whatsapp.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik akun dengan nomor rekening 78292143117865.\nPotongan Teks Bukti 5:\n[5.2] di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).\n\nAnswer:",
+            "response": "Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"katadata.co.id\" pada tanggal 14/10/2014. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.\nPotongan Teks Bukti 1:\n[1.4] komisi pemberantasan korupsi saat itu telah memberikan keterangan pers atas tudingan progres 98. kpk memastikan bahwa presiden terpilih joko widodo atau jokowi tidak memiliki rekening di luar negeri. \"tidak ada satu pun rekening di luar negeri atas nama jokowi,\" kata wakil ketua kpk saat itu, adnan pandu praja, di kantor kpk pada 14 oktober 2014. penyelidik kpk, menurut pandu, sudah mengklarifikasi ke pusat pelaporan dan analisis transaksi keuangan soal laporan itu. jokowi juga pernah membantah kepemilikan rekening gendut di luar negeri atas namanya dan iriana. \"saya ini eksportir 24 tahun, kita tidak pernah punya rekening di luar negeri,\" kata jokowi, seperti ditulis kantor berita antara pada 22 juli 2014. kesimpulan berdasarkan pemeriksaan fakta tersebut, video pernyataan faisal assegaf tentang kepemilikan 32 rekening gendut joko widodo dan iriana widodo di luar negeri adalah video lama yang tidak terkait dengan pilpres 2019.\n[1.2] di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel yang tertera secara jelas adalah \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", dan foto utama menampilkan Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 2:\n[2.1] passage: pernyataan yang benar disampaikan oleh febri agar ke depan data pajak dan data lhkpn, khususnya untuk kekayaan penyelenggara negara, dapat sinkron. pada 5 maret 2019, pukul 05.25 wib, liputan6.com melaporkan dari jakarta bahwa komisi pemberantasan korupsi (kpk) membantah adanya pernyataan yang mengusulkan agar penyerahan laporan harta kekayaan penyelenggara negara (lhkpn) dihapus. \"saya sudah bertanya kepada pak agus, ketua kpk agus rahardjo, dan tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" kata juru bicara kpk, febri diansyah, di gedung kpk jakarta, senin, 4 maret 2019. jadi, kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, kpk sangat antusias menyambut ini,\" tutur febri.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 05 Maret 2019 pukul 05:25 WIB. Judul artikel yang tertera secara jelas adalah \"Febri Diansyah: Tak Mungkin Ketua KPK Usulkan Hapus LHKPN\", dan foto utama menampilkan Febri Diansyah, yang diidentifikasi dalam keterangan gambar sebagai Juru Bicara Komisi Pemberantasan Korupsi (KPK).\nPotongan Teks Bukti 3:\n[3.1] passage: pada 5 maret 2019, ketua komisi pemberantasan korupsi (kpk) agus rahardjo mengusulkan penghapusan laporan harta kekayaan penyelenggara negara (lhkpn). menanggapi isu tersebut, pihak kpk memberikan klarifikasi. juru bicara kpk, febri diansyah, menyatakan bahwa isu tersebut tidak benar. usulan kpk sebenarnya adalah sinkronisasi antara lhkpn dengan pelaporan pajak. kami tegaskan bahwa tidak benar jika diklaim ketua kpk meminta penghapusan lhkpn. yang benar adalah kami berharap lhkpn ini bisa sinkron dengan pelaporan pajak dan data-data dari pihak kementerian keuangan. jika kami baca, mereka sangat antusias menyambut ini, tutur febri. febri juga menjelaskan bahwa dirinya sudah bertanya langsung kepada agus, dan ternyata tidak benar. \"saya sudah tanya ke pak agus, ketua kpk agus rahardjo, tidak benar seperti itu. tidak mungkin ketua kpk mengusulkan penghapusan lhkpn, padahal undang-undang memberikan tugas itu kepada kpk,\" ujarnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"katadata.co.id\" pada tanggal 14/10/2014. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf disampaikan pada 22 Juli lalu. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.\nPotongan Teks Bukti 4:\n[4.3] kami juga sudah memberikan jawaban dengan detail. ada rumor bahwa kami akan diminta datang oleh pak fadli zon. kami pikir penjelasan ini membuat publik jadi jelas,\" ucap adnan. hari ini, ia juga menegaskan bahwa jokowi tidak terindikasi melakukan tindak pidana korupsi terkait dengan pengelolaan dana bantuan pendidikan masyarakat kota surakarta (bpmks) 2010. kpk telah melakukan penelusuran atas laporan masyarakat yang menuduh jokowi korupsi. menurut adnan, kpk menyimpulkan hasil penelusuran bahwa laporan masyarakat terkait bpmks yang pernah masuk ke kpk sekitar 2012 tidak disertai data yang benar. menurut laporan tersebut, anggaran bpmks 2010 sebesar rp 23 miliar, sedangkan data kpk menunjukkan bahwa anggaran untuk bantuan pendidikan tersebut sebesar rp 21,101 miliar. laporan tersebut juga menggunakan data yang salah mengenai jumlah siswa.\n\nAnswer:",
+            "response": "Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\nQuestion 3: Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?\nAnswer 3: Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\nQuestion 3: Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?\nAnswer 3: Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada Senin, 13 Agustus 2018, dengan judul \"Ini klarifikasi Uncen terkait yel-yel 'Papua Merdeka' untuk mahasiswa baru\". Artikel tersebut menampilkan foto tiga pria yang diidentifikasi sebagai Rektor Uncen, Apolo Safanpo, dan Dekan FISIP Uncen, Septinus Saa, yang sedang duduk di dalam ruangan bersama bendera Merah Putih dan bendera kuning bergambar logo. Teks tambahan di bawah foto menyebutkan nama editor Syam Terrajana dan kontak redaksi tabloidjubi.com.\nPotongan Teks Bukti 1:\n[1.1] passage: tampak pengikat kepala yang dipakai bermotif seperti bendera bintang kejora. foto wilpret siagian, detikcom. gelang yang dipakai juga bermotif bintang kejora. penggunaan atribut organisasi papua merdeka (opm) ditemukan dalam orientasi studi dan pengenalan kampus (ospek) di universitas cenderawasih, jayapura, papua. dalam acara tersebut ditemukan simbol-simbol opm, seperti bendera bintang kejora yang dibuat sebagai gelang dan ikat kepala. suasana di kampus uncen, selasa, 14 agustus 2018, tidak seperti biasanya yang tidak ramai. sejak pagi hari, mahasiswa baru datang dengan pakaian hitam-putih. bagi wanita, diberi ikat rambut dari pita sesuai dengan warna khas fakultas masing-masing, sedangkan mahasiswa baru laki-laki mengenakan dasi hitam. sementara di fakultas teknik, tampak ada seorang mahasiswa yang mengenakan gelang bintang kejora di tangannya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan menyebutkan bahwa tuduhan penyembunyian harta oleh Jokowi disampaikan oleh \"Ketua Progres 98 Faizal Assegaf pada 22 Juli lalu\". Di bagian bawah artikel, terdapat gambar dokumen yang menampilkan logo \"HSBC\" dan rincian rekening bank yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening.\nPotongan Teks Bukti 2:\n[2.2] di facebook, video itu dibagikan oleh halaman garuda emas kalimantan timur pada 6 mei 2019 dan telah dibagikan 18 ribu kali. video sejenis juga banyak beredar di youtube, misalnya dibagikan oleh calstery channel pada 29 september 2018 dan akun calon wakil rakyat pada 15 februari 2019. pemeriksaan fakta dalam channel aktual video news di youtube menyebutkan bahwa video yang tersebar di media sosial itu adalah potongan dari berita video yang dipublikasikan pada 4 agustus 2014. saat itu, progres 98 menggelar jumpa pers di rumah polonia 21, cipinang cempedak, jakarta, pada selasa, 22 juli 2014. mereka mengklaim telah menemukan dugaan penyimpangan serius berupa manipulasi laporan kekayaan calon presiden joko widodo yang tidak transparan dengan apa yang disampaikan kepada pihak komisi pemilihan umum (kpu) dan komisi pemberantasan korupsi (kpk).\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar artikel, terdapat stiker verifikasi berwarna kuning dari \"MAFINDO\" dengan tulisan \"TURN BACK HOAX\" yang menimpa foto seorang wanita.\nPotongan Teks Bukti 3:\n[3.1] passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"POSKOTA NEWS\" pada Rabu, 11 Januari 2017 pukul 22:35 WIB. Artikel tersebut berjudul \"Kibarkan Bendera RRC, Warga Koja Ini Berurusan dengan Polisi\" dan memuat foto seorang warga bernama Edy Supriyadi yang sedang memegang bendera merah bertuliskan bintang kuning di halaman rumahnya di Jalan Raya Pelabuhan, Koja, Jakarta Utara.\nPotongan Teks Bukti 4:\n[4.2] foto tersebut ramai di media sosial. \"saya perlu menjelaskan semua kepada masyarakat supaya tidak terjadi kesalahpahaman tentang hal tersebut,\" kata sunario dalam video yang beredar hari ini. sunario menjelaskan bahwa plakat tersebut merupakan contoh yang dibawa oleh kepolisian suzhou saat berkunjung ke salah satu perusahaan di ketapang, kalimantan barat. plakat itu sebagai bukti terjalinnya kerja sama antara kepolisian. plakat tersebut, kata sunario, berada di polres ketapang karena belum adanya kesepakatan antara kedua belah pihak. ia pun menyayangkan foto plakat itu yang kini ramai beredar di media sosial, seolah-olah sudah menjadi viral dan dimonumenkan. \"plakat ini ada di polres ketapang. kami menolaknya, kami tidak membenarkan. maka plakat ini kami bawa ke polres ketapang dan kami amankan karena takut disalahartikan atau disalahgunakan oleh pihak-pihak yang tidak bertanggung jawab,\" ucap sunario.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada Senin, 13 Agustus 2018, dengan judul \"Ini klarifikasi Uncen terkait yel-yel 'Papua Merdeka' untuk mahasiswa baru\". Artikel tersebut menampilkan foto tiga pria yang diidentifikasi sebagai Rektor Uncen, Apolo Safanpo, dan Dekan FISIP Uncen, Septinus Saa, yang sedang duduk di dalam ruangan bersama bendera Merah Putih dan bendera kuning bergambar logo. Teks tambahan di bawah foto menyebutkan nama editor Syam Terrajana dan kontak redaksi tabloidjubi.com.\nPotongan Teks Bukti 5:\n[5.1] passage: pada 26 agustus 2018, aribowo sasmito mengklarifikasi bahwa yelyel mahasiswa tersebut sebenarnya dimaksudkan agar orang papua bangkit dari kebodohan, kemiskinan, dan keterbelakangan. ia menegaskan bahwa maksud mahasiswa itu bukan untuk mendukung papua merdeka. ketua bem fisip, luranus waum, menambahkan bahwa ada tiga unsur pengertian yang terkandung dalam yelyel papua merdeka, yaitu kemiskinan, kebodohan, dan ketertinggalan. ia meminta agar tidak ada lagi yang menyesatkan masyarakat luas bahwa fisip adalah basis papua merdeka. universitas cenderawasih (uncen) jayapura mengklarifikasi beredarnya selebaran yang disebut sebagai salah satu persyaratan orientasi perkenalan kampus (ospek) fakultas ilmu sosial dan politik (fisip). selebaran yang beredar di media sosial itu mencantumkan sejumlah syarat yang harus dipenuhi mahasiswa baru, antara lain mengenakan gelang bintang kejora dan membawa papan berukuran 30 x 20 cm yang bertuliskan identitas diri ditambah dengan kata referendum.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyebutkan logo katak hijau sebagai simbol LSM Progres 98. Bukti yang tersedia hanya mengaitkan LSM Progres 98 dengan tuduhan terkait rekening luar negeri Jokowi dan logo bintang kejora yang dikaitkan dengan OPM. Oleh karena itu, klaim bahwa logo katak hijau adalah simbol LSM Progres 98 tidak dapat dibuktikan berdasarkan informasi yang diberikan."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\nQuestion 3: Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?\nAnswer 3: Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98.\n\nQuestion 4: Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?\nAnswer 4: Tidak ada bukti dalam dokumen yang menyebutkan logo katak hijau sebagai simbol LSM Progres 98. Bukti yang tersedia hanya mengaitkan LSM Progres 98 dengan tuduhan terkait rekening luar negeri Jokowi dan logo bintang kejora yang dikaitkan dengan OPM. Oleh karena itu, klaim bahwa logo katak hijau adalah simbol LSM Progres 98 tidak dapat dibuktikan berdasarkan informasi yang diberikan.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-10-07\n\n\n<claim>\nKlaim Teks: rekening gendut jokowi di luar negeri tidak dilaporkan.\n\nKonten Klaim: rekening besar jokowi di luar negeri tidak dilaporkan.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari akun \"Ingusan Channel\" yang memuat klaim mengenai aset Presiden Jokowi. Unggahan tersebut menyertakan gambar seorang pria dengan teks provokatif bertuliskan \"LAWAN REZIM KECIBONG!\" dan logo katak hijau. Judul utama yang ditampilkan secara eksplisit dalam unggahan tersebut adalah \"REKENING GENDUT JOKOWI DI LUAR NEGERI TIDAK DILAPORKAN\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan?\nAnswer 1: Tidak ada bukti yang membuktikan Presiden Jokowi memiliki rekening besar di luar negeri yang tidak dilaporkan. Komisi Pemberantasan Korupsi (KPK) telah melakukan klarifikasi dan menyatakan bahwa tidak ada satu pun rekening di luar negeri atas nama Jokowi. Tuduhan kepemilikan rekening tersebut oleh LSM Progres 98 telah dibantah oleh KPK dan Jokowi sendiri.\n\nQuestion 2: Siapa pemilik akun Facebook Ingusan Channel yang menyebarkan unggahan tersebut?\nAnswer 2: Tidak cukup bukti untuk menjawab pertanyaan ini karena bukti yang tersedia tidak menyebutkan akun Facebook bernama \"Ingusan Channel\" atau pemiliknya.\n\nQuestion 3: Apakah LSM Progres 98 yang menyebarkan tuduhan tersebut telah dibantah secara resmi oleh KPK?\nAnswer 3: Ya, Komisi Pemberantasan Korupsi (KPK) telah membantah secara resmi tuduhan tersebut. Pada 14 Oktober 2014, Wakil Ketua KPK Adnan Pandu Praja menegaskan bahwa Presiden Joko Widodo tidak memiliki rekening di luar negeri, yang merupakan bantahan terhadap tuduhan yang disampaikan oleh Progres 98.\n\nQuestion 4: Apakah logo katak hijau yang tertera pada unggahan tersebut merupakan simbol dari LSM Progres 98?\nAnswer 4: Tidak ada bukti dalam dokumen yang menyebutkan logo katak hijau sebagai simbol LSM Progres 98. Bukti yang tersedia hanya mengaitkan LSM Progres 98 dengan tuduhan terkait rekening luar negeri Jokowi dan logo bintang kejora yang dikaitkan dengan OPM. Oleh karena itu, klaim bahwa logo katak hijau adalah simbol LSM Progres 98 tidak dapat dibuktikan berdasarkan informasi yang diberikan.\n</evidence>\n\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim tersebut dibantah secara langsung oleh Komisi Pemberantasan Korupsi (KPK) yang menyatakan tidak ada bukti Presiden Jokowi memiliki rekening besar di luar negeri, sehingga fakta yang diklaim tidak sesuai dengan temuan resmi.",
+                "confidence": {
+                    "Supported": 0.00012664593736580858,
+                    "Refuted": 0.9997854405054104,
+                    "Not Enough Information": 8.791355722376742e-05
+                }
+            }
+        }
+    ]
+}

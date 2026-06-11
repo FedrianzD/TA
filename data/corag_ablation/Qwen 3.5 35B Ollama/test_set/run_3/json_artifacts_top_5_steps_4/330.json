@@ -1,0 +1,697 @@
+{
+    "id": 330,
+    "date": "2019-12-30",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "text_claim": "Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?",
+            "answer": "Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.",
+            "original_ids": [
+                4010,
+                330,
+                18
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa SBY mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Jokowi telah dibantah oleh bukti yang menyatakan narasi tersebut tidak benar, video tidak memuat pernyataan SBY, dan kasus tersebut diserahkan oleh Jokowi kepada aparat penegak hukum.",
+            "stance_confidence": {
+                "Supported": 0.00010615347222152425,
+                "Refuted": 0.9997149226707694,
+                "Neutral": 0.0001789238570090499
+            }
+        },
+        {
+            "question": "Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?",
+            "answer": "Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.",
+            "original_ids": [
+                4010,
+                330
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa SBY mengungkap keterkaitan Jokowi dengan kasus Jiwasraya telah dibantah secara tegas oleh bukti yang menyatakan bahwa SBY tidak pernah membuat pernyataan tersebut dan narasi tersebut adalah konten menyesatkan.",
+            "stance_confidence": {
+                "Supported": 0.00014501353402079947,
+                "Refuted": 0.9997788849458791,
+                "Neutral": 7.610152010012662e-05
+            }
+        },
+        {
+            "question": "Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut.",
+            "original_ids": [
+                608,
+                355,
+                324,
+                330,
+                148
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi yang mendukung narasi tersebut telah dibantah oleh bukti yang menyatakan tidak ada dokumen resmi dari organisasi tersebut terkait kasus Jiwasraya, sehingga klaim atribusi tersebut adalah salah.",
+            "stance_confidence": {
+                "Supported": 0.006945674647678655,
+                "Refuted": 0.8547168741876271,
+                "Neutral": 0.1383374511646942
+            }
+        },
+        {
+            "question": "Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?",
+            "answer": "Tidak ada bukti bahwa Joko Widodo menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya; narasi tersebut merupakan konten yang menyesatkan yang beredar di media sosial. Fakta menunjukkan bahwa narasi \"Jokowi mulai pucat\" berasal dari video yang tidak benar dan tidak memiliki hubungan visual dengan konten aslinya. Presiden Joko Widodo hanya menyatakan bahwa kasus Jiwasraya adalah ranah hukum dan bukan masalah ringan.",
+            "original_ids": [
+                4010,
+                617,
+                330
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa Joko Widodo 'mulai pucat' dan bahwa SBY akan mengungkap pelaku korupsi Jiwasraya sebagai orang di belakangnya telah dibantah oleh bukti yang menyatakan narasi tersebut menyesatkan, tidak memiliki dasar visual yang benar, dan tidak sesuai dengan fakta bahwa Jokowi hanya menyatakan kasus Jiwasraya adalah ranah hukum.",
+            "stance_confidence": {
+                "Supported": 0.0012611133834535097,
+                "Refuted": 0.9978514769726471,
+                "Neutral": 0.0008874096438993809
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Refuted",
+        "explanation_step_4": "Klaim bahwa SBY mengungkap pelaku korupsi Jiwasraya dan dugaan keterkaitan dengan Jokowi telah dibantah secara tegas oleh bukti yang menyatakan narasi tersebut adalah informasi tidak benar dan konten menyesatkan yang tidak pernah diucapkan oleh SBY.",
+        "pred_label_step_4_confidence": {
+            "Supported": 3.373744653543336e-05,
+            "Refuted": 0.9998833864311439,
+            "Not Enough Information": 8.287612232057062e-05
+        },
+        "majority_stance_step_4": "Refuted"
+    },
+    "retrieved_original_ids": [
+        [
+            4010,
+            330,
+            18
+        ],
+        [
+            4010,
+            330
+        ],
+        [
+            608,
+            355,
+            324,
+            330,
+            148
+        ],
+        [
+            4010,
+            617,
+            330
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 330,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Lunch\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks overlay yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan di bagian bawah layar menyebutkan \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\", yang menjadi fokus visual utama dalam bukti ini.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 4010,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4010_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat pernyataan Ketua DPC PDIP Kota Surakarta FX Hadi Rudyatmo yang menepis kabar mengenai hubungan Megawati Soekarnoputri dan Presiden Joko Widodo yang sedang retak. Foto yang disertakan menampilkan Megawati Soekarnoputri dan Joko Widodo sedang duduk bersama di dalam ruangan, dengan kredit foto dari Antara/HO/PDIP.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 330,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Lunch\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks overlay yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan di bagian bawah layar menyebutkan \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\", yang menjadi fokus visual utama dalam bukti ini.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.3",
+                        "text": "pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 18,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/18_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan memuat kutipan mengenai tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "jumlahnya 20 rekening dengan total mencapai usd 8 juta. sejumlah rekening tersebut, menurut faizal, tidak dilaporkan kepada komisi pemilihan umum (kpu) dan kpk. faizal sebelumnya juga pernah menyebarkan transkrip percakapan telepon yang ia sebut terjadi antara megawati dan jaksa agung basrief arief. faizal mengatakan dalam percakapan itu, megawati melobi jaksa agung agar tidak memeriksa jokowi dalam kasus dugaan korupsi pengadaan bus trans jakarta. megawati dan basrief arief membantah transkrip itu, bahkan megawati kemudian melaporkan faizal ke polisi. tudingan kepemilikan rekening luar negeri juga dilontarkan oleh rachmawati soekarnoputri, putri presiden soekarno. ia bahkan melaporkan soal rekening dan dugaan korupsi bus trans jakarta ke dpr dan meminta pelantikan jokowi pada 20 oktober ditunda. atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 330,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Panel\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan \"CUPLIKAN\" dan \"SCREENSHOT BY\" juga terlihat di atas gambar sebagai watermark.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 330,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Panel\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan \"CUPLIKAN\" dan \"SCREENSHOT BY\" juga terlihat di atas gambar sebagai watermark.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 4010,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4010_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat pernyataan Ketua DPC PDIP Kota Surakarta, FX Hadi Rudyatmo, yang menepis kabar mengenai hubungan Megawati Soekarnoputri dan Presiden Joko Widodo yang sedang retak. Foto yang disertakan menampilkan Megawati Soekarnoputri dan Joko Widodo sedang duduk bersama di dalam ruangan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul."
+                    },
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: ketua dpc pdip kota surakarta, fx hadi rudyatmo, menepis kabar yang menyebut hubungan megawati soekarnoputri dan presiden joko widodo (jokowi) sedang retak. menurut rudy, hubungan ketua umum pdip dengan jokowi masih berjalan baik hingga saat ini. \"pak jokowi sudah menyampaikan, seperti anak dengan ibunya. saya tidak melihat ada keretakan di situ,\" kata fx rudy pada senin, 5 juni. mantan wakil wali kota solo itu menilai ada upaya pihak lain yang ingin memecah hubungan megawati dengan jokowi. menurut fx rudy, upaya tersebut dilakukan karena saat ini sudah memasuki tahun politik menjelang pemilihan presiden (pilpres) 2024. \"setiap lima tahun sekali pasti namanya tahun politik. tujuannya supaya masyarakat terpecah pemikirannya,\" kata fx rudy. pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 355,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/355_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada 16 Desember 2019, dengan judul \"Eks Dirut Garuda Ari Askhara Bukan Anggota BIN!\". Artikel tersebut memuat pernyataan resmi dari juru bicara Kepala BIN, Wawan Hari Purwanto, yang menegaskan bahwa \"Ari Askhara adalah BUKAN anggota BIN\". Foto dalam artikel menampilkan Ari Askhara didampingi oleh seorang pejabat yang mengenakan lencana bertuliskan \"MASTRAMAT ANTI FITNAH INDONESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 16 desember 2019, dedy helsyanto, juru bicara kepala bin, wawan hari purwanto, membantah cuitan akun twitter doradong yang menyatakan bahwa direktur utama garuda, ari askhara, adalah anggota bin. \"ari askhara bukan anggota bin,\" ujar wawan pada senin, 16 desember. wawan berharap klarifikasi ini dapat meluruskan kabar miring di masyarakat sehingga diharapkan ada kejelasan mengenai sumber informasi yang berasal dari media sosial twitter. narasi tersebut menyebut eks direktur utama garuda, i gusti ngurah askhara danadiputra, atau ari askhara, sebagai anggota bin dalam cuitan akun doradong pada jumat, 6 desember. cuitan tersebut menyatakan bahwa direktur utama pt garuda indonesia persero tbk, i gusti ngurah askhara danadiputra, adalah anggota badan intelijen negara (bin). menanggapi hal tersebut, wawan hari purwanto memberikan klarifikasinya. ia mengatakan bahwa apa yang dicuitkan oleh akun doradong adalah tidak benar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 324,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/324_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"OKEZONE NEWS\" pada Kamis, 03 Mei 2018 pukul 22:31 WIB. Artikel tersebut berjudul \"Spanduk Habib Rizieq dan PKS Dukung Khilafah Hoaks\" dan ditulis oleh wartawan Wahyu Muntinanto. Di bagian bawah artikel, terdapat foto spanduk berwarna hijau yang menampilkan gambar seorang pria berjubah dan tulisan \"Indahnya Bersatu Dalam Naungan KHILAFAH\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: persaudaraan islam fpi makassar mengklarifikasi sebuah spanduk yang berisi dukungan kepada khilafah dan terpasang di tengah kota. fpi makassar memastikan tidak bertanggung jawab atas terpasangnya spanduk tersebut. pengurus dpw fpi kota makassar tidak pernah menginstruksikan kepada anggota serta simpatisan untuk membuat spanduk tersebut. pernyataan sikap fpi makassar disampaikan oleh aziz yanuar pada hari kamis. menurut kuasa hukum habib rizieq shihab, dpw fpi makassar telah berkoordinasi dengan tni dan polri untuk mencabut dan menurunkan spanduk provokasi tersebut. kami menghimbau kepada oknum yang tidak bertanggung jawab agar segera tobat dan berhenti mengadu domba antara demokrasi dan khilafah, lanjut pernyataan sikap fpi. selain itu, fpi juga menyerukan kepada warga makassar untuk berbuat kebaikan bagi bangsa indonesia tanpa menghiraukan isu adu domba tersebut. spanduk yang mengatasnamakan fpi diketahui terpasang di sekitar bandara internasional sultan hasanuddin."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 330,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal berita \"Power News\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Di pojok kanan bawah gambar terdapat logo \"Mastakat Anti Fitnah Indonesia\" dengan tulisan \"TURN BACK HOAX\", yang mengindikasikan bahwa konten ini merupakan bagian dari proses verifikasi fakta.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 608,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/608_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1) yang berisi dua postingan pada tanggal 11 Mei 2019. Postingan pertama berisi teks \"Mahasiswa trisakti dan jayabaya sudah mulai jalan...tdk diliput oleh tv\" dan hashtag \"#RakyatTahuKalianCurang\", sementara postingan kedua menyatakan \"Alhamdulillah adinda sdh bangun dari tidur syantik. Bangunkan saudara2mu.\" Profil tersebut juga mencantumkan bio \"saatnya rakyat berdaulat\" dan menunjukkan jumlah pengikut sebanyak 5,707 Followers.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. beberapa artikel yang berkaitan dengan malam gelora menjelaskan bahwa kegiatan tersebut adalah berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah. di situ juga terdapat harapan bahwa pemerintah memiliki fokus dan keseriusan untuk menyelesaikan permasalahan ini, kata dinno di universitas trisakti, tomang, jakarta barat, pada minggu, 12 mei 2019. salah satu sumber lain yang ikut menyebarkan informasi adalah artikel berjudul \"roundup: trisakti tepiskan isu politis malam gelora\" oleh farih maulana sidik di detiknews. peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 148,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar artikel berita dari platform Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh reporter Nur Fauziah. Foto utama menampilkan demonstrasi mahasiswa Universitas Indonesia (UI) di Salemba, di mana para peserta mengenakan atribut kuning bertuliskan \"KORUPSI\" dan \"VAN KORUPSI\". Teks berita di bawah foto mengutip Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, yang menegaskan bahwa lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.4",
+                        "text": "mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024. pernyataan sikap \"indonesia darurat kenegarawanan\" tersebut dipimpin oleh rektor uii, profesor fathul wahid. menurut mereka, terdapat setidaknya empat indikator gejala yang menunjukkan bahwa indonesia tengah menghadapi darurat kenegarawanan yang berpotensi merusak sistem hukum dan demokrasi. \"terdapat tanda-tanda bahwa sikap kenegarawanan presiden jokowi semakin pudar,\" ujar fathul yang didampingi oleh para guru besar, dosen, mahasiswa, dan alumni uii. 5. **universitas padjadjaran (unpad)** giliran unpad menyatakan kritik terhadap jokowi pada sabtu, 3 februari 2024. sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 330,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Rancak\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Tampilan ini juga mencantumkan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO, yang mengindikasikan bahwa konten tersebut telah diverifikasi.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 330,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/330_picture2.jpg",
+                "image_caption": "Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Rancak\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Tampilan ini juga mencantumkan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO, yang mengindikasikan bahwa konten tersebut telah diverifikasi.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 617,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB, dengan nama penulis Fajar Pebrianto dan editor Rahma Tri. Artikel-artikel tersebut memuat judul \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\", serta menyertakan foto Presiden Joko Widodo sedang duduk di meja kerja bersama pejabat lain.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.5",
+                        "text": "jokowi mengucapkan bela sungkawa, berasumsi bahwa narasi dalam unggahan ini benar merujuk kepada kasus meninggalnya petugas kpps di pemilu 2019. tempo tidak menemukan bahwa jokowi pernah mengatakan ucapan seperti yang tertulis dalam tangkapan layar palsu. dilaporkan oleh liputan6.com, presiden jokowi yang juga paslon nomor urut 01 telah menyampaikan duka cita atas banyaknya petugas kelompok penyelenggara pemungutan suara (kpps) yang meninggal dunia dalam pemilu 2019. jokowi menyebut para petugas kpps tersebut sebagai pejuang demokrasi. \"saya kemarin sudah menyampaikan ucapan berduka cita yang mendalam atas meninggalnya petugas-petugas kpps, juga beberapa yang di luar kpps. saya kira beliau ini adalah pejuang demokrasi yang meninggal dalam tugasnya,\" ucap jokowi di rumah makan seribu rasa, menteng, jakarta pusat, senin, 22 april 2019. \"sekali lagi, atas nama negara dan masyarakat, saya mengucapkan duka yang sangat mendalam,\" sambungnya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 4010,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4010_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat foto yang menampilkan Megawati Soekarnoputri dan Presiden Joko Widodo sedang duduk bersama di dalam ruangan, yang dikreditkan sebagai \"Foto: Antara/HO/PDIP\". Teks di bawah foto mengutip Ketua DPC PDIP Kota Surakarta FX Hadi Rudyatmo yang menepis kabar mengenai hubungan kedua tokoh tersebut yang dikabarkan retak.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d7a551fe-f37d-4d84-a025-befc8a22b4ca",
+            "373fd56f-8695-46c5-b85c-3759b048cfd9",
+            "b4222e64-e11d-4ec8-bd39-f1867ec8ffdc",
+            "143b0f08-b28a-4e97-bbdd-840072cc8642",
+            "67d32284-d18b-47bb-adf4-9ddd38bafd3f",
+            "100fd882-5505-4e79-ab60-238a59d98c42",
+            "3e5dbbc7-3c8e-4ca9-92f3-c03d3b63cf96",
+            "a2c4687d-f7a1-41e6-8e9a-02e7e48051fa",
+            "e2755c02-9525-485e-a3bf-6fd0966181e7",
+            "6171d2b3-877d-4e23-80f4-40e4f7a77b90",
+            "883787d0-08b1-4383-9dd4-cac46e95a0a3",
+            "e7f7d6f6-476e-449e-af56-17aef3c15f98",
+            "39d7eef7-a84d-4a6d-9d97-9d922b846f5b",
+            "1d61af96-2c04-4fc7-8607-e805040ac381",
+            "9b29d602-b9f8-4eb4-a095-6ef7f22670f9",
+            "164fe858-ec28-4a11-b2b2-0c5541e10b5c",
+            "e4b47e55-87d5-43b5-a86a-1dbaeb397e72",
+            "d4f513de-ee5d-4d8e-bddd-e5fd6b79cdd2",
+            "0a5d21fa-229b-43cb-b546-ab478e15547b",
+            "2dcf8c54-c16d-499e-a12e-cc4119923925",
+            "8ec2cf65-18e5-4f63-abde-c01f9e6bf707",
+            "46ee0cb0-7786-4b84-8588-3b12e38030af",
+            "a10c1a60-7617-4ee8-b024-e0820f54bdbc",
+            "f8028c3e-3c95-4c45-bf02-05dc228a53be"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: penyelidikan kejaksaan agung terhadap kasus dugaan korupsi pt persero menyebutkan adanya pelanggaran prinsip kehati-hatian dalam berinvestasi. jaksa agung st burhanuddin bahkan mengatakan bahwa jiwasraya banyak menempatkan dana pada aset-aset berisiko. di antaranya, menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi, sebanyak 95 persen dari dana kelolaan ditempatkan pada pilihan saham-saham buruk, sementara hanya 5 persen yang ditaruh di saham dengan kinerja baik. ujarnya pada rabu, 18 desember. tidak hanya itu, ia melanjutkan, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan-perusahaan manajer investasi dengan kinerja buruk. hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. akibatnya, sambung burhanuddin, potensi kerugian negara paling sedikit rp137 triliun dari penempatan investasi jiwasraya.",
+            "akibatnya, sambung burhanuddin, potensi kerugian negara paling sedikit rp137 triliun dari penempatan investasi jiwasraya. angka ini merupakan perkiraan awal dan diduga akan lebih dari itu, terang dia. jaksa agung muda bidang pidana khusus adi toegarisman menegaskan terdapat calon tersangka dugaan korupsi dalam kasus likuiditas seret jiwasraya. namun, kami sampaikan ada sop ketika fakta dan alat bukti sudah ada kepastian dan kami tentukan siapa yang bertanggung jawab. pasti nanti, imbuhnya. sekadar mengingatkan, jiwasraya gagal membayarkan klaim nasabahnya untuk produk saving plan yang dijual melalui jalur kerja sama dengan bank mitra. ini melibatkan tujuh bank, yakni bri, btn, bank dbs indonesia, keb hana bank indonesia, bank qnb indonesia, standard chartered bank indonesia, dan bank victoria. pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas.",
+            "pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya.",
+            "passage: permasalahan pt asuransi jiwasraya (persero) menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perusahaan ini menunggak pembayaran klaim polis jatuh tempo hingga rp124 triliun untuk periode oktober-desember 2019. tunggakan tersebut disebabkan oleh tekanan likuiditas yang dialami perusahaan asuransi jiwa pertama di indonesia ini. usut punya usut, tekanan likuiditas ternyata terjadi karena manajemen jiwasraya terdahulu menempatkan investasi pada portofolio saham dan reksa dana saham dengan underlying saham yang buruk. dalam perkembangannya, instrumen tersebut ditengarai sebagai saham gorengan. hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi.",
+            "hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi. antara lain, 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham yang buruk, sementara hanya 5 persen yang ditaruh di saham dengan kinerja baik, ujar jaksa agung st burhanuddin beberapa waktu lalu. tidak hanya itu, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan manajer investasi dengan kinerja buruk. sisanya hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. imbasnya, ekuitas perseroan tercatat negatif rp239,2 triliun per september 2019. jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk based capital (rbc) 120 persen.",
+            "jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk based capital (rbc) 120 persen. pendiri lbp institute, lucky bayu purnomo, menuturkan bahwa saham gorengan merepresentasikan perusahaan yang belum memiliki fundamental kuat. tak ayal, saham tersebut rentan mengalami penurunan sehingga merugikan investor yang menempatkan portofolio di saham tersebut. \"kalau definisi bahasa umumnya, gorengan itu cepat panas tetapi cepat juga dinginnya,\" katanya kepada cnn indonesia. ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba. apalagi, lanjut dia, jika saham tersebut memiliki riwayat cenderung stagnan dalam kurun tiga tahun terakhir. investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan.",
+            "investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan. tercatat, saham gorengan itu memberikan kejutan atau syok tiba-tiba, kencang naik, terus turun, lalu tidak naik lagi karena fundamentalnya tidak bagus, ucapnya. ia menuturkan bahwa kenaikan harga saham ditengarai disebabkan pihak-pihak tertentu yang ingin mendapatkan cuan dengan jalan pintas. ketika harga saham naik, mereka mengantongi untung, lantas mereka menjual kembali saham tersebut sehingga harganya merosot. karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading. berkaitan dengan kasus jiwasraya, badan pemeriksa keuangan (bpk) dalam laporan hasil pemeriksaan jiwasraya tahun 2016 menemukan bahwa manajemen jiwasraya menempatkan investasi pada beberapa saham dengan kinerja buruk. mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun.",
+            "mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun. berdasarkan laporan keuangan per 31 desember 2015, dari 47 saham tersebut terdapat tiga saham dengan persentase mayoritas, yakni 67,77 persen dari total investasi di saham atau setara rp88,58 miliar. tiga saham tersebut meliputi pt sugih energy tbk (sugi), pt trikomsel oke tbk (trio), dan pt eureka prima jakarta tbk (lcgp). sayangnya, bpk menyatakan penempatan investasi pada ketiga saham tersebut tidak didukung oleh informasi dan data akurat. ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi. jiwasraya memborong saham sugih energy di level rp470 per saham. saat ini, saham perusahaan bidang perdagangan, jasa, industri, dan pertambangan itu terpantau mengalami suspensi, mandek di posisi rp50 per saham. dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. lebih lanjut, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham.",
+            "dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. lebih lanjut, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham. senasib, saham perusahaan penyedia produk dan layanan telekomunikasi seluler itu terpantau mengalami suspensi, mandek di posisi rp426 per saham. dalam lima tahun terakhir, saham trikomsel oke merosot 73,12 persen. terakhir, jiwasraya membeli saham eureka prima jakarta seharga rp620 per saham. saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi, mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen. bpk juga menyebut investasi jiwasraya di instrumen reksa dana tak jauh berbeda. jiwasraya membeli produk reksa dana dengan underlying saham kinerja buruk. salah satu saham yang menjadi sorotan bpk adalah saham pt inti agri resources tbk (iikp). saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham.",
+            "saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham. dalam lima tahun terakhir, sahamnya turun 58,33 persen. terkait laju saham, bursa efek indonesia (bei) merupakan regulator yang memiliki kewenangan mengawasi gerak saham sebagai wasit di pasar modal. bursa berhak mengeluarkan peringatan jika suatu saham terindikasi unusual market activity (uma). uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu. namun, bursa tidak mengungkapkan berapa besar persentase pergerakan harga suatu saham sehingga dapat dinyatakan uma. bagi perusahaan, pengumuman uma tidak serta merta menunjukkan pelanggaran. selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar.",
+            "selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar. suspensi juga dikeluarkan jika perusahaan bersangkutan tersangkut masalah berkepanjangan, misalnya terbelit utang dan pelanggaran good corporate governance (gcg) yang mengganggu operasional perusahaan. bursa juga dapat menghentikan perdagangan saham sementara jika mendapati perusahaan yang melakukan aksi korporasi namun tidak diungkapkan kepada publik. saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public exposure). senada, direktur investasi saran mandiri, hans kwee, mengatakan pelaku pasar harus memahami fundamental perusahaan sebelum membeli saham. fundamental perusahaan secara sederhana dapat dipelajari dari bisnis perusahaan. ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya.",
+            "ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya. lebih lanjut, fundamental perusahaan dapat ditelaah melalui laporan keuangan yang dipublikasikan perusahaan secara rutin tiap kuartal melalui laman bei. dalam laporan keuangan itu, investor harus memperhatikan setidaknya tiga hal, yaitu laba, pendapatan, dan pertumbuhan aset. melalui angka tersebut, investor dapat menilai kinerja perusahaan. setelah memahami laporan keuangan, kita harus memahami valuasi saham perusahaan, apakah wajar dibandingkan perusahaan sejenis lainnya maupun dibandingkan industri. salah satu alat ukur yang biasa digunakan untuk melihat tinggi rendahnya valuasi saham adalah price earning ratio (per). perhitungan per didapat dari harga saham saat ini dibagi dengan keuntungan tahunan per saham atau earning per share (eps). semakin tinggi per, maka semakin mahal valuasi saham (overvalue).",
+            "perhitungan per didapat dari harga saham saat ini dibagi dengan keuntungan tahunan per saham atau earning per share (eps). semakin tinggi per, maka semakin mahal valuasi saham (overvalue). sebaliknya, semakin rendah per, maka semakin murah valuasi saham (undervalue). sebagai perbandingan tinggi rendahnya per, pelaku pasar bisa melihat per industri. dengan kejadian ini, ia mengimbau investor untuk lebih berhati-hati dalam menempatkan investasi. bagi investor, khususnya pemula yang bingung sekaligus waswas dalam menaruh investasi, ia menyarankan untuk merujuk kepada saham-saham yang masuk dalam indeks saham resmi di bursa. beberapa contoh indeks saham tersebut adalah indeks lq45, jakarta islamic index (jii), indeks bisnis27, indeks idx30, indeks kompas100, dan lainnya. saham-saham yang masuk dalam daftar tersebut merupakan saham yang memiliki fundamental sehat dan likuiditas baik.",
+            "passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.",
+            "sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.",
+            "pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019. tunggakan tersebut disebabkan oleh tekanan likuiditas yang dialami perusahaan asuransi jiwa pertama di indonesia tersebut. usut punya usut, tekanan likuiditas ternyata terjadi karena manajemen jiwasraya terdahulu menempatkan investasi pada portofolio saham dan reksa dana saham dengan underlying saham buruk. dalam perkembangannya, instrumen tersebut ditengarai sebagai saham gorengan. hasil penyidikan kejaksaan agung (kejagung) menemukan bahwa manajemen jiwasraya menaruh 224 persen dana investasi atau senilai rp57 triliun di keranjang saham untuk mengejar keuntungan tinggi. antara lain, 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham buruk, hanya 5 persen saja yang ditaruh di saham dengan kinerja baik, ujar jaksa agung st burhanuddin beberapa waktu lalu.",
+            "tidak hanya itu, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan manajer investasi dengan kinerja buruk. sisanya hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. imbasnya, ekuitas perseroan tercatat negatif rp239,2 triliun per september 2019. jiwasraya membutuhkan dana sebesar rp328,9 triliun untuk memenuhi rasio solvabilitas atau risk-based capital (rbc) 120 persen. pendiri lbp institute, lucky bayu purnomo, menuturkan bahwa saham gorengan merepresentasikan perusahaan yang belum memiliki fundamental kuat. tak ayal, saham tersebut rentan mengalami penurunan sehingga merugikan investor yang menempatkan portofolio di saham tersebut. \"kalau definisi bahasa umumnya, gorengan itu cepat panas tetapi cepat juga dinginnya,\" katanya kepada cnnindonesia.com. ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba.",
+            "ia bilang ciri paling kentara dari saham gorengan adalah kenaikan tajam yang terjadi secara tiba-tiba. apalagi, lanjut dia, jika saham tersebut memiliki riwayat cenderung stagnan dalam kurun tiga tahun terakhir. investor patut curiga jika meroketnya laju saham tidak disertai aksi korporasi positif maupun kinerja baik dari perusahaan. tercatat, saham gorengan itu memberikan kejutan atau syok tiba-tiba, kencang naik terus turun, lalu tidak naik-naik lagi karena fundamentalnya tidak bagus. ia menuturkan bahwa kenaikan harga saham ditengarai disebabkan pihak-pihak tertentu yang ingin mendapatkan cuan dengan jalan pintas. ketika harga saham naik, mereka mengantongi untung, lantas mereka menjual kembali saham tersebut sehingga harganya merosot. karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading.",
+            "karenanya, tindakan menggoreng saham ini juga kerap disebut sebagai insider trading. berkaitan dengan kasus jiwasraya, badan pemeriksa keuangan (bpk) dalam laporan hasil pemeriksaan jiwasraya tahun 2016 menemukan bahwa manajemen jiwasraya menempatkan investasi pada beberapa saham dengan kinerja buruk. mengutip laporan bpk, jiwasraya berinvestasi pada 47 saham senilai rp131 triliun. berdasarkan laporan keuangan per 31 desember 2015, dari 47 saham tersebut terdapat tiga saham dengan persentase mayoritas, yakni 67,77 persen dari total investasi di saham atau setara rp88,58 miliar. ketiga saham tersebut meliputi pt sugih energy tbk (sugi), pt trikomsel oke tbk (trio), dan pt eureka prima jakarta tbk (lcgp). sayangnya, bpk menyatakan penempatan investasi pada ketiga saham tersebut tidak didukung oleh informasi dan data akurat. ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi.",
+            "ironisnya, bpk menegaskan jiwasraya tidak mempertimbangkan fundamental ketiga perusahaan yang merugi. jiwasraya memborong saham sugih energy di level rp470 per saham. saat ini, saham perusahaan bidang perdagangan, jasa, industri, dan pertambangan itu terpantau mengalami suspensi mandek di posisi rp50 per saham. dalam lima tahun terakhir, saham sugih energy menukik 88,01 persen. selanjutnya, jiwasraya membeli saham trikomsel oke di posisi rp2.000 per saham. senasib, saham perusahaan penyedia produk dan layanan telekomunikasi seluler itu terpantau mengalami suspensi mandek di posisi rp426 per saham. dalam lima tahun terakhir, saham trikomsel oke merosot 73,12 persen. terakhir, jiwasraya membeli saham eureka prima jakarta seharga rp620 per saham. saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen.",
+            "saham perusahaan bidang real estate dan pembangunan itu juga mengalami suspensi mandek di posisi rp114 per saham. dalam lima tahun terakhir, saham eureka prima jakarta melemah 73,36 persen. bpk juga menyebut investasi jiwasraya di instrumen reksa dana tak jauh berbeda. jiwasraya membeli produk reksa dana dengan underlying saham kinerja buruk. salah satu saham yang menjadi sorotan bpk adalah saham pt inti agri resources tbk (iikp). saat ini, saham perusahaan perikanan, perdagangan, industri, dan perkebunan itu tak bergerak di posisi rp50 per saham. dalam lima tahun terakhir, sahamnya turun 58,33 persen. terkait laju saham, bursa efek indonesia (bei) merupakan regulator yang memiliki kewenangan mengawasi gerak saham sebagai wasit di pasar modal. bursa berhak mengeluarkan peringatan jika suatu saham terindikasi unusual market activity (uma). uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu.",
+            "uma adalah aktivitas perdagangan atau pergerakan harga suatu efek yang tidak biasa pada suatu kurun waktu tertentu. namun, bursa tak mengungkapkan berapa besar persentase pergerakan harga suatu saham sehingga dapat dinyatakan uma. bagi perusahaan, pengumuman uma tidak serta merta menunjukkan pelanggaran. selain memberikan pengumuman uma, bursa juga memberikan suspensi atau penghentian perdagangan sementara untuk saham-saham yang dinilai bergerak tidak wajar. suspensi juga dikeluarkan jika perusahaan bersangkutan tersangkut masalah berkepanjangan, misalnya terbelit utang dan pelanggaran good corporate governance (gcg) yang mengganggu operasional perusahaan. bursa juga dapat menghentikan perdagangan saham sementara jika mendapati perusahaan yang melakukan aksi korporasi namun tidak diungkapkan kepada publik. saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public expose).",
+            "saham emiten itu baru bisa diperdagangkan kembali jika perusahaan melakukan paparan publik (public expose). senada, direktur investasi saran mandiri, hans kwee, mengatakan pelaku pasar harus memahami fundamental perusahaan sebelum membeli saham. fundamental perusahaan secara sederhana dapat dipelajari dari bisnis perusahaan. ia menyarankan investor membeli saham perusahaan yang memiliki bisnis nyata di lingkungan dan memiliki prospek ke depannya. cuplikan berita \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" yang tayang pada tanggal 13 desember 2019 menyebutkan bahwa untuk mengejar keuntungan tinggi, antara lain 95 persen dari dana kelolaan di saham ditempatkan pada pilihan saham buruk, hanya 5 persen saja yang ditaruh di saham dengan kinerja baik, ujarnya pada rabu, 18 desember.",
+            "tidak hanya itu, ia melanjutkan, 98 persen dari dana investasi di reksa dana atau senilai rp149 triliun dititipkan pengelolaannya kepada perusahaan-perusahaan manajer investasi dengan kinerja buruk, hanya 2 persen yang dikelola oleh perusahaan manajer investasi dengan kinerja baik. sedangkan untuk cuplikan video presiden joko widodo, menteri bumn erick thohir, dan menteri keuangan sri mulyani yang tayang di awal video diambil dari beberapa pemberitaan, yakni saat konferensi pers perihal kasus jiwasraya yang dilakukan oleh presiden jokowi dan menteri erick serta komentar menteri sri mengenai kasus jiwasraya. berdasarkan hal tersebut, maka konten video yang tersebar di youtube tersebut masuk ke dalam kategori konten yang menyesatkan, sebab informasi di dalamnya tidak ada pernyataan dari presiden ri keenam sby dan di dalamnya hanya menarasikan pemberitaan dari cnnindonesia.com."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330
+            },
+            {
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 2,
+                "original_id": 330
+            },
+            {
+                "original_id": 330,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 6,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 7,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 8,
+                "original_id": 330,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 9,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 10,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "original_id": 330,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 3,
+                "original_id": 330
+            },
+            {
+                "evidence_id": 3,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "chunk_id": 5,
+                "original_id": 330
+            },
+            {
+                "chunk_id": 6,
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "original_id": 330,
+                "chunk_id": 7,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 8,
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 330,
+                "chunk_id": 9,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 10,
+                "original_id": 330,
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "330_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "original_id": 330,
+                "chunk_id": 11
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-12-30\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Lunch\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks overlay yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan di bagian bawah layar menyebutkan \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\", yang menjadi fokus visual utama dalam bukti ini.\nPotongan Teks Bukti 1:\n[1.2] sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.\n[1.1] passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat pernyataan Ketua DPC PDIP Kota Surakarta FX Hadi Rudyatmo yang menepis kabar mengenai hubungan Megawati Soekarnoputri dan Presiden Joko Widodo yang sedang retak. Foto yang disertakan menampilkan Megawati Soekarnoputri dan Joko Widodo sedang duduk bersama di dalam ruangan, dengan kredit foto dari Antara/HO/PDIP.\nPotongan Teks Bukti 2:\n[2.2] pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Lunch\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks overlay yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan di bagian bawah layar menyebutkan \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\", yang menjadi fokus visual utama dalam bukti ini.\nPotongan Teks Bukti 3:\n[3.3] pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs katadata.co.id pada tanggal 14/10/2014 pukul 14.58 WIB. Artikel tersebut berjudul \"Jokowi Tidak Terbukti Memiliki Rekening di Luar Negeri\" dan memuat kutipan mengenai tuduhan penyembunyian harta oleh Ketua Progres 98 Faizal Assegaf. Di bagian bawah gambar, terdapat dokumen bukti berupa cetakan rekening bank dari HSBC yang mencantumkan nama \"JOKO WIDODO\" sebagai pemilik rekening dengan nomor akun 78292143117865.\nPotongan Teks Bukti 4:\n[4.2] jumlahnya 20 rekening dengan total mencapai usd 8 juta. sejumlah rekening tersebut, menurut faizal, tidak dilaporkan kepada komisi pemilihan umum (kpu) dan kpk. faizal sebelumnya juga pernah menyebarkan transkrip percakapan telepon yang ia sebut terjadi antara megawati dan jaksa agung basrief arief. faizal mengatakan dalam percakapan itu, megawati melobi jaksa agung agar tidak memeriksa jokowi dalam kasus dugaan korupsi pengadaan bus trans jakarta. megawati dan basrief arief membantah transkrip itu, bahkan megawati kemudian melaporkan faizal ke polisi. tudingan kepemilikan rekening luar negeri juga dilontarkan oleh rachmawati soekarnoputri, putri presiden soekarno. ia bahkan melaporkan soal rekening dan dugaan korupsi bus trans jakarta ke dpr dan meminta pelantikan jokowi pada 20 oktober ditunda. atas laporan rachmawati, dpr berencana akan memanggil kejaksaan agung dan kpk.\n\nAnswer:",
+            "response": "Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Panel\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan \"CUPLIKAN\" dan \"SCREENSHOT BY\" juga terlihat di atas gambar sebagai watermark.\nPotongan Teks Bukti 1:\n[1.2] sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.\n[1.1] passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Panel\" dan logo verifikasi \"Turn Back Hoax\". Dalam cuplikan video tersebut, terlihat Presiden Joko Widodo sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Teks tambahan \"CUPLIKAN\" dan \"SCREENSHOT BY\" juga terlihat di atas gambar sebagai watermark.\nPotongan Teks Bukti 2:\n[2.3] pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat pernyataan Ketua DPC PDIP Kota Surakarta, FX Hadi Rudyatmo, yang menepis kabar mengenai hubungan Megawati Soekarnoputri dan Presiden Joko Widodo yang sedang retak. Foto yang disertakan menampilkan Megawati Soekarnoputri dan Joko Widodo sedang duduk bersama di dalam ruangan.\nPotongan Teks Bukti 3:\n[3.2] pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul.\n[3.1] passage: ketua dpc pdip kota surakarta, fx hadi rudyatmo, menepis kabar yang menyebut hubungan megawati soekarnoputri dan presiden joko widodo (jokowi) sedang retak. menurut rudy, hubungan ketua umum pdip dengan jokowi masih berjalan baik hingga saat ini. \"pak jokowi sudah menyampaikan, seperti anak dengan ibunya. saya tidak melihat ada keretakan di situ,\" kata fx rudy pada senin, 5 juni. mantan wakil wali kota solo itu menilai ada upaya pihak lain yang ingin memecah hubungan megawati dengan jokowi. menurut fx rudy, upaya tersebut dilakukan karena saat ini sudah memasuki tahun politik menjelang pemilihan presiden (pilpres) 2024. \"setiap lima tahun sekali pasti namanya tahun politik. tujuannya supaya masyarakat terpecah pemikirannya,\" kata fx rudy. pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak.\n\nAnswer:",
+            "response": "Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada 16 Desember 2019, dengan judul \"Eks Dirut Garuda Ari Askhara Bukan Anggota BIN!\". Artikel tersebut memuat pernyataan resmi dari juru bicara Kepala BIN, Wawan Hari Purwanto, yang menegaskan bahwa \"Ari Askhara adalah BUKAN anggota BIN\". Foto dalam artikel menampilkan Ari Askhara didampingi oleh seorang pejabat yang mengenakan lencana bertuliskan \"MASTRAMAT ANTI FITNAH INDONESIA\".\nPotongan Teks Bukti 1:\n[1.1] passage: pada 16 desember 2019, dedy helsyanto, juru bicara kepala bin, wawan hari purwanto, membantah cuitan akun twitter doradong yang menyatakan bahwa direktur utama garuda, ari askhara, adalah anggota bin. \"ari askhara bukan anggota bin,\" ujar wawan pada senin, 16 desember. wawan berharap klarifikasi ini dapat meluruskan kabar miring di masyarakat sehingga diharapkan ada kejelasan mengenai sumber informasi yang berasal dari media sosial twitter. narasi tersebut menyebut eks direktur utama garuda, i gusti ngurah askhara danadiputra, atau ari askhara, sebagai anggota bin dalam cuitan akun doradong pada jumat, 6 desember. cuitan tersebut menyatakan bahwa direktur utama pt garuda indonesia persero tbk, i gusti ngurah askhara danadiputra, adalah anggota badan intelijen negara (bin). menanggapi hal tersebut, wawan hari purwanto memberikan klarifikasinya. ia mengatakan bahwa apa yang dicuitkan oleh akun doradong adalah tidak benar.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"OKEZONE NEWS\" pada Kamis, 03 Mei 2018 pukul 22:31 WIB. Artikel tersebut berjudul \"Spanduk Habib Rizieq dan PKS Dukung Khilafah Hoaks\" dan ditulis oleh wartawan Wahyu Muntinanto. Di bagian bawah artikel, terdapat foto spanduk berwarna hijau yang menampilkan gambar seorang pria berjubah dan tulisan \"Indahnya Bersatu Dalam Naungan KHILAFAH\".\nPotongan Teks Bukti 2:\n[2.1] passage: persaudaraan islam fpi makassar mengklarifikasi sebuah spanduk yang berisi dukungan kepada khilafah dan terpasang di tengah kota. fpi makassar memastikan tidak bertanggung jawab atas terpasangnya spanduk tersebut. pengurus dpw fpi kota makassar tidak pernah menginstruksikan kepada anggota serta simpatisan untuk membuat spanduk tersebut. pernyataan sikap fpi makassar disampaikan oleh aziz yanuar pada hari kamis. menurut kuasa hukum habib rizieq shihab, dpw fpi makassar telah berkoordinasi dengan tni dan polri untuk mencabut dan menurunkan spanduk provokasi tersebut. kami menghimbau kepada oknum yang tidak bertanggung jawab agar segera tobat dan berhenti mengadu domba antara demokrasi dan khilafah, lanjut pernyataan sikap fpi. selain itu, fpi juga menyerukan kepada warga makassar untuk berbuat kebaikan bagi bangsa indonesia tanpa menghiraukan isu adu domba tersebut. spanduk yang mengatasnamakan fpi diketahui terpasang di sekitar bandara internasional sultan hasanuddin.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal berita \"Power News\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah yang berbunyi \"JOKOWI SERAIHKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Di pojok kanan bawah gambar terdapat logo \"Mastakat Anti Fitnah Indonesia\" dengan tulisan \"TURN BACK HOAX\", yang mengindikasikan bahwa konten ini merupakan bagian dari proses verifikasi fakta.\nPotongan Teks Bukti 3:\n[3.2] sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari profil Twitter pengguna bernama \"Dr_Taufan\" (@DrTaufan1) yang berisi dua postingan pada tanggal 11 Mei 2019. Postingan pertama berisi teks \"Mahasiswa trisakti dan jayabaya sudah mulai jalan...tdk diliput oleh tv\" dan hashtag \"#RakyatTahuKalianCurang\", sementara postingan kedua menyatakan \"Alhamdulillah adinda sdh bangun dari tidur syantik. Bangunkan saudara2mu.\" Profil tersebut juga mencantumkan bio \"saatnya rakyat berdaulat\" dan menunjukkan jumlah pengikut sebanyak 5,707 Followers.\nPotongan Teks Bukti 4:\n[4.2] kedaulatan milik rakyat.\" penjelasan 1: konten yang salah ketika konten asli dipadankan dengan konteks informasi yang salah. beberapa artikel yang berkaitan dengan malam gelora menjelaskan bahwa kegiatan tersebut adalah berkumpul untuk mendoakan di tempat abang-abang kita yang sampai saat ini belum menerima keadilan dari pemerintah. di situ juga terdapat harapan bahwa pemerintah memiliki fokus dan keseriusan untuk menyelesaikan permasalahan ini, kata dinno di universitas trisakti, tomang, jakarta barat, pada minggu, 12 mei 2019. salah satu sumber lain yang ikut menyebarkan informasi adalah artikel berjudul \"roundup: trisakti tepiskan isu politis malam gelora\" oleh farih maulana sidik di detiknews. peringatan 21 tahun tragedi trisakti diwarnai isu miring di media sosial, di mana video acara malam gelora diseret menjadi isu politis. trisakti pun langsung menepis.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar artikel berita dari platform Merdeka.com yang diterbitkan pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh reporter Nur Fauziah. Foto utama menampilkan demonstrasi mahasiswa Universitas Indonesia (UI) di Salemba, di mana para peserta mengenakan atribut kuning bertuliskan \"KORUPSI\" dan \"VAN KORUPSI\". Teks berita di bawah foto mengutip Kepala Kantor Humas dan KIP Universitas Indonesia, Rifelly Dewi Astuti, yang menegaskan bahwa lembaganya bebas dari politik praktis menyusul pernyataan Ali Mochtar Ngabalin.\nPotongan Teks Bukti 5:\n[5.4] mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024. pernyataan sikap \"indonesia darurat kenegarawanan\" tersebut dipimpin oleh rektor uii, profesor fathul wahid. menurut mereka, terdapat setidaknya empat indikator gejala yang menunjukkan bahwa indonesia tengah menghadapi darurat kenegarawanan yang berpotensi merusak sistem hukum dan demokrasi. \"terdapat tanda-tanda bahwa sikap kenegarawanan presiden jokowi semakin pudar,\" ujar fathul yang didampingi oleh para guru besar, dosen, mahasiswa, dan alumni uii. 5. **universitas padjadjaran (unpad)** giliran unpad menyatakan kritik terhadap jokowi pada sabtu, 3 februari 2024. sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\nQuestion 3: Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\nQuestion 3: Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Rancak\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Tampilan ini juga mencantumkan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO, yang mengindikasikan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 1:\n[1.2] sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. berdasarkan hasil penelusuran, diketahui bahwa informasi dalam video tersebut tidak benar. narasi yang disulihsuarakan dalam video tersebut berasal dari pemberitaan cnnindonesia.com dengan judul yang sama. berikut cuplikan beritanya: cuplikan berita berjudul \"mengulas dan menghindari saham gorengan yang menjebak jiwasraya\" yang tayang pada tanggal 23 desember 2019, jakarta, cnn indonesia. permasalahan pt asuransi jiwasraya persero menyedot perhatian publik dalam beberapa waktu terakhir. pasalnya, perseroan menunggak pembayaran klaim polis jatuh tempo kepada nasabah hingga rp124 triliun untuk periode oktober-desember 2019.\n[1.1] passage: 30 desember 2019. muhammad khairil. video yang terunggah di youtube tersebut tidak menyebutkan pernyataan presiden ri keenam, susilo bambang yudhoyono (sby). narasi yang dibacakan dalam video itu mengambil perihal pemberitaan dari berita berjudul \"kejagung: 95 persen dana investasi jiwasraya di saham buruk\" dan mengulas serta menghindari saham gorengan yang menjebak jiwasraya, yang tayang di cnnindonesia.com pada 13 desember 2019 dan 23 desember 2019. selain itu, video tersebut secara visual hanya memainkan gambar-gambar dan cuplikan video dari berbagai sumber, sehingga tidak ada hubungan antara judul video dengan konten video ini. ini termasuk dalam kategori konten yang menyesatkan. sumber facebook dan youtube archive menyebutkan narasi \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" yang beredar di youtube dan facebook.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini merupakan tangkapan layar (screenshot) dari unggahan media sosial yang menampilkan cuplikan video YouTube dari kanal \"Power Rancak\". Dalam video tersebut, Presiden Joko Widodo terlihat sedang berbicara di depan mikrofon dengan teks keterangan (caption) di bagian bawah layar yang berbunyi \"JOKOWI SERAIKAN MASALAH JIWASRAYA PADA KEMENTERIAN BUMN & KEMENKEU\". Tampilan ini juga mencantumkan logo verifikasi \"TURN BACK HOAX\" dari MAFINDO, yang mengindikasikan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 2:\n[2.3] pada oktober 2018 lalu, perseroan kedapatan meminta penundaan pembayaran klaim polis jatuh tempo sebesar rp802 miliar akibat tekanan likuiditas. pemerintah sejauh ini masih mencari solusi yang tepat untuk menyelesaikan persoalan gagal bayar jiwasraya. selidik punya selidik, jiwasraya diketahui mengalami seret likuiditas. bahkan, presiden joko widodo (jokowi) menyebut persoalan yang membelit jiwasraya sudah terjadi sejak 10 tahun terakhir. jokowi sendiri mengakui persoalan jiwasraya bukan masalah ringan. terkait dugaan tindakan kriminal dalam kasus jiwasraya, jokowi menyerahkannya pada aparat penegak hukum yang berkaitan dengan hukum. \"itu ranah hukum saja,\" tuturnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB, dengan nama penulis Fajar Pebrianto dan editor Rahma Tri. Artikel-artikel tersebut memuat judul \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\", serta menyertakan foto Presiden Joko Widodo sedang duduk di meja kerja bersama pejabat lain.\nPotongan Teks Bukti 3:\n[3.5] jokowi mengucapkan bela sungkawa, berasumsi bahwa narasi dalam unggahan ini benar merujuk kepada kasus meninggalnya petugas kpps di pemilu 2019. tempo tidak menemukan bahwa jokowi pernah mengatakan ucapan seperti yang tertulis dalam tangkapan layar palsu. dilaporkan oleh liputan6.com, presiden jokowi yang juga paslon nomor urut 01 telah menyampaikan duka cita atas banyaknya petugas kelompok penyelenggara pemungutan suara (kpps) yang meninggal dunia dalam pemilu 2019. jokowi menyebut para petugas kpps tersebut sebagai pejuang demokrasi. \"saya kemarin sudah menyampaikan ucapan berduka cita yang mendalam atas meninggalnya petugas-petugas kpps, juga beberapa yang di luar kpps. saya kira beliau ini adalah pejuang demokrasi yang meninggal dalam tugasnya,\" ucap jokowi di rumah makan seribu rasa, menteng, jakarta pusat, senin, 22 april 2019. \"sekali lagi, atas nama negara dan masyarakat, saya mengucapkan duka yang sangat mendalam,\" sambungnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh GenPI.co pada 06 Juni 2023, dengan judul \"Megawati dan Jokowi Dikabarkan Retak, Pentolan PDIP: Semua Digoreng\". Artikel tersebut memuat foto yang menampilkan Megawati Soekarnoputri dan Presiden Joko Widodo sedang duduk bersama di dalam ruangan, yang dikreditkan sebagai \"Foto: Antara/HO/PDIP\". Teks di bawah foto mengutip Ketua DPC PDIP Kota Surakarta FX Hadi Rudyatmo yang menepis kabar mengenai hubungan kedua tokoh tersebut yang dikabarkan retak.\nPotongan Teks Bukti 4:\n[4.2] pria berkumis lebat tersebut juga berkaca dari kejadian serupa menjelang pilpres 2019. menurut fx rudy, pada saat itu hubungan megawati dan jokowi juga dikabarkan retak. presenter brigita manohara mengembalikan uang rp 480 juta dari ricky ham ke kpk. pelajar meninggal dunia akibat terlibat kecelakaan di surabaya. pendidikan di ntt tertinggal. mekeng prabowo harus membuat kebijakan alternatif. kpk mencatat ada 689 laporan terkait gratifikasi selama dua bulan. korupsi iklan di bjb negara rugi rp 222 miliar. mantan gubernur maluku utara terpidana korupsi, abdul gani kasuba, meninggal. kpk menggunakan metode \"follow the money\" untuk mengusut kasus korupsi di bank bjb. puan desak hukuman berat bagi pelaku kecurangan. wakil ketua mpr, eddy soeparno, menjajaki peluang investasi di bidang teknologi karbon rendah saat memenuhi undangan adb di seoul.\n\nAnswer:",
+            "response": "Tidak ada bukti bahwa Joko Widodo menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya; narasi tersebut merupakan konten yang menyesatkan yang beredar di media sosial. Fakta menunjukkan bahwa narasi \"Jokowi mulai pucat\" berasal dari video yang tidak benar dan tidak memiliki hubungan visual dengan konten aslinya. Presiden Joko Widodo hanya menyatakan bahwa kasus Jiwasraya adalah ranah hukum dan bukan masalah ringan."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\nQuestion 3: Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut.\n\nQuestion 4: Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?\nAnswer 4: Tidak ada bukti bahwa Joko Widodo menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya; narasi tersebut merupakan konten yang menyesatkan yang beredar di media sosial. Fakta menunjukkan bahwa narasi \"Jokowi mulai pucat\" berasal dari video yang tidak benar dan tidak memiliki hubungan visual dengan konten aslinya. Presiden Joko Widodo hanya menyatakan bahwa kasus Jiwasraya adalah ranah hukum dan bukan masalah ringan.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-12-30\n\n\n<claim>\nKlaim Teks: video jokowi mulai pucat, sby ungkap pelaku korupsi\n\nKonten Klaim: berita beredar mengenai video yang menampilkan informasi dengan judul \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi\" di youtube dan facebook. dalam video tersebut disebutkan bahwa susilo bambang yudhoyono, presiden ri keenam, akan mengungkap kasus yang menimpa jiwasraya. video itu pun disertai narasi berikut: \"jokowi mulai pucat, sby ungkap pelaku korupsi jiwasraya diduga orang belakang jokowi.\"\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar video YouTube yang menampilkan Presiden Joko Widodo dengan narasi provokatif yang mengklaim bahwa ia \"mulai pucat\" dan bahwa Susilo Bambang Yudhoyono (SBY) akan mengungkap pelaku korupsi Jiwasraya. Teks judul video yang tertera secara eksplisit menyatakan klaim tersebut dengan frasa \"JOKOWI MULAI PUCAT\" dan \"JIWASRAYA DIDUGA ORANG BELAKANG JOKOW1 (HEBOH)\". Selain itu, terdapat watermark tambahan yang mengklaim bahwa gambar tersebut adalah \"PROPERTY OF GARUDA NUSANTARA\" dan menyertakan logo \"MASTRAKAT ANTI FITNAH INDONESIA\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah Susilo Bambang Yudhoyono pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo?\nAnswer 1: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah mengungkap pelaku korupsi Jiwasraya yang diduga orang belakang Joko Widodo karena narasi tersebut adalah informasi yang tidak benar. Fakta menunjukkan bahwa video yang menyebarkan klaim tersebut tidak memuat pernyataan SBY dan dikategorikan sebagai konten yang menyesatkan. Kasus Jiwasraya sebenarnya telah diserahkan oleh Presiden Joko Widodo kepada aparat penegak hukum untuk ditindaklanjuti.\n\nQuestion 2: Apakah Susilo Bambang Yudhoyono pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya?\nAnswer 2: Tidak, Susilo Bambang Yudhoyono (SBY) tidak pernah menyatakan bahwa Joko Widodo memiliki keterkaitan dengan kasus Jiwasraya. Narasi yang beredar di media sosial yang mengklaim SBY mengungkap keterkaitan tersebut adalah konten yang menyesatkan dan tidak benar. Faktanya, SBY tidak pernah membuat pernyataan seperti itu dalam video atau berita yang diverifikasi.\n\nQuestion 3: Apakah Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia pernah merilis pernyataan resmi terkait kasus Jiwasraya?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Garuda Nusantara atau Mastrakat Anti Fitnah Indonesia merilis pernyataan resmi terkait kasus Jiwasraya. Bukti yang tersedia hanya menunjukkan bahwa Mastrakat Anti Fitnah Indonesia memverifikasi hoaks terkait kasus Jiwasraya, bukan merilis pernyataan resmi atas nama organisasi tersebut.\n\nQuestion 4: Apakah ada bukti bahwa Joko Widodo pernah menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya?\nAnswer 4: Tidak ada bukti bahwa Joko Widodo menunjukkan tanda-tanda pucat saat membahas kasus Jiwasraya; narasi tersebut merupakan konten yang menyesatkan yang beredar di media sosial. Fakta menunjukkan bahwa narasi \"Jokowi mulai pucat\" berasal dari video yang tidak benar dan tidak memiliki hubungan visual dengan konten aslinya. Presiden Joko Widodo hanya menyatakan bahwa kasus Jiwasraya adalah ranah hukum dan bukan masalah ringan.\n</evidence>\n\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa SBY mengungkap pelaku korupsi Jiwasraya dan dugaan keterkaitan dengan Jokowi telah dibantah secara tegas oleh bukti yang menyatakan narasi tersebut adalah informasi tidak benar dan konten menyesatkan yang tidak pernah diucapkan oleh SBY.",
+                "confidence": {
+                    "Supported": 3.373744653543336e-05,
+                    "Refuted": 0.9998833864311439,
+                    "Not Enough Information": 8.287612232057062e-05
+                }
+            }
+        }
+    ]
+}

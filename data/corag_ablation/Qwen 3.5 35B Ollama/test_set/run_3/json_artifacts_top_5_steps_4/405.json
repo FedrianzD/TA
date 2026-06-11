@@ -1,0 +1,593 @@
+{
+    "id": 405,
+    "date": "2019-11-23",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "text_claim": "Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?",
+            "answer": "Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.",
+            "original_ids": [
+                405
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa bos Samsung mengungkapkan ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo adalah tidak benar karena bukti menunjukkan bahwa pernyataan asli hanya menyebutkan ekonomi sedang sulit dan tumbuh lebih lambat, bukan terpuruk total, serta menegaskan prospek jangka panjang yang masih baik.",
+            "stance_confidence": {
+                "Supported": 2.3276310609839046e-05,
+                "Refuted": 0.9998793906442891,
+                "Neutral": 9.733304510104147e-05
+            }
+        },
+        {
+            "question": "Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?",
+            "answer": "Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.",
+            "original_ids": [
+                405
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa bos Samsung menyatakan ekonomi Indonesia 'macet total' di bawah kepemimpinan Jokowi adalah narasi yang keliru dan tidak sesuai dengan pernyataan resmi Sein Kang Hyun Lee yang hanya menyatakan ekonomi sedang sulit namun masih memiliki prospek baik.",
+            "stance_confidence": {
+                "Supported": 0.0002809330772644163,
+                "Refuted": 0.9978194356317338,
+                "Neutral": 0.001899631291001807
+            }
+        },
+        {
+            "question": "Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?",
+            "answer": "Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\".",
+            "original_ids": [
+                490,
+                11,
+                405,
+                718
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa ekonomi Indonesia 'terpuruk total' atau 'macet total' adalah tidak benar karena bukti faktual menunjukkan bahwa pernyataan asli Bos Samsung hanya menyebutkan ekonomi sedang 'sulit' dan 'melambat', sehingga klaim tersebut merupakan generalisasi yang menyesatkan yang mengubah konteks pernyataan asli.",
+            "stance_confidence": {
+                "Supported": 0.002801430608280137,
+                "Refuted": 0.9940980129951916,
+                "Neutral": 0.0031005563965282217
+            }
+        },
+        {
+            "question": "Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?",
+            "answer": "Tidak ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total. Klaim tersebut merupakan narasi yang keliru dan menyesatkan yang muncul dalam judul video YouTube, sementara pernyataan resmi Kang Hyun Lee hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan melambat.",
+            "original_ids": [
+                405
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa bos Samsung mengungkapkan ekonomi Indonesia 'terpuruk total' adalah tidak benar karena bukti menunjukkan bahwa pernyataan resmi hanya menyebutkan ekonomi sedang 'sulit dan melambat', bukan 'terpuruk total' atau 'macet' seperti yang diklaim.",
+            "stance_confidence": {
+                "Supported": 0.00010991039497923108,
+                "Refuted": 0.9989884341320242,
+                "Neutral": 0.0009016554729965947
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Refuted",
+        "explanation_step_4": "Klaim bahwa bos Samsung mengungkapkan ekonomi Indonesia terpuruk total adalah tidak benar karena bukti menunjukkan bahwa pernyataan resmi dari Wakil Presiden Corporate Affairs Samsung hanya menyatakan ekonomi sedang sulit dan melambat, bukan 'terpuruk total' atau 'macet total' seperti yang diklaim dalam narasi video tersebut.",
+        "pred_label_step_4_confidence": {
+            "Supported": 1.5232920587978311e-05,
+            "Refuted": 0.999869664150786,
+            "Not Enough Information": 0.00011510292862606832
+        },
+        "majority_stance_step_4": "Refuted"
+    },
+    "retrieved_original_ids": [
+        [
+            405
+        ],
+        [
+            405
+        ],
+        [
+            490,
+            11,
+            405,
+            718
+        ],
+        [
+            405
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 405,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Video tersebut menampilkan rekaman acara berita dengan judul \"TODAY PROFIT\" yang menampilkan seorang pria bernama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\". Teks judul video di bawah pemutar media mengklaim bahwa \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina."
+                    },
+                    {
+                        "chunk_id": "1.8",
+                        "text": "bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi."
+                    },
+                    {
+                        "chunk_id": "1.5",
+                        "text": "dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa."
+                    },
+                    {
+                        "chunk_id": "1.7",
+                        "text": "lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. dengan demikian, narasi yang diucapkan narator dalam video unggahan kanal 651 safa yang diklaim sebagai pernyataan kang hyun lee adalah benar adanya. namun, dalam berita cnbc indonesia di atas tidak terdapat kalimat bahwa bos samsung itu menyebut ekonomi indonesia macet total di bawah kepemimpinan presiden jokowi, seperti yang terdapat dalam judul video unggahan kanal 651 safa. pernyataan kang hyun lee yang sebenarnya adalah ekonomi indonesia memang bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina, namun ekonomi indonesia tetap tumbuh, yakni di atas 5 persen."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 405,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video YouTube pada platform \"651 SAFA\" yang dipublikasikan pada 6 November 2019. Di dalam video, terdapat teks grafis yang menampilkan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\". Judul video tersebut mengklaim bahwa \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.8",
+                        "text": "bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina."
+                    },
+                    {
+                        "chunk_id": "1.5",
+                        "text": "dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa."
+                    },
+                    {
+                        "chunk_id": "1.7",
+                        "text": "lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. dengan demikian, narasi yang diucapkan narator dalam video unggahan kanal 651 safa yang diklaim sebagai pernyataan kang hyun lee adalah benar adanya. namun, dalam berita cnbc indonesia di atas tidak terdapat kalimat bahwa bos samsung itu menyebut ekonomi indonesia macet total di bawah kepemimpinan presiden jokowi, seperti yang terdapat dalam judul video unggahan kanal 651 safa. pernyataan kang hyun lee yang sebenarnya adalah ekonomi indonesia memang bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina, namun ekonomi indonesia tetap tumbuh, yakni di atas 5 persen."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 490,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/490_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Henmaidi Alfian\" pada tanggal 12 September 2019 di Padang. Postingan tersebut berjudul \"KLARIFIKASI: Bukan Tulisan Alm Pak BJ. HABIBIE\" dan berisi penjelasan tertulis oleh Henmaidi mengenai tulisan berjudul \"KALAULAH SEMPAT\" yang beredar di WhatsApp. Dalam klarifikasi tersebut, Henmaidi menegaskan bahwa tulisan itu adalah rekaannya sendiri yang dibuat pada tahun 2016 dan bukan merupakan pidato atau tulisan dari almarhum Bpk. Habibie.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "krisis tersebut menyebabkan keluarnya modal asing dari negara-negara ini dan mengakibatkan sistem perbankan mereka runtuh satu per satu. indonesia berusaha menerapkan berbagai kebijakan untuk mempertahankan nilai rupiah, tetapi krisis moneter yang disertai dengan runtuhnya kepercayaan membuat rupiah semakin sulit untuk dikendalikan. akibat dari krisis moneter ini, sistem perbankan indonesia tidak dapat berfungsi dengan baik untuk waktu yang cukup lama, sehingga tidak mungkin untuk mendorong pertumbuhan di sektor riil dan dunia usaha. akibatnya, usaha menjadi terhenti dan pasokan barang, terutama komoditas penting, terganggu, baik yang ditujukan untuk konsumsi domestik maupun ekspor. krisis bahan pangan dan komoditas penting lainnya tidak dapat dihindari. situasi dengan cepat berada di luar kendali dan berkembang menjadi krisis multidimensional yang berkepanjangan, yang mempengaruhi berbagai bidang. dampak krisis ini menyebabkan penderitaan yang luar biasa bagi masyarakat."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 405,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\" dan telah ditonton sebanyak 25.651 kali. Di dalam tampilan video, terlihat teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" yang diidentifikasi sebagai \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina."
+                    },
+                    {
+                        "chunk_id": "2.5",
+                        "text": "dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 11,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/11_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"detiknews\" yang diterbitkan pada Kamis, 06 September 2018, dengan judul \"Manuver Turki Keluar dari Krisis Lira\" karya Zuhairi Misrawi. Artikel tersebut memuat kutipan dari Presiden Erdogan yang menyatakan bahwa \"Indonesia salah satu kekuatan Islam di dunia. Kita harus segera menolong,\" serta menyebutkan bantuan Qatar sebesar 15 M dolar AS untuk investasi di pasar keuangan dan perbankan Turki.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.7",
+                        "text": "termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as. memang, fundamental dan kondisi objektif ekonomi dalam negeri kita relatif lebih baik daripada turki karena inflasi kita hanya 3 persen, utang kita terhadap pdb juga 30 persen, dan pertumbuhan ekonomi yang juga lebih baik. namun, semua itu tidak boleh membuat kita terlena dengan apa yang terjadi sekarang. sikap darurat sebagaimana ditunjukkan turki dengan meminta warganya agar mempunyai kesadaran kolektif perihal krisis yang dihadapi saat ini patut dicontoh. langkah pemerintah ri dengan mengimbau warga agar membeli produk lokal buatan dalam negeri, menunda beli handphone dan barang elektronik, menukar dolar ke rupiah, menunda jalan-jalan ke luar negeri, dan mendorong wisata dalam negeri menggunakan transportasi publik, menaikkan ekspor, dan menurunkan impor, semua itu merupakan langkah yang harus didukung bersama sehingga kita bisa selamat dari lubang jarum krisis ini."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 718,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/718_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Ade Armando\" pada tanggal 24 Maret pukul 09:19 AM. Postingan tersebut berisi kutipan teks yang menyatakan bahwa \"Prabowo benar-benar mengeluarkan kalimat yang merendahkan kaum miskin di Indonesia,\" serta menyertakan cuplikan video dengan teks terjemahan di bagian bawah yang berbunyi: \"Orang Indonesia itu miskin, mereka akan memilih saya jika saya berikan beberapa karung beras.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "4.4",
+                        "text": "saya akan beli semua orang. saya akan bayar anggota dewan. saya akan bayar ketua umum partai. saya akan bayar gubernur. hanya dengan memberikan uang, mereka akan mendukung saya. saya akan bayar kpu, tolong ganti hasil pemilihan. inilah yang terjadi. namun sekarang, apa yang terjadi di malaysia menginspirasi kami.\" dari cuplikan video lengkap itu terlihat bahwa pernyataan \"orang indonesia itu miskin. mereka akan memilih saya jika saya berikan beberapa karung beras\" bukan untuk menghina orang indonesia. pernyataan itu, menurut prabowo, adalah persepsi yang berkembang di elit indonesia sehingga menyuburkan perilaku korupsi politik. kesimpulan dari fakta tersebut adalah bahwa narasi yang dibagikan di halaman humor politik serta akun ade armando adalah sesat. narasi itu dibuat dengan memotong video asli dan menghilangkan konteks sebenarnya."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 405,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\", sementara tampilan dalam video menampilkan teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina."
+                    },
+                    {
+                        "chunk_id": "1.8",
+                        "text": "bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi."
+                    },
+                    {
+                        "chunk_id": "1.5",
+                        "text": "dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat."
+                    },
+                    {
+                        "chunk_id": "1.4",
+                        "text": "salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 405,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/405_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\", sementara tampilan dalam video menampilkan teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02% atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. vice president corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam maupun china. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kondisi ekonomi indonesia belakangan selama tiga tahun, walaupun di atas 5%, tumbuh dari industri, merasa tidak begitu optimis karena daya beli cenderung turun. ini mungkin ada efek dari kondisi internasional. di indonesia, sangat sulit untuk menjual produk di pasar lokal, katanya kepada cnbc indonesia pada selasa, 5 november."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f549777f-b94f-4d23-bdd3-d8a3ba8087aa",
+            "95fc19bb-b05a-4e0c-b641-37e5644364ca",
+            "0d9a1579-c03c-48f0-8338-7cdbc864a4b4",
+            "febd24e6-5fb9-48d6-851a-d749f67f0943",
+            "a6b6190e-b03f-4164-9c78-1a229da88f9b",
+            "e8e58470-bd14-45d2-b8a5-068fb00d8490",
+            "e3508bbb-8a52-478b-895c-87ffcf7882bc",
+            "4bf5beb3-ecd4-4cdf-992a-0723e10a5205",
+            "ac0d17c5-6ae4-47f7-8cc8-2f592ad06998",
+            "f4fc0883-c8c9-4b96-ba9b-5dbe9ed8bae0",
+            "9a746aa9-a42b-4712-878f-eddcd5bb677a",
+            "e53e4b9a-a022-4a5c-a7a5-ca8e2af72594",
+            "e9d50eb5-f647-46ce-bb5a-1833379324f1",
+            "5ec93171-ee48-4349-96fe-bd03207ab776",
+            "66f460b3-64b6-4695-82d8-dbc682d6d0f9",
+            "1c4f5811-7dd3-4f5e-b2d4-a63960c45f4e",
+            "b7accbfd-ddf8-4605-900a-3b0d08a6e09d",
+            "a4c0f9fa-e38f-4f42-aa18-a0cc09f468ec",
+            "a2051198-04a5-4539-8f9f-991890750245",
+            "1b17e48b-2d9b-4d55-b29b-813dedf34ac1",
+            "4d5f148b-0601-40e7-a458-0e143eea5866",
+            "45ffea91-a2f0-4b92-89b4-e1a27159ee6a"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pembocoran rapor merah ketua tim transisi rini sumarno dan beberapa calon menteri kabinet pemerintahan joko widodo (jokowi) diancam pidana. mantan deputi tim transisi andi widjajanto mengatakan bahwa catatan komisi pemberantasan korupsi (kpk) dan pusat pelaporan dan analisis transaksi keuangan (ppatk) terhadap para calon menteri tersebut adalah rahasia negara. siapa pun yang menyebut rapor merah atau kuning melanggar rahasia negara. catatan kpk dan ppatk diserahkan kepada jokowi sebagai dokumen sangat rahasia, kata andi di kediaman ketua umum pdip megawati soekarnoputri, jakarta, rabu, 22 oktober 2014. untuk itu, kata andi, pihak yang membocorkan rapor merah yang ditandai kpk merupakan pelanggaran serius terhadap rahasia negara. sehingga, pihak yang menyebutkan hal tersebut terancam pidana karena melanggar rahasia negara. dokumen itu sangat rahasia, hanya dari kpk dan ppatk ke presiden.",
+            "sehingga, pihak yang menyebutkan hal tersebut terancam pidana karena melanggar rahasia negara. dokumen itu sangat rahasia, hanya dari kpk dan ppatk ke presiden. siapa pun yang menyebutkan itu bisa diproses secara pidana karena melanggar rahasia negara, kata andi. diketahui bahwa rini sumarno dan beberapa nama calon menteri mendapat rapor merah dari kpk dan ppatk. pernyataan andi widjajanto ini ditanggapi oleh politisi muda golkar, indra j. piliang, melalui akun twitter pribadinya. indra, begitu sapaan akrabnya, menyatakan keheranannya atas pernyataan andi widjajanto. \"rahasia negara nih, parah amat bahasanya. andi widjajanto mau nangkap siapa, boss? orbais kali bahasamu,\" tulis indra. indra mencatat bahwa selama ini tim transisi selalu membuka rahasia negara mulai dari a-z, padahal ketika itu jokowi bahkan belum resmi dilantik. \"selama ini tim transisi ngomong rahasia negara tentang program a-z, padahal presiden belum dilantik. bikin rempong presiden di mata publik,\" tulisnya.",
+            "\"selama ini tim transisi ngomong rahasia negara tentang program a-z, padahal presiden belum dilantik. bikin rempong presiden di mata publik,\" tulisnya. indra pun mempertanyakan itikad andi yang tiba-tiba menyudutkan media. \"kebebasan pers bahkan didukung uu, maka saya menganggap upaya andi adalah untuk membungkam media agar rakyat tak mengetahui yang sebenarnya. mau nekan pers ya, bung andi? ingat, selain soal rahasia, juga ada uu kebebasan informasi publik, pers, dll. orbais sekali bahasa anda,\" tulis indra. indra juga mengingatkan andi bahwa selama ini tim transisi lah yang rajin menghubungi pers agar berita-berita dan rahasia jokowi diketahui publik. \"tim transisi yang suka nelpon pemred, redaksi, pelaksana, dll. selama ini anda tidak tegur agar kalian diliput, sekarang bicara rahasia negara? gaya kali, bung,\" secara keras indra mengatakan bahwa andi sendiri sering membocorkan rahasia jokowi soal menteri. \"tampar mulut anda sendiri, bung andi widjajanto.",
+            "\"tampar mulut anda sendiri, bung andi widjajanto. itu anda pernah bilang ada cv menteri masuk ke tim transisi, termasuk politisi golkar,\" demikian tulis indra geram. indra menyarankan publik mencari tahu seberapa banyak andi widjajanto sudah membocorkan informasi dari rumah transisi. \"search google berapa banyak andi widjajanto ini bocorin info ke pers soal cv menteri, padahal itu bukan bagian dari tugasnya di tim transisi,\" tulis indra. berikut bukti bahwa andi pernah membocorkan informasi soal cv menteri. salah satu deputi tim transisi, andi widjajanto, mengatakan tidak hafal berapa jumlah cv yang masuk ke kantor transisi setiap harinya karena terlalu banyak yang melamar menjadi menteri. \"tak jarang cv yang masuk membuatnya tersenyum. mengapa kami tidak tahu orang ini siapa, tetapi kami tahu dia pernah ke mana saja. dia hanya melampirkan foto-foto di tempat yang dia pernah kunjungi di dunia.",
+            "mengapa kami tidak tahu orang ini siapa, tetapi kami tahu dia pernah ke mana saja. dia hanya melampirkan foto-foto di tempat yang dia pernah kunjungi di dunia. dia melamar jadi menteri pariwisata,\" ujar andi di kantor transisi, jalan situbondo 10, menteng, jakarta pusat, kamis, 14 agustus 2014. andi mengatakan cv unik tak hanya satu, tetapi cukup banyak, namun ia tak menyebut angka pastinya. meski dianggap unik, kata andi, tim transisi tetap menganggap keinginan si pelamar serius dan tidak main-main. tim transisi pun menindaklanjutinya dengan serius. andi menilai antusiasme publik ini menunjukkan euforia atas keterbukaan jokowi dalam proses pembentukan kabinet. \"atas dasar apresiasi kami terhadap partisipasi publik dalam menyambut pemerintahan yang baru, kami menanggapi ini serius. setiap surat yang masuk satu per satu kami balas,\" lanjut andi.",
+            "\"atas dasar apresiasi kami terhadap partisipasi publik dalam menyambut pemerintahan yang baru, kami menanggapi ini serius. setiap surat yang masuk satu per satu kami balas,\" lanjut andi. lantas, ke mana cv tersebut? andi mengatakan keputusan mengenai siapa yang akan menjadi menteri diserahkan sepenuhnya kepada jokowi dan jk selaku presiden dan wakil presiden terpilih. tim transisi hanya bertugas untuk memasukkan nama pelamar ke dalam tabulasi kemudian menyerahkannya kepada jokowi. menanggapi pernyataan andi, presiden joko widodo mengatakan tidak ada nama-nama calon menteri yang diajukan oleh tim transisi. pernyataan itu disampaikan jokowi di istana negara, rabu, 22 oktober 2014. \"tim transisi itu apa?\" ujar jokowi. jokowi juga membantah pertanyaan-pertanyaan yang disampaikan para wartawan dalam jumpa pers singkat itu, termasuk mengenai nama-nama yang disebut-sebut sebagai calon menteri di kabinetnya. \"kok kalau seandainya kira-kira nggak pakai clue-cluean petunjuk,\" katanya.",
+            "\"kok kalau seandainya kira-kira nggak pakai clue-cluean petunjuk,\" katanya. jokowi mengatakan ada delapan nama calon menteri yang ditolak kpk. menurutnya, kedelapan nama yang ditolak itu harus dicarikan gantinya. ketika ditanya apakah nama-nama yang telah dipanggil ke istana sejak kemarin hingga hari ini akan ditunjuk sebagai menteri, jokowi hanya menjawab singkat, \"ada yang iya, ada yang tidak,\" ujarnya.",
+            "passage: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02% atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. vice president corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam maupun china. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kondisi ekonomi indonesia belakangan selama tiga tahun, walaupun di atas 5%, tumbuh dari industri, merasa tidak begitu optimis karena daya beli cenderung turun. ini mungkin ada efek dari kondisi internasional. di indonesia, sangat sulit untuk menjual produk di pasar lokal, katanya kepada cnbc indonesia pada selasa, 5 november.",
+            "ini mungkin ada efek dari kondisi internasional. di indonesia, sangat sulit untuk menjual produk di pasar lokal, katanya kepada cnbc indonesia pada selasa, 5 november. ia mengatakan para investor masih memiliki harapan dengan kabinet baru presiden jokowi, namun mereka masih menunggu kebijakan baru dari pemerintahan baru yang akan menentukan gerak ekonomi, terutama dari investasi. tahun depan seharusnya naik. selama pengalaman saya di indonesia sejak 1988, jika ekonomi indonesia 5-6 tahun agak sulit, selanjutnya 5-6 tahun akan naik lagi, kata lee. ia memberikan pesan bahwa meski ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan, katanya.",
+            "passage: foto cantika dinda, cnbc indonesia - loyo, pdb kuartal iv 2019 tumbuh 4,97%, terendah sejak 2016. wakil menteri keuangan suahasil nazara mengatakan bahwa pertumbuhan ekonomi indonesia yang sebesar 5,02% pada triwulan iii 2019 terbilang masih lebih baik dibandingkan dengan negara lain. menurut suahasil, pertumbuhan ekonomi yang sebesar 5,02% bukan merupakan pertumbuhan yang rendah, sehingga harus bisa memberikan optimisme bagi negara untuk dapat menggerakkan ekonomi indonesia. kendati demikian, suahasil melihat bahwa penurunan pertumbuhan ekonomi di indonesia bukan merupakan level yang terparah. banyak negara lain mengalami penurunan yang lebih signifikan dan levelnya lebih besar. bahkan, tiongkok mengalami penurunan ke level 6. jika turun hingga 10 sampai 11, maka akan turun ke level 6. jika dibandingkan dengan indonesia, indonesia bisa stabil pada level 5, paparnya di indonesia banking expo 2019 di hotel fairmont jakarta, rabu, 6 november 2019.",
+            "jika dibandingkan dengan indonesia, indonesia bisa stabil pada level 5, paparnya di indonesia banking expo 2019 di hotel fairmont jakarta, rabu, 6 november 2019. maka dari itu, pekerjaan rumah utama pemerintah ke depan adalah menjaga momentum pertumbuhan ekonomi atau bahkan bisa ditingkatkan lagi. kita harus memastikan investor yang sudah masuk merasa nyaman dengan kebijakan ekonomi di indonesia. nomor dua, foreign direct investment (fdi) kita mesti bicara tentang iklim investasi, tersedianya infrastruktur, dan adanya regulasi yang baik untuk menciptakan dan mendukung iklim dunia usaha, kata suahasil. di samping itu, jalur perdagangan juga harus diperhatikan. pasalnya, apabila pertumbuhan dunia menurun, maka akan berimbas pada perdagangan dunia secara keseluruhan, termasuk di indonesia. permintaan ekspor dari indonesia juga menurun, yang terlihat pada triwulan iii 2019 terakhir, di mana ekspor kita praktis 0 atau flat.",
+            "permintaan ekspor dari indonesia juga menurun, yang terlihat pada triwulan iii 2019 terakhir, di mana ekspor kita praktis 0 atau flat. pertumbuhan tahunan di sisi lain, impor yang cukup signifikan juga terkena imbasnya. tiga jalur ini harus diperhatikan dengan serius antar stakeholder karena dampaknya kepada pertumbuhan ekonomi domestik, ungkapnya.",
+            "passage: presiden joko widodo (jokowi) menjadi pembicara kunci dalam indonesia banking expo 2019. jokowi mengaku bahwa indonesia adalah negara besar dan harus bersyukur mampu menjaga pertumbuhan ekonomi di atas 5% di tengah kondisi global yang tidak sehat. pertumbuhan hampir semua negara mengalami penurunan, dan kita, alhamdulillah, masih diberi angka lebih dari 5%, yang sudah bagus dibandingkan dengan negara lain, katanya di hotel fairmont, rabu, 6 november 2019. menurut jokowi, negara lain ada yang telah mencatatkan pertumbuhan negatif, ada juga yang menuju nol. ini patut disyukuri karena indonesia masih tumbuh baik. kita patut bersyukur, jelasnya. jokowi menambahkan bahwa indonesia adalah negara besar dengan potensi yang besar, dan ekonomi juga terus tumbuh. posisi sekarang, sambung jokowi, misalnya, pdb nominal berada di usd 11 triliun. indonesia masuk ke peringkat 15-16 dunia, dan pdb berdasarkan paritas daya beli (purchasing power parity) berada di peringkat ke-7.",
+            "indonesia masuk ke peringkat 15-16 dunia, dan pdb berdasarkan paritas daya beli (purchasing power parity) berada di peringkat ke-7. artinya, kita ini besar, tetapi belum merasa besar, jelasnya.",
+            "passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina.",
+            "narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. selanjutnya, narator kembali mengutip pernyataan yang diklaim berasal dari kang hyun lee mengenai kondisi ekonomi indonesia belakangan ini. selama tiga tahun, meskipun pertumbuhan di atas 5 persen, industri merasa tidak begitu optimis karena daya beli cenderung turun. ini mungkin disebabkan oleh efek dari kondisi internasional di mana indonesia sangat kesulitan untuk menjual produk di pasar lokal, kata narator. narator juga menyebut bahwa menurut kang hyun lee, para investor masih memiliki harapan dengan kabinet baru presiden jokowi, namun mereka masih menunggu kebijakan dari pemerintahan baru yang akan menentukan gerak ekonomi, terutama dari investasi. \"tahun depan harusnya naik.",
+            "\"tahun depan harusnya naik. selama pengalaman saya di indonesia sejak 1988, jika ekonomi indonesia sulit selama 5-6 tahun, selanjutnya 5-6 tahun akan naik lagi,\" ujar narator. kang hyun lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. hingga artikel ini dimuat, video tersebut telah ditonton lebih dari 25 ribu kali. selain itu, video tersebut juga dibagikan beberapa kali ke facebook. salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali.",
+            "salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa.",
+            "dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat.",
+            "namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kondisi ekonomi indonesia belakangan selama tiga tahun, meskipun di atas 5 persen, tumbuh dari industri merasa tidak begitu optimis karena daya beli cenderung turun. ini mungkin ada efek dari kondisi internasional di mana indonesia sangat kesulitan untuk menjual produk di pasar lokal, kata kang hyun lee pada 5 november 2019. ia mengatakan para investor masih memiliki harapan dengan kabinet baru presiden jokowi, namun mereka masih menunggu kebijakan baru dari pemerintahan baru yang akan menentukan gerak ekonomi, terutama dari investasi. \"tahun depan harusnya naik. selama pengalaman saya di indonesia sejak 1988, jika ekonomi indonesia sulit selama 5-6 tahun, selanjutnya 5-6 tahun akan naik lagi,\" kata lee. lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020.",
+            "lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. dengan demikian, narasi yang diucapkan narator dalam video unggahan kanal 651 safa yang diklaim sebagai pernyataan kang hyun lee adalah benar adanya. namun, dalam berita cnbc indonesia di atas tidak terdapat kalimat bahwa bos samsung itu menyebut ekonomi indonesia macet total di bawah kepemimpinan presiden jokowi, seperti yang terdapat dalam judul video unggahan kanal 651 safa. pernyataan kang hyun lee yang sebenarnya adalah ekonomi indonesia memang bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina, namun ekonomi indonesia tetap tumbuh, yakni di atas 5 persen.",
+            "bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 405
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "original_id": 405,
+                "chunk_id": 3
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "original_id": 405,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 5,
+                "evidence_id": 1,
+                "original_id": 405
+            },
+            {
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 405,
+                "chunk_id": 6
+            },
+            {
+                "chunk_id": 7,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "original_id": 405
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 405
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 405
+            },
+            {
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "original_id": 405
+            },
+            {
+                "evidence_id": 5,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 5,
+                "original_id": 405,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 405
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 405
+            },
+            {
+                "original_id": 405,
+                "chunk_id": 5,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "405_picture2.png"
+                ]
+            },
+            {
+                "original_id": 405,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 6
+            },
+            {
+                "original_id": 405,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "chunk_id": 7
+            },
+            {
+                "picture2_path": [
+                    "405_picture2.png"
+                ],
+                "original_id": 405,
+                "chunk_id": 8,
+                "evidence_id": 5
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-11-23\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Video tersebut menampilkan rekaman acara berita dengan judul \"TODAY PROFIT\" yang menampilkan seorang pria bernama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\". Teks judul video di bawah pemutar media mengklaim bahwa \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\nPotongan Teks Bukti 1:\n[1.1] passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina.\n[1.8] bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi.\n[1.5] dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat.\n[1.4] salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa.\n[1.7] lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. dengan demikian, narasi yang diucapkan narator dalam video unggahan kanal 651 safa yang diklaim sebagai pernyataan kang hyun lee adalah benar adanya. namun, dalam berita cnbc indonesia di atas tidak terdapat kalimat bahwa bos samsung itu menyebut ekonomi indonesia macet total di bawah kepemimpinan presiden jokowi, seperti yang terdapat dalam judul video unggahan kanal 651 safa. pernyataan kang hyun lee yang sebenarnya adalah ekonomi indonesia memang bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina, namun ekonomi indonesia tetap tumbuh, yakni di atas 5 persen.\n\nAnswer:",
+            "response": "Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah unggahan video YouTube pada platform \"651 SAFA\" yang dipublikasikan pada 6 November 2019. Di dalam video, terdapat teks grafis yang menampilkan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\". Judul video tersebut mengklaim bahwa \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\nPotongan Teks Bukti 1:\n[1.8] bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi.\n[1.1] passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina.\n[1.5] dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat.\n[1.4] salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa.\n[1.7] lee memberikan pesan bahwa meskipun ekonomi indonesia saat ini sulit, masih ada harapan di masa depan, termasuk pada 2020. \"jika tahun ini kondisi ekonomi sulit, pasti tahun depan, walaupun kondisi luar negeri tidak begitu baik, saya yakin ekonomi indonesia bisa naik tahun depan,\" katanya. dengan demikian, narasi yang diucapkan narator dalam video unggahan kanal 651 safa yang diklaim sebagai pernyataan kang hyun lee adalah benar adanya. namun, dalam berita cnbc indonesia di atas tidak terdapat kalimat bahwa bos samsung itu menyebut ekonomi indonesia macet total di bawah kepemimpinan presiden jokowi, seperti yang terdapat dalam judul video unggahan kanal 651 safa. pernyataan kang hyun lee yang sebenarnya adalah ekonomi indonesia memang bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina, namun ekonomi indonesia tetap tumbuh, yakni di atas 5 persen.\n\nAnswer:",
+            "response": "Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"Henmaidi Alfian\" pada tanggal 12 September 2019 di Padang. Postingan tersebut berjudul \"KLARIFIKASI: Bukan Tulisan Alm Pak BJ. HABIBIE\" dan berisi penjelasan tertulis oleh Henmaidi mengenai tulisan berjudul \"KALAULAH SEMPAT\" yang beredar di WhatsApp. Dalam klarifikasi tersebut, Henmaidi menegaskan bahwa tulisan itu adalah rekaannya sendiri yang dibuat pada tahun 2016 dan bukan merupakan pidato atau tulisan dari almarhum Bpk. Habibie.\nPotongan Teks Bukti 1:\n[1.2] krisis tersebut menyebabkan keluarnya modal asing dari negara-negara ini dan mengakibatkan sistem perbankan mereka runtuh satu per satu. indonesia berusaha menerapkan berbagai kebijakan untuk mempertahankan nilai rupiah, tetapi krisis moneter yang disertai dengan runtuhnya kepercayaan membuat rupiah semakin sulit untuk dikendalikan. akibat dari krisis moneter ini, sistem perbankan indonesia tidak dapat berfungsi dengan baik untuk waktu yang cukup lama, sehingga tidak mungkin untuk mendorong pertumbuhan di sektor riil dan dunia usaha. akibatnya, usaha menjadi terhenti dan pasokan barang, terutama komoditas penting, terganggu, baik yang ditujukan untuk konsumsi domestik maupun ekspor. krisis bahan pangan dan komoditas penting lainnya tidak dapat dihindari. situasi dengan cepat berada di luar kendali dan berkembang menjadi krisis multidimensional yang berkepanjangan, yang mempengaruhi berbagai bidang. dampak krisis ini menyebabkan penderitaan yang luar biasa bagi masyarakat.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\" dan telah ditonton sebanyak 25.651 kali. Di dalam tampilan video, terlihat teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" yang diidentifikasi sebagai \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".\nPotongan Teks Bukti 2:\n[2.1] passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina.\n[2.5] dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"detiknews\" yang diterbitkan pada Kamis, 06 September 2018, dengan judul \"Manuver Turki Keluar dari Krisis Lira\" karya Zuhairi Misrawi. Artikel tersebut memuat kutipan dari Presiden Erdogan yang menyatakan bahwa \"Indonesia salah satu kekuatan Islam di dunia. Kita harus segera menolong,\" serta menyebutkan bantuan Qatar sebesar 15 M dolar AS untuk investasi di pasar keuangan dan perbankan Turki.\nPotongan Teks Bukti 3:\n[3.7] termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as. memang, fundamental dan kondisi objektif ekonomi dalam negeri kita relatif lebih baik daripada turki karena inflasi kita hanya 3 persen, utang kita terhadap pdb juga 30 persen, dan pertumbuhan ekonomi yang juga lebih baik. namun, semua itu tidak boleh membuat kita terlena dengan apa yang terjadi sekarang. sikap darurat sebagaimana ditunjukkan turki dengan meminta warganya agar mempunyai kesadaran kolektif perihal krisis yang dihadapi saat ini patut dicontoh. langkah pemerintah ri dengan mengimbau warga agar membeli produk lokal buatan dalam negeri, menunda beli handphone dan barang elektronik, menukar dolar ke rupiah, menunda jalan-jalan ke luar negeri, dan mendorong wisata dalam negeri menggunakan transportasi publik, menaikkan ekspor, dan menurunkan impor, semua itu merupakan langkah yang harus didukung bersama sehingga kita bisa selamat dari lubang jarum krisis ini.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Ade Armando\" pada tanggal 24 Maret pukul 09:19 AM. Postingan tersebut berisi kutipan teks yang menyatakan bahwa \"Prabowo benar-benar mengeluarkan kalimat yang merendahkan kaum miskin di Indonesia,\" serta menyertakan cuplikan video dengan teks terjemahan di bagian bawah yang berbunyi: \"Orang Indonesia itu miskin, mereka akan memilih saya jika saya berikan beberapa karung beras.\"\nPotongan Teks Bukti 4:\n[4.4] saya akan beli semua orang. saya akan bayar anggota dewan. saya akan bayar ketua umum partai. saya akan bayar gubernur. hanya dengan memberikan uang, mereka akan mendukung saya. saya akan bayar kpu, tolong ganti hasil pemilihan. inilah yang terjadi. namun sekarang, apa yang terjadi di malaysia menginspirasi kami.\" dari cuplikan video lengkap itu terlihat bahwa pernyataan \"orang indonesia itu miskin. mereka akan memilih saya jika saya berikan beberapa karung beras\" bukan untuk menghina orang indonesia. pernyataan itu, menurut prabowo, adalah persepsi yang berkembang di elit indonesia sehingga menyuburkan perilaku korupsi politik. kesimpulan dari fakta tersebut adalah bahwa narasi yang dibagikan di halaman humor politik serta akun ade armando adalah sesat. narasi itu dibuat dengan memotong video asli dan menghilangkan konteks sebenarnya.\n\nAnswer:",
+            "response": "Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\"."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\nQuestion 3: Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?\nAnswer 3: Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\".\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\nQuestion 3: Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?\nAnswer 3: Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\".\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\", sementara tampilan dalam video menampilkan teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".\nPotongan Teks Bukti 1:\n[1.1] passage: jumat, 22 november 2019, pukul 12:15 wib, video berjudul \"bos samsung buka kedok ekonomi indonesia macet total di bawah jkw\" beredar di youtube. video tersebut diunggah oleh kanal 651 safa pada rabu, 6 november 2019, dengan durasi 11 menit 42 detik. video ini berisi kolase sejumlah foto wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, dan presiden joko widodo (jokowi). di awal video terdapat narasi yang diklaim sebagai pernyataan kang hyun lee bahwa ekonomi republik indonesia memang sedang sulit. pertumbuhan ekonomi indonesia pada triwulan ketiga 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. namun, masih ada harapan ke depannya. narator kemudian menambahkan bahwa kang hyun lee termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan negara tetangga seperti vietnam dan cina.\n[1.8] bos samsung itu juga menyebut untuk jangka panjang prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi dalam judul video di kanal 651 safa bahwa bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi merupakan narasi yang keliru. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, tidak pernah menyebut bahwa ekonomi indonesia macet total di era presiden jokowi.\n[1.5] dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa. berita itu dipublikasikan oleh situs media cnbc indonesia pada 5 november 2019 dengan judul \"blak-blakan bos samsung: ekonomi ri memang sedang sulit.\" berikut ini isi lengkap berita tersebut: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02 persen atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. wakil presiden corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam dan cina. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat.\n[1.4] salah satu akun yang membagikan video itu di facebook adalah akun suwedin bugis, yakni pada 7 november di grup facebook media politik 62. unggahan akun suwedin itu telah dibagikan hingga 192 kali. benarkah bos samsung menyebut ekonomi indonesia macet total di bawah pemerintahan presiden jokowi? untuk menelusuri klaim terkait pernyataan bos samsung, kang hyun lee, tim cek fakta tempo memasukkan kata kunci \"bos samsung\" dan \"ekonomi indonesia\" ke mesin pencarian google. kemudian, tempo mencocokkan isi pemberitaan dari hasil pencarian google tersebut dengan narasi dalam video yang diunggah kanal 651 safa. dengan metode itu, tempo menemukan satu berita yang isinya sama dengan narasi yang terdapat dalam video unggahan kanal 651 safa.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran \"651 SAFA\" pada tanggal 6 November 2019. Judul video tersebut berbunyi \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\", sementara tampilan dalam video menampilkan teks grafis \"TODAY PROFIT\" dan nama \"KANG-HYUN LEE\" dengan jabatan \"VICE PRESIDENT CORPORATE AFFAIRS SAMSUNG ELECTRONICS INDONESIA\".\nPotongan Teks Bukti 2:\n[2.1] passage: pertumbuhan ekonomi indonesia pada triwulan iii 2019 hanya mampu bergerak di angka 5,02% atau dalam tren melambat. pihak investor menilai kondisi ekonomi indonesia memang sedang sulit, tetapi masih ada harapan ke depan. vice president corporate affair pt samsung electronics indonesia, sein kang hyun lee, termasuk yang menilai ekonomi indonesia bergerak lebih lambat dibandingkan dengan negara tetangga seperti vietnam maupun china. namun, untuk jangka panjang, prospek ekonomi indonesia masih cukup baik karena memiliki pangsa pasar yang besar dan ketahanan sosial yang kuat. kondisi ekonomi indonesia belakangan selama tiga tahun, walaupun di atas 5%, tumbuh dari industri, merasa tidak begitu optimis karena daya beli cenderung turun. ini mungkin ada efek dari kondisi internasional. di indonesia, sangat sulit untuk menjual produk di pasar lokal, katanya kepada cnbc indonesia pada selasa, 5 november.\n\nAnswer:",
+            "response": "Tidak ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total. Klaim tersebut merupakan narasi yang keliru dan menyesatkan yang muncul dalam judul video YouTube, sementara pernyataan resmi Kang Hyun Lee hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan melambat."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\nQuestion 3: Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?\nAnswer 3: Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\".\n\nQuestion 4: Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?\nAnswer 4: Tidak ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total. Klaim tersebut merupakan narasi yang keliru dan menyesatkan yang muncul dalam judul video YouTube, sementara pernyataan resmi Kang Hyun Lee hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan melambat.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-11-23\n\n\n<claim>\nKlaim Teks: bos samsung mengungkapkan kondisi ekonomi indonesia yang terpuruk total di bawah kepemimpinan joko widodo.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah unggahan media sosial yang memuat tautan video YouTube dengan narasi klaim bahwa seorang bos Samsung telah mengungkapkan kondisi ekonomi Indonesia yang terpuruk di bawah kepemimpinan Joko Widodo. Visual tersebut menggunakan teks overlay berwarna mencolok yang menyatakan \"BOS SAMSUNG BUKA KEDOK JKW\" dan \"EKONOMI RI MAKIN TERPURUK\" di atas gambar seorang pria berbicara di depan grafik keuangan. Judul video yang tertera di bawah gambar mengulang klaim tersebut dengan teks \"BOS SAMSUNG BUKA KEDOK EKONOMI INDONESIA MACET TOTAL DIBAWAH JKW\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah bos Samsung pernah mengungkapkan kondisi ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo?\nAnswer 1: Tidak, bos Samsung tidak pernah mengungkapkan bahwa ekonomi Indonesia terpuruk total di bawah kepemimpinan Joko Widodo. Klaim tersebut merupakan narasi yang keliru yang muncul dalam judul video YouTube tertentu, sedangkan pernyataan asli dari Wakil Presiden Corporate Affairs Samsung Electronics Indonesia, Sein Kang Hyun Lee, hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan tumbuh lebih lambat dibandingkan negara tetangga. Lee juga menegaskan bahwa prospek ekonomi Indonesia masih cukup baik untuk jangka panjang.\n\nQuestion 2: Siapa nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut?\nAnswer 2: Nama Wakil Presiden Corporate Affairs Samsung Electronics Indonesia yang memberikan pernyataan tersebut adalah Sein Kang Hyun Lee. Ia menyatakan bahwa ekonomi Indonesia sedang sulit namun masih memiliki prospek baik di masa depan. Namun, klaim bahwa ia menyebut ekonomi Indonesia \"macet total\" di bawah pemerintahan Presiden Jokowi adalah narasi yang keliru.\n\nQuestion 3: Apa yang dimaksud dengan istilah \"terpuruk total\" dalam konteks pernyataan ekonomi Indonesia?\nAnswer 3: Istilah \"terpuruk total\" tidak ditemukan dalam bukti yang tersedia; bukti yang ada hanya memuat frasa \"macet total\" yang dikaitkan dengan narasi video YouTube yang diklaim sebagai pernyataan Bos Samsung mengenai ekonomi Indonesia. Namun, investigasi fakta menunjukkan bahwa narasi tersebut merupakan konten yang diedit dan menyesatkan, di mana pernyataan asli Bos Samsung hanya menyatakan ekonomi sedang \"sulit\" dan melambat, bukan \"macet total\".\n\nQuestion 4: Apakah ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total?\nAnswer 4: Tidak ada pernyataan resmi dari Samsung Electronics Indonesia yang menyebutkan ekonomi Indonesia mengalami kemacetan total. Klaim tersebut merupakan narasi yang keliru dan menyesatkan yang muncul dalam judul video YouTube, sementara pernyataan resmi Kang Hyun Lee hanya menyatakan bahwa ekonomi Indonesia sedang sulit dan melambat.\n</evidence>\n\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa bos Samsung mengungkapkan ekonomi Indonesia terpuruk total adalah tidak benar karena bukti menunjukkan bahwa pernyataan resmi dari Wakil Presiden Corporate Affairs Samsung hanya menyatakan ekonomi sedang sulit dan melambat, bukan 'terpuruk total' atau 'macet total' seperti yang diklaim dalam narasi video tersebut.",
+                "confidence": {
+                    "Supported": 1.5232920587978311e-05,
+                    "Refuted": 0.999869664150786,
+                    "Not Enough Information": 0.00011510292862606832
+                }
+            }
+        }
+    ]
+}

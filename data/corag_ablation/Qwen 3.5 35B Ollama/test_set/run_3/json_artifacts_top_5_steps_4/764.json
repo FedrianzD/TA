@@ -1,0 +1,579 @@
+{
+    "id": 764,
+    "date": "2019-02-22",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?",
+            "answer": "Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.",
+            "original_ids": [
+                764
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa Tokopedia telah mengeluarkan klarifikasi resmi yang membantah isu kebocoran data dan menjelaskan bahwa informasi yang beredar adalah data publik penjual.",
+            "stance_confidence": {
+                "Supported": 0.998008363319957,
+                "Refuted": 0.00017171561303373312,
+                "Neutral": 0.0018199210670092583
+            }
+        },
+        {
+            "question": "Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?",
+            "answer": "Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.",
+            "original_ids": [
+                764
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa Tokopedia telah melakukan klarifikasi dan mengambil langkah pencegahan berupa menonaktifkan informasi publik penjual terkait isu kebocoran data, yang selaras dengan konteks klaim.",
+            "stance_confidence": {
+                "Supported": 0.8845943298609081,
+                "Refuted": 0.011171779049860265,
+                "Neutral": 0.10423389108923153
+            }
+        },
+        {
+            "question": "Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data.",
+            "original_ids": [
+                764
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan hanya membahas status kompensasi dan penonaktifan data publik, tanpa mengonfirmasi atau menyangkal bahwa Tokopedia telah mengeluarkan pernyataan klarifikasi resmi terkait isu kebocoran data sebagaimana disebutkan dalam klaim.",
+            "stance_confidence": {
+                "Supported": 0.39709636605453025,
+                "Refuted": 0.03928706050605463,
+                "Neutral": 0.5636165734394152
+            }
+        },
+        {
+            "question": "Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?",
+            "answer": "Ya, Tokopedia telah melaporkan dugaan kebocoran data 91 juta pengguna kepada pihak kepolisian. Hal ini dikonfirmasi oleh Nuraini Razak, VP Corporate Communications Tokopedia, yang menyatakan bahwa laporan tersebut telah disampaikan pada 5 Juli 2020. Selain itu, perusahaan juga telah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden tersebut.",
+            "original_ids": [
+                764
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan hanya mengonfirmasi bahwa Tokopedia telah melaporkan insiden kebocoran data kepada pihak berwajib, namun tidak memuat informasi mengenai klarifikasi spesifik dari Tokopedia yang menyatakan bahwa data yang bocor adalah data publik penjual, yang merupakan inti dari klaim yang perlu diverifikasi.",
+            "stance_confidence": {
+                "Supported": 0.35923823484502526,
+                "Refuted": 0.0192234153931008,
+                "Neutral": 0.621538349761874
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Supported",
+        "explanation_step_4": "Klaim mengenai adanya klarifikasi Tokopedia terkait isu kebocoran data didukung oleh bukti yang menjelaskan bahwa Tokopedia membantah adanya kebocoran data dan menegaskan bahwa informasi yang beredar adalah data publik penjual, yang sesuai dengan konteks visual dan narasi klaim.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.9691209218077314,
+            "Refuted": 0.010526038060484619,
+            "Not Enough Information": 0.02035304013178403
+        },
+        "majority_stance_step_4": "Supported"
+    },
+    "retrieved_original_ids": [
+        [
+            764
+        ],
+        [
+            764
+        ],
+        [
+            764
+        ],
+        [
+            764
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 764,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 764,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 764,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 764,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia."
+                    },
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: tokopedia membantah kabar mengenai kebocoran data pengguna yang ramai diperbincangkan di media sosial. data tersebut merupakan informasi publik penjual untuk memudahkan komunikasi dengan calon pembeli. tangkapan layar yang beredar di media sosial twitter berisi informasi penjualan data milik salah satu startup unicorn asal indonesia. wakil presiden komunikasi korporat tokopedia, nuraini razak, mengungkapkan bahwa informasi pada situs yang mengaku memperjualbelikan data tersebut tidak benar. informasi pada situs tak bertanggung jawab itu, kata dia, berisi data penjual berbasis email yang tergabung di tokopedia. meski demikian, informasi itu tidak tergolong sebagai data rahasia, melainkan data penjual yang dapat diakses publik, berisi email, nomor telepon seluler, serta alamat. menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 764,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 764,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 764,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan; oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujarnya. sebelumnya, di twitter ditemukan tangkapan layar dari empat juta daftar data pengguna tokopedia yang dijual di laman sellygg. data yang dimaksud adalah nama, nomor ponsel, email, dan alamat pengguna. ada pula penawaran penjualan data nomor ponsel saja. pada screenshot tertulis dalam bahasa inggris yang berbunyi, \"kami menjual data tokopedia berbasis email pelanggan.\" sellygg merupakan platform penjualan produk digital. atas berkembangnya informasi ini, sejumlah warganet yang diduga pengguna tokopedia menyuarakan keresahannya di akun twitter mereka."
+                    },
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 764,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "saat ini, tokopedia menonaktifkan data penjual tersebut agar tidak disalahgunakan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujar nuraini."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 764,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia."
+                    },
+                    {
+                        "chunk_id": "1.3",
+                        "text": "salah satu pengguna twitter yang meminta konfirmasi mengenai kebocoran data adalah ahmad, pemilik akun penjaga kijang. tokopedia melalui akun twitter tokopediacare menanggapi pertanyaan ahmad dengan permintaan maaf disertai informasi mengenai upaya investigasi terkait beredarnya data penjual tersebut. tokopedia juga baru saja mendapatkan suntikan dana sebesar usd 1 miliar."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 764,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 764,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 764,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 764,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "data yang beberapa waktu lalu diduga bocor karena peretasan kini bahkan bisa diunduh secara bebas. pihaknya menyadari bahwa pihak ketiga yang tidak berwenang telah memposting informasi secara ilegal di media sosial dan forum internet terkait cara mengakses data pelanggan yang telah dicuri. nuraini mengatakan tokopedia telah menyampaikan informasi terkait insiden pencurian data ini secara transparan dan berkala kepada seluruh pengguna. selain itu, pihaknya juga sudah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden pencurian data ini. ia pun mengungkapkan bahwa tokopedia telah menerapkan langkah-langkah keamanan sesuai standar internasional. kami juga telah mengarahkan pengguna kami atas langkah-langkah lebih lanjut yang harus mereka ambil untuk memastikan perlindungan data pribadi mereka, ucapnya. kepala cissrec, pratama persadha, mengatakan tautan yang tersebar tersebut berasal dari salah satu akun bernama cellibis di forum raidforums."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 764,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 764,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 764,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/764_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d69981cf-fb87-4fba-b205-e4aa7af469f7",
+            "91ab0289-efb7-43ee-8dc3-aae6cf4e8e79",
+            "8ec0b93b-5222-4d19-a0f3-47b048876d4d",
+            "742033f5-3d78-40f3-8edb-3ea6c6e9bb77",
+            "d0b21dc8-59c8-4af1-b0f1-85e1f4ab059c",
+            "d94d49d0-8373-40fb-b743-be9730613e62",
+            "b4f54986-42f0-4344-9783-5a597e15d015",
+            "b6f06255-9f7e-40bd-b27f-6ef6c6807988",
+            "bd37e288-39f7-4e22-a8ad-afcf82d6b198",
+            "d05b06c5-ecef-4cd5-8e59-52183c2aa103",
+            "51f4fd97-365d-4412-bcc0-edf1e2b46e5f",
+            "62964524-74ed-4918-9df5-cc03ac369909",
+            "0ac3d13d-3f27-4732-92f7-3a6c4bddd837",
+            "2f90e7ea-c42c-4555-8e9c-d97bcd60e897"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tokopedia membantah kabar mengenai kebocoran data pengguna yang ramai diperbincangkan di media sosial. data tersebut merupakan informasi publik penjual untuk memudahkan komunikasi dengan calon pembeli. tangkapan layar yang beredar di media sosial twitter berisi informasi penjualan data milik salah satu startup unicorn asal indonesia. wakil presiden komunikasi korporat tokopedia, nuraini razak, mengungkapkan bahwa informasi pada situs yang mengaku memperjualbelikan data tersebut tidak benar. informasi pada situs tak bertanggung jawab itu, kata dia, berisi data penjual berbasis email yang tergabung di tokopedia. meski demikian, informasi itu tidak tergolong sebagai data rahasia, melainkan data penjual yang dapat diakses publik, berisi email, nomor telepon seluler, serta alamat. menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli.",
+            "menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia.",
+            "salah satu pengguna twitter yang meminta konfirmasi mengenai kebocoran data adalah ahmad, pemilik akun penjaga kijang. tokopedia melalui akun twitter tokopediacare menanggapi pertanyaan ahmad dengan permintaan maaf disertai informasi mengenai upaya investigasi terkait beredarnya data penjual tersebut. tokopedia juga baru saja mendapatkan suntikan dana sebesar usd 1 miliar.",
+            "passage: sistem tokopedia tidak diretas dan tidak ada data yang bocor, ungkap perusahaan e-commerce tersebut setelah muncul kabar bahwa ada pihak yang menjual data penjual tokopedia. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna kami, kata vp of corporate communications tokopedia, nuraini razak. baru-baru ini, para warganet ramai membahas tentang penjualan data penjual tokopedia oleh suatu pihak. namun, nuraini menjelaskan bahwa data yang diklaim bocor itu sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk lebih mudah berkomunikasi dengan calon pembeli, katanya. saat ini, tokopedia menonaktifkan data penjual tersebut agar tidak disalahgunakan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan.",
+            "saat ini, tokopedia menonaktifkan data penjual tersebut agar tidak disalahgunakan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujar nuraini.",
+            "passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama.",
+            "nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. ia juga menegaskan bahwa tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar.",
+            "passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan.",
+            "nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan; oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujarnya. sebelumnya, di twitter ditemukan tangkapan layar dari empat juta daftar data pengguna tokopedia yang dijual di laman sellygg. data yang dimaksud adalah nama, nomor ponsel, email, dan alamat pengguna. ada pula penawaran penjualan data nomor ponsel saja. pada screenshot tertulis dalam bahasa inggris yang berbunyi, \"kami menjual data tokopedia berbasis email pelanggan.\" sellygg merupakan platform penjualan produk digital. atas berkembangnya informasi ini, sejumlah warganet yang diduga pengguna tokopedia menyuarakan keresahannya di akun twitter mereka.",
+            "passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook.",
+            "data yang beberapa waktu lalu diduga bocor karena peretasan kini bahkan bisa diunduh secara bebas. pihaknya menyadari bahwa pihak ketiga yang tidak berwenang telah memposting informasi secara ilegal di media sosial dan forum internet terkait cara mengakses data pelanggan yang telah dicuri. nuraini mengatakan tokopedia telah menyampaikan informasi terkait insiden pencurian data ini secara transparan dan berkala kepada seluruh pengguna. selain itu, pihaknya juga sudah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden pencurian data ini. ia pun mengungkapkan bahwa tokopedia telah menerapkan langkah-langkah keamanan sesuai standar internasional. kami juga telah mengarahkan pengguna kami atas langkah-langkah lebih lanjut yang harus mereka ambil untuk memastikan perlindungan data pribadi mereka, ucapnya. kepala cissrec, pratama persadha, mengatakan tautan yang tersebar tersebut berasal dari salah satu akun bernama cellibis di forum raidforums.",
+            "kepala cissrec, pratama persadha, mengatakan tautan yang tersebar tersebut berasal dari salah satu akun bernama cellibis di forum raidforums. tautan itu sudah dibagikan sejak jumat, 3 juli 2020. akun tersebut membagikan secara hampir cuma-cuma di raidforums yang sebelumnya didapatkan dengan cara membeli. akibatnya, data yang dijual di dark web mencapai sebesar usd 5.000 atau sekitar rp 70 juta (kurs rp 14.000). data tersebut kini bisa diunduh secara bebas, meski pada saat pengunduhan tidak mudah karena file ini disimpan di server amerika sehingga harus menggunakan vpn dengan ip amerika, kata pratama melalui keterangan tertulis pada ahad, 5 juli 2020. dia menjelaskan bahwa raidforums memiliki mata uang tersendiri dan semua anggota harus mendaftar terlebih dahulu untuk menggunakannya. anggota bisa mendepositkan uang melalui layanan paypal minimal sebesar 8 euro, yang jika dirupiahkan sebesar rp 130 ribu, akan mendapatkan 30 kredit.",
+            "anggota bisa mendepositkan uang melalui layanan paypal minimal sebesar 8 euro, yang jika dirupiahkan sebesar rp 130 ribu, akan mendapatkan 30 kredit. pratama menjelaskan lebih jauh bahwa setelah pembayaran dilakukan, link hosting dari pihak ketiga akan muncul dan siap diunduh dengan hasil file unduhan berbentuk format zip dengan ukuran data sebesar 95 gb. setelah itu, unduhan mesti diekstrak dan dihasilkan file akhir berbentuk txt sebesar 285 gb. namun, kata pratama, file sebesar itu tidak bisa dibuka langsung karena harus ada aplikasi khusus, misalnya ultraedit, untuk bisa membukanya. setelah itu, menurutnya, orang yang mengunduh dapat melihat data sebanyak 91.174.216 yang berisi nama lengkap, nama akun, email, toko online, tanggal lahir, nomor hp, tanggal mendaftar, serta beberapa data yang terenkripsi berbentuk hash. sebelumnya, pada mei lalu, ramai diperbincangkan bahwa jutaan akun pengguna e-commerce tokopedia diduga telah bocor.",
+            "sebelumnya, pada mei lalu, ramai diperbincangkan bahwa jutaan akun pengguna e-commerce tokopedia diduga telah bocor. bahkan, pemilik akun twitter @underthebreach menyebut aktor peretas telah menjual database tokopedia sejumlah 91 juta akun seharga usd 5.000 di dark web. adapun pihaknya mengklaim aksi peretasan telah dilakukan sejak maret 2020."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 764,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 764
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 764,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 764,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "original_id": 764
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 764,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 764
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 764
+            },
+            {
+                "original_id": 764,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 4
+            },
+            {
+                "evidence_id": 5,
+                "original_id": 764,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 764,
+                "chunk_id": 2,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 764,
+                "evidence_id": 5,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 5,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "original_id": 764,
+                "chunk_id": 4
+            },
+            {
+                "original_id": 764,
+                "evidence_id": 5,
+                "picture2_path": [
+                    "764_picture2.jpg"
+                ],
+                "chunk_id": 5
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2019-02-22\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 1:\n[1.1] passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 2:\n[2.1] passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 3:\n[3.1] passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat teks keterangan yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 4:\n[4.2] menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia.\n[4.1] passage: tokopedia membantah kabar mengenai kebocoran data pengguna yang ramai diperbincangkan di media sosial. data tersebut merupakan informasi publik penjual untuk memudahkan komunikasi dengan calon pembeli. tangkapan layar yang beredar di media sosial twitter berisi informasi penjualan data milik salah satu startup unicorn asal indonesia. wakil presiden komunikasi korporat tokopedia, nuraini razak, mengungkapkan bahwa informasi pada situs yang mengaku memperjualbelikan data tersebut tidak benar. informasi pada situs tak bertanggung jawab itu, kata dia, berisi data penjual berbasis email yang tergabung di tokopedia. meski demikian, informasi itu tidak tergolong sebagai data rahasia, melainkan data penjual yang dapat diakses publik, berisi email, nomor telepon seluler, serta alamat. menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli.\n\nAnswer:",
+            "response": "Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 1:\n[1.2] menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 2:\n[2.1] passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 3:\n[3.2] nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan; oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujarnya. sebelumnya, di twitter ditemukan tangkapan layar dari empat juta daftar data pengguna tokopedia yang dijual di laman sellygg. data yang dimaksud adalah nama, nomor ponsel, email, dan alamat pengguna. ada pula penawaran penjualan data nomor ponsel saja. pada screenshot tertulis dalam bahasa inggris yang berbunyi, \"kami menjual data tokopedia berbasis email pelanggan.\" sellygg merupakan platform penjualan produk digital. atas berkembangnya informasi ini, sejumlah warganet yang diduga pengguna tokopedia menyuarakan keresahannya di akun twitter mereka.\n[3.1] passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Artikel tersebut berjudul \"Tokopedia Bantah Eksplos Data Penjual\" dan ditulis oleh Elavie Ichlasa Amalia di bawah kategori Teknologi. Di bawah gambar utama yang menampilkan logo Tokopedia, terdapat kutipan teks yang berbunyi \"Tokopedia membantah adanya kebocoran data.\"\nPotongan Teks Bukti 4:\n[4.2] saat ini, tokopedia menonaktifkan data penjual tersebut agar tidak disalahgunakan. bisnis tokopedia adalah bisnis reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama dalam bisnis tokopedia, ujar nuraini.\n\nAnswer:",
+            "response": "Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".\nPotongan Teks Bukti 1:\n[1.2] menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia.\n[1.3] salah satu pengguna twitter yang meminta konfirmasi mengenai kebocoran data adalah ahmad, pemilik akun penjaga kijang. tokopedia melalui akun twitter tokopediacare menanggapi pertanyaan ahmad dengan permintaan maaf disertai informasi mengenai upaya investigasi terkait beredarnya data penjual tersebut. tokopedia juga baru saja mendapatkan suntikan dana sebesar usd 1 miliar.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".\nPotongan Teks Bukti 2:\n[2.1] passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".\nPotongan Teks Bukti 3:\n[3.1] passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online di situs web Medcom.id yang diterbitkan pada 22 Februari 2019 oleh penulis Ellavie Ichlasa Amalia. Judul utama artikel tersebut adalah \"Tokopedia Bantah Ekspose Data Penjual\" dengan sub-judul \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan mencakup tagar \"tokopedia\", \"cyber security\", dan \"e-commerce\".\nPotongan Teks Bukti 4:\n[4.1] passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\nQuestion 3: Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\nQuestion 3: Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.\nPotongan Teks Bukti 1:\n[1.1] passage: berita tokopedia buka suara soal bocornya 91 juta data pengguna. nuraini razak, vp of corporate communications tokopedia, menjelaskan mengenai 91 juta data penggunanya yang diduga bocor dan dapat diunduh secara bebas. dia menegaskan bahwa data pengguna tersebut bukanlah hasil pencurian data dan informasi password baru, karena saat ini tokopedia masih tetap aman dan terlindungi di balik enkripsi. kami telah melaporkan hal ini ke pihak kepolisian dan juga mengingatkan seluruh pihak untuk menghapus segala informasi yang memfasilitasi akses ke data yang diperoleh melalui cara yang melanggar hukum, kata nuraini melalui pernyataannya kepada tempo pada ahad malam, 5 juli 2020. informasi tersebut dikemukakan oleh lembaga riset siber cissrec (communication and information system security research center) pada sabtu sore, 4 juli 2020, yang menemukan tautan yang berisi 91 juta data pengguna tokopedia tersebar di salah satu grup di facebook.\n[1.2] data yang beberapa waktu lalu diduga bocor karena peretasan kini bahkan bisa diunduh secara bebas. pihaknya menyadari bahwa pihak ketiga yang tidak berwenang telah memposting informasi secara ilegal di media sosial dan forum internet terkait cara mengakses data pelanggan yang telah dicuri. nuraini mengatakan tokopedia telah menyampaikan informasi terkait insiden pencurian data ini secara transparan dan berkala kepada seluruh pengguna. selain itu, pihaknya juga sudah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden pencurian data ini. ia pun mengungkapkan bahwa tokopedia telah menerapkan langkah-langkah keamanan sesuai standar internasional. kami juga telah mengarahkan pengguna kami atas langkah-langkah lebih lanjut yang harus mereka ambil untuk memastikan perlindungan data pribadi mereka, ucapnya. kepala cissrec, pratama persadha, mengatakan tautan yang tersebar tersebut berasal dari salah satu akun bernama cellibis di forum raidforums.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 22 februari 2019, muhammad khairil, wakil presiden komunikasi korporat tokopedia, mengungkapkan bahwa informasi di situs yang mengklaim memperjualbelikan data adalah tidak benar. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. ia menjelaskan bahwa data yang diklaim bocor sebenarnya adalah data yang bisa diakses oleh siapa pun. data yang ditampilkan di situs tersebut adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.\nPotongan Teks Bukti 3:\n[3.1] passage: viva tokopedia mengaku tidak menemukan adanya kebocoran atau pembobolan data pengguna. startup unicorn indonesia itu menegaskan bahwa data yang tersebar merupakan data penjual yang memang dipublikasikan. tokopedia tidak menemukan adanya kebocoran atau pembobolan data oleh pihak ketiga terhadap data rahasia pengguna. data yang ditampilkan di situs terkait adalah data penjual yang memang mempublikasikan email, nomor ponsel, dan alamat di laman tokonya untuk memudahkan komunikasi dengan calon pembeli, kata wakil presiden komunikasi korporat tokopedia, nuraini razak, dalam keterangannya pada jumat, 22 februari 2019. dia juga mengatakan bahwa informasi publik yang berkaitan telah dinonaktifkan sebagai langkah pencegahan penyalahgunaan data. nuraini menyatakan bahwa kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas perusahaan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web medcom.id pada tanggal 22 Februari 2019 pukul 13:32. Judul utama artikel tersebut menyatakan \"Tokopedia Bantah Ekspose Data Penjual\", dan terdapat teks tambahan di bawah gambar utama yang berbunyi \"Tokopedia membantah adanya kebocoran data.\" Artikel ini dikategorikan di bawah rubrik \"Teknologi\" dan ditulis oleh Elavie Ichlasa Amalia.\nPotongan Teks Bukti 4:\n[4.2] menurut nuraini, tampilan data penjual disediakan untuk memudahkan komunikasi dengan calon pembeli. dengan beredarnya data penjual itu, kata nuraini, tokopedia untuk sementara waktu menonaktifkan informasi publik tersebut demi mencegah penyalahgunaan data. informasi publik tersebut untuk sementara akan dinonaktifkan, jelas nuraini kepada tirto melalui pesan tertulis pada kamis, 21 februari 2019. nuraini menambahkan bahwa bisnis tokopedia berbasis pada reputasi dan kepercayaan. oleh karena itu, kerahasiaan dan keamanan data pribadi pengguna merupakan salah satu prioritas utama. tokopedia tidak pernah menjual data pelanggan kepada pihak manapun. saat ini, kami masih melakukan investigasi terkait isu yang beredar, imbuh nuraini. diketahui di media sosial twitter beredar tangkapan layar yang tertulis \"kami menjual basis data tokopedia dalam bentuk email pelanggan tokopedia.\" pesan tersebut disusul informasi mengenai jumlah data berupa email, nomor telepon, serta alamat pengguna tokopedia.\n\nAnswer:",
+            "response": "Ya, Tokopedia telah melaporkan dugaan kebocoran data 91 juta pengguna kepada pihak kepolisian. Hal ini dikonfirmasi oleh Nuraini Razak, VP Corporate Communications Tokopedia, yang menyatakan bahwa laporan tersebut telah disampaikan pada 5 Juli 2020. Selain itu, perusahaan juga telah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden tersebut."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\nQuestion 3: Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data.\n\nQuestion 4: Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?\nAnswer 4: Ya, Tokopedia telah melaporkan dugaan kebocoran data 91 juta pengguna kepada pihak kepolisian. Hal ini dikonfirmasi oleh Nuraini Razak, VP Corporate Communications Tokopedia, yang menyatakan bahwa laporan tersebut telah disampaikan pada 5 Juli 2020. Selain itu, perusahaan juga telah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden tersebut.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-02-22\n\n\n<claim>\nKlaim Teks: klarifikasi tokopedia terkait isu kebocoran data\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs tirto.id yang membahas isu kebocoran data pada platform Tokopedia. Narasi klaim disajikan melalui judul artikel yang berbunyi \"Soal Dugaan Kebocoran Data, Tokopedia: Itu Data Publik Penjual\", yang mengindikasikan adanya klarifikasi dari pihak Tokopedia terkait dugaan tersebut. Visual utama didominasi oleh logo besar Tokopedia berwarna hijau yang ditempatkan di atas latar belakang rumput sintetis di dalam sebuah ruangan.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi pernyataan resmi Tokopedia mengenai data publik penjual terkait isu kebocoran data?\nAnswer 1: Tokopedia membantah adanya kebocoran data, menegaskan bahwa informasi yang beredar adalah data publik penjual (seperti email, nomor telepon, dan alamat) yang sengaja dipublikasikan untuk memudahkan komunikasi dengan pembeli. Sebagai langkah pencegahan penyalahgunaan, Tokopedia sementara waktu menonaktifkan informasi publik tersebut. Perusahaan juga menyatakan bahwa data tersebut bukan hasil pencurian atau pembobolan oleh pihak ketiga.\n\nQuestion 2: Apa langkah pencegahan yang diambil Tokopedia setelah menonaktifkan informasi publik penjual?\nAnswer 2: Tokopedia menonaktifkan informasi publik penjual secara sementara untuk mencegah penyalahgunaan data. Langkah ini diambil karena data tersebut memang dipublikasikan oleh penjual untuk memudahkan komunikasi dengan calon pembeli. Tokopedia menegaskan bahwa keamanan data pribadi pengguna merupakan prioritas utama dalam bisnis mereka.\n\nQuestion 3: Apakah Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Tokopedia memberikan kompensasi kepada penjual yang terdampak akibat penonaktifan data publik tersebut. Tokopedia hanya menyatakan bahwa informasi publik tersebut dinonaktifkan sementara demi mencegah penyalahgunaan data.\n\nQuestion 4: Apakah Tokopedia telah melaporkan dugaan kebocoran data ini kepada pihak berwajib?\nAnswer 4: Ya, Tokopedia telah melaporkan dugaan kebocoran data 91 juta pengguna kepada pihak kepolisian. Hal ini dikonfirmasi oleh Nuraini Razak, VP Corporate Communications Tokopedia, yang menyatakan bahwa laporan tersebut telah disampaikan pada 5 Juli 2020. Selain itu, perusahaan juga telah berkoordinasi dengan pemerintah dan berbagai pihak berwenang terkait insiden tersebut.\n</evidence>\n\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim mengenai adanya klarifikasi Tokopedia terkait isu kebocoran data didukung oleh bukti yang menjelaskan bahwa Tokopedia membantah adanya kebocoran data dan menegaskan bahwa informasi yang beredar adalah data publik penjual, yang sesuai dengan konteks visual dan narasi klaim.",
+                "confidence": {
+                    "Supported": 0.9691209218077314,
+                    "Refuted": 0.010526038060484619,
+                    "Not Enough Information": 0.02035304013178403
+                }
+            }
+        }
+    ]
+}

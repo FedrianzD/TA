@@ -1,0 +1,591 @@
+{
+    "id": 101,
+    "date": "2018-08-26",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "text_claim": "Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?",
+            "answer": "Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.",
+            "original_ids": [
+                96,
+                101
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim bahwa spanduk tersebut dipasang di Pekanbaru, Riau, telah dibantah oleh bukti yang menyatakan spanduk tersebut hanya ditemukan di Kota Serang, Banten, pada Agustus 2018, sehingga lokasi dalam klaim adalah tidak akurat.",
+            "stance_confidence": {
+                "Supported": 1.264862587288929e-06,
+                "Refuted": 0.9999202385326631,
+                "Neutral": 7.849660474958941e-05
+            }
+        },
+        {
+            "question": "Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?",
+            "answer": "Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.",
+            "original_ids": [
+                96,
+                101
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Klaim menyatakan spanduk tersebut berada di Pekanbaru, Riau, namun bukti secara eksplisit mengonfirmasi bahwa spanduk bertuliskan 'NEGARA ISLAM INDONESIA' tersebut ditemukan di Kota Serang, Banten, sehingga lokasi dalam klaim adalah salah.",
+            "stance_confidence": {
+                "Supported": 4.985212438164837e-05,
+                "Refuted": 0.9226649730167534,
+                "Neutral": 0.07728517485886499
+            }
+        },
+        {
+            "question": "Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut.",
+            "original_ids": [
+                25,
+                91,
+                692,
+                101
+            ],
+            "stance": "Refuted",
+            "stance_explanation": "Bukti secara langsung menyangkal klaim tersebut dengan menyatakan tidak ada bukti bahwa organisasi terkait pernah melakukan aksi pemasangan spanduk serupa di Pekanbaru, Riau, dan hanya mencatat aksi serupa terjadi di Serang, Banten.",
+            "stance_confidence": {
+                "Supported": 0.00027767871834200226,
+                "Refuted": 0.9817293418785349,
+                "Neutral": 0.01799297940312314
+            }
+        },
+        {
+            "question": "Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?",
+            "answer": "Tidak ada bukti dalam dokumen yang menyatakan Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat Neno Warisman membantah keterlibatan Hizbut Tahrir Indonesia dalam gerakan #2019GantiPresiden di Jakarta pada Agustus 2018.",
+            "original_ids": [
+                35,
+                498,
+                91,
+                854
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan membahas pembantahan keterlibatan Neno Warisman dan tidak menyebutkan keberadaan spanduk di Pekanbaru, Riau, sehingga tidak dapat mengonfirmasi atau menyangkal klaim tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0006947510958691512,
+                "Refuted": 0.07777348428749502,
+                "Neutral": 0.9215317646166358
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Refuted",
+        "explanation_step_4": "Klaim bahwa spanduk tersebut dipasang di Pekanbaru, Riau, telah dibantah oleh bukti yang menyatakan spanduk tersebut hanya ditemukan di Kota Serang, Banten, dan tidak pernah dipasang di Pekanbaru.",
+        "pred_label_step_4_confidence": {
+            "Supported": 1.8551741653714079e-06,
+            "Refuted": 0.9999239876967778,
+            "Not Enough Information": 7.415712905687298e-05
+        },
+        "majority_stance_step_4": "Refuted"
+    },
+    "retrieved_original_ids": [
+        [
+            96,
+            101
+        ],
+        [
+            96,
+            101
+        ],
+        [
+            25,
+            91,
+            692,
+            101
+        ],
+        [
+            35,
+            498,
+            91,
+            854
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 101,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 101,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: spanduk dukungan deklarasi 2019 \"ganti presiden\" yang mengatasnamakan negara islam indonesia (nii) terpasang di sejumlah titik di serang, banten. polri akan menelusuri pemasangan spanduk tersebut. \"pasti ditelusuri,\" ucap asops kapolri irjen deden juhara saat ditemui usai memantau pelaksanaan simulasi teroris asian games pada kamis, 9 agustus 2018. spanduk dukungan tersebut beredar di serang, banten, dan terpasang di enam titik. kasatpol pp kota serang, maman luthfi, membenarkan ditemukannya spanduk tersebut. ia mendapatkan laporan dari warga bahwa ada spanduk yang mengatasnamakan negara islam indonesia mendukung \"2019 ganti presiden\". \"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 101,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 96,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/96_picture2.jpg",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di lokasi yang ditandai dengan tulisan \"OPTIK KURNIA\". Foto yang disertakan dalam artikel menunjukkan sebuah spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang terpasang di pinggir jalan.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 101,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 101,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 101,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 101,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: spanduk dukungan deklarasi 2019 \"ganti presiden\" yang mengatasnamakan negara islam indonesia (nii) terpasang di sejumlah titik di serang, banten. polri akan menelusuri pemasangan spanduk tersebut. \"pasti ditelusuri,\" ucap asops kapolri irjen deden juhara saat ditemui usai memantau pelaksanaan simulasi teroris asian games pada kamis, 9 agustus 2018. spanduk dukungan tersebut beredar di serang, banten, dan terpasang di enam titik. kasatpol pp kota serang, maman luthfi, membenarkan ditemukannya spanduk tersebut. ia mendapatkan laporan dari warga bahwa ada spanduk yang mengatasnamakan negara islam indonesia mendukung \"2019 ganti presiden\". \"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 101,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 96,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/96_picture2.jpg",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"Mendukung #2019GantiPresiden\". Foto dalam artikel menunjukkan lokasi pemasangan spanduk tersebut di pinggir jalan di Kota Serang, Banten.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 101,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" serta tagar \"#2019GantiPresiden\" yang ditemukan di lokasi tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 692,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/692_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa video keamanan mengenai Carlos Larmond dirilis oleh seorang hakim ke pers pada hari Kamis.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 101,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" serta tagar \"#2019GantiPresiden\" yang ditemukan di lokasi tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 91,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/91_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari platform TEMPO.CO dan SUARA SOSMED yang membahas pernyataan BIN mengenai gagasan Khilafah. Artikel dari TEMPO.CO, yang dipublikasikan pada 29 Agustus 2018, memuat kutipan dari Direktur Komunikasi BIN, Wawan Hari Purwanto, terkait gagasan pendirian negara Islam di kalangan pendukung gerakan #2019GantiPresiden. Sementara itu, artikel dari SUARA SOSMED menyertakan foto spanduk oranye bertuliskan \"HTI ADALAH SPONSOR DAN PENYEDIA MASSA DEKLARASI GERAKAN #2019GANTIPRESIDEN\" yang juga mencantumkan slogan \"GANTI SISTEM 2019 GANTI PRESIDEN KALAU SAATNYA KHILAFAH DITEGAKKAN\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: juru bicara kepala badan intelijen negara, wawan hari purwanto, mengatakan bahwa gagasan tentang pendirian negara islam masih hidup di sebagian pendukung gerakan 2019 ganti presiden. ketua mpr melarang gerakan 2019 ganti presiden karena dianggap tidak sesuai dengan demokrasi. menurut wawan, pemikiran untuk mendirikan negara berbasis pemerintahan negara islam atau khilafah memang masih ada di pemikiran sebagian orang. \"sekarang kan pasti ada terus, apalagi ada isis, itu tidak bisa dimungkiri,\" kata wawan saat ditemui di sate pancoran, jakarta selatan, pada senin, 27 agustus 2018. sebelumnya, wawan menyatakan bahwa larangan terhadap neno warisman yang akan menghadiri tur musik deklarasi 2019 ganti presiden di pekanbaru, riau, adalah untuk mencegah bentrok. wawan menampik bahwa alasan pelarangan ini karena bin mendukung inkumben dalam pilpres 2019."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 25,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/25_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017. Artikel tersebut berjudul \"Jejak Pesindo Dalam Revolusi\" dan membahas organisasi \"Pesindo\" (Pemuda Sosialis Indonesia) yang tercatat sebagai ormas pemuda terbesar pada masa revolusi 1945-1950. Teks dalam gambar menyebutkan bahwa Pesindo \"dibinasakan tragis karena dikaitkan Peristiwa Madiun 1948.\"",
+                "chunks": [
+                    {
+                        "chunk_id": "5.19",
+                        "text": "ini memuncak pada bulan juli hingga agustus 1948. sayap kiri yang berubah nama menjadi front demokrasi rakyat (fdr) menjadi garda terdepan dalam pemogokan buruh perkebunan kapas dan pabrik-pabrik di delanggu. kemudian, pada 2 juli 1948, terjadi pembunuhan terhadap kolonel sutarto, komandan divisi iv panembahan senopati di surakarta. dari semua kejadian yang disebut sebagai tindakan provokasi itu, memuncak pada 18 september 1948, yang kita kenal sebagai peristiwa madiun. peristiwa ini menjadi titik awal kejatuhan pesindo. setelah peristiwa itu, tokoh-tokoh fdr dan pesindo ditangkap. musso tewas dalam sebuah penyergapan, sedangkan amir termasuk yang ditangkap dan akhirnya ditembak mati. bkpri menskors keanggotaan pesindo, meski kemudian ormas ini tidak menjadi organisasi terlarang. setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 91,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/91_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari platform TEMPO.CO dan SUARA SOSMED yang memuat judul serupa: \"BIN Sebut Gagasan Khilafah Hidup di Pendukung #2019GantiPresiden\". Artikel dari TEMPO.CO, yang dipublikasikan pada 29 Agustus 2018, mengutip Wawan Hari Purwanto, Direktur Komunikasi dan Informasi Badan Intelijen Negara (BIN), mengenai gagasan pendirian negara Islam. Sementara itu, artikel dari SUARA SOSMED menyertakan foto spanduk oranye bertuliskan \"HTI ADALAH SPONSOR DAN PENYEDIA MASSA DEKLARASI GERAKAN #2019GANTIPRESIDEN\" dan \"GANTI SISTEM 2019 GANTI PRESIDEN KALAU SAATNYA KHILAFAH DITEGAKKAN\".",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "wawan menampik bahwa alasan pelarangan ini karena bin mendukung inkumben dalam pilpres 2019. namun, menurut dia, langkah ini diambil untuk menjaga keselamatan masyarakat sehingga dilakukan pencegahan dini untuk hal yang tidak diinginkan. \"upaya kami adalah menghindarkan benturan karena memang acaranya tidak berizin,\" kata wawan. neno warisman membantah adanya kelompok yang menginginkan khilafah di gerakan 2019 ganti presiden. ia juga membantah keterlibatan organisasi yang telah dibubarkan pemerintah, hizbut tahrir indonesia (hti), dalam gerakan itu. hti adalah organisasi yang memperjuangkan khilafah islamiyah dan sistem ini dinilai bertentangan dengan pancasila. \"enggak ada dan jangan mengada-ada,\" kata neno di kompleks parlemen senayan, jakarta, pada selasa, 28 agustus 2018."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 35,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", dan di bawah judul terdapat daftar berita populer yang mencakup topik seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\".",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: kejadian tersebut terjadi secara tidak sengaja sekitar pukul 06.00 wib di rest area kilometer 97 tol purbaleunyi arah jakarta. rombongan investigasi gabungan wartawan indonesia (gwi) melihat seseorang yang dikawal, mirip mantan ketua dpr ri setya novanto (setnov), yang merupakan terpidana 15 tahun penjara."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 854,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/854_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari saluran \"tvOneNews\" dengan judul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019. Konten visual menunjukkan barisan orang berseragam militer dan polisi di luar ruangan, dengan teks berita di layar yang menyebutkan \"TABLIGH AKBAR\" dan \"PANITIA MERASA AKSI INI DIHALANG-HALANGI\". Di sisi kanan, sebuah unggahan dari akun \"Media oposisi\" pada 13 Januari menyertakan kutipan klaim bahwa \"rezim jokowi anti islam\" dan menggunakan gambar yang sama dengan tanda silang merah besar di bagian bawahnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.4",
+                        "text": "\"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk,\" katanya. \"ini kan mencekam menurut saya. saya jadi bertanya-tanya, saya yakin yang menyuruh ini bukan polresta surakarta, tetapi ada kekuatan besar di balik ini,\" katanya. wakapolresta surakarta akbp andy rifai menjelaskan bahwa penyekatan di batas kota dilakukan karena acara tersebut ilegal. polisi telah meminta panitia mengajukan surat izin, tetapi tidak diindahkan. \"ini kan kegiatan ilegal, tidak ada izinnya. harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy. menurutnya, polisi juga sejak awal meminta panitia memindahkan lokasi tabligh akbar ke masjid agung agar tidak mengganggu kepentingan masyarakat lain. \"kalau acara agama, kita sarankan ke masjid agung biar tidak mengganggu masyarakat umum,\" kata dia."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 498,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/498_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut menyatakan \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\", yang disertai dengan gambar seorang wanita dan stempel verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.7",
+                        "text": "\"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya. sebelum kerusuhan papua pada agustus lalu, veronica sebagai pengacara sedang membela komite nasional papua barat yang kantornya di mimika digerebek polisi saat malam tahun baru 2019 lalu. kesimpulan dari pemeriksaan fakta di atas, tempo menyimpulkan bahwa unggahan halaman alamindo barakah di facebook keliru karena polda metro jaya membantah bahwa selebaran dpo terhadap veronica koman berasal dari lembaganya. narasi yang menyebut veronica orang cina pun keliru. veronica adalah orang indonesia yang menjadi pengacara dan pembela ham, khususnya terkait isu minoritas serta kelompok rentan, pencari suaka, hingga aktivis papua."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 854,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/854_picture2.png",
+                "image_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari saluran \"tvOneNews\" dengan judul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019. Konten visual menunjukkan barisan orang berseragam militer dan polisi di luar ruangan, dengan teks berita di layar yang menyebutkan \"TABLIGH AKBAR\" dan \"PANITIA MERASA AKSI INI DIHALANG-HALANGI\". Di sisi kanan, sebuah unggahan dari akun \"Media oposisi\" pada 13 Januari menyertakan kutipan klaim bahwa \"rezim jokowi anti islam\" dan menggunakan gambar yang sama dengan tanda silang merah besar di bagian bawahnya.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.2",
+                        "text": "kenapa selalu dihalangi? siapa di balik ini?\" kata jayendra. salah satu pembicara tablig akbar, m. taufiq, mengatakan jumlah peserta seharusnya bisa lebih banyak. dia juga menilai aksi kepolisian tersebut justru membuat kondisi solo menjadi mencekam. \"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk. ini kan mencekam menurut saya. saya jadi bertanya-tanya, saya yakin yang menyuruh ini bukan polresta surakarta, tapi ada kekuatan besar di balik ini,\" katanya. sementara itu, wakapolresta surakarta, akbp andy rifai, menjelaskan bahwa penyekatan di batas kota dilakukan karena acara tersebut ilegal. polisi telah meminta panitia mengajukan surat izin, namun tidak diindahkan. \"ini kan kegiatan ilegal, tidak ada izinnya. harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "ebb19088-7284-4993-9435-a7e269687d65",
+            "f42dae0f-c514-42e1-9a8d-cb7d7bd49ea0",
+            "55e614dd-1d53-4e50-93ce-1d7eae0063d4",
+            "08a49cb8-e8a3-4ea0-8777-da145558d34a",
+            "8ace3495-905b-4b6c-826a-a60c910256f6",
+            "9e53d072-9dbe-43f9-ba0d-02af6497bf02",
+            "9a5e7b33-f95f-4725-b7e5-e2cadf955009",
+            "16d2b3f0-579d-494b-87f9-c256d594787f",
+            "a5fb222a-683d-4a62-90d5-fb980d74282b",
+            "d840f55f-1fc0-49b0-92a2-39def174a959"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: spanduk dukungan deklarasi 2019 \"ganti presiden\" yang mengatasnamakan negara islam indonesia (nii) terpasang di sejumlah titik di serang, banten. polri akan menelusuri pemasangan spanduk tersebut. \"pasti ditelusuri,\" ucap asops kapolri irjen deden juhara saat ditemui usai memantau pelaksanaan simulasi teroris asian games pada kamis, 9 agustus 2018. spanduk dukungan tersebut beredar di serang, banten, dan terpasang di enam titik. kasatpol pp kota serang, maman luthfi, membenarkan ditemukannya spanduk tersebut. ia mendapatkan laporan dari warga bahwa ada spanduk yang mengatasnamakan negara islam indonesia mendukung \"2019 ganti presiden\". \"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi.",
+            "\"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi. maman mengatakan spanduk bertuliskan negara islam indonesia (nii) ada di sejumlah lokasi, yaitu di jalan ayip usman, depan komplek bumi agung, simpang tiga kebaharan, jalan raya ki demang, dan jalan raya banten, tepatnya di depan perumahan kenari. terakhir, ditemukan spanduk serupa di kawasan tasikardi.",
+            "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.",
+            "menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain. \"mari kita saling junjung kesatriaan kita masing-masing. siapapun yang mendukung jokowi silakan, dan siapapun yang minta ganti silakan,\" ujarnya. mps banten mengajak masyarakat untuk menerima apapun hasil sidang sengketa pilpres di mk. prabowo-sandi unggul di kota tangerang dengan raihan 562.963 suara. ia pun menegaskan dan memastikan bahwa spanduk bernada provokasi tersebut bukanlah dari pihaknya. \"jangankan membuat spanduk seperti itu, kita tidak punya modal. ini saja deklarasi 2019 ganti presiden semuanya modal keikhlasan dari teman-teman yang berbuat,\" tegasnya. lebih lanjut, enting menerangkan bahwa deklarasi 2019 ganti presiden bukanlah aksi bughot atau makar yang dituduhkan oleh beberapa pihak. partisipasi pemilih pilpres 2019 di cilegon mencapai 85%. prabowo-sandi jadi pemenang. dokter merasa heran karena kpps meninggal dengan keluhan mual dan muntah.",
+            "partisipasi pemilih pilpres 2019 di cilegon mencapai 85%. prabowo-sandi jadi pemenang. dokter merasa heran karena kpps meninggal dengan keluhan mual dan muntah. \"salah besar mereka yang menuding itu. kalau gerakan ini bughot atau makar, coba dari sisi mananya? dasarnya dari mana? kita kan deklarasi juga untuk di 2019, bukan di 2018. kan benar di 2019 itu nanti ada pilpres,\" jelasnya. kami dari panitia menegaskan sekali lagi, dan ini juga kami sampaikan ke dandim semalam bahwa nkri, uud, pancasila, dan bhinneka tunggal ika itu harga mati bagi kami.",
+            "passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi.",
+            "masyarakat diimbau untuk tetap tenang dan tidak terpancing oleh provokasi yang dilakukan pihak tidak bertanggung jawab. \"lebih baik kita fokus pada asian games, biarkan ditangani oleh aparat berwenang,\" kata komarudin. otoritas kenadziran sultan maulana yusuf tidak mempersoalkan jika deklarasi 2019 ganti presiden batal digelar. kesultanan menganggap kegiatan semacam itu tidak melanggar hukum maupun konstitusi karena merupakan hak setiap warga negara. \"saya bebas, ya. kalau dilanjutkan acaranya, silakan. kalau tidak, ya tidak apa-apa. kita tidak rugi. ini bagian dari demokrasi,\" kata tubagus romli, kenadziran sultan maulana yusuf kesunyatan banten. deklarasi 2019 ganti presiden sempat ramai diperbincangkan. kegiatan itu dijadwalkan berlangsung pada jumat, 10 agustus 2018, di halaman parkir makam sultan maulana yusuf, kecamatan kasemen, kota serang, banten. namun, belum ada kabar lagi tentang rencana kegiatan itu.",
+            "passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi.",
+            "sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi. saat dikonfirmasi, kasatpol pp kota serang, maman luthfi, menjelaskan bahwa pihaknya sudah mencopot pemasangan spanduk yang mengatasnamakan nii, hti, dan jamaah anshorut tauhid (jat) di kota serang. ia mengatakan informasi tentang spanduk dukungan deklarasi itu baru diketahuinya setelah masyarakat melapor pada kamis, 9 agustus 2018. \"sudah kita copot tadi pagi. di situ memang tertera nii, hti, dan satu lagi itu jat. semuanya ada di enam lokasi,\" jelasnya. saat dihubungi, maman menambahkan bahwa pihaknya hanya berwenang mencopot pemasangan spanduk yang tidak memiliki izin dan melanggar peraturan daerah (perda). sedangkan untuk penyelidikan mengenai siapa oknum yang memasang dan isi kontennya, itu merupakan ranah kepolisian. \"tugas kita sudah kita jalani, jadi sudah kita copot semua yang terpasang,\" imbuhnya.",
+            "\"tugas kita sudah kita jalani, jadi sudah kita copot semua yang terpasang,\" imbuhnya. sementara itu, kapolres kota serang, akbp komarudin, mengimbau agar masyarakat tidak terprovokasi dan saling tuding dengan adanya spanduk-spanduk tersebut. ia meminta masyarakat tetap tenang dan tidak mengambil tindakan yang tidak bertanggung jawab. \"saya minta warga jangan terpancing. laporkan saja ke kami jika menemukan spanduk serupa, biar nanti kita tertibkan,\" ucapnya. dalam spanduk tertuliskan \"nii mendukung 2019 ganti presiden mewujudkan negara islam indonesia,\" dan ada pula yang bertuliskan \"jamaah anshorut tauhid mendukung deklarasi 2019 ganti presiden mewujudkan negara tauhid.\""
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 101
+            },
+            {
+                "original_id": 101,
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "101_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 101,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 101,
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "101_picture2.png"
+                ]
+            },
+            {
+                "original_id": 101,
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "101_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "original_id": 101,
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "original_id": 101,
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 101
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "original_id": 101,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "101_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 101,
+                "evidence_id": 4
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-08-26\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.\nPotongan Teks Bukti 1:\n[1.1] passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.\nPotongan Teks Bukti 2:\n[2.1] passage: spanduk dukungan deklarasi 2019 \"ganti presiden\" yang mengatasnamakan negara islam indonesia (nii) terpasang di sejumlah titik di serang, banten. polri akan menelusuri pemasangan spanduk tersebut. \"pasti ditelusuri,\" ucap asops kapolri irjen deden juhara saat ditemui usai memantau pelaksanaan simulasi teroris asian games pada kamis, 9 agustus 2018. spanduk dukungan tersebut beredar di serang, banten, dan terpasang di enam titik. kasatpol pp kota serang, maman luthfi, membenarkan ditemukannya spanduk tersebut. ia mendapatkan laporan dari warga bahwa ada spanduk yang mengatasnamakan negara islam indonesia mendukung \"2019 ganti presiden\". \"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.\nPotongan Teks Bukti 3:\n[3.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di lokasi yang ditandai dengan tulisan \"OPTIK KURNIA\". Foto yang disertakan dalam artikel menunjukkan sebuah spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang terpasang di pinggir jalan.\nPotongan Teks Bukti 4:\n[4.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang dipasang di Kota Serang. Di bagian bawah artikel, terdapat foto spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" yang dipasang di pinggir jalan.\nPotongan Teks Bukti 5:\n[5.1] passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi.\n\nAnswer:",
+            "response": "Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.\nPotongan Teks Bukti 1:\n[1.1] passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.\nPotongan Teks Bukti 2:\n[2.1] passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.\nPotongan Teks Bukti 3:\n[3.1] passage: spanduk dukungan deklarasi 2019 \"ganti presiden\" yang mengatasnamakan negara islam indonesia (nii) terpasang di sejumlah titik di serang, banten. polri akan menelusuri pemasangan spanduk tersebut. \"pasti ditelusuri,\" ucap asops kapolri irjen deden juhara saat ditemui usai memantau pelaksanaan simulasi teroris asian games pada kamis, 9 agustus 2018. spanduk dukungan tersebut beredar di serang, banten, dan terpasang di enam titik. kasatpol pp kota serang, maman luthfi, membenarkan ditemukannya spanduk tersebut. ia mendapatkan laporan dari warga bahwa ada spanduk yang mengatasnamakan negara islam indonesia mendukung \"2019 ganti presiden\". \"iya, betul ada di enam titik, tapi sudah kita turunkan tadi pagi sekitar pukul 08.00 wib,\" kata maman saat dihubungi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"#2019GantiPresiden\". Foto dalam artikel menunjukkan spanduk ungu tersebut yang dipasang di pinggir jalan di Kota Serang.\nPotongan Teks Bukti 4:\n[4.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"Mendukung #2019GantiPresiden\". Foto dalam artikel menunjukkan lokasi pemasangan spanduk tersebut di pinggir jalan di Kota Serang, Banten.\nPotongan Teks Bukti 5:\n[5.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\nAnswer:",
+            "response": "Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" serta tagar \"#2019GantiPresiden\" yang ditemukan di lokasi tersebut.\nPotongan Teks Bukti 1:\n[1.1] passage: berbagai spanduk dukungan atas rencana deklarasi 2019 ganti presiden bertebaran di sudut-sudut kota serang, banten. ironisnya, dalam spanduk dukungan tersebut tertera nama organisasi yang telah dilarang di wilayah indonesia, yaitu negara islam indonesia (nii) dan hizbut tahrir indonesia (hti). spanduk tersebut terlihat dipasang di beberapa titik, yaitu di jalan ayip usman depan kompleks bumi agung, simpang tiga kebaharan, jalan raya ki demang, jalan raya banten tepatnya di depan perumahan kenari dan residen, serta di kawasan tasikardi depan terminal banten. warga yang resah dengan adanya penyebutan organisasi nii dan hti pada spanduk tersebut kemudian melaporkan hal itu kepada pihak kepolisian dan satpol pp kota serang. sejumlah petugas langsung bergerak cepat dan mencopot spanduk-spanduk dukungan di enam titik lokasi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *National Post*. Artikel tersebut berjudul \"Jailhouse video captures the vicious beating of accused terrorist Carlos Larmond in Ottawa\" dan menyebutkan bahwa video keamanan mengenai Carlos Larmond dirilis oleh seorang hakim ke pers pada hari Kamis.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 10 april 2019, muhammad khairil menyatakan bahwa video tersebut merupakan video lama. kejadian yang sebenarnya dalam video tersebut adalah pemukulan terhadap pelaku terorisme ottawa, kanada, bernama carlos larmond. peristiwa dalam video itu terjadi pada tahun 2015. kategori konteks salah sumber pertanyaan berasal dari anggota fafhh, dimas fajar erlangga, di media sosial facebook dan youtube. narasi 1: sambutan hangat untuk teroris yang membunuh muslim di masjid new zealand. narasi 2: sambutan para tahanan saat kedatangan penembak umat muslim di masjid new zealand. narasi 3: viral sambutan para tahanan terhadap pelaku penembakan di masjid new zealand. narasi 4: ketika pertama kali masuk penjara, pelaku penembakan di masjid new zealand ini langsung disambut dengan dipukuli oleh para tahanan lain. narasi 5: sambutan hangat di penjara untuk teroris.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tangkapan layar artikel berita dari situs web \"FAKTA BANTEN\" yang dipublikasikan pada 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan pernyataan dari seorang tokoh terkait spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" serta tagar \"#2019GantiPresiden\" yang ditemukan di lokasi tersebut.\nPotongan Teks Bukti 3:\n[3.1] passage: viva beredar sejumlah spanduk bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" untuk mewujudkan negara islam indonesia di kota serang, banten. spanduk tersebut ditemukan di sedikitnya enam lokasi. satuan polisi pamong praja (satpol pp) kota serang telah membersihkan spanduk provokatif itu sejak kamis pagi, 9 agustus 2018. aparat masih menyisir lokasi lain untuk memastikan tidak ada lagi spanduk serupa. aparat mengimbau masyarakat untuk tetap tenang dan tidak menuduh salah satu kelompok yang memasang spanduk guna menghindari konflik horizontal. tni, polri, dan satpol pp sudah turun ke lapangan. kami pastikan sampai saat ini banten masih dalam nkri (negara kesatuan republik indonesia), kata kepala polresta serang, ajun komisaris besar polisi komarudin. spanduk itu berada di beberapa lokasi, seperti di jalan ayip usman, depan kompleks bumi agung, simpang tiga kebaharian, jalan raya ki demang, jalan raya banten, dan di situs bersejarah danau tasikardi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan dua tangkapan layar artikel berita online dari platform TEMPO.CO dan SUARA SOSMED yang membahas pernyataan BIN mengenai gagasan Khilafah. Artikel dari TEMPO.CO, yang dipublikasikan pada 29 Agustus 2018, memuat kutipan dari Direktur Komunikasi BIN, Wawan Hari Purwanto, terkait gagasan pendirian negara Islam di kalangan pendukung gerakan #2019GantiPresiden. Sementara itu, artikel dari SUARA SOSMED menyertakan foto spanduk oranye bertuliskan \"HTI ADALAH SPONSOR DAN PENYEDIA MASSA DEKLARASI GERAKAN #2019GANTIPRESIDEN\" yang juga mencantumkan slogan \"GANTI SISTEM 2019 GANTI PRESIDEN KALAU SAATNYA KHILAFAH DITEGAKKAN\".\nPotongan Teks Bukti 4:\n[4.1] passage: juru bicara kepala badan intelijen negara, wawan hari purwanto, mengatakan bahwa gagasan tentang pendirian negara islam masih hidup di sebagian pendukung gerakan 2019 ganti presiden. ketua mpr melarang gerakan 2019 ganti presiden karena dianggap tidak sesuai dengan demokrasi. menurut wawan, pemikiran untuk mendirikan negara berbasis pemerintahan negara islam atau khilafah memang masih ada di pemikiran sebagian orang. \"sekarang kan pasti ada terus, apalagi ada isis, itu tidak bisa dimungkiri,\" kata wawan saat ditemui di sate pancoran, jakarta selatan, pada senin, 27 agustus 2018. sebelumnya, wawan menyatakan bahwa larangan terhadap neno warisman yang akan menghadiri tur musik deklarasi 2019 ganti presiden di pekanbaru, riau, adalah untuk mencegah bentrok. wawan menampik bahwa alasan pelarangan ini karena bin mendukung inkumben dalam pilpres 2019.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Koran Sulindo\" pada tanggal 14 Februari 2017. Artikel tersebut berjudul \"Jejak Pesindo Dalam Revolusi\" dan membahas organisasi \"Pesindo\" (Pemuda Sosialis Indonesia) yang tercatat sebagai ormas pemuda terbesar pada masa revolusi 1945-1950. Teks dalam gambar menyebutkan bahwa Pesindo \"dibinasakan tragis karena dikaitkan Peristiwa Madiun 1948.\"\nPotongan Teks Bukti 5:\n[5.19] ini memuncak pada bulan juli hingga agustus 1948. sayap kiri yang berubah nama menjadi front demokrasi rakyat (fdr) menjadi garda terdepan dalam pemogokan buruh perkebunan kapas dan pabrik-pabrik di delanggu. kemudian, pada 2 juli 1948, terjadi pembunuhan terhadap kolonel sutarto, komandan divisi iv panembahan senopati di surakarta. dari semua kejadian yang disebut sebagai tindakan provokasi itu, memuncak pada 18 september 1948, yang kita kenal sebagai peristiwa madiun. peristiwa ini menjadi titik awal kejatuhan pesindo. setelah peristiwa itu, tokoh-tokoh fdr dan pesindo ditangkap. musso tewas dalam sebuah penyergapan, sedangkan amir termasuk yang ditangkap dan akhirnya ditembak mati. bkpri menskors keanggotaan pesindo, meski kemudian ormas ini tidak menjadi organisasi terlarang. setelah agresi militer belanda ii pada 1949, pesindo mengadakan kongres iii di jakarta. resolusi kongres memutuskan pesindo mengubah nama menjadi pemuda rakyat.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\nQuestion 3: Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\nQuestion 3: Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar artikel berita online dari platform TEMPO.CO dan SUARA SOSMED yang memuat judul serupa: \"BIN Sebut Gagasan Khilafah Hidup di Pendukung #2019GantiPresiden\". Artikel dari TEMPO.CO, yang dipublikasikan pada 29 Agustus 2018, mengutip Wawan Hari Purwanto, Direktur Komunikasi dan Informasi Badan Intelijen Negara (BIN), mengenai gagasan pendirian negara Islam. Sementara itu, artikel dari SUARA SOSMED menyertakan foto spanduk oranye bertuliskan \"HTI ADALAH SPONSOR DAN PENYEDIA MASSA DEKLARASI GERAKAN #2019GANTIPRESIDEN\" dan \"GANTI SISTEM 2019 GANTI PRESIDEN KALAU SAATNYA KHILAFAH DITEGAKKAN\".\nPotongan Teks Bukti 1:\n[1.2] wawan menampik bahwa alasan pelarangan ini karena bin mendukung inkumben dalam pilpres 2019. namun, menurut dia, langkah ini diambil untuk menjaga keselamatan masyarakat sehingga dilakukan pencegahan dini untuk hal yang tidak diinginkan. \"upaya kami adalah menghindarkan benturan karena memang acaranya tidak berizin,\" kata wawan. neno warisman membantah adanya kelompok yang menginginkan khilafah di gerakan 2019 ganti presiden. ia juga membantah keterlibatan organisasi yang telah dibubarkan pemerintah, hizbut tahrir indonesia (hti), dalam gerakan itu. hti adalah organisasi yang memperjuangkan khilafah islamiyah dan sistem ini dinilai bertentangan dengan pancasila. \"enggak ada dan jangan mengada-ada,\" kata neno di kompleks parlemen senayan, jakarta, pada selasa, 28 agustus 2018.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", dan di bawah judul terdapat daftar berita populer yang mencakup topik seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\".\nPotongan Teks Bukti 2:\n[2.1] passage: kejadian tersebut terjadi secara tidak sengaja sekitar pukul 06.00 wib di rest area kilometer 97 tol purbaleunyi arah jakarta. rombongan investigasi gabungan wartawan indonesia (gwi) melihat seseorang yang dikawal, mirip mantan ketua dpr ri setya novanto (setnov), yang merupakan terpidana 15 tahun penjara.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari saluran \"tvOneNews\" dengan judul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019. Konten visual menunjukkan barisan orang berseragam militer dan polisi di luar ruangan, dengan teks berita di layar yang menyebutkan \"TABLIGH AKBAR\" dan \"PANITIA MERASA AKSI INI DIHALANG-HALANGI\". Di sisi kanan, sebuah unggahan dari akun \"Media oposisi\" pada 13 Januari menyertakan kutipan klaim bahwa \"rezim jokowi anti islam\" dan menggunakan gambar yang sama dengan tanda silang merah besar di bagian bawahnya.\nPotongan Teks Bukti 3:\n[3.4] \"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk,\" katanya. \"ini kan mencekam menurut saya. saya jadi bertanya-tanya, saya yakin yang menyuruh ini bukan polresta surakarta, tetapi ada kekuatan besar di balik ini,\" katanya. wakapolresta surakarta akbp andy rifai menjelaskan bahwa penyekatan di batas kota dilakukan karena acara tersebut ilegal. polisi telah meminta panitia mengajukan surat izin, tetapi tidak diindahkan. \"ini kan kegiatan ilegal, tidak ada izinnya. harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy. menurutnya, polisi juga sejak awal meminta panitia memindahkan lokasi tabligh akbar ke masjid agung agar tidak mengganggu kepentingan masyarakat lain. \"kalau acara agama, kita sarankan ke masjid agung biar tidak mengganggu masyarakat umum,\" kata dia.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut menyatakan \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\", yang disertai dengan gambar seorang wanita dan stempel verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 4:\n[4.7] \"kami di jakarta tidak mendengar adanya pelanggaran ham di sana,\" ujarnya. sebelum kerusuhan papua pada agustus lalu, veronica sebagai pengacara sedang membela komite nasional papua barat yang kantornya di mimika digerebek polisi saat malam tahun baru 2019 lalu. kesimpulan dari pemeriksaan fakta di atas, tempo menyimpulkan bahwa unggahan halaman alamindo barakah di facebook keliru karena polda metro jaya membantah bahwa selebaran dpo terhadap veronica koman berasal dari lembaganya. narasi yang menyebut veronica orang cina pun keliru. veronica adalah orang indonesia yang menjadi pengacara dan pembela ham, khususnya terkait isu minoritas serta kelompok rentan, pencari suaka, hingga aktivis papua.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan dua tangkapan layar dari platform media sosial, YouTube dan Facebook, yang memuat video berita dari saluran \"tvOneNews\" dengan judul \"Ketua PA 212 Solo Raya Merasa Aksi Tabligh Akbar Dihalang-halangi\" yang dipublikasikan pada 12 Januari 2019. Konten visual menunjukkan barisan orang berseragam militer dan polisi di luar ruangan, dengan teks berita di layar yang menyebutkan \"TABLIGH AKBAR\" dan \"PANITIA MERASA AKSI INI DIHALANG-HALANGI\". Di sisi kanan, sebuah unggahan dari akun \"Media oposisi\" pada 13 Januari menyertakan kutipan klaim bahwa \"rezim jokowi anti islam\" dan menggunakan gambar yang sama dengan tanda silang merah besar di bagian bawahnya.\nPotongan Teks Bukti 5:\n[5.2] kenapa selalu dihalangi? siapa di balik ini?\" kata jayendra. salah satu pembicara tablig akbar, m. taufiq, mengatakan jumlah peserta seharusnya bisa lebih banyak. dia juga menilai aksi kepolisian tersebut justru membuat kondisi solo menjadi mencekam. \"banyak yang tidak bisa masuk ke sini. tadi dari rumah saya di gentan, banyak kendaraan pribadi dan umum yang tidak bisa masuk. ini kan mencekam menurut saya. saya jadi bertanya-tanya, saya yakin yang menyuruh ini bukan polresta surakarta, tapi ada kekuatan besar di balik ini,\" katanya. sementara itu, wakapolresta surakarta, akbp andy rifai, menjelaskan bahwa penyekatan di batas kota dilakukan karena acara tersebut ilegal. polisi telah meminta panitia mengajukan surat izin, namun tidak diindahkan. \"ini kan kegiatan ilegal, tidak ada izinnya. harusnya kan sesuai uu nomor 22 tahun 2009 tentang lalu lintas dan peraturan kapolri nomor 10 tahun 2012 tentang penggunaan jalan di luar fungsinya,\" kata andy.\n\nAnswer:",
+            "response": "Tidak ada bukti dalam dokumen yang menyatakan Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat Neno Warisman membantah keterlibatan Hizbut Tahrir Indonesia dalam gerakan #2019GantiPresiden di Jakarta pada Agustus 2018."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\nQuestion 3: Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut.\n\nQuestion 4: Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?\nAnswer 4: Tidak ada bukti dalam dokumen yang menyatakan Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat Neno Warisman membantah keterlibatan Hizbut Tahrir Indonesia dalam gerakan #2019GantiPresiden di Jakarta pada Agustus 2018.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-26\n\n\n<claim>\nKlaim Teks: ada spanduk ini di pekanbaru, riau.\n\nKonten Klaim: ada spanduk ini di pekanbaru, riau.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter yang diklaim memuat foto spanduk di Pekanbaru, Riau. Unggahan tersebut menyertakan narasi provokatif dengan teks utama \"ADA SPANDUK INI DI PAKANBARU, RIAU\" dan gambar spanduk ungu bertuliskan \"NEGARA ISLAM INDONESIA\" serta slogan \"Mendukung #2019 Ganti Presiden\".\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" pernah dipasang di Pekanbaru, Riau?\nAnswer 1: Tidak, spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" dan slogan \"Mendukung #2019 Ganti Presiden\" tidak pernah dipasang di Pekanbaru, Riau. Berdasarkan bukti yang tersedia, spanduk tersebut hanya ditemukan dan dipasang di Kota Serang, Banten, pada Agustus 2018.\n\nQuestion 2: Siapa yang memasang spanduk bertuliskan \"NEGARA ISLAM INDONESIA\" di Kota Serang, Banten?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama spesifik individu atau kelompok yang memasang spanduk tersebut. Pihak kepolisian dan Satpol PP hanya menyatakan bahwa spanduk tersebut mengatasnamakan organisasi Negara Islam Indonesia (NII) dan Hizbut Tahrir Indonesia (HTI), namun pelakunya belum teridentifikasi. Dewan Pembina #2019GantiPresiden mengutuk keras siapa pun yang membuat spanduk tersebut dan menyebutnya sebagai tindakan orang yang tidak bertanggung jawab.\n\nQuestion 3: Apakah organisasi Negara Islam Indonesia atau Hizbut Tahrir Indonesia pernah melakukan aksi serupa di Pekanbaru, Riau?\nAnswer 3: Tidak ada bukti dalam dokumen yang menyatakan bahwa Negara Islam Indonesia (NII) atau Hizbut Tahrir Indonesia (HTI) pernah melakukan aksi serupa di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat aksi pemasangan spanduk provokasi oleh kedua organisasi tersebut di Kota Serang, Banten pada Agustus 2018. Meskipun terdapat pernyataan mengenai pelarangan Neno Warisman di Pekanbaru untuk mencegah bentrok, hal tersebut tidak mengindikasikan adanya aksi serupa dari NII atau HTI di lokasi tersebut.\n\nQuestion 4: Apakah Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau?\nAnswer 4: Tidak ada bukti dalam dokumen yang menyatakan Neno Warisman pernah dilarang beraktivitas di Pekanbaru, Riau. Bukti yang tersedia hanya mencatat Neno Warisman membantah keterlibatan Hizbut Tahrir Indonesia dalam gerakan #2019GantiPresiden di Jakarta pada Agustus 2018.\n</evidence>\n\n",
+            "response": {
+                "label": "Refuted",
+                "explanation": "Klaim bahwa spanduk tersebut dipasang di Pekanbaru, Riau, telah dibantah oleh bukti yang menyatakan spanduk tersebut hanya ditemukan di Kota Serang, Banten, dan tidak pernah dipasang di Pekanbaru.",
+                "confidence": {
+                    "Supported": 1.8551741653714079e-06,
+                    "Refuted": 0.9999239876967778,
+                    "Not Enough Information": 7.415712905687298e-05
+                }
+            }
+        }
+    ]
+}

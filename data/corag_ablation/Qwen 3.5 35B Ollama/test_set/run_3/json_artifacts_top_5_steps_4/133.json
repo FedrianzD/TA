@@ -1,0 +1,509 @@
+{
+    "id": 133,
+    "date": "2018-08-15",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "text_claim": "Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.",
+    "total_step_count": 4,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?",
+            "answer": "Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.",
+            "original_ids": [
+                240,
+                1947,
+                133
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap, yang mendukung inti klaim teks meskipun konteks visual hanya berupa peringatan umum.",
+            "stance_confidence": {
+                "Supported": 0.9804959611197417,
+                "Refuted": 0.005977092109200716,
+                "Neutral": 0.0135269467710577
+            }
+        },
+        {
+            "question": "Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?",
+            "answer": "Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.",
+            "original_ids": [
+                34,
+                1947,
+                133
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang tersedia hanya menyebutkan bahwa dua guru taman kanak-kanak di Melaka ditahan tanpa menyebutkan nama mereka, sehingga tidak dapat dikonfirmasi apakah guru yang ditangkap dalam klaim tersebut adalah guru TK di Malaysia secara spesifik atau apakah klaim tersebut merujuk pada kasus yang sama.",
+            "stance_confidence": {
+                "Supported": 0.08768259565305538,
+                "Refuted": 0.16121347994594015,
+                "Neutral": 0.7511039244010044
+            }
+        },
+        {
+            "question": "Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?",
+            "answer": "Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan.",
+            "original_ids": [
+                34,
+                1947,
+                133,
+                143
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti hanya mengonfirmasi lokasi kejadian penganiayaan di Melaka namun tidak menyebutkan apakah guru TK tersebut telah ditangkap, sehingga klaim mengenai penangkapan tidak dapat diverifikasi.",
+            "stance_confidence": {
+                "Supported": 0.1524182717083768,
+                "Refuted": 0.0783562320828011,
+                "Neutral": 0.7692254962088221
+            }
+        },
+        {
+            "question": "Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?",
+            "answer": "Ya, lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka. Berdasarkan bukti, insiden penganiayaan terhadap anak-anak oleh dua guru taman kanak-kanak terjadi di sebuah pusat di Cheng, Melaka.",
+            "original_ids": [
+                34,
+                35,
+                133,
+                1947,
+                94
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti hanya mengonfirmasi lokasi kejadian penganiayaan di Cheng, Melaka, namun tidak menyediakan informasi mengenai status penangkapan guru TK tersebut atau mengaitkan kejadian spesifik dengan klaim visual yang menyebutkan nama Krishna Sandjaya, sehingga tidak cukup untuk memverifikasi seluruh klaim.",
+            "stance_confidence": {
+                "Supported": 0.303542691605388,
+                "Refuted": 0.07354621753136413,
+                "Neutral": 0.6229110908632479
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_4": "Supported",
+        "explanation_step_4": "Bukti secara langsung mengonfirmasi bahwa guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap pada 11 Agustus 2018, yang sesuai dengan klaim teks meskipun klaim tersebut tidak menyebutkan tanggal spesifik.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.9770760033091984,
+            "Refuted": 0.013206140756236223,
+            "Not Enough Information": 0.009717855934565317
+        },
+        "majority_stance_step_4": "Supported"
+    },
+    "retrieved_original_ids": [
+        [
+            240,
+            1947,
+            133
+        ],
+        [
+            34,
+            1947,
+            133
+        ],
+        [
+            34,
+            1947,
+            133,
+            143
+        ],
+        [
+            34,
+            35,
+            133,
+            1947,
+            94
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 133,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut menyatakan, \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak.\" Di bawah judul, terdapat foto yang dikreditkan sebagai tangkapan layar dari Facebook oleh Ahmad Fawzi, yang menampilkan seorang guru dalam situasi dengan anak-anak di sebuah pusat.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 133,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut menyatakan, \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak.\" Di bawah judul, terdapat foto yang dikreditkan sebagai tangkapan layar dari Facebook oleh Ahmad Fawzi, yang menampilkan seorang guru dalam situasi dengan anak-anak di sebuah pusat.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 240,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/240_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari halaman Facebook milik pengguna bernama \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan teks panjang. Postingan tersebut, yang diterbitkan 3 jam sebelum tangkapan layar diambil, membahas \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAJ MAZA DAN GURU SDITNYA BERUJUNG ISLAH\". Teks dalam postingan menyebutkan nama-nama individu seperti \"Ust. Fahrudin\", \"Ust. Jono\", dan \"Bpk. Ust Eli Suhaili\", serta merujuk pada insiden viral yang melibatkan \"Ibu Robiatul Adawiyah\" dan \"SDIT Darul Maza\".",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: seorang guru di sekolah dasar islam terpadu (sdit) darul maza, jatisari, kecamatan jatiasih, kota bekasi, dipecat melalui pesan grup whatsapp yayasan sekolah tersebut. pemecatan ini menjadi viral setelah diunggah di media sosial facebook. \"semua masalah sudah selesai, tidak ada yang diributkan,\" kata seorang guru di sdit darul maza, tri, kepada wartawan pada jumat, 29 juni. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3 robiyah. tidak ada pemecatan atau apapun itu, istilahnya semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan daarunnajaat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. sebelumnya, viral screenshot percakapan antara pimpinan yayasan dan robiyah di media sosial."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1947,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1947_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang diterbitkan oleh akun resmi \"polsek_menteng\" pada tanggal 11 Februari 2020. Konten visual menampilkan seorang pria yang sedang berbicara di depan latar belakang logo kepolisian dengan teks \"SUBNIT-3\", sementara teks di sampingnya menginformasikan penangkapan seorang pelaku bernama \"REKAYASA\" terkait video perkelahian di Pelican Cross, Jl. MH Thamrin, Menteng.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 133,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut berbunyi \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\". Di bawah judul, terdapat foto tangkapan layar dari video yang menurut keterangan foto diambil dari Facebook oleh Ahmad Fawzi, yang menampilkan para guru dan anak-anak di dalam sebuah pusat.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 133,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut berbunyi \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\". Di bawah judul, terdapat foto tangkapan layar dari video yang menurut keterangan foto diambil dari Facebook oleh Ahmad Fawzi, yang menampilkan para guru dan anak-anak di dalam sebuah pusat.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 1947,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1947_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial Instagram yang diterbitkan oleh akun resmi \"polsek_menteng\". Postingan tersebut berisi laporan berita mengenai penangkapan seorang individu bernama \"REKAYASA\" atas kasus perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Teks dalam gambar juga menyebutkan nama pejabat kepolisian yang memerintahkan penyelidikan, yaitu AKBP Guntur Muhammad Tariq SIK.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 34,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\" dan memuat foto seorang pria yang terluka parah serta video yang menampilkan adegan penganiayaan. Teks dalam gambar juga mencantumkan nama penulis Jamie W. dan lokasi kejadian di Sarawak.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 133,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan menyertakan foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam sebuah pusat kegiatan anak-anak di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak di sekitar meja dan lantai.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 34,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video yang menampilkan adegan perkelahian di dalam sebuah bangunan.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.2",
+                        "text": "sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 34,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video yang menampilkan adegan perkelahian di dalam sebuah bangunan.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1947,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1947_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Instagram resmi \"polsek_menteng\" yang berisi pengumuman resmi kepolisian. Teks dalam unggahan tersebut merinci penyelidikan terhadap video perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Foto yang ditampilkan menampilkan seorang pria dengan latar belakang logo kepolisian dan teks \"SUBNIT-3\", yang diidentifikasi dalam keterangan sebagai \"REKAYASA\".",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi. terdapat empat orang yang berinisial d, bi, as, dan aw yang dibayar oleh fg dan diminta untuk seolah-olah menyerangnya saat hendak melintasi zebra cross di kawasan mh thamrin. akbp guntur juga menjelaskan terkait dengan motif para pelaku; mereka ingin mengasumsikan bahwa jakarta tidak aman dan rawan terjadi tindak pidana. atas perbuatannya tersebut, fg dan ya terancam dijerat oleh uu ite pasal 28 ayat 1 jo 45 a uu ri no. 19 tahun 2016 tentang perubahan uu no. 11 tahun 2008 dan/atau pasal 14 sub 15 uu ri no. 1 tahun 1946 tentang peraturan hukum pidana. masyarakat dibuat heboh dengan beredarnya video aksi perkelahian yang terjadi di pelican cross di kawasan jalan mh thamrin, menteng, jakarta pusat, yang ternyata adalah sebuah aksi perkelahian rekayasa."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 143,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/143_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web merdeka.com pada tanggal 16 Januari 2018. Judul artikel menyatakan bahwa seorang siswa MI di Palembang meninggal dunia karena radang otak, bukan disebabkan oleh vaksin. Teks tambahan di bawah foto menyebutkan nama korban, Jumiarini (8), yang merupakan siswi kelas dua Madrasah Ibtidaiyah Al Hikmah Palembang.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.4",
+                        "text": "korban dibawa ke puskesmas terdekat dan akhirnya dirujuk ke rumah sakit muhammadiyah palembang karena kondisinya semakin memburuk. saat menjalani perawatan di rumah sakit, kondisi korban sempat membaik, namun kesehatannya menurun hingga meninggal dunia di hari keempat perawatan. jenazahnya dibawa ke rumah duka di jalan panca usaha, lorong parlova, kelurahan 5 ulu, kecamatan seberang ulu i, palembang."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 34,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/34_picture2.png",
+                "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Judul artikel dalam bahasa Inggris menyatakan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\", sementara versi terjemahan bahasa Melayu menyebutkan \"Perampokan Gagal di Sarawak\". Teks tersebut secara spesifik mengidentifikasi lokasi kejadian sebagai Sarawak, bukan Melaka.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 35,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", dan di bawah judul terdapat daftar berita populer lainnya yang membahas topik seperti hukum, sepak bola, dan ekonomi di Indonesia.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: kejadian tersebut terjadi secara tidak sengaja sekitar pukul 06.00 wib di rest area kilometer 97 tol purbaleunyi arah jakarta. rombongan investigasi gabungan wartawan indonesia (gwi) melihat seseorang yang dikawal, mirip mantan ketua dpr ri setya novanto (setnov), yang merupakan terpidana 15 tahun penjara."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 133,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel menyatakan \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\", dan teks keterangan foto menyebutkan kejadian tersebut terjadi di sebuah pusat di Melaka.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 1947,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1947_picture2.png",
+                "image_caption": "Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Instagram resmi \"polsek_menteng\" yang berisi pengumuman resmi kepolisian. Teks dalam unggahan tersebut menyebutkan lokasi kejadian perkelahian yang terjadi di \"Pelican Cross dikawasan Jl. MH Thamrin, Menteng, Jakarta Pusat\" pada tanggal \"11 Februari 2020\". Selain itu, nama-nama akun yang memposting video kejadian tersebut, yaitu \"@mbxyeyen\" dan \"@peduli_jakarta\", serta nama tersangka \"REKAYASA\" juga tercantum secara jelas dalam narasi berita tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.3",
+                        "text": "akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi. terdapat empat orang yang berinisial d, bi, as, dan aw yang dibayar oleh fg dan diminta untuk seolah-olah menyerangnya saat hendak melintasi zebra cross di kawasan mh thamrin. akbp guntur juga menjelaskan terkait dengan motif para pelaku; mereka ingin mengasumsikan bahwa jakarta tidak aman dan rawan terjadi tindak pidana. atas perbuatannya tersebut, fg dan ya terancam dijerat oleh uu ite pasal 28 ayat 1 jo 45 a uu ri no. 19 tahun 2016 tentang perubahan uu no. 11 tahun 2008 dan/atau pasal 14 sub 15 uu ri no. 1 tahun 1946 tentang peraturan hukum pidana. masyarakat dibuat heboh dengan beredarnya video aksi perkelahian yang terjadi di pelican cross di kawasan jalan mh thamrin, menteng, jakarta pusat, yang ternyata adalah sebuah aksi perkelahian rekayasa."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 94,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/94_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"REPUBLIKA.co.id\" pada Selasa, 28 Agustus 2018. Judul utama artikel tersebut menyatakan \"Seorang Ustaz di Cianjur Dianiaya Orang tak Dikenal\", yang secara spesifik mengidentifikasi lokasi kejadian sebagai Cianjur. Gambar ilustrasi di bawah judul menunjukkan siluet seseorang yang sedang ditendang, dan teks di bagian bawah menyebutkan bahwa polisi telah mendatangi lokasi kejadian tersebut.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: kasus penganiayaan menimpa seorang ustaz dan tokoh pesantren di kecamatan warungkondang, kabupaten cianjur, pada senin, 27 agustus. korban diserang oleh dua orang pelaku tidak dikenal ketika akan melaksanakan shalat subuh. ustaz tersebut adalah salman alfarisi, 35 tahun, yang juga pimpinan ponpes al mumin di ciwalen, kecamatan warungkondang, kabupaten cianjur. penyerangan terhadap korban diduga terjadi sekitar pukul 04.40 wib, atau menjelang pelaksanaan shalat subuh. korban, ustaz salman, mendapatkan serangan dengan benda tumpul sehingga mengalami luka pada bagian kepala setelah dipukul oleh kedua pelaku yang menggunakan topeng. ustaz salman terjatuh ke tanah. \"kejadiannya persis ketika saya akan ke masjid untuk shalat subuh,\" terang salman kepada wartawan pada selasa, 28 agustus. lokasi masjid tidak terlalu jauh dari rumahnya, sekitar beberapa meter. salman mengatakan sebelum ke masjid, ia berencana membangunkan para santri untuk shalat subuh."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f608e57f-7f9c-470d-a07b-19b7181dc954",
+            "b995be3b-476e-43f3-945a-3e2508ced3bf",
+            "5ccbadab-cab0-43b8-a241-3cab3bfae4f1"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian.",
+            "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.",
+            "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 133,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "133_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 133,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "133_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "133_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 133
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\n    Instructions:\n    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. \n\n    2. META-CLAIMS & CLARIFICATIONS: \n        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.\n        - DO NOT generate a question asking if the underlying event happened.\n\n    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n\n    4. DO NOT include any dates, months, years, or temporal words in your question.\n\n    5. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n\n    6. Keep the question under 20 words. Write it entirely in Indonesian.\n\n    7. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <date_info>\n    Klaim dibuat sebelum tanggal: 2018-08-15\n\n    </date_info>\n\n\n    Question:",
+            "response": "Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut menyatakan, \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak.\" Di bawah judul, terdapat foto yang dikreditkan sebagai tangkapan layar dari Facebook oleh Ahmad Fawzi, yang menampilkan seorang guru dalam situasi dengan anak-anak di sebuah pusat.\nPotongan Teks Bukti 1:\n[1.1] passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.\n[1.2] dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut menyatakan, \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak.\" Di bawah judul, terdapat foto yang dikreditkan sebagai tangkapan layar dari Facebook oleh Ahmad Fawzi, yang menampilkan seorang guru dalam situasi dengan anak-anak di sebuah pusat.\nPotongan Teks Bukti 2:\n[2.1] passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari halaman Facebook milik pengguna bernama \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan teks panjang. Postingan tersebut, yang diterbitkan 3 jam sebelum tangkapan layar diambil, membahas \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAJ MAZA DAN GURU SDITNYA BERUJUNG ISLAH\". Teks dalam postingan menyebutkan nama-nama individu seperti \"Ust. Fahrudin\", \"Ust. Jono\", dan \"Bpk. Ust Eli Suhaili\", serta merujuk pada insiden viral yang melibatkan \"Ibu Robiatul Adawiyah\" dan \"SDIT Darul Maza\".\nPotongan Teks Bukti 3:\n[3.1] passage: seorang guru di sekolah dasar islam terpadu (sdit) darul maza, jatisari, kecamatan jatiasih, kota bekasi, dipecat melalui pesan grup whatsapp yayasan sekolah tersebut. pemecatan ini menjadi viral setelah diunggah di media sosial facebook. \"semua masalah sudah selesai, tidak ada yang diributkan,\" kata seorang guru di sdit darul maza, tri, kepada wartawan pada jumat, 29 juni. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3 robiyah. tidak ada pemecatan atau apapun itu, istilahnya semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan daarunnajaat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. sebelumnya, viral screenshot percakapan antara pimpinan yayasan dan robiyah di media sosial.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang diterbitkan oleh akun resmi \"polsek_menteng\" pada tanggal 11 Februari 2020. Konten visual menampilkan seorang pria yang sedang berbicara di depan latar belakang logo kepolisian dengan teks \"SUBNIT-3\", sementara teks di sampingnya menginformasikan penangkapan seorang pelaku bernama \"REKAYASA\" terkait video perkelahian di Pelican Cross, Jl. MH Thamrin, Menteng.\nPotongan Teks Bukti 4:\n[4.2] melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi.\n\nAnswer:",
+            "response": "Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut berbunyi \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\". Di bawah judul, terdapat foto tangkapan layar dari video yang menurut keterangan foto diambil dari Facebook oleh Ahmad Fawzi, yang menampilkan para guru dan anak-anak di dalam sebuah pusat.\nPotongan Teks Bukti 1:\n[1.1] passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.\n[1.2] dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel tersebut berbunyi \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\". Di bawah judul, terdapat foto tangkapan layar dari video yang menurut keterangan foto diambil dari Facebook oleh Ahmad Fawzi, yang menampilkan para guru dan anak-anak di dalam sebuah pusat.\nPotongan Teks Bukti 2:\n[2.1] passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan media sosial Instagram yang diterbitkan oleh akun resmi \"polsek_menteng\". Postingan tersebut berisi laporan berita mengenai penangkapan seorang individu bernama \"REKAYASA\" atas kasus perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Teks dalam gambar juga menyebutkan nama pejabat kepolisian yang memerintahkan penyelidikan, yaitu AKBP Guntur Muhammad Tariq SIK.\nPotongan Teks Bukti 3:\n[3.2] melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut berjudul \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\" dan memuat foto seorang pria yang terluka parah serta video yang menampilkan adegan penganiayaan. Teks dalam gambar juga mencantumkan nama penulis Jamie W. dan lokasi kejadian di Sarawak.\nPotongan Teks Bukti 4:\n[4.2] sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya.\n\nAnswer:",
+            "response": "Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan menyertakan foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam sebuah pusat kegiatan anak-anak di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak di sekitar meja dan lantai.\nPotongan Teks Bukti 1:\n[1.1] passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video yang menampilkan adegan perkelahian di dalam sebuah bangunan.\nPotongan Teks Bukti 2:\n[2.2] sang anak kemudian kembali ke toko untuk mengambil kembali ps miliknya, namun pihak toko meminta si anak untuk membayar rp 100.000 untuk biaya administrasi. karena tidak membawa uang, dia kembali ke rumah dan menceritakan kepada sang ayah. menurut danlanud, chalik langsung mendatangi toko untuk menanyakan kepada pemiliknya alasan mereka harus membayar padahal barang tersebut tidak bisa diperbaiki. setelah ditanya, pelda muhammad chalik mengetahui bahwa rp 100.000 tersebut adalah untuk biaya kuitansi dan check-in. tak terima, dia pun langsung protes, kata lengkey. diduga berawal dari kejadian tersebut, pemilik toko yang diketahui bernama jhoni dan petugas jaga parkir bernama jaya (38) langsung menyekap korban ke dalam ruko miliknya sembari memukulinya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Artikel tersebut memuat judul dalam bahasa Melayu \"Pencuri Dengan Parang Dipukuli Menjadi Mess Berdarah Setelah Perampokan Gagal di Sarawak\" dan judul bahasa Inggris \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\". Konten visual mencakup foto seorang pria yang terluka parah dan video yang menampilkan adegan perkelahian di dalam sebuah bangunan.\nPotongan Teks Bukti 3:\n[3.2] akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Instagram resmi \"polsek_menteng\" yang berisi pengumuman resmi kepolisian. Teks dalam unggahan tersebut merinci penyelidikan terhadap video perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Foto yang ditampilkan menampilkan seorang pria dengan latar belakang logo kepolisian dan teks \"SUBNIT-3\", yang diidentifikasi dalam keterangan sebagai \"REKAYASA\".\nPotongan Teks Bukti 4:\n[4.3] akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi. terdapat empat orang yang berinisial d, bi, as, dan aw yang dibayar oleh fg dan diminta untuk seolah-olah menyerangnya saat hendak melintasi zebra cross di kawasan mh thamrin. akbp guntur juga menjelaskan terkait dengan motif para pelaku; mereka ingin mengasumsikan bahwa jakarta tidak aman dan rawan terjadi tindak pidana. atas perbuatannya tersebut, fg dan ya terancam dijerat oleh uu ite pasal 28 ayat 1 jo 45 a uu ri no. 19 tahun 2016 tentang perubahan uu no. 11 tahun 2008 dan/atau pasal 14 sub 15 uu ri no. 1 tahun 1946 tentang peraturan hukum pidana. masyarakat dibuat heboh dengan beredarnya video aksi perkelahian yang terjadi di pelican cross di kawasan jalan mh thamrin, menteng, jakarta pusat, yang ternyata adalah sebuah aksi perkelahian rekayasa.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web merdeka.com pada tanggal 16 Januari 2018. Judul artikel menyatakan bahwa seorang siswa MI di Palembang meninggal dunia karena radang otak, bukan disebabkan oleh vaksin. Teks tambahan di bawah foto menyebutkan nama korban, Jumiarini (8), yang merupakan siswi kelas dua Madrasah Ibtidaiyah Al Hikmah Palembang.\nPotongan Teks Bukti 5:\n[5.4] korban dibawa ke puskesmas terdekat dan akhirnya dirujuk ke rumah sakit muhammadiyah palembang karena kondisinya semakin memburuk. saat menjalani perawatan di rumah sakit, kondisi korban sempat membaik, namun kesehatannya menurun hingga meninggal dunia di hari keempat perawatan. jenazahnya dibawa ke rumah duka di jalan panca usaha, lorong parlova, kelurahan 5 ulu, kecamatan seberang ulu i, palembang.\n\nAnswer:",
+            "response": "Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\nQuestion 3: Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\n\n    Instructions:\n    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.\n    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.\n    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n    6. DO NOT include any dates, months, years, or temporal words in your question.\n    7. Do not use words like \"klaim\" (claim), \"video\", \"foto\", \"sumber\", or \"bukti\". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n    8. Keep the question under 20 words. Write it entirely in Indonesian.\n    9. Write only the question — no preamble, explanation, or commentary.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\nQuestion 3: Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan.\n\n\n    </qa_pairs>\n\n\n    Question:",
+            "response": "Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"WORLD OF BUZZ\" pada tanggal 3 Agustus 2016. Judul artikel dalam bahasa Inggris menyatakan \"Thief With Parang Beaten into a Bloody Mess After a Failed Robbery in Sarawak\", sementara versi terjemahan bahasa Melayu menyebutkan \"Perampokan Gagal di Sarawak\". Teks tersebut secara spesifik mengidentifikasi lokasi kejadian sebagai Sarawak, bukan Melaka.\nPotongan Teks Bukti 1:\n[1.2] akibat penganiayaan itu, chalik terluka di bawah mata dan punggung belakang. chalik juga terluka akibat pukulan stik baseball. sebenarnya, ini permasalahan hanya karena pembayaran biaya rp 50 ribu yang tidak diterima, karena ps anaknya tidak diperbaiki, tapi kenapa harus bayar, ujarnya. lengkey membantah adanya penyerangan ke rental ps tersebut. akibat penganiayaan ini, dia menyebut saat itu anggotanya hendak menjemput chalik yang dipukuli pemilik rental ps dan satpam. mereka tidak tahu bahwa yang dipukul adalah anggota tni au. namun, yang jelas perdamaian sudah dilakukan oleh kedua belah pihak tadi malam. perdamaian saya disaksikan, terang lengkey. pemilik rental playstation dan anggotanya sudah sepakat berdamai, dan pelaku penganiayaan sudah meminta maaf di atas materai. usai peristiwa ini, lengkey meminta anggotanya untuk menjauhi masalah dengan warga sipil. jika ada masalah, dia meminta masyarakat melapor kepadanya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul utama artikel tersebut berbunyi \"KPK klarifikasi foto Setnov tanpa baju tahanan\", dan di bawah judul terdapat daftar berita populer lainnya yang membahas topik seperti hukum, sepak bola, dan ekonomi di Indonesia.\nPotongan Teks Bukti 2:\n[2.1] passage: kejadian tersebut terjadi secara tidak sengaja sekitar pukul 06.00 wib di rest area kilometer 97 tol purbaleunyi arah jakarta. rombongan investigasi gabungan wartawan indonesia (gwi) melihat seseorang yang dikawal, mirip mantan ketua dpr ri setya novanto (setnov), yang merupakan terpidana 15 tahun penjara.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 13 Agustus 2018 pukul 8:44 sore waktu SGT. Judul artikel menyatakan \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\", dan teks keterangan foto menyebutkan kejadian tersebut terjadi di sebuah pusat di Melaka.\nPotongan Teks Bukti 3:\n[3.1] passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini merupakan tangkapan layar unggahan media sosial dari akun Instagram resmi \"polsek_menteng\" yang berisi pengumuman resmi kepolisian. Teks dalam unggahan tersebut menyebutkan lokasi kejadian perkelahian yang terjadi di \"Pelican Cross dikawasan Jl. MH Thamrin, Menteng, Jakarta Pusat\" pada tanggal \"11 Februari 2020\". Selain itu, nama-nama akun yang memposting video kejadian tersebut, yaitu \"@mbxyeyen\" dan \"@peduli_jakarta\", serta nama tersangka \"REKAYASA\" juga tercantum secara jelas dalam narasi berita tersebut.\nPotongan Teks Bukti 4:\n[4.3] akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi. terdapat empat orang yang berinisial d, bi, as, dan aw yang dibayar oleh fg dan diminta untuk seolah-olah menyerangnya saat hendak melintasi zebra cross di kawasan mh thamrin. akbp guntur juga menjelaskan terkait dengan motif para pelaku; mereka ingin mengasumsikan bahwa jakarta tidak aman dan rawan terjadi tindak pidana. atas perbuatannya tersebut, fg dan ya terancam dijerat oleh uu ite pasal 28 ayat 1 jo 45 a uu ri no. 19 tahun 2016 tentang perubahan uu no. 11 tahun 2008 dan/atau pasal 14 sub 15 uu ri no. 1 tahun 1946 tentang peraturan hukum pidana. masyarakat dibuat heboh dengan beredarnya video aksi perkelahian yang terjadi di pelican cross di kawasan jalan mh thamrin, menteng, jakarta pusat, yang ternyata adalah sebuah aksi perkelahian rekayasa.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs web \"REPUBLIKA.co.id\" pada Selasa, 28 Agustus 2018. Judul utama artikel tersebut menyatakan \"Seorang Ustaz di Cianjur Dianiaya Orang tak Dikenal\", yang secara spesifik mengidentifikasi lokasi kejadian sebagai Cianjur. Gambar ilustrasi di bawah judul menunjukkan siluet seseorang yang sedang ditendang, dan teks di bagian bawah menyebutkan bahwa polisi telah mendatangi lokasi kejadian tersebut.\nPotongan Teks Bukti 5:\n[5.1] passage: kasus penganiayaan menimpa seorang ustaz dan tokoh pesantren di kecamatan warungkondang, kabupaten cianjur, pada senin, 27 agustus. korban diserang oleh dua orang pelaku tidak dikenal ketika akan melaksanakan shalat subuh. ustaz tersebut adalah salman alfarisi, 35 tahun, yang juga pimpinan ponpes al mumin di ciwalen, kecamatan warungkondang, kabupaten cianjur. penyerangan terhadap korban diduga terjadi sekitar pukul 04.40 wib, atau menjelang pelaksanaan shalat subuh. korban, ustaz salman, mendapatkan serangan dengan benda tumpul sehingga mengalami luka pada bagian kepala setelah dipukul oleh kedua pelaku yang menggunakan topeng. ustaz salman terjatuh ke tanah. \"kejadiannya persis ketika saya akan ke masjid untuk shalat subuh,\" terang salman kepada wartawan pada selasa, 28 agustus. lokasi masjid tidak terlalu jauh dari rumahnya, sekitar beberapa meter. salman mengatakan sebelum ke masjid, ia berencana membangunkan para santri untuk shalat subuh.\n\nAnswer:",
+            "response": "Ya, lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka. Berdasarkan bukti, insiden penganiayaan terhadap anak-anak oleh dua guru taman kanak-kanak terjadi di sebuah pusat di Cheng, Melaka."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\n\n    Instructions:\n    1. Review the unverified claim and its visual context.\n    2. Read through the history of questions and answers provided in the <qa_pairs> section.\n    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\n    Respond in JSON with a single field matching this exact structure:\n    {\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n    {\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n    <claim>\n    Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n    </claim>\n\n    <visual_context>\n    Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n    </visual_context>\n\n    <qa_pairs>\n    Question 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\nQuestion 3: Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan.\n\nQuestion 4: Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?\nAnswer 4: Ya, lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka. Berdasarkan bukti, insiden penganiayaan terhadap anak-anak oleh dua guru taman kanak-kanak terjadi di sebuah pusat di Cheng, Melaka.\n\n\n    </qa_pairs>\n    ",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-15\n\n\n<claim>\nKlaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang memuat dua cuplikan video CCTV berdurasi pendek, yang menampilkan seorang guru sedang berinteraksi dengan anak-anak di dalam kelas taman kanak-kanak. Unggahan tersebut menggunakan narasi peringatan dengan teks utama \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" dan menyertakan nama \"Krishna Sandjaya\" sebagai sumber kutipan. Konten visual dan teks tersebut secara kolektif menyajikan klaim implisit mengenai perlunya kewaspadaan dalam memilih lembaga pendidikan anak-anak.\n</visual_context>\n\n<evidence>\nQuestion 1: Apakah guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap?\nAnswer 1: Ya, dua guru taman kanak-kanak di Melaka yang terekam menganiaya muridnya telah ditahan oleh pihak kepolisian pada 11 Agustus 2018 untuk penyelidikan. Penahanan ini dilakukan setelah polisi menerima laporan dari pemilik pusat terkait video viral yang diduga menunjukkan pemukulan terhadap anak-anak. Kasus ini kemudian diselidiki berdasarkan pasal 311 undang-undang perlindungan anak.\n\nQuestion 2: Siapa nama dua guru taman kanak-kanak di Melaka yang ditahan atas kasus penganiayaan tersebut?\nAnswer 2: Tidak ada nama yang disebutkan dalam bukti yang tersedia untuk dua guru taman kanak-kanak di Melaka yang ditahan; bukti hanya menyebutkan usia mereka yaitu 21 dan 40 tahun.\n\nQuestion 3: Apakah nama pusat taman kanak-kanak di Melaka tempat kejadian penganiayaan tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, insiden penganiayaan tersebut terjadi di sebuah pusat kegiatan anak-anak di Cheng, Melaka. Namun, nama spesifik pusat taman kanak-kanak tersebut tidak disebutkan dalam teks bukti yang diberikan.\n\nQuestion 4: Apakah lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka?\nAnswer 4: Ya, lokasi kejadian penganiayaan tersebut berada di Cheng, Melaka. Berdasarkan bukti, insiden penganiayaan terhadap anak-anak oleh dua guru taman kanak-kanak terjadi di sebuah pusat di Cheng, Melaka.\n</evidence>\n\n",
+            "response": {
+                "label": "Supported",
+                "explanation": "Bukti secara langsung mengonfirmasi bahwa guru TK di Malaysia yang terekam menganiaya muridnya telah ditangkap pada 11 Agustus 2018, yang sesuai dengan klaim teks meskipun klaim tersebut tidak menyebutkan tanggal spesifik.",
+                "confidence": {
+                    "Supported": 0.9770760033091984,
+                    "Refuted": 0.013206140756236223,
+                    "Not Enough Information": 0.009717855934565317
+                }
+            }
+        }
+    ]
+}

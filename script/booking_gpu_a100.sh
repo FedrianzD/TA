@@ -7,4 +7,4 @@
 #SBATCH --time=72:00:00
 #SBATCH --output=vllm_dual_%j.out
 
-sleep $((84600 * 3))
+sleep $((84600 * 7))
