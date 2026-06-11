@@ -34,7 +34,7 @@ class ImageCacheManager:
             json.dump(cache_dict, f, indent=4, ensure_ascii=False)
         os.replace(temp_file, filepath)
 
-    async def get_cached_claim_caption_async(self, image_path: str, claim_text: str) -> str:
+    async def get_cached_claim_caption_async(self, image_path: str, claim_text: str = None) -> str:
         cache_key = str(image_path)
         
         if self.use_cache:
@@ -51,7 +51,7 @@ class ImageCacheManager:
             
         return caption
 
-    async def get_cached_evidence_caption_async(self, image_path: str, optional_context: str) -> str:
+    async def get_cached_evidence_caption_async(self, image_path: str, optional_context: str = None) -> str:
         context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
         cache_key = f"{image_path}_{context_hash}"
         
