@@ -31,9 +31,13 @@ stance_llm = StanceLLMHandler()
 #     claim_cache_file="data/claim_caption_cache_gemma4_e4b_CORAG.json",
 #     evidence_cache_file="data/evidence_caption_cache_gemma4_e4b_CORAG.json"
 # )
+# cache_manager = ImageCacheManager(
+#     claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
+#     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+# )
 cache_manager = ImageCacheManager(
-    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG.json",
-    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
+    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG_noContext.json",
+    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG_noContext.json"
 )
 
 
@@ -100,7 +104,7 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
             evidence_json["resolved_image_path"] = pic_path
  
             if pic_path:
-                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=question)
+                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context="")
  
                 if caption:
                     section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
@@ -272,7 +276,7 @@ async def predict_veracity(text_claim: str, claim_image_caption: str, corag_step
  
     return await veracity_llm.ainvoke(prompt, row_id=row_id), prompt
 
-async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, DISABLE_EARLY_STOPPING=False):
+async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, DISABLE_EARLY_STOPPING=False, mode="test"):
     # 1. Safely Handle Title and Content
     title = getattr(row, "title", "")
     content = getattr(row, "content", None)
@@ -295,7 +299,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
     claim_visual_section = ""
     
     if claim_image_path:
-        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
+        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path)
         if caption:
             claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
     
@@ -347,7 +351,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
         step["stance_explanation"] = stance_result['parsed'].explanation
         step["stance_confidence"] = turn_stance_confidence
 
-    target_steps = [1, 2, 3, 4, 5]
+    target_steps = [(i+1) for i in range(NO_OF_STEPS)] if mode == "ablation" else [NO_OF_STEPS]
     QA_length_ablation_results = {}
 
     # 7. Step Length Ablation Loop
@@ -459,9 +463,20 @@ async def main():
     
     # --- NEW ABLATION ARGUMENTS ---
     parser.add_argument("--no_of_steps", type=int, default=6, help="Maximum number of QA iterations")
+    parser.add_argument(
+        "--mode", 
+        type=str, 
+        choices=["ablation", "test"], 
+        default="test", 
+        help="Mode to run the script in."
+    )
     args = parser.parse_args()
 
-    NO_OF_STEPS = args.no_of_steps
+    if args.mode == "test":
+        NO_OF_STEPS = 4  # from dev results
+    else:
+        NO_OF_STEPS = args.no_of_steps
+
     DISABLE_EARLY_STOPPING = True
     TOP_K = 5
     BATCH_SIZE = 1
@@ -507,7 +522,7 @@ async def main():
 
         while current_batch and attempts < MAX_RETRIES:
             tasks = [
-                process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content, DISABLE_EARLY_STOPPING)
+                process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content, DISABLE_EARLY_STOPPING, mode=args.mode  )
                 for row in current_batch
             ]
             results = await asyncio.gather(*tasks, return_exceptions=True)
