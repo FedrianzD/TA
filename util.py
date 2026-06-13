@@ -163,7 +163,7 @@ def extract_label_distribution(logprobs: list, valid_labels: list) -> dict:
     return distribution
 
 
-async def generate_image_captions_for_evidence_async(evidence_image_path, optional_context=""):
+async def generate_image_captions_for_evidence_async(evidence_image_path, optional_context=None):
     # Load evidence image as base64
     with open(evidence_image_path, "rb") as f:
         evidence_image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -181,11 +181,10 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
         "1. Identify the medium e.g., news article, official document, social media post and the specific source/platform.\n"
         "2. Highlight specific dates, names, locations, or numrical data points that serve as evidence.\n"
         "3. Important visible text (titles, quotes, numbers, dates — quote them verbatim).\n\n"
-        "**Strict Guidelines:**\n"
+        "Strict Guidelines:\n"
         "- Write the description in Bahasa Indonesia.\n"
         "- Use neutral and factual language.\n"
         "- Do not conclude whether the content is true or false.\n"
-        "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
         "- Do not translate the text found within the image; quote it verbatim."
     )
     if optional_context and str(optional_context).strip().lower() != "nan":
@@ -216,7 +215,7 @@ async def generate_image_captions_for_evidence_async(evidence_image_path, option
     return await vision_handler.ainvoke(messages)
 
 
-async def generate_image_captions_for_claim_async(image_path, optional_context=""):
+async def generate_image_captions_for_claim_async(image_path, optional_context=None):
     # Load image as base64
     with open(image_path, "rb") as f:
         image_data = base64.b64encode(f.read()).decode("utf-8")
@@ -236,10 +235,9 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
         "1. Who or what is the main focus, and what narrative or claim is being presented?\n"
         "2. Describe any provocative text overlays or emotional framing.\n"
         "3. Quote the main headline, caption, or relevant text in the image exactly as written.\n\n"
-        "**Strict Guidelines:**\n"
+        "Strict Guidelines:\n"
         "- Write the description in Bahasa Indonesia.\n"
         "- Remain objective. Describe the claim being made without judging its validity.\n"
-        "- Do not mention the Investigation Context in the output. The description must be based purely on the image, using the context only to focus on relevant details.\n"
         "- Do not translate the text found within the image; quote it verbatim."
     )
     if optional_context and str(optional_context).strip().lower() != "nan":
@@ -270,7 +268,6 @@ async def generate_image_captions_for_claim_async(image_path, optional_context="
 
 def resolve_image_path(path_val, pic_dir):
     """Parse a stringified list picture path and resolve to the actual file."""
-    # Definisikan Base Path Absolut sesuai struktur folder Abang
     BASE_IMAGE_DIR = "/home/fdharma/TA/data/images"
     
     parsed = safe_parse(path_val)
