@@ -1,92 +1,83 @@
 def get_initial_prompt(text_claim, claim_image_caption, date_info=""):
     return f"""You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.
-    Instructions:
-    1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. 
+Instructions:
+1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. 
+2. META-CLAIMS & CLARIFICATIONS: 
+    - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.
+    - DO NOT generate a question asking if the underlying event happened.
+3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
+4. DO NOT include any dates, months, years, or temporal words in your question.
+5. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
+6. Keep the question under 20 words. Write it entirely in Indonesian.
+7. Write only the question — no preamble, explanation, or commentary.
 
-    2. META-CLAIMS & CLARIFICATIONS: 
-        - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.
-        - DO NOT generate a question asking if the underlying event happened.
+<claim>
+{text_claim}
+</claim>
 
-    3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
+<visual_context>
+{claim_image_caption}
+</visual_context>
 
-    4. DO NOT include any dates, months, years, or temporal words in your question.
+<date_info>
+{date_info}
+</date_info>
 
-    5. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
-
-    6. Keep the question under 20 words. Write it entirely in Indonesian.
-
-    7. Write only the question — no preamble, explanation, or commentary.
-
-    <claim>
-    {text_claim}
-    </claim>
-
-    <visual_context>
-    {claim_image_caption}
-    </visual_context>
-
-    <date_info>
-    {date_info}
-    </date_info>
-
-
-    Question:"""
+Question:"""
 
 def get_followup_check_prompt(text_claim, claim_image_caption, qa_pairs):
     return f"""You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.
+Instructions:
+1. Review the unverified claim and its visual context.
+2. Read through the history of questions and answers provided in the <qa_pairs> section.
+3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.
 
-    Instructions:
-    1. Review the unverified claim and its visual context.
-    2. Read through the history of questions and answers provided in the <qa_pairs> section.
-    3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.
+Respond in JSON with a single field matching this exact structure:
+{{"needs_more_info": false}} if the current QA history provides enough information to make a verdict right now.
+{{"needs_more_info": true}} if you are missing vital details and need to ask more follow-up questions.
 
-    Respond in JSON with a single field matching this exact structure:
-    {{"needs_more_info": false}} if the current QA history provides enough information to make a verdict right now.
-    {{"needs_more_info": true}} if you are missing vital details and need to ask more follow-up questions.
+<claim>
+{text_claim}
+</claim>
 
-    <claim>
-    {text_claim}
-    </claim>
+<visual_context>
+{claim_image_caption}
+</visual_context>
 
-    <visual_context>
-    {claim_image_caption}
-    </visual_context>
-
-    <qa_pairs>
-    {qa_pairs}
-    </qa_pairs>
-    """
+<qa_pairs>
+{qa_pairs}
+</qa_pairs>
+"""
 
     
 
 def get_followup_query_prompt(text_claim, claim_image_caption, qa_pairs):
     return f"""You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.
+Instructions:
+1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.
+2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. 
+3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.
+4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.
+5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
+6. DO NOT include any dates, months, years, or temporal words in your question.
+7. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
+8. Keep the question under 20 words. Write it entirely in Indonesian.
+9. Write only the question — no preamble, explanation, or commentary.
 
-    Instructions:
-    1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.
-    2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. 
-    3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.
-    4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.
-    5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
-    6. DO NOT include any dates, months, years, or temporal words in your question.
-    7. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
-    8. Keep the question under 20 words. Write it entirely in Indonesian.
-    9. Write only the question — no preamble, explanation, or commentary.
+<claim>
+{text_claim}
+</claim>
 
-    <claim>
-    {text_claim}
-    </claim>
+<visual_context>
+{claim_image_caption}
+</visual_context>
 
-    <visual_context>
-    {claim_image_caption}
-    </visual_context>
-
-    <qa_pairs>
-    {qa_pairs}
-    </qa_pairs>
+<qa_pairs>
+{qa_pairs}
+</qa_pairs>
 
 
-    Question:"""
+Question:"""
 
 def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_info=""):
     prompt = (
@@ -130,7 +121,8 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_
 
         "Output a JSON object with exactly two keys:\n"
         "- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n"
-        "- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
+        "- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\n"
+        
         f"{date_info}\n\n"
         
         "<claim>\n"
@@ -143,7 +135,7 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_
         
         "<evidence>\n"
         f"{evidences}\n"
-        "</evidence>\n\n"
+        "</evidence>"
         
     )
     return prompt
@@ -205,7 +197,7 @@ def get_stance_prompt(text_claim, claim_image_caption, question, answer, date_in
         "<evidence>\n"
         f"Question: {question}\n"
         f"Answer: {answer}\n"
-        "</evidence>\n\n"
+        "</evidence>"
         
     )
     return prompt
