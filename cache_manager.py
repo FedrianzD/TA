@@ -41,7 +41,7 @@ class ImageCacheManager:
             async with self.claim_lock: 
                 if cache_key in self.claim_cache:
                     return self.claim_cache[cache_key]
-                
+        print(f"[API CALL] Generating Claim Caption for {image_path}...")        
         caption = await generate_image_captions_for_claim_async(image_path, claim_text)
         
         if self.use_cache:
@@ -52,9 +52,8 @@ class ImageCacheManager:
         return caption
 
     async def get_cached_evidence_caption_async(self, image_path: str, optional_context: str = None) -> str:
-        context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
-        cache_key = f"{image_path}_{context_hash}"
-        
+        # context_hash = hashlib.md5(optional_context.encode('utf-8')).hexdigest()
+        cache_key = f"{image_path}"
         if self.use_cache:
             async with self.evidence_lock:
                 if cache_key in self.evidence_cache:

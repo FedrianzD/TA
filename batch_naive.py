@@ -15,8 +15,8 @@ load_dotenv()
 os.environ.pop('SSL_CERT_FILE', None)
 llm = VeracityLLMHandler() 
 cache_manager = ImageCacheManager(
-    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama.json",
-    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama.json"
+    claim_cache_file="data/claim_cache.json",
+    evidence_cache_file="data/evidence_cache.json"
 )
 
 async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: str, scenario: int, top_k: int = 5, row_id=None) -> dict:
@@ -61,7 +61,8 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: 
     for doc in docs:
         original_id = doc.metadata.get("original_id")
         evidence_id = doc.metadata.get("evidence_id")
-        pic_paths = doc.metadata.get("picture2_path", []) 
+        picture2_path = doc.metadata.get("picture2_path", []) 
+        evidence_caption = doc.metadata.get("picture2_caption", None)
 
         # The Composite Key: Group only if both match
         key = (original_id, evidence_id)
@@ -69,7 +70,8 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: 
         if key not in docs_by_key:
             docs_by_key[key] = {
                 "chunks": [],
-                "picture2_paths": pic_paths
+                "picture2_path": picture2_path,
+                "picture2_caption": evidence_caption
             }
         
         # Store both the text and its original chunk_id from metadata
@@ -85,8 +87,9 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: 
     # --- EVIDENCE PROCESSING ---
     for (original_id, evidence_id), data in docs_by_key.items():
         chunks_data = data["chunks"]
-        pic_paths = data["picture2_paths"]
-        
+        picture2_path = data["picture2_path"]
+        evidence_caption = data["picture2_caption"]
+
         # Initialize JSON log for this specific evidence unit
         evidence_json = {
             "evidence_index": evidence_counter,
@@ -100,18 +103,12 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: 
         section_parts = [f"=== BUKTI {evidence_counter} ==="]
 
         # Image Captioning
-        if config.get("ev_cap_context") != "off" and pic_paths:
-            pic_path = resolve_image_path(pic_paths, "picture-2")
-            evidence_json["resolved_image_path"] = pic_path
-            
-            if pic_path:
-                ev_context = text_claim
-                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context=ev_context)
-                
-                if caption:
-                    formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}"
-                    section_parts.append(formatted_caption)
-                    evidence_json["image_caption"] = caption
+        if config.get("use_evidence_cap") and picture2_path:
+            pic_path = resolve_image_path(picture2_path, "picture-2")
+            evidence_json["resolved_image_path"] = pic_path   
+            formatted_caption = f"Deskripsi Visual Gambar Bukti {evidence_counter}: {evidence_caption}"
+            section_parts.append(formatted_caption)
+            evidence_json["image_caption"] = evidence_caption
 
         # Text Chunks
         section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
@@ -135,7 +132,6 @@ async def naive_rag_async(text_claim: str, claim_image_caption: str, date_info: 
         text_claim=text_claim,
         claim_image_caption=claim_image_caption,
         evidences=evidence_combined,
-        raw_evidences=None,
         date_info=date_info,
     )
 
@@ -164,12 +160,12 @@ async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=
     if is_content and pd.notna(content):
         content_str = str(content).strip()
         if content_str and content_str.lower() != "nan":
-            text_claim += f"\n\nKonten Klaim: {content_str}"
+            text_claim += f"\nKonten Klaim: {content_str}"
     
     # Robust date handling
     raw_date = getattr(row, "date", None)
     if pd.notna(raw_date) and str(raw_date).strip() and str(raw_date).lower() != "nan":
-        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}\n"
+        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}"
     else:
         date_info = ""
 
@@ -177,8 +173,8 @@ async def process_row_async(row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content=
 
     claim_visual_section = ""
     if config["use_claim_cap"] and claim_image_path:
-        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path, text_claim)
-        claim_visual_section = f"Deskripsi Visual Klaim: {caption}\n"
+        caption = await cache_manager.get_cached_claim_caption_async(claim_image_path)
+        claim_visual_section = f"Deskripsi Visual Klaim: {caption}"
 
     out = await naive_rag_async(text_claim, claim_visual_section, date_info, scenario_num, TOP_K, row_id=str(row.id))
     gold_evidence = vector_store.get(where={"original_id": int(row.id)})
@@ -225,11 +221,11 @@ async def main():
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
     args = parser.parse_args()
 
-    SCENARIOS = [1, 2, 3, 4, 5]
+    SCENARIOS = [1, 2, 3]
     INPUT_CSV = args.data
     TOP_K = 5
     LIMIT = None 
-    BATCH_SIZE = 4
+    BATCH_SIZE = 1
     MAX_RETRIES = 3
 
     # 2. Update Folder Structure

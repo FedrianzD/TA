@@ -36,8 +36,8 @@ stance_llm = StanceLLMHandler()
 #     evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG.json"
 # )
 cache_manager = ImageCacheManager(
-    claim_cache_file="data/claim_caption_cache_Qwen3.5-35B_Ollama_CORAG_noContext.json",
-    evidence_cache_file="data/evidence_caption_cache_Qwen3.5-35B_Ollama_CORAG_noContext.json"
+    claim_cache_file="data/claim_cache.json",
+    evidence_cache_file="data/evidence_cache.json"
 )
 
 
@@ -64,13 +64,15 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
         original_id = doc.metadata.get("original_id")
         evidence_id = doc.metadata.get("evidence_id")
         chunk_id = doc.metadata.get("chunk_id")
-        pic_paths = doc.metadata.get("picture2_path", [])
+        picture2_path = doc.metadata.get("picture2_path", [])
+        evidence_caption = doc.metadata.get("picture2_caption", "")
  
         key = (original_id, evidence_id)
         if key not in docs_by_key:
             docs_by_key[key] = {
                 "chunks": [],
-                "picture2_path": pic_paths
+                "picture2_path": picture2_path,
+                "picture2_caption": evidence_caption
             }
         
         docs_by_key[key]["chunks"].append({
@@ -85,7 +87,8 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
  
     for (original_id, evidence_id), data in docs_by_key.items():
         chunks = data["chunks"]
-        pic_paths = data["picture2_path"]
+        picture2_path = data["picture2_path"]
+        picture2_caption = data["picture2_caption"]
 
         # Inisialisasi Log JSON untuk debugging
         evidence_json = {
@@ -99,16 +102,11 @@ async def VectorQA(question: str, top_k: int = 5) -> tuple:
  
         section_parts = [f"=== BUKTI {evidence_counter} ==="]
         # Evidence image captioning
-        if pic_paths:
-            pic_path = resolve_image_path(pic_paths, "picture-2")
+        if picture2_path:
+            pic_path = resolve_image_path(picture2_path, "picture-2")
             evidence_json["resolved_image_path"] = pic_path
- 
-            if pic_path:
-                caption = await cache_manager.get_cached_evidence_caption_async(image_path=pic_path, optional_context="")
- 
-                if caption:
-                    section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {caption}")
-                    evidence_json["image_caption"] = caption
+            section_parts.append(f"Deskripsi Visual Gambar Bukti {evidence_counter}: {picture2_caption}")
+            evidence_json["image_caption"] = picture2_caption
  
         # Text chunks
         section_parts.append(f"Potongan Teks Bukti {evidence_counter}:")
@@ -284,13 +282,13 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
     text_claim = f"Klaim Teks: {title}"
     if is_content and pd.notna(content):
         content_str = str(content).strip()
-        if content_str and content_str.lower() != "nan":
-            text_claim += f"\n\nKonten Klaim: {content_str}"
+        if content_str:
+            text_claim += f"\nKonten Klaim: {content_str}"
             
     # 2. Safely Handle Date
     raw_date = getattr(row, "date", None)
     if pd.notna(raw_date) and str(raw_date).strip() and str(raw_date).lower() != "nan":
-        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}\n"
+        date_info = f"Klaim dibuat sebelum tanggal: {str(raw_date).strip()}"
     else:
         date_info = ""
 
@@ -301,7 +299,7 @@ async def process_row(row, TOP_K, NO_OF_STEPS, ARTIFACTS_DIR, is_content=False, 
     if claim_image_path:
         caption = await cache_manager.get_cached_claim_caption_async(claim_image_path)
         if caption:
-            claim_visual_section = f"\nDeskripsi Visual Klaim: {caption}"
+            claim_visual_section = f"Deskripsi Visual Klaim: {caption}"
     
     # 4. Fetch Gold Evidence safely using int casting
     gold_evidence = vector_store.get(
@@ -462,7 +460,7 @@ async def main():
     parser.add_argument("--data", type=str, required=True, help="Path to the input CSV file")
     
     # --- NEW ABLATION ARGUMENTS ---
-    parser.add_argument("--no_of_steps", type=int, default=6, help="Maximum number of QA iterations")
+    parser.add_argument("--no_of_steps", type=int, default=5, help="Maximum number of QA iterations")
     parser.add_argument(
         "--mode", 
         type=str, 
