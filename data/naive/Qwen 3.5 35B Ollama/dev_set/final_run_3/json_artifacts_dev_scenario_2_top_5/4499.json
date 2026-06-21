@@ -1,0 +1,177 @@
+{
+    "id": 4499,
+    "date": "2023-02-14",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ahok berhasil ditangkap dan dijebloskan ke penjara.\nKonten Klaim: tepat malam ini, ahok berhasil ditangkap dan dijebloskan ke penjara.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berinteraksi dengan kerumunan anak-anak dan orang dewasa, dengan teks besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian wajah subjek. Di pojok kanan atas terdapat logo bulat berwarna kuning dan biru dengan tulisan \"TURN BACK HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa gambar ini digunakan sebagai bukti dalam konteks verifikasi informasi. Di bagian bawah layar, terdapat teks berita yang berbunyi: \"TEPAT MALAM INI AHOK BERHASIL DI BEKUK DAN DI JEBSLOKAN\".",
+    "explanation": "Bukti 1 secara eksplisit menyatakan bahwa klaim bahwa Basuki Tjahaja Purnama (Ahok) dijebloskan ke penjara karena proyek sodetan Ciliwung adalah tidak benar, dan menegaskan bahwa narasi tersebut hanya berisi berita kunjungan Presiden Joko Widodo ke lokasi proyek, bukan penangkapan Ahok.",
+    "retrieved_original_ids": [
+        356,
+        837,
+        715,
+        1872,
+        4499
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4499,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4499_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 837,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/837_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar tiga panel yang menampilkan postingan media sosial dari platform Facebook dan situs e-commerce Tokopedia. Panel kiri menampilkan produk \"Jual Ahok Action Figure 1/6 THE GOVERNOR\" dengan harga Rp 3.450.000. Panel tengah dan kanan menampilkan postingan Facebook dari pengguna bernama Zen Assegaf dan Martin Kho yang memposting gambar patung yang sama dengan teks \"AHOK Sang Saka Merah Putih Patung Ahok di museum Ililin Madame Tussauds Hongkong\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: kamis, 24 januari 2019, basuki tjahaja purnama alias ahok tuntas menjalani masa tahanan di mako brimob kelapa dua. pada mei 2017, ahok divonis bersalah karena melakukan penodaan agama. media sosial riuh dengan berbagai tagar dan postingan mengenai rencana ahok selanjutnya dalam menjalani hidup dan urusan kehidupan pribadi lainnya. namun, tidak semua informasi yang beredar adalah benar. kali ini, kita cek salah satu postingan di media sosial. akun zen assegaf mengunggah foto berjudul \"ahok sang saka merah putih\". dalam narasinya, dia menyebutkan bahwa itu adalah foto patung ahok di museum lilin madame tussauds hong kong. kami ingin mendengar saran dan komentar anda terkait podcast yang baru saja anda simak melalui surel ke podcast@kbrprime.id."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 356,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/356_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari dua halaman web yang berbeda yang ditampilkan secara berdampingan: sebuah postingan Facebook dari pengguna bernama \"Anung Nur Rachmi\" dan halaman hasil pencarian gambar di Getty Images. Postingan Facebook tersebut berisi artikel berjudul \"The Last Wish From A Death Row Inmate\" dan telah mendapatkan 232 komentar serta 52 komentar balasan. Halaman Getty Images menampilkan hasil pencarian untuk \"Jeremy Meeks Court Appearance\" dan menampilkan beberapa foto seorang pria berkulit gelap mengenakan pakaian tahanan oranye di dalam ruang sidang.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "\"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 715,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/715_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "168c1bba-a581-46a6-b3c1-c45c54136469",
+            "ff5fcd61-9702-4764-b9a0-10afd0beb2a8",
+            "a0ee6db7-f0bc-4bb7-b1a6-142e931dd3ce",
+            "2d75e23a-a9e8-430e-8327-b353046b2781",
+            "2bb8c597-89d3-4e94-9b4e-68d569307996",
+            "59152b35-c6e5-4fdb-97b4-01718c28cb46",
+            "0b04552e-28a9-445f-b037-1eb062514b06"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jakarta, 24 januari 2023 - presiden ri joko widodo (jokowi) meninjau langsung progres pembangunan sodetan kali ciliwung ke kanal banjir timur (kbt) jakarta pada selasa, 24 januari. tiba di area inlet sekitar pukul 09.10 wib, presiden langsung melihat pemaparan proyek sodetan tersebut. sodetan kali ciliwung merupakan satu kesatuan dengan bendungan ciawi, bendungan sukamahi, serta sistem kanal banjir lainnya. pembangunan sodetan ini merupakan bagian dari upaya menyeluruh pemerintah untuk mengendalikan banjir di wilayah dki jakarta. menurut presiden jokowi, penanganan banjir di jakarta harus dilakukan secara menyeluruh dari hulu ke hilir. di hulu, pemerintah membangun bendungan ciawi dan bendungan sukamahi, sementara di hilir, pemerintah tengah menyelesaikan sodetan kali ciliwung ke kanal banjir timur. \"sebentar lagi akan selesai, ini mungkin april, insya allah sudah selesai,\" ujar presiden.",
+            "\"sebentar lagi akan selesai, ini mungkin april, insya allah sudah selesai,\" ujar presiden. ia pun optimis proyek yang sempat terhenti selama enam tahun tersebut akan rampung tepat waktu. menurutnya, masalah pembebasan lahan yang membuat proyek sodetan kali ciliwung terhenti sudah diselesaikan oleh pemerintah provinsi dki jakarta. \"kemarin, 15 bulan telah dibebaskan lahan di sini sehingga bisa dimulai lagi pengeborannya,\" ungkap presiden. presiden juga meyakini pembangunan sodetan kali ciliwung tersebut akan sangat membantu mengurangi debit banjir di jakarta. berdasarkan data yang diterima, sodetan kali ciliwung akan mengurangi hingga 33 meter kubik per detik pada saat status banjir siaga empat, sedangkan pada saat status banjir siaga satu, sodetan ini dapat mengurangi hingga 63 meter kubik per detik.",
+            "tidak hanya sodetan, presiden menyebut penanganan banjir di jakarta juga harus diikuti dengan proyek lainnya yang dapat membantu penanggulangan banjir, mulai dari penyiapan pompa air hingga normalisasi sungai-sungai di jakarta. \"urusan pompa yang ada di sungai-sungai dan juga urusan normalisasi ciliwung, normalisasi 12 sungai yang ada, mookervart, kali pesanggrahan, kali angke, kali cipinang, dan lainnya juga harus dinormalisasi. kalau kita ingin jakarta tidak banjir,\" ucap presiden. \"sebenarnya ini proyek lanjutan yang dulu pernah berjalan dari 2013 sampai dengan 2016, kemudian berhenti karena masalah pembebasan lahan,\" ujar manajer proyek sodetan kali ciliwung ke kanal banjir timur (kbt), farida maharani. menurut farida, saat ini progres pembangunan sodetan tersebut sudah mencapai 77 persen. presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023.",
+            "presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023. presiden jokowi melakukan peninjauan di tiga titik, yakni inlet kali ciliwung di jalan otista, titik pertemuan arriving shaft di jalan otista iii, dan titik outlet di kanal banjir timur (kbt). total panjang terowongan sodetan kali ciliwung menuju kbt ini mencapai 12 kilometer, dan saat ditinjau tengah dilakukan pengerjaan dari inlet menuju arriving shaft sepanjang 590 meter. \"pengerjaan dari inlet ke arriving shaft itu 590 meter dan ini termasuk yang terpanjang di dunia,\" lanjut farida. sodetan kali ciliwung memiliki dua terowongan dengan diameter masing-masing 3,5 meter. kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu.",
+            "kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu. dalam kesempatan terpisah, pj gubernur dki jakarta heru budi hartono mengatakan bahwa penanganan banjir di jakarta akan dilakukan secara menyeluruh, termasuk normalisasi sungai lainnya. \"semua akan dilakukan secara bertahap dengan mempertimbangkan kajian dari berbagai aspek. kita bertahap, kalau kali angke kan sudah beberapa tahun yang lalu, sekitar 2007 sampai 2010 sudah dinormalisasi. berikutnya tinggal sekarang normalisasi kali ciliwung, tentunya bertahap, ya tidak sekaligus,\" jelas heru. turut mendampingi presiden jokowi saat meninjau proyek sodetan kali ciliwung tersebut adalah menteri pekerjaan umum dan perumahan rakyat (pupr) basuki hadimuljono, pj gubernur dki jakarta heru budi hartono, dan wali kota jakarta timur muhammad anwar.",
+            "passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023.",
+            "hingga saat ini, tidak ada pengumuman resmi terkait penangkapan ahok karena proyek sodetan kali ciliwung. kesimpulan: video yang mengklaim ahok ditangkap dan dipenjara karena proyek sodetan kali ciliwung adalah tidak benar. jangan mudah percaya dan cek setiap informasi yang kalian dapatkan. pastikan itu berasal dari sumber terpercaya sehingga bisa dipertanggungjawabkan kebenarannya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "original_id": 4499,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ]
+            },
+            {
+                "original_id": 4499,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 4499
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 4499,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "original_id": 4499,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "chunk_id": 5
+            },
+            {
+                "original_id": 4499,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "evidence_id": 2,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 4499,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "picture2_path": [
+                    "4499_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2023-02-14\n\n<claim>\nKlaim Teks: ahok berhasil ditangkap dan dijebloskan ke penjara.\nKonten Klaim: tepat malam ini, ahok berhasil ditangkap dan dijebloskan ke penjara.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berinteraksi dengan kerumunan anak-anak dan orang dewasa, dengan teks besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian wajah subjek. Di pojok kanan atas terdapat logo bulat berwarna kuning dan biru dengan tulisan \"TURN BACK HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa gambar ini digunakan sebagai bukti dalam konteks verifikasi informasi. Di bagian bawah layar, terdapat teks berita yang berbunyi: \"TEPAT MALAM INI AHOK BERHASIL DI BEKUK DAN DI JEBSLOKAN\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.\nPotongan Teks Bukti 1:\n[1.1] passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar tiga panel yang menampilkan postingan media sosial dari platform Facebook dan situs e-commerce Tokopedia. Panel kiri menampilkan produk \"Jual Ahok Action Figure 1/6 THE GOVERNOR\" dengan harga Rp 3.450.000. Panel tengah dan kanan menampilkan postingan Facebook dari pengguna bernama Zen Assegaf dan Martin Kho yang memposting gambar patung yang sama dengan teks \"AHOK Sang Saka Merah Putih Patung Ahok di museum Ililin Madame Tussauds Hongkong\".\nPotongan Teks Bukti 2:\n[2.1] passage: kamis, 24 januari 2019, basuki tjahaja purnama alias ahok tuntas menjalani masa tahanan di mako brimob kelapa dua. pada mei 2017, ahok divonis bersalah karena melakukan penodaan agama. media sosial riuh dengan berbagai tagar dan postingan mengenai rencana ahok selanjutnya dalam menjalani hidup dan urusan kehidupan pribadi lainnya. namun, tidak semua informasi yang beredar adalah benar. kali ini, kita cek salah satu postingan di media sosial. akun zen assegaf mengunggah foto berjudul \"ahok sang saka merah putih\". dalam narasinya, dia menyebutkan bahwa itu adalah foto patung ahok di museum lilin madame tussauds hong kong. kami ingin mendengar saran dan komentar anda terkait podcast yang baru saja anda simak melalui surel ke podcast@kbrprime.id.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari dua halaman web yang berbeda yang ditampilkan secara berdampingan: sebuah postingan Facebook dari pengguna bernama \"Anung Nur Rachmi\" dan halaman hasil pencarian gambar di Getty Images. Postingan Facebook tersebut berisi artikel berjudul \"The Last Wish From A Death Row Inmate\" dan telah mendapatkan 232 komentar serta 52 komentar balasan. Halaman Getty Images menampilkan hasil pencarian untuk \"Jeremy Meeks Court Appearance\" dan menampilkan beberapa foto seorang pria berkulit gelap mengenakan pakaian tahanan oranye di dalam ruang sidang.\nPotongan Teks Bukti 3:\n[3.2] \"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 5:\n[5.2] gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games.\n</evidence>"
+}

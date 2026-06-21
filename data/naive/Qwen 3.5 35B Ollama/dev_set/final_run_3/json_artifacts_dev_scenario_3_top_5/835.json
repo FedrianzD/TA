@@ -1,0 +1,156 @@
+{
+    "id": 835,
+    "date": "2019-01-24",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: tulisan lafadz allah di tisu toilet.\nKonten Klaim: baru-baru ini, saya membeli tisu toilet dari marks & spencer. ketika saya membuka salah satunya, saya menemukan nama allah di atasnya. jadi, tolong saudaraku, jangan beli tisu toilet khusus ini atau coba boikot marks & spencer karena setiap tisu toilet memiliki nama allah di atasnya.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari antarmuka aplikasi pesan instan yang menampilkan sebuah video yang telah diteruskan (\"Forwarded\"). Fokus utama dari klaim visual ini adalah rekaman video berdurasi 36 detik yang menampilkan sebuah gulungan tisu toilet putih di atas permukaan merah. Tidak ada teks provokatif atau bingkai emosional tambahan yang terlihat di luar label status \"Forwarded\" dan antarmuka pengguna standar.",
+    "explanation": "Bukti 1 secara langsung mengonfirmasi bahwa klaim viral mengenai tisu toilet Marks & Spencer yang memuat tulisan 'Allah' memang pernah beredar dan didokumentasikan dalam artikel berita, meskipun Marks & Spencer membantahnya sebagai pareidolia dari pola daun lidah buaya.",
+    "retrieved_original_ids": [
+        672,
+        835,
+        1820,
+        1862
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 835,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/835_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: muslim mengajak orang untuk memboikot tisu toilet marks & spencer karena diduga terdapat emboss dengan kata arab untuk tuhan. dalam video yang diambil oleh seorang pria yang tidak dikenal, tisu toilet tiga lapis aloe vera tersebut menunjukkan indentasi yang dimaksud. pria tersebut meminta saudaranya untuk tidak membeli tisu seharga 250 poundsterling ini dengan alasan bahwa setiap tisu toilet memuat nama allah. namun, marks & spencer telah membantah klaim tersebut dan menjelaskan di twitter bahwa pola tersebut merupakan citra daun aloe vera. video yang viral ini menunjukkan satu gulungan tisu yang diambil dari kemasan dan diletakkan di atap mobil. pria dalam video menyatakan bahwa saat membeli tisu toilet dari marks & spencer, ia menemukan nama allah. ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah. menurutnya, video ini menarik perhatian di media sosial dengan banyak yang mendukung klaim tersebut. beberapa komentar di media sosial meminta boikot terhadap marks & spencer dan menyatakan kekecewaan terhadap merek tersebut. di facebook, samira akhtar membagikan video tersebut dan menyatakan bahwa ini sangat menjijikkan dan telah menimbulkan rasa kecewa bagi banyak orang, serta mendorong orang lain untuk memboikot produk marks & spencer. sebuah petisi yang meminta toko tersebut mengganti pola telah mengumpulkan lebih dari 1.000 tanda tangan. musa ahmed, yang membuat petisi di change.org, mengklaim bahwa tisu toilet ini secara sengaja menghina agama mereka. namun, beberapa orang juga menunjukkan dukungan untuk marks & spencer dan berpendapat bahwa persepsi tentang pola ini mungkin hanya halusinasi visual atau pareidolia."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1862,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1862_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"The Dallas Morning News\" di bawah kategori \"Arts & Entertainment\". Judul artikel yang terlihat adalah \"Awkward: Texas mayor forgets to turn off his mic during bathroom break\". Di bawah judul, terdapat gambar tanda \"RESTROOMS\" dengan teks \"SCREENSHOT BY\" dan logo \"TURN 2021 HOAX\" yang ditumpuk di atasnya.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 21 maret 2020, muhammad khairil. video yang tersebar melalui whatsapp merupakan video lama dari tahun 2015. sosok dalam video tersebut bukan donald trump, melainkan wali kota texas, dale ross. konten ini termasuk dalam kategori konteks yang salah (false context), yaitu konten yang menyajikan narasi yang keliru. narasi yang beredar melalui whatsapp menyebutkan bahwa donald trump meninggalkan ruang rapat untuk buang hajat ke toilet, tetapi mikrofon yang dipakai lupa dimatikan sehingga suara kentutnya terdengar di speaker ruangan rapat. penjelasan tersebut merujuk pada video seseorang yang tengah memimpin rapat lalu meninggalkan ruangan untuk ke toilet tanpa mematikan mikrofonnya. melalui hasil penelusuran, diketahui bahwa sosok dalam video yang lupa mematikan mikrofon bukanlah donald trump, melainkan wali kota texas, dale ross. kejadian dalam video itu bukanlah baru terjadi saat ini; kejadian tersebut berlangsung pada tahun 2015."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1820,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1820_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com. foto tersebut identik, hanya saja di situs freeart.com foto tersebut berwarna, sedangkan yang diposting oleh akun facebook ayumuchan adalah hitam putih. dalam keterangan foto di situs freeart.com, ditulis bahwa ilustrasi ini adalah konsep penularan virus dan bakteri ketika orang berjabat tangan, dan tidak disebutkan secara spesifik bahwa foto tersebut adalah ilustrasi penyebaran virus covid-19. dilansir dari tempo.co, national institute of allergy and infectious diseases (niaid) yang berada di bawah naungan kementerian kesehatan amerika serikat merilis hasil foto mikroskopis wujud virus corona sars-cov-2. ciri khas pada wujud virus corona adalah duri-duri yang mengelilingi permukaan luarnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 672,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/672_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 08 Maret 2019 pukul 11:33 WIB. Artikel tersebut berjudul \"SMS Penipuan Mengatasnamakan Lazada Bikin Heboh, Ini Penjelasannya\" dan ditulis oleh Andina Librianty. Di bagian kanan halaman, terdapat daftar topik populer yang mencakup hashtag seperti #BCLXRESORTSWORLDSENTOSA dan #SMARTPHONE 2018.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: lazada indonesia menegaskan bahwa mereka selalu mengumumkan konten atau kuis apa pun melalui akun resmi perusahaan dan media terpercaya. pada 8 maret 2019, beredar sms penipuan yang mengatasnamakan lazada. dalam sms yang diterima sejumlah masyarakat, disebutkan bahwa penerima pesan mendapatkan hadiah jutaan rupiah dari pt lazada. pesan tersebut menyatakan, \"pelangan yth, selamat! anda terpilih sebagai pemenang undian promo dari pt lazada. hadiah ke-3 rp 175 juta.\" terkait dengan sms penipuan itu, lazada indonesia menegaskan bahwa mereka selalu mengumumkan konten atau kuis melalui akun resmi perusahaan dan media terpercaya. oleh karena itu, perusahaan mengimbau masyarakat untuk tidak terkecoh dengan segala penipuan yang mengatasnamakan lazada. akun resmi milik layanan e-commerce tersebut adalah lazada indonesia di facebook, twitter, instagram, youtube, dan line dengan nomor lazada 3236775."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "a422cf79-595a-426c-adbe-34ac9e37be72",
+            "054db9c2-3abc-4d75-a744-d353be467ff4",
+            "cef055be-f202-4a4d-a3e7-9fd83f82e374",
+            "6af2cd4f-e2bf-434d-9924-e6801a5c9a2b",
+            "f573ce8f-63a6-4e0c-9152-61845ebce1c8",
+            "f659eb62-fde3-4584-9995-bb0c7d105c9b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: lebih cepat paham rangkuman informasi berbasis ai ketika kamu melihat langit dan kemudian terlintas sebuah bentuk awan yang menyerupai wajah. setelah beberapa saat, hal ini sepertinya terjadi pada setiap orang. namun, tahukah kamu bahwa hal itu adalah pertanda bahwa kamu mengalami gangguan? itu akan benar terjadi jika kamu bisa melihat sebentuk wajah saat menatap ke ruang kosong atau beberapa benda lain. maka, kamu mungkin menderita kelainan psikologis yang dikenal dengan nama pareidolia. apa itu pareidolia? berdasarkan ilmu psikologis, pareidolia adalah fenomena di mana pikiran merespons stimulus dengan memahami pola yang tidak dikenal dan tidak ada dalam skenario sebenarnya. hampir semua orang mengalami pareidolia, namun kebanyakan orang belum pernah mendengarnya. jadi, coba periksa gambar di bawah ini dan pahami keseriusan kondisimu.",
+            "hampir semua orang mengalami pareidolia, namun kebanyakan orang belum pernah mendengarnya. jadi, coba periksa gambar di bawah ini dan pahami keseriusan kondisimu. pareidolia juga dikenal sebagai fenomena psikologis di mana para peneliti mengklaim bahwa pikiran merespons stimulus dengan memahami pola yang tidak dikenal yang sebenarnya tidak ada. ini bisa juga dikatakan sebagai persepsi imajiner tentang suatu pola atau makna di mana sebenarnya itu tidak ada. jika kamu menemukan sebentuk wajah di batang pohon, tekstur tembok, atau di tempat-tempat lainnya, maka kamu harus khawatir. mengapa harus khawatir? pasalnya, orang-orang yang dapat melihat sebentuk wajah dalam berbagai kesempatan, berbagai hal, dan berbagai ruang diyakini memiliki tingkat kecerdasan jauh lebih tinggi dibandingkan dengan orang yang tidak dapat melihatnya. akan tetapi, kamu tidak perlu takut karena kondisi ini tidak berbahaya bagi siapa pun.",
+            "akan tetapi, kamu tidak perlu takut karena kondisi ini tidak berbahaya bagi siapa pun. namun, jika seseorang selalu melihat sebentuk wajah yang mengerikan atau menakutkan di tiap kesempatan, bisa jadi orang itu sedang menghadapi berbagai masalah yang menekan jiwanya. terkadang, ini bisa disebabkan oleh kecemasan berlebih. para peneliti mengungkapkan bahwa ini merupakan hasil dari kerja otak. pareidolia terjadi karena salah satu area otak yang disebut area wajah fusiform kanan, yang memang bekerja mengolah wajah, akan teraktivasi saat orang melihat pola wajah dalam kondisi acak. uniknya, pareidolia lebih banyak dialami oleh wanita. alasan secara pasti belum diketahui, tetapi besar kemungkinan wanita secara fisik lebih lemah dibandingkan pria, dan ini bisa menjadi alasan mengapa mereka lebih sensitif terhadap rangsangan bermakna di dalam suasana yang acak. mungkin wanita akan lebih dulu mendeteksi predator saat mereka di hutan ketimbang pria. menarik, bukan?",
+            "passage: muslim mengajak orang untuk memboikot tisu toilet marks & spencer karena diduga terdapat emboss dengan kata arab untuk tuhan. dalam video yang diambil oleh seorang pria yang tidak dikenal, tisu toilet tiga lapis aloe vera tersebut menunjukkan indentasi yang dimaksud. pria tersebut meminta saudaranya untuk tidak membeli tisu seharga 250 poundsterling ini dengan alasan bahwa setiap tisu toilet memuat nama allah. namun, marks & spencer telah membantah klaim tersebut dan menjelaskan di twitter bahwa pola tersebut merupakan citra daun aloe vera. video yang viral ini menunjukkan satu gulungan tisu yang diambil dari kemasan dan diletakkan di atap mobil. pria dalam video menyatakan bahwa saat membeli tisu toilet dari marks & spencer, ia menemukan nama allah. ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah.",
+            "ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah. menurutnya, video ini menarik perhatian di media sosial dengan banyak yang mendukung klaim tersebut. beberapa komentar di media sosial meminta boikot terhadap marks & spencer dan menyatakan kekecewaan terhadap merek tersebut. di facebook, samira akhtar membagikan video tersebut dan menyatakan bahwa ini sangat menjijikkan dan telah menimbulkan rasa kecewa bagi banyak orang, serta mendorong orang lain untuk memboikot produk marks & spencer. sebuah petisi yang meminta toko tersebut mengganti pola telah mengumpulkan lebih dari 1.000 tanda tangan. musa ahmed, yang membuat petisi di change.org, mengklaim bahwa tisu toilet ini secara sengaja menghina agama mereka. namun, beberapa orang juga menunjukkan dukungan untuk marks & spencer dan berpendapat bahwa persepsi tentang pola ini mungkin hanya halusinasi visual atau pareidolia.",
+            "namun, beberapa orang juga menunjukkan dukungan untuk marks & spencer dan berpendapat bahwa persepsi tentang pola ini mungkin hanya halusinasi visual atau pareidolia. marks & spencer menanggapi situasi ini dengan menyatakan bahwa mereka telah melakukan penyelidikan dan memastikan dengan pemasok mereka bahwa motif pada tisu tersebut adalah citra daun aloe vera, dan mereka telah menjual produk tersebut selama lebih dari lima tahun."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "835_picture2.png"
+                ],
+                "original_id": 835,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis.",
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 835,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "835_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "835_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 835,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis."
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 835,
+                "picture2_path": [
+                    "835_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis."
+            },
+            {
+                "picture2_path": [
+                    "835_picture2.png"
+                ],
+                "original_id": 835,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis.",
+                "chunk_id": 2,
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "835_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 835,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-01-24\n\n<claim>\nKlaim Teks: tulisan lafadz allah di tisu toilet.\nKonten Klaim: baru-baru ini, saya membeli tisu toilet dari marks & spencer. ketika saya membuka salah satunya, saya menemukan nama allah di atasnya. jadi, tolong saudaraku, jangan beli tisu toilet khusus ini atau coba boikot marks & spencer karena setiap tisu toilet memiliki nama allah di atasnya.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari antarmuka aplikasi pesan instan yang menampilkan sebuah video yang telah diteruskan (\"Forwarded\"). Fokus utama dari klaim visual ini adalah rekaman video berdurasi 36 detik yang menampilkan sebuah gulungan tisu toilet putih di atas permukaan merah. Tidak ada teks provokatif atau bingkai emosional tambahan yang terlihat di luar label status \"Forwarded\" dan antarmuka pengguna standar.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar yang menampilkan tiga panel, termasuk halaman Google Translate yang menerjemahkan artikel dari situs Metro.co.uk dan halaman artikel asli dari Merdeka.com. Artikel tersebut berjudul \"Lihat penampakan wajah di gambar ini? Awas gangguan psikologis!\" yang dipublikasikan pada 11 Agustus 2017 oleh Yoga Tri Priyanto. Teks dalam gambar menjelaskan fenomena pareidolia, di mana seseorang melihat wajah pada objek seperti awan, dan menyebutkan bahwa hal ini dikategorikan sebagai gangguan psikologis.\nPotongan Teks Bukti 1:\n[1.1] passage: muslim mengajak orang untuk memboikot tisu toilet marks & spencer karena diduga terdapat emboss dengan kata arab untuk tuhan. dalam video yang diambil oleh seorang pria yang tidak dikenal, tisu toilet tiga lapis aloe vera tersebut menunjukkan indentasi yang dimaksud. pria tersebut meminta saudaranya untuk tidak membeli tisu seharga 250 poundsterling ini dengan alasan bahwa setiap tisu toilet memuat nama allah. namun, marks & spencer telah membantah klaim tersebut dan menjelaskan di twitter bahwa pola tersebut merupakan citra daun aloe vera. video yang viral ini menunjukkan satu gulungan tisu yang diambil dari kemasan dan diletakkan di atap mobil. pria dalam video menyatakan bahwa saat membeli tisu toilet dari marks & spencer, ia menemukan nama allah. ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah.\n[1.2] ia mengajak orang untuk menghindari pembelian tisu tertentu ini atau memboikot marks & spencer karena setiap tisu toilet memiliki nama allah. menurutnya, video ini menarik perhatian di media sosial dengan banyak yang mendukung klaim tersebut. beberapa komentar di media sosial meminta boikot terhadap marks & spencer dan menyatakan kekecewaan terhadap merek tersebut. di facebook, samira akhtar membagikan video tersebut dan menyatakan bahwa ini sangat menjijikkan dan telah menimbulkan rasa kecewa bagi banyak orang, serta mendorong orang lain untuk memboikot produk marks & spencer. sebuah petisi yang meminta toko tersebut mengganti pola telah mengumpulkan lebih dari 1.000 tanda tangan. musa ahmed, yang membuat petisi di change.org, mengklaim bahwa tisu toilet ini secara sengaja menghina agama mereka. namun, beberapa orang juga menunjukkan dukungan untuk marks & spencer dan berpendapat bahwa persepsi tentang pola ini mungkin hanya halusinasi visual atau pareidolia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"The Dallas Morning News\" di bawah kategori \"Arts & Entertainment\". Judul artikel yang terlihat adalah \"Awkward: Texas mayor forgets to turn off his mic during bathroom break\". Di bawah judul, terdapat gambar tanda \"RESTROOMS\" dengan teks \"SCREENSHOT BY\" dan logo \"TURN 2021 HOAX\" yang ditumpuk di atasnya.\nPotongan Teks Bukti 2:\n[2.1] passage: 21 maret 2020, muhammad khairil. video yang tersebar melalui whatsapp merupakan video lama dari tahun 2015. sosok dalam video tersebut bukan donald trump, melainkan wali kota texas, dale ross. konten ini termasuk dalam kategori konteks yang salah (false context), yaitu konten yang menyajikan narasi yang keliru. narasi yang beredar melalui whatsapp menyebutkan bahwa donald trump meninggalkan ruang rapat untuk buang hajat ke toilet, tetapi mikrofon yang dipakai lupa dimatikan sehingga suara kentutnya terdengar di speaker ruangan rapat. penjelasan tersebut merujuk pada video seseorang yang tengah memimpin rapat lalu meninggalkan ruangan untuk ke toilet tanpa mematikan mikrofonnya. melalui hasil penelusuran, diketahui bahwa sosok dalam video yang lupa mematikan mikrofon bukanlah donald trump, melainkan wali kota texas, dale ross. kejadian dalam video itu bukanlah baru terjadi saat ini; kejadian tersebut berlangsung pada tahun 2015.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.\nPotongan Teks Bukti 3:\n[3.2] setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com. foto tersebut identik, hanya saja di situs freeart.com foto tersebut berwarna, sedangkan yang diposting oleh akun facebook ayumuchan adalah hitam putih. dalam keterangan foto di situs freeart.com, ditulis bahwa ilustrasi ini adalah konsep penularan virus dan bakteri ketika orang berjabat tangan, dan tidak disebutkan secara spesifik bahwa foto tersebut adalah ilustrasi penyebaran virus covid-19. dilansir dari tempo.co, national institute of allergy and infectious diseases (niaid) yang berada di bawah naungan kementerian kesehatan amerika serikat merilis hasil foto mikroskopis wujud virus corona sars-cov-2. ciri khas pada wujud virus corona adalah duri-duri yang mengelilingi permukaan luarnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada tanggal 08 Maret 2019 pukul 11:33 WIB. Artikel tersebut berjudul \"SMS Penipuan Mengatasnamakan Lazada Bikin Heboh, Ini Penjelasannya\" dan ditulis oleh Andina Librianty. Di bagian kanan halaman, terdapat daftar topik populer yang mencakup hashtag seperti #BCLXRESORTSWORLDSENTOSA dan #SMARTPHONE 2018.\nPotongan Teks Bukti 4:\n[4.1] passage: lazada indonesia menegaskan bahwa mereka selalu mengumumkan konten atau kuis apa pun melalui akun resmi perusahaan dan media terpercaya. pada 8 maret 2019, beredar sms penipuan yang mengatasnamakan lazada. dalam sms yang diterima sejumlah masyarakat, disebutkan bahwa penerima pesan mendapatkan hadiah jutaan rupiah dari pt lazada. pesan tersebut menyatakan, \"pelangan yth, selamat! anda terpilih sebagai pemenang undian promo dari pt lazada. hadiah ke-3 rp 175 juta.\" terkait dengan sms penipuan itu, lazada indonesia menegaskan bahwa mereka selalu mengumumkan konten atau kuis melalui akun resmi perusahaan dan media terpercaya. oleh karena itu, perusahaan mengimbau masyarakat untuk tidak terkecoh dengan segala penipuan yang mengatasnamakan lazada. akun resmi milik layanan e-commerce tersebut adalah lazada indonesia di facebook, twitter, instagram, youtube, dan line dengan nomor lazada 3236775.\n</evidence>"
+}

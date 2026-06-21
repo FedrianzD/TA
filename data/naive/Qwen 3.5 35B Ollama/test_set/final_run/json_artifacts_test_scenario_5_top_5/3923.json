@@ -1,0 +1,123 @@
+{
+    "id": 3923,
+    "date": "2023-06-15",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: puan maharani, yang tidak terpilih sebagai calon presiden dari pdip, menawarkan diri untuk menjadi calon wakil presiden anies baswedan.\n\nKonten Klaim: mengejutkan karena tidak terpilih sebagai calon presiden, puan menawarkan diri untuk menjadi calon wakil presiden anies hari ini.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim berita palsu yang berfokus pada tokoh politik Puan Maharani, dengan narasi bahwa ia menawarkan diri sebagai calon wakil presiden untuk pasangan Anies Baswedan. Klaim tersebut dibingkai secara provokatif menggunakan teks \"BREAKING NEWS!!\" dan \"Mengejutkan!\" untuk menciptakan sensasi, serta menyiratkan bahwa tawaran tersebut dilakukan karena Puan gagal terpilih sebagai calon presiden dari PDI Perjuangan. Teks utama dalam gambar berbunyi: \"PUAN TAWARKAN DIRI JADI CAWAPRES ANIES\" dan \"GARA2 TAK TERPILIH JADI CAPRES PDI, PUAN BERSAMA KADER PENDUKUNNYA LAKUKAN INI\".\n",
+    "explanation": "Klaim bahwa Puan Maharani menawarkan diri menjadi calon wakil presiden Anies Baswedan karena gagal terpilih sebagai calon presiden PDI Perjuangan telah dibantah oleh bukti yang menyatakan bahwa tidak ada informasi mengenai tawaran tersebut, dan narasi tersebut hanyalah wacana yang tidak didukung fakta.",
+    "retrieved_original_ids": [
+        1554,
+        3923
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 3923,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3923_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jakarta, kanal youtube lidah rakyat mengunggah video dengan klaim bahwa puan maharani menawarkan diri untuk menjadi calon wakil presiden yang akan mendampingi anies baswedan. disebutkan bahwa puan mengambil keputusan tersebut karena dirinya tidak terpilih sebagai calon presiden yang akan diusung oleh partainya, partai demokrasi indonesia perjuangan (pdip). namun, dalam video tersebut tidak ada informasi yang menyebutkan bahwa puan menawarkan diri untuk menjadi cawapres anies baswedan. narasi dalam video tersebut identik dengan artikel yang diunggah gelora dengan judul \"nama puan masuk bursa cawapres anies baswedan\". elite pdip tidak menghalangi wacana tersebut. dalam artikel tersebut, ketua dpp pdip said abdullah mengaku tidak masalah jika nama puan maharani masuk dalam radar sebagai bakal calon wakil presiden anies baswedan di pilpres 2024. said mengatakan pdip tidak akan menghalangi wacana tersebut."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "said mengatakan pdip tidak akan menghalangi wacana tersebut. melansir viva, puan mengaku tidak masalah dirinya masuk ke dalam bursa cawapres anies. menurutnya, dinamika tersebut wajar terjadi dalam dunia politik. ia menyebutkan bahwa hal tersebut adalah hal yang wajar ketika sedang mencermati bakal cawapres, sehingga akan muncul berbagai nama, termasuk dirinya. masuknya nama puan maharani sebagai cawapres anies diungkapkan oleh anggota tim 8 koalisi perubahan untuk persatuan (kpp), dadang dirgantara, yang merespons masuknya nama agus harimurti yudhoyono (ahy) dalam bursa bakal cawapres pendamping bakal capres pdip, ganjar pranowo. tidak ada informasi mengenai puan maharani yang menawarkan dirinya sebagai cawapres anies baswedan akibat tidak terpilih sebagai capres pdip. narasi dalam video hanya berisi tanggapan ketua dpp pdip mengenai masuknya nama puan maharani dalam radar sebagai bakal cawapres anies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 3923,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3923_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pikiran rakyat melaporkan kabar yang menyebutkan bahwa ketua dpp pdip, puan maharani, menawarkan diri untuk menjadi calon wakil presiden (cawapres) mendampingi anies baswedan sebagai bakal calon presiden (capres) yang diusung oleh partai nasdem, pks, dan partai demokrat dalam pilpres 2024 mendatang. kabar tersebut beredar di youtube yang menyatakan bahwa puan maharani tidak dipilih sebagai bakal capres dari pdip, sehingga ketua dpr tersebut menawarkan diri untuk menjadi pasangan anies baswedan pada pilpres 2024. narasi unggahan tersebut mengejutkan karena tidak terpilih sebagai capres, puan menawarkan diri untuk menjadi cawapres anies. hari ini, beredar kabar bahwa mahfud md menjadi cawapres anies baswedan dan direstui oleh warga nu. namun, benarkah puan maharani mencalonkan diri menjadi cawapres anies baswedan? berdasarkan penelusuran, video yang memiliki durasi delapan menit tersebut tidak menampilkan narasi puan maharani mendaftarkan diri menjadi cawapres anies."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "video tersebut hanya membacakan kabar mengenai nama puan maharani yang masuk dalam bursa cawapres anies baswedan, yang dikomentari oleh anggota pdip. dalam kabar tersebut, anggota tim delapan koalisi perubahan untuk persatuan (kpp), dadang dirgantara, menyebutkan bahwa anak megawati tersebut masuk dalam radar cawapres anies baswedan. puan maharani pun mengaku tidak masalah jika ia masuk ke dalam bursa cawapres anies baswedan, bahkan ia beranggapan bahwa hal tersebut wajar terjadi di dunia politik. pasalnya, nama ketua umum partai demokrat, agus harimurti yudhoyono (ahy), juga masuk ke bursa cawapres ganjar pranowo. dengan demikian, kabar puan maharani mengajukan diri sebagai cawapres anies baswedan adalah tidak benar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "3590a77a-a605-49f7-9916-45a974a3b1a7",
+            "d77091dc-7514-4c6c-8c59-ddf327b9a647",
+            "957278f6-d698-40db-875c-ed4b18864592",
+            "bec99774-8b83-4331-8200-953405ffeb64"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pikiran rakyat melaporkan kabar yang menyebutkan bahwa ketua dpp pdip, puan maharani, menawarkan diri untuk menjadi calon wakil presiden (cawapres) mendampingi anies baswedan sebagai bakal calon presiden (capres) yang diusung oleh partai nasdem, pks, dan partai demokrat dalam pilpres 2024 mendatang. kabar tersebut beredar di youtube yang menyatakan bahwa puan maharani tidak dipilih sebagai bakal capres dari pdip, sehingga ketua dpr tersebut menawarkan diri untuk menjadi pasangan anies baswedan pada pilpres 2024. narasi unggahan tersebut mengejutkan karena tidak terpilih sebagai capres, puan menawarkan diri untuk menjadi cawapres anies. hari ini, beredar kabar bahwa mahfud md menjadi cawapres anies baswedan dan direstui oleh warga nu. namun, benarkah puan maharani mencalonkan diri menjadi cawapres anies baswedan? berdasarkan penelusuran, video yang memiliki durasi delapan menit tersebut tidak menampilkan narasi puan maharani mendaftarkan diri menjadi cawapres anies.",
+            "video tersebut hanya membacakan kabar mengenai nama puan maharani yang masuk dalam bursa cawapres anies baswedan, yang dikomentari oleh anggota pdip. dalam kabar tersebut, anggota tim delapan koalisi perubahan untuk persatuan (kpp), dadang dirgantara, menyebutkan bahwa anak megawati tersebut masuk dalam radar cawapres anies baswedan. puan maharani pun mengaku tidak masalah jika ia masuk ke dalam bursa cawapres anies baswedan, bahkan ia beranggapan bahwa hal tersebut wajar terjadi di dunia politik. pasalnya, nama ketua umum partai demokrat, agus harimurti yudhoyono (ahy), juga masuk ke bursa cawapres ganjar pranowo. dengan demikian, kabar puan maharani mengajukan diri sebagai cawapres anies baswedan adalah tidak benar.",
+            "passage: jakarta, kanal youtube lidah rakyat mengunggah video dengan klaim bahwa puan maharani menawarkan diri untuk menjadi calon wakil presiden yang akan mendampingi anies baswedan. disebutkan bahwa puan mengambil keputusan tersebut karena dirinya tidak terpilih sebagai calon presiden yang akan diusung oleh partainya, partai demokrasi indonesia perjuangan (pdip). namun, dalam video tersebut tidak ada informasi yang menyebutkan bahwa puan menawarkan diri untuk menjadi cawapres anies baswedan. narasi dalam video tersebut identik dengan artikel yang diunggah gelora dengan judul \"nama puan masuk bursa cawapres anies baswedan\". elite pdip tidak menghalangi wacana tersebut. dalam artikel tersebut, ketua dpp pdip said abdullah mengaku tidak masalah jika nama puan maharani masuk dalam radar sebagai bakal calon wakil presiden anies baswedan di pilpres 2024. said mengatakan pdip tidak akan menghalangi wacana tersebut.",
+            "said mengatakan pdip tidak akan menghalangi wacana tersebut. melansir viva, puan mengaku tidak masalah dirinya masuk ke dalam bursa cawapres anies. menurutnya, dinamika tersebut wajar terjadi dalam dunia politik. ia menyebutkan bahwa hal tersebut adalah hal yang wajar ketika sedang mencermati bakal cawapres, sehingga akan muncul berbagai nama, termasuk dirinya. masuknya nama puan maharani sebagai cawapres anies diungkapkan oleh anggota tim 8 koalisi perubahan untuk persatuan (kpp), dadang dirgantara, yang merespons masuknya nama agus harimurti yudhoyono (ahy) dalam bursa bakal cawapres pendamping bakal capres pdip, ganjar pranowo. tidak ada informasi mengenai puan maharani yang menawarkan dirinya sebagai cawapres anies baswedan akibat tidak terpilih sebagai capres pdip. narasi dalam video hanya berisi tanggapan ketua dpp pdip mengenai masuknya nama puan maharani dalam radar sebagai bakal cawapres anies."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 3923,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "3923_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "3923_picture2.png"
+                ],
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.",
+                "original_id": 3923
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.",
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 3923,
+                "picture2_path": [
+                    "3923_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 3923,
+                "picture2_path": [
+                    "3923_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2023-06-15\n\n\n<claim>\nKlaim Teks: puan maharani, yang tidak terpilih sebagai calon presiden dari pdip, menawarkan diri untuk menjadi calon wakil presiden anies baswedan.\n\nKonten Klaim: mengejutkan karena tidak terpilih sebagai calon presiden, puan menawarkan diri untuk menjadi calon wakil presiden anies hari ini.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah klaim berita palsu yang berfokus pada tokoh politik Puan Maharani, dengan narasi bahwa ia menawarkan diri sebagai calon wakil presiden untuk pasangan Anies Baswedan. Klaim tersebut dibingkai secara provokatif menggunakan teks \"BREAKING NEWS!!\" dan \"Mengejutkan!\" untuk menciptakan sensasi, serta menyiratkan bahwa tawaran tersebut dilakukan karena Puan gagal terpilih sebagai calon presiden dari PDI Perjuangan. Teks utama dalam gambar berbunyi: \"PUAN TAWARKAN DIRI JADI CAWAPRES ANIES\" dan \"GARA2 TAK TERPILIH JADI CAPRES PDI, PUAN BERSAMA KADER PENDUKUNNYA LAKUKAN INI\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.\nPotongan Teks Bukti 1:\n[1.1] passage: jakarta, kanal youtube lidah rakyat mengunggah video dengan klaim bahwa puan maharani menawarkan diri untuk menjadi calon wakil presiden yang akan mendampingi anies baswedan. disebutkan bahwa puan mengambil keputusan tersebut karena dirinya tidak terpilih sebagai calon presiden yang akan diusung oleh partainya, partai demokrasi indonesia perjuangan (pdip). namun, dalam video tersebut tidak ada informasi yang menyebutkan bahwa puan menawarkan diri untuk menjadi cawapres anies baswedan. narasi dalam video tersebut identik dengan artikel yang diunggah gelora dengan judul \"nama puan masuk bursa cawapres anies baswedan\". elite pdip tidak menghalangi wacana tersebut. dalam artikel tersebut, ketua dpp pdip said abdullah mengaku tidak masalah jika nama puan maharani masuk dalam radar sebagai bakal calon wakil presiden anies baswedan di pilpres 2024. said mengatakan pdip tidak akan menghalangi wacana tersebut.\n[1.2] said mengatakan pdip tidak akan menghalangi wacana tersebut. melansir viva, puan mengaku tidak masalah dirinya masuk ke dalam bursa cawapres anies. menurutnya, dinamika tersebut wajar terjadi dalam dunia politik. ia menyebutkan bahwa hal tersebut adalah hal yang wajar ketika sedang mencermati bakal cawapres, sehingga akan muncul berbagai nama, termasuk dirinya. masuknya nama puan maharani sebagai cawapres anies diungkapkan oleh anggota tim 8 koalisi perubahan untuk persatuan (kpp), dadang dirgantara, yang merespons masuknya nama agus harimurti yudhoyono (ahy) dalam bursa bakal cawapres pendamping bakal capres pdip, ganjar pranowo. tidak ada informasi mengenai puan maharani yang menawarkan dirinya sebagai cawapres anies baswedan akibat tidak terpilih sebagai capres pdip. narasi dalam video hanya berisi tanggapan ketua dpp pdip mengenai masuknya nama puan maharani dalam radar sebagai bakal cawapres anies.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Gelora\" pada tanggal 7 Juni 2023. Artikel tersebut berjudul \"Nama Puan Masuk Bursa Cawapres Anies Baswedan, Elite PDIP: Monggo Tak Kami Halangi\" dan memuat foto yang menampilkan Puan Maharani bersama seorang pria.\nPotongan Teks Bukti 2:\n[2.1] passage: pikiran rakyat melaporkan kabar yang menyebutkan bahwa ketua dpp pdip, puan maharani, menawarkan diri untuk menjadi calon wakil presiden (cawapres) mendampingi anies baswedan sebagai bakal calon presiden (capres) yang diusung oleh partai nasdem, pks, dan partai demokrat dalam pilpres 2024 mendatang. kabar tersebut beredar di youtube yang menyatakan bahwa puan maharani tidak dipilih sebagai bakal capres dari pdip, sehingga ketua dpr tersebut menawarkan diri untuk menjadi pasangan anies baswedan pada pilpres 2024. narasi unggahan tersebut mengejutkan karena tidak terpilih sebagai capres, puan menawarkan diri untuk menjadi cawapres anies. hari ini, beredar kabar bahwa mahfud md menjadi cawapres anies baswedan dan direstui oleh warga nu. namun, benarkah puan maharani mencalonkan diri menjadi cawapres anies baswedan? berdasarkan penelusuran, video yang memiliki durasi delapan menit tersebut tidak menampilkan narasi puan maharani mendaftarkan diri menjadi cawapres anies.\n[2.2] video tersebut hanya membacakan kabar mengenai nama puan maharani yang masuk dalam bursa cawapres anies baswedan, yang dikomentari oleh anggota pdip. dalam kabar tersebut, anggota tim delapan koalisi perubahan untuk persatuan (kpp), dadang dirgantara, menyebutkan bahwa anak megawati tersebut masuk dalam radar cawapres anies baswedan. puan maharani pun mengaku tidak masalah jika ia masuk ke dalam bursa cawapres anies baswedan, bahkan ia beranggapan bahwa hal tersebut wajar terjadi di dunia politik. pasalnya, nama ketua umum partai demokrat, agus harimurti yudhoyono (ahy), juga masuk ke bursa cawapres ganjar pranowo. dengan demikian, kabar puan maharani mengajukan diri sebagai cawapres anies baswedan adalah tidak benar.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 3:\n[3.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n</evidence>\n\n"
+}

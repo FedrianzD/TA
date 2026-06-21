@@ -1,15 +1,15 @@
 def get_initial_prompt(text_claim, claim_image_caption, date_info=""):
     return f"""You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.
 Instructions:
-1. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted. 
+1. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted. 
 2. META-CLAIMS & CLARIFICATIONS: 
-    - If the claim is framed as a 'Klarifikasi' (Clarification), 'Bantahan' (Denial), or 'Pernyataan' (Statement), your question MUST search for the existence and content of that official statement.
-    - DO NOT generate a question asking if the underlying event happened.
+    - If the claim is framed as a Clarification, Denial, or Statement, your question must search for the existence and content of that official statement.
+    - DO not generate a question asking if the underlying event happened.
 3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
-4. DO NOT include any dates, months, years, or temporal words in your question.
-5. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
+4. DO not include any dates, months, years, or temporal words in your question.
+5. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
 6. Keep the question under 20 words. Write it entirely in Indonesian.
-7. Write only the question — no preamble, explanation, or commentary.
+7. Write only the question. No preamble, explanation, or commentary.
 
 <claim>
 {text_claim}
@@ -54,15 +54,15 @@ Respond in JSON with a single field matching this exact structure:
 def get_followup_query_prompt(text_claim, claim_image_caption, qa_pairs):
     return f"""You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.
 Instructions:
-1. REVIEW THE HISTORY: Read the <qa_pairs> carefully to see what has already been asked and answered.
-2. STRICTLY FORBIDDEN (NO REPETITION): Do NOT ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. 
-3. PIVOT: If previous questions failed to find evidence, you MUST pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.
-4. The <claim> is your primary subject. Use the <visual_context> ONLY for additional context. Identify the core event being asserted.
+1. Review the history: Read the <qa_pairs> carefully to see what has already been asked and answered.
+2. STRICTLY FORBIDDEN (NO REPETITION): Do not ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. 
+3. PIVOT: If previous questions failed to find evidence, you must pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.
+4. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted.
 5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.
-6. DO NOT include any dates, months, years, or temporal words in your question.
-7. Do not use words like "klaim" (claim), "video", "foto", "sumber", or "bukti". Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
+6. DO not include any dates, months, years, or temporal words in your question.
+7. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.
 8. Keep the question under 20 words. Write it entirely in Indonesian.
-9. Write only the question — no preamble, explanation, or commentary.
+9. Write only the question. No preamble, explanation, or commentary.
 
 <claim>
 {text_claim}
@@ -100,21 +100,12 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_
         "If the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n"
 
         "4. CLARIFICATION:\n"
-        "If the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n"
+        "If the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n"
         "- Your task is ONLY to verify the existence of that clarification.\n"
         "   - If the evidence confirms that the clarification/denial/statement was made → Supported\n"
         "- DO NOT evaluate whether the underlying event actually happened."
 
-        "5. PROPORTIONALITY & ATTRIBUTION:\n"
-        "Verify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n"
-        "- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n"
-        "- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n"
-        "- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n"
-
-        "6. IGNORE PERIPHERALS:\n"
-        "Ignore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n"
-
-        "7. Conclude with a verdict:\n"
+        "5. Conclude with a verdict:\n"
         "   - 'Supported': Evidence clearly and directly confirms the core claim.\n"
         "   - 'Refuted': Evidence contradicts the claim, even partially.\n"
         "   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\n"
@@ -142,62 +133,52 @@ def get_veracity_prompt_robust(text_claim, claim_image_caption, evidences, date_
 
 def get_stance_prompt(text_claim, claim_image_caption, question, answer, date_info=""):
     """Generates a stance prompt using the exact same 7-step logical framework as the veracity engine."""
-    prompt = (
-        "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n"
-        "--- INSTRUCTIONS ---\n"
-        "Think step by step using strict logical evaluation:\n"
+    prompt = f"""You are a professional fact-checker tasked with verifying a claim against provided evidence.
 
-        "1. RELEVANCE ASSESSMENT:\n"
-        "Before evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n"
-        "- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Neutral'.\n"
-        "- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n"
+--- INSTRUCTIONS ---
+Think step by step using strict logical evaluation:
 
-        "2. IDENTIFY THE CORE FACTUAL ASSERTION:\n"
-        "The <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context."
+1. RELEVANCE ASSESSMENT:
+Before evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. 
+- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Neutral'.
+- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.
 
-        "2. ISOLATE THE OBJECTIVE PREMISE:\n"
-        "Separate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n"
+2. IDENTIFY THE CORE FACTUAL ASSERTION:
+The <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.
 
-        "3. NEGATIVE CLAIMS:\n"
-        "If the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n"
+2. ISOLATE THE OBJECTIVE PREMISE:
+Separate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.
 
-        "4. CLARIFICATION:\n"
-        "If the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n"
-        "- Your task is ONLY to verify the existence of that clarification.\n"
-        "   - If the evidence confirms that the clarification/denial/statement was made → Supported\n"
-        "- DO NOT evaluate whether the underlying event actually happened."
+3. NEGATIVE CLAIMS:
+If the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.
 
-        "5. PROPORTIONALITY & ATTRIBUTION:\n"
-        "Verify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n"
-        "- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n"
-        "- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n"
-        "- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Neutral\n\n"
+4. CLARIFICATION:
+If the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:
+- Your task is ONLY to verify the existence of that clarification.
+   - If the evidence confirms that the clarification/denial/statement was made → Supported
+- DO NOT evaluate whether the underlying event actually happened.
 
-        "6. IGNORE PERIPHERALS:\n"
-        "Ignore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n"
+5. Conclude with a verdict:
+   - 'Supported': Evidence clearly and directly confirms the core claim.
+   - 'Refuted': Evidence contradicts the claim, even partially.
+   - 'Neutral': Evidence on-topic but inconclusive, provides general background, or is unrelated.
 
-        "7. Conclude with a verdict:\n"
-        "   - 'Supported': Evidence clearly and directly confirms the core claim.\n"
-        "   - 'Refuted': Evidence contradicts the claim, even partially.\n"
-        "   - 'Neutral': Evidence on-topic but inconclusive, provides general background, or is unrelated.\n\n"
+Output a JSON object with exactly two keys:
+- 'label': one of 'Supported', 'Refuted', or 'Neutral'
+- 'explanation': one concise sentence in Indonesian not English explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.
 
-        "Output a JSON object with exactly two keys:\n"
-        "- 'label': one of 'Supported', 'Refuted', or 'Neutral'\n"
-        "- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n"
-        f"{date_info}\n\n"
+{date_info}
 
-        "<claim>\n"
-        f"{text_claim}\n"
-        "</claim>\n\n"
-        
-        "<visual_context>\n"
-        f"{claim_image_caption}\n"
-        "</visual_context>\n\n"
-        
-        "<evidence>\n"
-        f"Question: {question}\n"
-        f"Answer: {answer}\n"
-        "</evidence>"
-        
-    )
+<claim>
+{text_claim}
+</claim>
+
+<visual_context>
+{claim_image_caption}
+</visual_context>
+
+<evidence>
+Question: {question}
+Answer: {answer}
+</evidence>"""
     return prompt

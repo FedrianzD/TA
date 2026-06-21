@@ -1,0 +1,122 @@
+{
+    "id": 133,
+    "date": "2018-08-15",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook oleh Dewi Yanijuna yang menampilkan dua cuplikan video CCTV di dalam sebuah ruang kelas TK. Narasi yang disajikan menggunakan judul provokatif \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" untuk memperingatkan orang tua tentang potensi bahaya di sekolah tersebut. Teks tambahan yang dikutip dari Krishna Sandjaya juga disertakan di bawah judul utama.\n",
+    "explanation": "Bukti 1 secara langsung mengonfirmasi bahwa dua guru taman kanak-kanak di Melaka, Malaysia, ditahan oleh polisi pada 11 Agustus 2018 setelah tertangkap dalam video yang diduga menunjukkan penganiayaan terhadap murid, yang sesuai dengan klaim bahwa guru TK di Malaysia yang terekam menganiaya muridnya ditangkap.",
+    "retrieved_original_ids": [
+        240,
+        1947,
+        133
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 133,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 240,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/240_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman Facebook milik \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan status. Postingan tersebut, yang dibuat 3 jam sebelum tangkapan layar diambil, berjudul \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAZT MAZA DAN GURU SDITNYA BERUJUNG ISLAH\" dan menyebutkan nama-nama seperti Ust. Fahrudin, Ust. Jono, Bpk. Ust Eli Suhaili, serta Ibu Robiatul Adawiyah. Teks dalam postingan juga merujuk pada lokasi \"SDIT Darul Maza\" dan \"SMA Negeri 2 Subang 'SMANDA'\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: seorang guru di sekolah dasar islam terpadu (sdit) darul maza, jatisari, kecamatan jatiasih, kota bekasi, dipecat melalui pesan grup whatsapp yayasan sekolah tersebut. pemecatan ini menjadi viral setelah diunggah di media sosial facebook. \"semua masalah sudah selesai, tidak ada yang diributkan,\" kata seorang guru di sdit darul maza, tri, kepada wartawan pada jumat, 29 juni. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3 robiyah. tidak ada pemecatan atau apapun itu, istilahnya semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan daarunnajaat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. sebelumnya, viral screenshot percakapan antara pimpinan yayasan dan robiyah di media sosial."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1947,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1947_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di Instagram yang diterbitkan oleh akun bernama \"polsek_menteng\". Postingan tersebut berisi laporan resmi mengenai penyelidikan terhadap video perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Teks dalam gambar menyebutkan nama akun yang memposting video tersebut, yaitu @mbxyeyen dan @peduli_jakarta, serta nama tersangka yang disebut sebagai REKAYASA.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 240,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/240_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman Facebook milik \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan status. Postingan tersebut, yang dibuat 3 jam sebelum tangkapan layar diambil, berjudul \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAZT MAZA DAN GURU SDITNYA BERUJUNG ISLAH\" dan menyebutkan nama-nama seperti Ust. Fahrudin, Ust. Jono, Bpk. Ust Eli Suhaili, serta Ibu Robiatul Adawiyah. Teks dalam postingan juga merujuk pada lokasi \"SDIT Darul Maza\" dan \"SMA Negeri 2 Subang 'SMANDA'\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.5",
+                    "text_content": "hal tersebut terungkap dalam postingan andriyanto putra valora beberapa saat lalu. dia mengungkapkan bahwa pagi tadi pihaknya didatangi pihak yayasan. seorang guru di sdit darul maza yang bernama tri memberikan penjelasan kepada wartawan terkait masalah yang menimpa rekan kerjanya. \"semua masalah sudah selesai, tidak ada yang diributkan,\" ungkap tri. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3. tidak ada pemecatan atau apapun itu istilahnya, semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan darunnajat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. berikut postingan andriyanto melalui akun facebook-nya: \"permasalahan antara yayasan darunnajat maza dan guru sdit-nya berujung islah."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f5367776-b3e6-4daa-a443-d7a765dbc57f",
+            "282f9fed-3b9c-448f-8cdf-853e51576357",
+            "c9adc86b-af19-4512-ad8f-fc8ce8a02be6"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut channel newsasia, kedua guru tersebut telah ditahan oleh pihak kepolisian setempat untuk penyelidikan lebih lanjut. mereka ditangkap pada hari sabtu setelah adanya laporan yang diterima oleh pihak kepolisian.",
+            "passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.",
+            "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 133,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "133_picture2.png"
+                ]
+            },
+            {
+                "original_id": 133,
+                "picture2_path": [
+                    "133_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.",
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.",
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "133_picture2.png"
+                ],
+                "original_id": 133
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-15\n\n\n<claim>\nKlaim Teks: guru tk di malaysia yang terekam menganiaya muridnya ditangkap.\n\nKonten Klaim: hati-hati dalam memilih taman kanak-kanak untuk anak-anak kita. - krishna sandjaya\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook oleh Dewi Yanijuna yang menampilkan dua cuplikan video CCTV di dalam sebuah ruang kelas TK. Narasi yang disajikan menggunakan judul provokatif \"Hati-Hati Kalau Memilih TK Buat Anak-Anak Kita\" untuk memperingatkan orang tua tentang potensi bahaya di sekolah tersebut. Teks tambahan yang dikutip dari Krishna Sandjaya juga disertakan di bawah judul utama.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.\nPotongan Teks Bukti 1:\n[1.1] passage: dua guru taman kanak-kanak ditahan karena diduga menyalahgunakan anak-anak. polisi telah menahan dua guru taman kanak-kanak untuk penyelidikan setelah mereka tertangkap dalam video yang diduga menunjukkan penyalahgunaan dan pemukulan terhadap anak-anak di sebuah pusat di cheng baru-baru ini. dua wanita tersebut berusia 21 dan 40 tahun ditahan pada hari sabtu, 11 agustus, setelah polisi menerima laporan dari pemilik pusat pada hari yang sama. kepala kepolisian distrik melaka tengah, asisten komisaris afzanizar ahmad, mengatakan bahwa insiden yang viral di media sosial ini terjadi pada 30 juli. pusat tersebut memiliki dua cabang, dan insiden terjadi di lokasi di cheng yang melibatkan empat anak. ia menambahkan bahwa kasus ini sedang diselidiki berdasarkan pasal 311 undang-undang perlindungan anak. dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut.\n[1.2] dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari halaman Facebook milik \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan status. Postingan tersebut, yang dibuat 3 jam sebelum tangkapan layar diambil, berjudul \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAZT MAZA DAN GURU SDITNYA BERUJUNG ISLAH\" dan menyebutkan nama-nama seperti Ust. Fahrudin, Ust. Jono, Bpk. Ust Eli Suhaili, serta Ibu Robiatul Adawiyah. Teks dalam postingan juga merujuk pada lokasi \"SDIT Darul Maza\" dan \"SMA Negeri 2 Subang 'SMANDA'\".\nPotongan Teks Bukti 2:\n[2.1] passage: seorang guru di sekolah dasar islam terpadu (sdit) darul maza, jatisari, kecamatan jatiasih, kota bekasi, dipecat melalui pesan grup whatsapp yayasan sekolah tersebut. pemecatan ini menjadi viral setelah diunggah di media sosial facebook. \"semua masalah sudah selesai, tidak ada yang diributkan,\" kata seorang guru di sdit darul maza, tri, kepada wartawan pada jumat, 29 juni. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3 robiyah. tidak ada pemecatan atau apapun itu, istilahnya semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan daarunnajaat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. sebelumnya, viral screenshot percakapan antara pimpinan yayasan dan robiyah di media sosial.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di Instagram yang diterbitkan oleh akun bernama \"polsek_menteng\". Postingan tersebut berisi laporan resmi mengenai penyelidikan terhadap video perkelahian yang terjadi di Pelican Cross, kawasan Jl. MH Thamrin, Menteng, Jakarta Pusat, pada tanggal 11 Februari 2020. Teks dalam gambar menyebutkan nama akun yang memposting video tersebut, yaitu @mbxyeyen dan @peduli_jakarta, serta nama tersangka yang disebut sebagai REKAYASA.\nPotongan Teks Bukti 3:\n[3.2] melansir dari suara.com, untuk menindaklanjuti hal tersebut, pihak kepolisian, yakni polsek menteng, pun akhirnya mengamankan dua orang terkait dengan rekayasa video perkelahian. dua orang pelaku itu merupakan seorang pria berinisial fg dan seorang wanita berinisial ya, yang merupakan dosen dan mahasiswa di salah satu perguruan tinggi swasta di jakarta. dari hasil penyelidikan yang dilakukan, kapolsek metro menteng akbp guntur muhammad thariq menjelaskan bagaimana awal mula fg dan ya memviralkan video tersebut, yakni dengan mengirimkan video itu ke sebuah akun instagram peduli jakarta dengan biaya sejumlah rp 50.000. setelah video selesai dibuat, pelaku fg mengaku dengan sengaja mengirimkan video yang dibuatnya ke akun peduli jakarta untuk diviralkan dengan membayar rp 50.000 yang ditransfer via m-banking ke admin akun peduli jakarta. akbp guntur menambahkan bahwa fg membayar sejumlah orang untuk memberi kesan bahwa peristiwa tersebut benar-benar terjadi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari halaman Facebook milik \"Andriyanto Putra Valora\" yang menampilkan sebuah postingan status. Postingan tersebut, yang dibuat 3 jam sebelum tangkapan layar diambil, berjudul \"PERMASALAHAN ANTARA YAYASAN DARUNNAJAAZT MAZA DAN GURU SDITNYA BERUJUNG ISLAH\" dan menyebutkan nama-nama seperti Ust. Fahrudin, Ust. Jono, Bpk. Ust Eli Suhaili, serta Ibu Robiatul Adawiyah. Teks dalam postingan juga merujuk pada lokasi \"SDIT Darul Maza\" dan \"SMA Negeri 2 Subang 'SMANDA'\".\nPotongan Teks Bukti 4:\n[4.5] hal tersebut terungkap dalam postingan andriyanto putra valora beberapa saat lalu. dia mengungkapkan bahwa pagi tadi pihaknya didatangi pihak yayasan. seorang guru di sdit darul maza yang bernama tri memberikan penjelasan kepada wartawan terkait masalah yang menimpa rekan kerjanya. \"semua masalah sudah selesai, tidak ada yang diributkan,\" ungkap tri. menurutnya, permasalahan yang terjadi di grup whatsapp yayasan hanya sebuah kesalahpahaman. \"tidak ada pemecatan terhadap seorang guru yang mengajar di kelas 3. tidak ada pemecatan atau apapun itu istilahnya, semua hanya kesalahpahaman,\" kata tri. tri menambahkan bahwa pagi tadi pihak yayasan darunnajat maza telah berkunjung ke kediaman robiyah. menurutnya, kedua belah pihak telah menyelesaikan persoalan kesalahpahaman itu secara kekeluargaan. berikut postingan andriyanto melalui akun facebook-nya: \"permasalahan antara yayasan darunnajat maza dan guru sdit-nya berujung islah.\n</evidence>\n\n"
+}

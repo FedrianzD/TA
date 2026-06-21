@@ -1,0 +1,157 @@
+{
+    "id": 429,
+    "date": "2019-11-12",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: penutupan perlintasan kereta terjadi karena menunggu masinis yang sedang membeli makanan di warung.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang berisi video seorang pengendara motor yang tampak marah di depan gerbang tol. Narasi dalam postingan tersebut menuduh pengendara tersebut bersikap sombong dan bermasalah dengan petugas, dengan teks yang menyatakan \"Cut aja msh bnyak yg lbh menghargai dn menghormati org lain, itu yg kecegat palang pintu pasti emosi tingkat dewa\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini sedang diperiksa kebenarannya.",
+    "explanation": "Klaim tersebut ditolak karena bukti resmi dari PT Kereta Api Indonesia secara eksplisit membantah bahwa penutupan perlintasan disebabkan oleh masinis yang membeli makanan, melainkan menegaskan bahwa hal tersebut terjadi karena prosedur normal menunggu penumpang naik-turun di Stasiun Parungkuda yang memiliki emplasemen pendek.",
+    "retrieved_original_ids": [
+        429
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 429,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/429_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pt kereta api indonesia persero (kai) memberikan klarifikasi terkait video yang beredar di media sosial mengenai petugas kereta yang turun dari lokomotif di perlintasan sebidang. kai membantah bahwa perlintasan sebidang tersebut ditutup karena menunggu masinis yang sedang membeli makanan. \"tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan,\" ujar vp public relations kai, edy kuswoyo, dalam keterangan di jakarta, jumat, 8 november 2019. video ini tersebar di media sosial, salah satunya diunggah pada kamis malam, 7 november 2019. dalam video berdurasi 24 detik tersebut, tampak kereta yang sedang berhenti di perlintasan sebidang sehingga portal diturunkan, dan beberapa pengendara motor menunggu. seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif. edy melanjutkan bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi. menurut edy, kejadian berlangsung pada 31 oktober 2019 ketika ka pangrango rute sukabumi-bogor dengan nomor 393 sedang berhenti di stasiun parungkuda untuk proses naik dan turun penumpang. setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. menurutnya, situasi tersebut terjadi karena stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 429,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/429_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 8 november 2019, adi syafitrah menjelaskan bahwa penutupan perlintasan tersebut disebabkan oleh proses naik turun penumpang, bukan karena menunggu masinis membeli makanan di warung. hal ini dikarenakan stasiun parungkuda, sukabumi, yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang. vice president communication pt kai, edi kuswoyo, mengatakan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "ka pangrango dengan nomor 393 memiliki jadwal keberangkatan dari stasiun sukabumi pukul 15.45 wib dan tiba di stasiun bogor pukul 17.48 wib. kereta tersebut terdiri dari satu kereta eksekutif, satu kereta pembangkit, dan tiga kereta ekonomi. tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan. kejadian penutupan perlintasan tersebut selalu terjadi setiap harinya dan merupakan hal yang normal terjadi di stasiun parungkuda, kata pt kai. di tempat terpisah, vice president communication pt kai, edi kuswoyo, menegaskan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. kondisi kereta sedang menunggu waktu berangkat, jadi itu bukan sengaja. asisten masinis yang turun untuk beli minum, masinisnya tetap ada di lokomotif. ya, tidak apa-apa, dia manusia butuh minum juga dan tidak mengganggu perjalanan, kata edi kepada kumparan."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda. terkait video yang beredar luas di media sosial pada 31 oktober 2019, kami klarifikasi bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi, kata pt kai. pada jumat, 8 november, pt kai menjelaskan bahwa setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. hal ini dikarenakan stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "dc9004a0-e342-407d-9cff-453721af72b1",
+            "a65dcf63-567a-41fa-86c6-4946e65c3bac",
+            "3537052e-dafb-4e4e-aff7-f5d4b2f1bd28",
+            "3b40eb55-680b-4966-83eb-a3951060295c",
+            "ec6f60cc-183a-4578-b8b5-fe9669ddea0c",
+            "dcd7f386-2467-4d03-8290-60f0765f771b",
+            "101011f7-ded3-422d-98d6-6ae73dfaf834",
+            "b6637980-1f2c-4c0d-983e-3a3698d8bdc3"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 8 november 2019, adi syafitrah menjelaskan bahwa penutupan perlintasan tersebut disebabkan oleh proses naik turun penumpang, bukan karena menunggu masinis membeli makanan di warung. hal ini dikarenakan stasiun parungkuda, sukabumi, yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang. vice president communication pt kai, edi kuswoyo, mengatakan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda.",
+            "sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda. terkait video yang beredar luas di media sosial pada 31 oktober 2019, kami klarifikasi bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi, kata pt kai. pada jumat, 8 november, pt kai menjelaskan bahwa setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. hal ini dikarenakan stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang.",
+            "ka pangrango dengan nomor 393 memiliki jadwal keberangkatan dari stasiun sukabumi pukul 15.45 wib dan tiba di stasiun bogor pukul 17.48 wib. kereta tersebut terdiri dari satu kereta eksekutif, satu kereta pembangkit, dan tiga kereta ekonomi. tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan. kejadian penutupan perlintasan tersebut selalu terjadi setiap harinya dan merupakan hal yang normal terjadi di stasiun parungkuda, kata pt kai. di tempat terpisah, vice president communication pt kai, edi kuswoyo, menegaskan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. kondisi kereta sedang menunggu waktu berangkat, jadi itu bukan sengaja. asisten masinis yang turun untuk beli minum, masinisnya tetap ada di lokomotif. ya, tidak apa-apa, dia manusia butuh minum juga dan tidak mengganggu perjalanan, kata edi kepada kumparan.",
+            "asisten masinis yang turun untuk beli minum, masinisnya tetap ada di lokomotif. ya, tidak apa-apa, dia manusia butuh minum juga dan tidak mengganggu perjalanan, kata edi kepada kumparan. karena memang stasiun kecil dan emplasemen sempit, jadi memang tempat berhenti di situ sekali lagi masih sesuai sop, terangnya.",
+            "passage: terkait video yang beredar luas di media sosial, kami klarifikasi bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi, kata pt kai, jumat, 8 november.",
+            "passage: pt kereta api indonesia persero (kai) memberikan klarifikasi terkait video yang beredar di media sosial mengenai petugas kereta yang turun dari lokomotif di perlintasan sebidang. kai membantah bahwa perlintasan sebidang tersebut ditutup karena menunggu masinis yang sedang membeli makanan. \"tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan,\" ujar vp public relations kai, edy kuswoyo, dalam keterangan di jakarta, jumat, 8 november 2019. video ini tersebar di media sosial, salah satunya diunggah pada kamis malam, 7 november 2019. dalam video berdurasi 24 detik tersebut, tampak kereta yang sedang berhenti di perlintasan sebidang sehingga portal diturunkan, dan beberapa pengendara motor menunggu. seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif.",
+            "seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif. edy melanjutkan bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi. menurut edy, kejadian berlangsung pada 31 oktober 2019 ketika ka pangrango rute sukabumi-bogor dengan nomor 393 sedang berhenti di stasiun parungkuda untuk proses naik dan turun penumpang. setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. menurutnya, situasi tersebut terjadi karena stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang.",
+            "edy juga menegaskan bahwa kejadian penutupan perlintasan tersebut selalu terjadi setiap harinya dan merupakan hal yang normal terjadi di stasiun parungkuda."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 429,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "429_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "chunk_id": 2,
+                "original_id": 429,
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "chunk_id": 3,
+                "original_id": 429,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 429,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 429,
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "original_id": 429,
+                "chunk_id": 1,
+                "evidence_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "429_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 429
+            },
+            {
+                "original_id": 429,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.",
+                "evidence_id": 3,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "429_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-11-12\n\n<claim>\nKlaim Teks: penutupan perlintasan kereta terjadi karena menunggu masinis yang sedang membeli makanan di warung.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang berisi video seorang pengendara motor yang tampak marah di depan gerbang tol. Narasi dalam postingan tersebut menuduh pengendara tersebut bersikap sombong dan bermasalah dengan petugas, dengan teks yang menyatakan \"Cut aja msh bnyak yg lbh menghargai dn menghormati org lain, itu yg kecegat palang pintu pasti emosi tingkat dewa\". Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa konten ini sedang diperiksa kebenarannya.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.\nPotongan Teks Bukti 1:\n[1.1] passage: pt kereta api indonesia persero (kai) memberikan klarifikasi terkait video yang beredar di media sosial mengenai petugas kereta yang turun dari lokomotif di perlintasan sebidang. kai membantah bahwa perlintasan sebidang tersebut ditutup karena menunggu masinis yang sedang membeli makanan. \"tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan,\" ujar vp public relations kai, edy kuswoyo, dalam keterangan di jakarta, jumat, 8 november 2019. video ini tersebar di media sosial, salah satunya diunggah pada kamis malam, 7 november 2019. dalam video berdurasi 24 detik tersebut, tampak kereta yang sedang berhenti di perlintasan sebidang sehingga portal diturunkan, dan beberapa pengendara motor menunggu. seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif.\n[1.2] seorang petugas kereta tampak berjalan sambil menenteng plastik hitam dan kembali naik ke lokomotif. edy melanjutkan bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi. menurut edy, kejadian berlangsung pada 31 oktober 2019 ketika ka pangrango rute sukabumi-bogor dengan nomor 393 sedang berhenti di stasiun parungkuda untuk proses naik dan turun penumpang. setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. menurutnya, situasi tersebut terjadi karena stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan di halaman Facebook resmi \"Kereta Api Kita\" (@keretaapikita). Postingan tersebut berisi klarifikasi resmi yang diterbitkan pada 11 jam setelah waktu tangkapan layar, menyangkut insiden penutupan perlintasan sebidang di Stasiun Parungkuda, Sukabumi, yang terjadi pada 31 Oktober 2019. Teks dalam gambar merujuk pada KA Pangrango rute Sukabumi-Bogor dengan nomor 393 dan mengutip pernyataan VP Public Relations KAI Edy Kuswoyo mengenai prosedur normal di stasiun tersebut.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 8 november 2019, adi syafitrah menjelaskan bahwa penutupan perlintasan tersebut disebabkan oleh proses naik turun penumpang, bukan karena menunggu masinis membeli makanan di warung. hal ini dikarenakan stasiun parungkuda, sukabumi, yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang. vice president communication pt kai, edi kuswoyo, mengatakan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda.\n[2.3] ka pangrango dengan nomor 393 memiliki jadwal keberangkatan dari stasiun sukabumi pukul 15.45 wib dan tiba di stasiun bogor pukul 17.48 wib. kereta tersebut terdiri dari satu kereta eksekutif, satu kereta pembangkit, dan tiga kereta ekonomi. tidak benar bahwa penutupan tersebut dikarenakan menunggu masinis yang sedang membeli makanan. kejadian penutupan perlintasan tersebut selalu terjadi setiap harinya dan merupakan hal yang normal terjadi di stasiun parungkuda, kata pt kai. di tempat terpisah, vice president communication pt kai, edi kuswoyo, menegaskan bahwa yang turun ke jalan bukanlah masinis, melainkan asisten masinis, sedangkan masinisnya tetap ada di lokomotif. kondisi kereta sedang menunggu waktu berangkat, jadi itu bukan sengaja. asisten masinis yang turun untuk beli minum, masinisnya tetap ada di lokomotif. ya, tidak apa-apa, dia manusia butuh minum juga dan tidak mengganggu perjalanan, kata edi kepada kumparan.\n[2.2] sumber penjelasan melalui rilis pt kai menjelaskan bahwa kereta tersebut merupakan ka pangrango rute sukabumi-bogor dengan nomor 393. pada saat itu, kereta sedang berhenti di stasiun parungkuda. terkait video yang beredar luas di media sosial pada 31 oktober 2019, kami klarifikasi bahwa penutupan perlintasan sebidang tersebut bukan karena sedang menunggu asisten masinis dari lokomotif cc 206 13 33, melainkan sedang menunggu penumpang naik dan turun kereta di stasiun parungkuda, sukabumi, kata pt kai. pada jumat, 8 november, pt kai menjelaskan bahwa setiap kereta api yang berhenti di stasiun parungkuda, lokomotifnya akan menutup jalan parakan salak yang tepat berada di ujung emplasemen stasiun. hal ini dikarenakan stasiun yang kecil dan emplasemen stasiun yang tidak cukup panjang, sehingga posisi semboyan 10 g yang merupakan tanda berhenti lokomotif berada sejajar dengan perlintasan sebidang.\n</evidence>"
+}

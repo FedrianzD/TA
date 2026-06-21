@@ -1,0 +1,121 @@
+{
+    "id": 86,
+    "date": "2018-09-01",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: kak seto tidak mengisi acara di sampoerna academy.",
+    "claim_image_caption": "",
+    "explanation": "Bukti 1 secara eksplisit mengonfirmasi bahwa LPAI memberikan klarifikasi bahwa Kak Seto tidak mengisi acara di Sampoerna Academy, yang sejalan dengan klaim yang diajukan.",
+    "retrieved_original_ids": [
+        35,
+        86
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 86,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/86_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari situs web berita rri.co.id (Radio Republik Indonesia) yang menampilkan artikel berjudul \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\" pada tanggal 31 Agustus 2018. Halaman tersebut juga memuat tanggal dan waktu pembaruan situs pada Sabtu, 1 September 2018 pukul 11:29:29, serta tautan ke aplikasi Android dan iOS. Di bagian bawah, terdapat berita terbaru lainnya yang berjudul \"Tim SAR Masih Mencari Keberadaan Amin Korban Perahu Layar di Pulau Moyo\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 35,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: lebih cepat paham, rangkuman informasi berbasis ai. komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri, setya novanto, tanpa mengenakan baju tahanan kpk yang sempat heboh di media sosial. saat itu, disebutkan bahwa setya novanto sedang berada di jalan tol. terkait sejumlah informasi yang beredar dan pertanyaan tentang mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin, 24 september. pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik (ktp-e) di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 35,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: jakarta, antara news - komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri setya novanto yang sempat heboh di media sosial, di mana ia terlihat tidak mengenakan baju tahanan kpk. terkait sejumlah informasi yang beredar dan pertanyaan mengenai mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada dalam masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin. namun, kata febri, pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung. terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 35,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/35_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.3",
+                    "text_content": "menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani. mengenai kenapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dieksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, jelasnya. kendati begitu, kpk tetap mengapresiasi masyarakat yang mengawasi narapidana korupsi. kpk berharap hal ini dapat membuat pengawasan di lapas semakin ketat sehingga tidak ada lagi napi korupsi yang berada di luar lapas. hal ini diharapkan dapat membuat pengawasan di lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tutur febri."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "2ff7d44a-4027-406c-a66e-80b8b5d8ebea",
+            "36772d48-b599-45ea-92dc-9dc73f24462b",
+            "31b66cc6-c959-400e-a399-a2088bf70a13"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy.",
+            "henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny.",
+            "lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny. atas dasar itu, henny menegaskan bahwa lpai dan kak seto tidak akan pernah menghadiri kegiatan yang dilaksanakan oleh produsen, perusahaan, yayasan, atau pun organisasi lainnya yang berkaitan dengan rokok. kak seto mulyadi bersama lpai tentu tidak akan menjual komitmennya selama puluhan tahun dengan menghadiri kegiatan yang dilaksanakan oleh produsen, perusahaan, yayasan, atau pun bentuk organisasi lainnya yang berkaitan dengan rokok. pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 86,
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari situs web berita rri.co.id (Radio Republik Indonesia) yang menampilkan artikel berjudul \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\" pada tanggal 31 Agustus 2018. Halaman tersebut juga memuat tanggal dan waktu pembaruan situs pada Sabtu, 1 September 2018 pukul 11:29:29, serta tautan ke aplikasi Android dan iOS. Di bagian bawah, terdapat berita terbaru lainnya yang berjudul \"Tim SAR Masih Mencari Keberadaan Amin Korban Perahu Layar di Pulau Moyo\"."
+            },
+            {
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari situs web berita rri.co.id (Radio Republik Indonesia) yang menampilkan artikel berjudul \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\" pada tanggal 31 Agustus 2018. Halaman tersebut juga memuat tanggal dan waktu pembaruan situs pada Sabtu, 1 September 2018 pukul 11:29:29, serta tautan ke aplikasi Android dan iOS. Di bagian bawah, terdapat berita terbaru lainnya yang berjudul \"Tim SAR Masih Mencari Keberadaan Amin Korban Perahu Layar di Pulau Moyo\".",
+                "evidence_id": 1,
+                "original_id": 86,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "86_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari situs web berita rri.co.id (Radio Republik Indonesia) yang menampilkan artikel berjudul \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\" pada tanggal 31 Agustus 2018. Halaman tersebut juga memuat tanggal dan waktu pembaruan situs pada Sabtu, 1 September 2018 pukul 11:29:29, serta tautan ke aplikasi Android dan iOS. Di bagian bawah, terdapat berita terbaru lainnya yang berjudul \"Tim SAR Masih Mencari Keberadaan Amin Korban Perahu Layar di Pulau Moyo\".",
+                "chunk_id": 3,
+                "original_id": 86
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-01\n\n\n<claim>\nKlaim Teks: kak seto tidak mengisi acara di sampoerna academy.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari situs web berita rri.co.id (Radio Republik Indonesia) yang menampilkan artikel berjudul \"Kak Seto Tidak Mengisi Acara di Sampoerna Academy\" pada tanggal 31 Agustus 2018. Halaman tersebut juga memuat tanggal dan waktu pembaruan situs pada Sabtu, 1 September 2018 pukul 11:29:29, serta tautan ke aplikasi Android dan iOS. Di bagian bawah, terdapat berita terbaru lainnya yang berjudul \"Tim SAR Masih Mencari Keberadaan Amin Korban Perahu Layar di Pulau Moyo\".\nPotongan Teks Bukti 1:\n[1.1] passage: pada 1 september 2018, muhammad khairil menjawab pertanyaan masyarakat kepada lembaga perlindungan anak indonesia (lpai) beberapa hari yang lalu mengenai sebaran whatsapp yang berisi kabar bahwa kak seto akan mengisi acara di sampoerna academy. pihak lpai memberikan klarifikasi, dilansir dari gatra.com dan rri.co.id. sekretaris jenderal lpai, henny adi hermanoe, mengatakan bahwa kak seto maupun perwakilan lpai tidak ada yang menjadi pemateri dalam acara sampoerna academy. penting untuk diketahui bersama bahwa kak seto dan lpai tidak pernah membuat komitmen kehadiran pada acara tersebut. kata henny dalam klarifikasi tersebut, lpai membantah kabar bahwa ketua umum lpai, seto mulyadi, atau yang akrab disapa kak seto, menjadi pemateri di acara sampoerna academy. henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy.\n[1.2] henny menjelaskan bahwa selama dua hari terakhir, lpai mendapati edaran informasi berbentuk pesan whatsapp yang mengatasnamakan panitia mom gathering sampoerna academy. edaran tersebut, lanjut henny, menginformasikan bahwa kak seto akan hadir sebagai pemateri pada acara tersebut. kak seto mulyadi dan lpai sudah menyampaikan sikap tegasnya secara terbuka kepada publik melalui berbagai media bahwa rokok adalah zat adiktif yang berbahaya bagi anak-anak. untuk itu, suatu kemustahilan bagi kak seto dan lpai untuk bekerja sama dengan produsen, perusahaan rokok, yayasan, atau bentuk lembaga lainnya yang berkaitan dengan produsen atau perusahaan rokok. kata henny lebih lanjut menegaskan bahwa rokok adalah zat berbahaya dan menyebabkan kematian, khususnya kepada anak-anak. lpai berketetapan hati dan mengajak semua pihak untuk mengunci persepsi bahwa tidak ada seujung kuku pun manfaat rokok, terlebih bagi anak-anak. ujar henny.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".\nPotongan Teks Bukti 2:\n[2.1] passage: lebih cepat paham, rangkuman informasi berbasis ai. komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri, setya novanto, tanpa mengenakan baju tahanan kpk yang sempat heboh di media sosial. saat itu, disebutkan bahwa setya novanto sedang berada di jalan tol. terkait sejumlah informasi yang beredar dan pertanyaan tentang mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin, 24 september. pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik (ktp-e) di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".\nPotongan Teks Bukti 3:\n[3.1] passage: jakarta, antara news - komisi pemberantasan korupsi (kpk) memberikan klarifikasi terkait beredarnya foto mantan ketua dpr ri setya novanto yang sempat heboh di media sosial, di mana ia terlihat tidak mengenakan baju tahanan kpk. terkait sejumlah informasi yang beredar dan pertanyaan mengenai mengapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada dalam masa penahanan kpk karena sudah dilakukan eksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, kata juru bicara kpk, febri diansyah, di jakarta, senin. namun, kata febri, pada selasa, 18 september, ada jadwal persidangan kasus korupsi proyek ktp elektronik di pengadilan tindak pidana korupsi (tipikor) jakarta dengan terdakwa irvanto hendra pambudi dan made oka masagung. terdapat kebutuhan untuk menghadirkan saksi setya novanto dan sejumlah pihak lain untuk kepentingan sidang tersebut, ucap febri.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Antara News pada Senin, 24 September 2018 pukul 16:50 WIB. Judul artikel tersebut adalah \"KPK klarifikasi foto Setnov tanpa baju tahanan\". Di sebelah kanan artikel, terdapat daftar berita populer yang mencakup judul-judul seperti \"Sebar foto bugil, pacar dihukum 2 tahun penjara\" dan \"Jokowi terima PB IDI di Istana Merdeka\".\nPotongan Teks Bukti 4:\n[4.3] menurut febri, saat menahan setya novanto, penyidik telah memperlihatkan surat penahanan, namun pihak setnov menolak menandatangani. mengenai kenapa setya novanto tidak mengenakan baju tahanan kpk, perlu kami jelaskan bahwa setya novanto tidak lagi berada pada masa penahanan kpk karena sudah dieksekusi ke lapas sukamiskin setelah putusan berkekuatan hukum tetap, jelasnya. kendati begitu, kpk tetap mengapresiasi masyarakat yang mengawasi narapidana korupsi. kpk berharap hal ini dapat membuat pengawasan di lapas semakin ketat sehingga tidak ada lagi napi korupsi yang berada di luar lapas. hal ini diharapkan dapat membuat pengawasan di lapas lebih ketat agar benar-benar tidak ada narapidana korupsi yang berada di luar lapas secara tidak sah, tutur febri.\n</evidence>\n\n"
+}

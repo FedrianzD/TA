@@ -1,0 +1,155 @@
+{
+    "id": 1911,
+    "date": "2020-03-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: warga negara asing ini terinfeksi covid-19 di bali.",
+    "claim_image_caption": "",
+    "explanation": "Bukti 1 dan 2 secara jelas menyatakan bahwa warga negara asing tersebut positif terinfeksi virus corona, namun penyebab kematiannya adalah konsumsi minuman keras (tuak), bukan terinfeksi virus corona di Bali, sehingga klaim bahwa ia 'terinfeksi' (sebagai penyebab utama) di Bali adalah tidak akurat berdasarkan konteks kematian yang dilaporkan.",
+    "retrieved_original_ids": [
+        1928,
+        1924,
+        1911
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1911,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1911_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1911,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1911_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1924,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1924_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 08/03/2020 pukul 09:23 WIB. Judul artikel tersebut berbunyi \"Tak Hanya Iran, Italia, dan Korsel, Kemenlu Tegaskan Pendatang China Sudah Lebih Dulu Dilarang\". Foto yang menyertai artikel menampilkan orang-orang yang mengenakan masker wajah di Beijing, China, pada Kamis (5/3/2020), di tengah wabah virus corona.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pemerintah indonesia secara resmi memberlakukan pelarangan terhadap warga negara asing (wna) dari 14 negara demi mencegah meluasnya penyebaran virus omicron. aturan ini tertuang dalam surat edaran satuan tugas covid-19 no. 1 tahun 2022 tentang protokol kesehatan perjalanan luar negeri pada masa pandemi coronavirus disease 2019 (covid-19). dalam aturan tersebut, 14 negara yang dimaksud adalah afrika selatan, botswana, norwegia, prancis, angola, zambia, zimbabwe, malawi, mozambik, namibia, eswatini, lesotho, inggris, dan denmark. surat edaran yang ditandatangani oleh kepala badan nasional penanggulangan bencana (bnpb) sekaligus ketua satuan tugas penanganan covid-19, suharyanto, memastikan bahwa indonesia menutup sementara masuknya wna dari 14 negara tersebut, termasuk wna yang sempat transit di negara-negara tersebut. aturan ini juga berlaku bagi mereka yang pernah tinggal dan/atau mengunjungi negara tersebut dalam kurun waktu 14 hari."
+                },
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "telah mengonfirmasi adanya transmisi komunitas varian baru sars-cov-2 b.1.1.529 (afrika selatan, botswana, norwegia, dan prancis). b. negara wilayah yang secara geografis berdekatan dengan negara transmisi komunitas kasus varian baru b.1.1.529 (angola, zambia, zimbabwe, malawi, mozambik, namibia, eswatini, dan lesotho). c. negara wilayah dengan jumlah kasus konfirmasi sars-cov-2 b.1.1.529 lebih dari 10.000 kasus (inggris dan denmark). 3. penutupan sementara masuknya wna ke wilayah indonesia, baik secara langsung maupun transit di negara asing, dikecualikan bagi pelaku perjalanan yang memenuhi kriteria sebagai berikut: a. tidak memiliki riwayat perjalanan dan/atau tinggal dalam kurun waktu 14 hari dari negara wilayah sebagaimana dimaksud pada angka 2. b. sesuai ketentuan dalam peraturan menteri hukum dan hak asasi manusia no. 34 tahun 2021 tentang pemberian visa dan izin tinggal keimigrasian dalam masa penanganan penyebaran covid-19 dan pemulihan ekonomi nasional. c."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1928,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1928_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Bisnis.com pada tanggal 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan ditulis oleh Anita Widya Puspa. Foto yang disertakan menampilkan kapal kargo besar bernama \"CMA CGM TAGE\" yang sedang bersandar di dermaga JICT, dengan keterangan di bawah foto menyebutkan bahwa kapal ini melayani pelayaran langsung Jakarta-Los Angeles.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 7 maret 2020, adi syafitrah melaporkan bahwa direktur kesatuan penjagaan laut dan pantai (kplp) ditjen perhubungan laut kemenhub, ahmad, menegaskan bahwa informasi tersebut tidak benar dan menyesatkan. nakhoda kapal berkewarganegaraan ukraina tersebut tidak terindikasi virus corona, melainkan sakit flu biasa. namun demikian, nakhoda kapal tersebut masih diobservasi di rumah sakit pmc hingga saat ini, kata ahmad. selengkapnya, akun m. iqbal maulana di facebook mengunggah sebuah video dengan narasi agar rekan-rekan yang bekerja di area pelabuhan, khususnya tkbm, berhati-hati. video tersebut menginformasikan bahwa kapten kapal cma cgm virginia terkena corona, sehingga kapten kapal tersebut langsung dibawa dengan mobil ambulans menuju rs suroso sunter. semua tim diimbau untuk tetap berhati-hati. informasi terbaru dari jict menyebutkan bahwa kru abk-nya dievakuasi kembali ke rs suroso karena terkena virus corona, dan semua tally dan tkbm disuruh turun."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "fab21568-5418-4e78-8b7f-a31c12011ae0",
+            "1da68160-301c-4afc-be7c-2f2f97e0c18f",
+            "3ec7f066-a708-42ce-8d7a-e671338dd960",
+            "5ec7a155-5af2-4a7d-baea-e27ff7ad77fd",
+            "3e765001-3316-42ee-821d-ccf420bc99e5",
+            "a199f936-ec03-434b-8fd5-c17023de3600"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras.",
+            "dia menyebut kejadian tersebut tidak terkait dengan virus corona. \"informasi yang kami terima, bule tersebut meninggal dunia dugaan sementara karena kebanyakan minum minuman keras. ini tidak ada kaitan dengan corona. sekarang jenazahnya masih di rsup sanglah,\" kata jansen. minggu, 15 maret, ia menyebut dari informasi yang dihimpun, wna tersebut sempat datang ke tempat minum minuman keras. karena itu, dia meminta masyarakat tidak mengaitkan tewasnya wna yang belum diketahui identitasnya tersebut dengan wabah virus corona. polisi pun sampai saat ini masih menelusuri siapa dan dari mana korban berasal. kapolresta denpasar juga menjelaskan bahwa penyebab wna meninggal dunia bukan karena virus corona atau covid-19. ia berharap masyarakat tidak mengaitkan hal ini dengan virus corona. \"tidak ada kaitan dengan corona, jangan dikaitkan ya, karena sebelumnya dia itu habis dari tempat minuman keras. untuk sementara ini kita masih dalami semua. kita harap jangan dikaitkan soal corona.",
+            "\"tidak ada kaitan dengan corona, jangan dikaitkan ya, karena sebelumnya dia itu habis dari tempat minuman keras. untuk sementara ini kita masih dalami semua. kita harap jangan dikaitkan soal corona. kita kabari jika ada perkembangan lebih lanjut,\" jelasnya. diberitakan sebelumnya, seorang wna ditemukan tak sadarkan diri di atas sepeda motor di tepi trotoar jalan imam bonjol, denpasar, pada minggu, 15 maret. untuk mengevakuasi, petugas sampai harus memakai alat pelindung diri (apd) lengkap.",
+            "passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras.",
+            "dia menyebut kejadian tersebut tidak terkait dengan virus corona. \"informasi yang kami terima, bule tersebut meninggal dunia dugaan sementara karena kebanyakan minum minuman keras. ini tidak ada kaitan dengan corona. sekarang jenazahnya masih di rsup sanglah,\" kata jansen. minggu, 15 maret, ia menyebutkan bahwa wna tersebut sempat datang ke tempat minum minuman keras. karena itu, dia meminta masyarakat tidak mengaitkan tewasnya wna yang belum diketahui identitasnya tersebut dengan wabah virus corona. polisi pun sampai saat ini masih menelusuri siapa dan dari mana korban berasal. kapolresta denpasar juga menjelaskan bahwa penyebab wna meninggal dunia bukan karena virus corona atau covid-19. ia berharap masyarakat tidak mengaitkan hal ini dengan virus corona. \"tidak ada kaitan dengan corona, jangan dikaitkan ya, karena sebelumnya dia itu habis dari tempat minuman keras. untuk sementara ini kita masih dalami semua. kita harap jangan dikaitkan soal corona.",
+            "\"tidak ada kaitan dengan corona, jangan dikaitkan ya, karena sebelumnya dia itu habis dari tempat minuman keras. untuk sementara ini kita masih dalami semua. kita harap jangan dikaitkan soal corona. kita kabari jika ada perkembangan lebih lanjut,\" jelasnya. diberitakan sebelumnya, seorang wna ditemukan tak sadarkan diri di atas sepeda motor di tepi trotoar jalan imam bonjol, denpasar, pada minggu, 15 maret. untuk mengevakuasi, petugas sampai harus memakai alat pelindung diri (apd) lengkap."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+                "evidence_id": 1,
+                "original_id": 1911,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ]
+            },
+            {
+                "original_id": 1911,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ]
+            },
+            {
+                "original_id": 1911,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 1911,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+                "chunk_id": 2,
+                "original_id": 1911,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 1911,
+                "picture2_path": [
+                    "1911_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.",
+                "evidence_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-03-17\n\n\n<claim>\nKlaim Teks: warga negara asing ini terinfeksi covid-19 di bali.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.\nPotongan Teks Bukti 1:\n[1.1] passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 15/03/2020, pukul 23:47 WIB, di bawah kategori Regional. Judul artikel berbunyi \"Polisi: WNA yang Dievakuasi Petugas Pakai APK di Bali, Tewas Bukan karena Corona\". Di sebelah kanan artikel terdapat iklan layanan masyarakat dari Badan Pusat Statistik (BPS) mengenai \"Sensus Penduduk Online\" yang berlangsung dari 15 Februari - 31 Maret 2020.\nPotongan Teks Bukti 2:\n[2.1] passage: 16 maret 2020, adi syafitrah, seorang warga negara asing (wna) yang meninggal di atas motor di jalan imam bonjol, denpasar, bali, ternyata positif terjangkit virus corona atau covid-19. namun, menurut kapolresta denpasar, akbp jansen avitus panjaitan, wna tersebut diduga meninggal dunia akibat mengonsumsi minuman keras berjenis tuak. terkait identitas wna ini masih belum ditemukan. akun facebook satria syahreza khanzah saputra mengunggah sebuah gambar dengan narasi, \"aku dari seminyak terus lewat jalan ini, jalan imam bonjol. isyhh heranku, kenapa ada ambulans dan ramai banget orang. ternyata ada bule mati di atas motor. bali serasa china.\" dalam gambar yang ia unggah terdapat narasi, \"bule ini kena corona, lokasi di bali. virus corona, benarkah bule ini terkena corona?\" kapolresta denpasar, akbp jansen avitus panjaitan, menyatakan bahwa wna yang ditemukan tak sadarkan diri di jalan imam bonjol, denpasar, diduga meninggal dunia akibat kelebihan mengonsumsi minuman keras.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada 08/03/2020 pukul 09:23 WIB. Judul artikel tersebut berbunyi \"Tak Hanya Iran, Italia, dan Korsel, Kemenlu Tegaskan Pendatang China Sudah Lebih Dulu Dilarang\". Foto yang menyertai artikel menampilkan orang-orang yang mengenakan masker wajah di Beijing, China, pada Kamis (5/3/2020), di tengah wabah virus corona.\nPotongan Teks Bukti 3:\n[3.1] passage: pemerintah indonesia secara resmi memberlakukan pelarangan terhadap warga negara asing (wna) dari 14 negara demi mencegah meluasnya penyebaran virus omicron. aturan ini tertuang dalam surat edaran satuan tugas covid-19 no. 1 tahun 2022 tentang protokol kesehatan perjalanan luar negeri pada masa pandemi coronavirus disease 2019 (covid-19). dalam aturan tersebut, 14 negara yang dimaksud adalah afrika selatan, botswana, norwegia, prancis, angola, zambia, zimbabwe, malawi, mozambik, namibia, eswatini, lesotho, inggris, dan denmark. surat edaran yang ditandatangani oleh kepala badan nasional penanggulangan bencana (bnpb) sekaligus ketua satuan tugas penanganan covid-19, suharyanto, memastikan bahwa indonesia menutup sementara masuknya wna dari 14 negara tersebut, termasuk wna yang sempat transit di negara-negara tersebut. aturan ini juga berlaku bagi mereka yang pernah tinggal dan/atau mengunjungi negara tersebut dalam kurun waktu 14 hari.\n[3.3] telah mengonfirmasi adanya transmisi komunitas varian baru sars-cov-2 b.1.1.529 (afrika selatan, botswana, norwegia, dan prancis). b. negara wilayah yang secara geografis berdekatan dengan negara transmisi komunitas kasus varian baru b.1.1.529 (angola, zambia, zimbabwe, malawi, mozambik, namibia, eswatini, dan lesotho). c. negara wilayah dengan jumlah kasus konfirmasi sars-cov-2 b.1.1.529 lebih dari 10.000 kasus (inggris dan denmark). 3. penutupan sementara masuknya wna ke wilayah indonesia, baik secara langsung maupun transit di negara asing, dikecualikan bagi pelaku perjalanan yang memenuhi kriteria sebagai berikut: a. tidak memiliki riwayat perjalanan dan/atau tinggal dalam kurun waktu 14 hari dari negara wilayah sebagaimana dimaksud pada angka 2. b. sesuai ketentuan dalam peraturan menteri hukum dan hak asasi manusia no. 34 tahun 2021 tentang pemberian visa dan izin tinggal keimigrasian dalam masa penanganan penyebaran covid-19 dan pemulihan ekonomi nasional. c.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Bisnis.com pada tanggal 06 Maret 2020 pukul 21:18 WIB. Artikel tersebut berjudul \"Kabar Nakhoda Kapal CMA CGM Virginia Positif Corona Tidak Benar\" dan ditulis oleh Anita Widya Puspa. Foto yang disertakan menampilkan kapal kargo besar bernama \"CMA CGM TAGE\" yang sedang bersandar di dermaga JICT, dengan keterangan di bawah foto menyebutkan bahwa kapal ini melayani pelayaran langsung Jakarta-Los Angeles.\nPotongan Teks Bukti 4:\n[4.1] passage: 7 maret 2020, adi syafitrah melaporkan bahwa direktur kesatuan penjagaan laut dan pantai (kplp) ditjen perhubungan laut kemenhub, ahmad, menegaskan bahwa informasi tersebut tidak benar dan menyesatkan. nakhoda kapal berkewarganegaraan ukraina tersebut tidak terindikasi virus corona, melainkan sakit flu biasa. namun demikian, nakhoda kapal tersebut masih diobservasi di rumah sakit pmc hingga saat ini, kata ahmad. selengkapnya, akun m. iqbal maulana di facebook mengunggah sebuah video dengan narasi agar rekan-rekan yang bekerja di area pelabuhan, khususnya tkbm, berhati-hati. video tersebut menginformasikan bahwa kapten kapal cma cgm virginia terkena corona, sehingga kapten kapal tersebut langsung dibawa dengan mobil ambulans menuju rs suroso sunter. semua tim diimbau untuk tetap berhati-hati. informasi terbaru dari jict menyebutkan bahwa kru abk-nya dievakuasi kembali ke rs suroso karena terkena virus corona, dan semua tally dan tkbm disuruh turun.\n</evidence>\n\n"
+}

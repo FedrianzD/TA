@@ -1,0 +1,111 @@
+{
+    "id": 858,
+    "date": "2019-01-12",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh akun bernama \"Kopiah Hijau\" yang memuat klaim provokatif terkait insiden kekerasan. Narasi utama dalam postingan tersebut menggunakan bahasa yang emosional dan menyerukan tindakan, dengan teks \"Ayo diralat lagi Kebijakannya...!!! Daripada berabe ke depannya...\". Di bawah teks tersebut, terdapat gambar berita yang menampilkan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" dan sebuah video dengan judul \"Pasien Gangguan Jiwa Mulai Didata untuk Pemilu\".\n",
+    "explanation": "Bukti yang disediakan tidak membahas insiden kekerasan atau kebijakan terkait petugas Disdukcapil Banjarmasin yang disebutkan dalam klaim, sehingga tidak ada informasi yang cukup untuk memverifikasi atau menyanggah klaim tersebut.",
+    "retrieved_original_ids": [
+        323,
+        617,
+        4140,
+        498,
+        532
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4140,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4140_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada tanggal 07/05/2023 pukul 18:00 WIB. Artikel tersebut membahas viralnya video yang mengklaim Jalan Pantura Juwana Pati rusak parah, dengan judul utama \"Viral, Video Jalur Pantura Juwana Pati Disebut Rusak Parah, Berlubang, dan Tak Layak Pakai, PPK: Tidak Relevan dengan Kondisi Saat Ini\". Di dalam artikel, terdapat kutipan dari unggahan akun Twitter @dhemit_is_back yang berisi komentar \"Pak Jokowi RI 1 ini bukan Lampung Sumatera pak tapi Jateng, Gubernur skrg lagi sibuk di Jakarta joging\" serta dua video yang menampilkan kondisi jalan dan papan informasi bertuliskan \"Jalan Provinsi Jateng Rusak Parah, Warga Puncak Pati Demo\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "\"jalannya sudah tidak layak pakai, loh. kemacetannya parah, jalannya ekstrem, loh. sama sekali tidak bergerak. wes, sampai kapan ini?\" ujar pria dalam video. video berikutnya menarasikan bahwa warga pati melakukan demo akibat jalan provinsi jawa tengah yang rusak parah. \"ambil sapu, ambil ekskavator, kita sapu-sapu jalan, kita tutup lubang, kita bersihkan lumpur dari jalanan ini. ini yang sering membuat kecelakaan,\" ujar seorang pria dalam video. hingga minggu, 7 mei 2023 sore, twit tersebut telah dijangkau lebih dari 296.000 kali dan disukai lebih dari 6.000 kali oleh pengguna twitter. lantas, bagaimana penjelasan pihak berwenang? pejabat pembuat komitmen (ppk) 32 balai besar pelaksanaan jalan nasional (bbpjn) jawa tengah dan daerah istimewa yogyakarta (diy), dinar pangayoman, mengatakan bahwa kondisi dalam video yang viral tersebut sudah tidak sesuai dengan situasi saat ini. selain itu, kata dinar, tidak terjadi kemacetan parah seperti yang dinarasikan dalam video."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 323,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/323_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Akurat News\" pada Rabu, 02 Mei 2018 pukul 22:28 WIB. Artikel tersebut berjudul \"Sandiaga Klarifikasi Pengerjaan Proyek 'Maut' bukan Dikerjakan Palyja, tapi PAM Jaya\" dan ditulis oleh Arief Munandar. Di bagian bawah gambar, terlihat seorang pria mengenakan helm proyek bertuliskan \"Safety First\" dan \"WAKIL GUBERNUR\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.4",
+                    "text_content": "erlan pun menyampaikan bahwa pihaknya sudah berkoordinasi dengan kepolisian dan pemerintah kota jakarta utara untuk menindaklanjuti kejadian ini. \"segera akan dilakukan evaluasi dan tindakan koreksi yang diperlukan agar kejadian seperti ini tidak terulang lagi,\" kata erlan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 498,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/498_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat teks \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 617,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "82fcb7a6-9057-4873-b543-e73c2053312b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut dia, pelayanan bagi warga yang mengalami sakit jiwa dilakukan dengan cara jemput bola. kita mendatangi rumah mereka dan terpaksa ada sedikit paksaan dalam melakukannya. harus ada foto dan rekam sidik jari. kadang-kadang, petugas kita ikut terkena tampar saat melaksanakan itu karena harus berhasil, ujar dia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah kolase yang berisi empat tangkapan layar dari platform media sosial dan situs berita online, termasuk Facebook, Kumparan, dan Poskotanews. Konten utama menampilkan berita dengan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" yang diposting pada 7 Januari 2019, serta artikel lain yang menyebutkan \"Pasien Gangguan Jiwa Mulai Didata untuk Pemilu\" pada 12 November 2018.",
+                "original_id": 858,
+                "picture2_path": [
+                    "858_picture2.png"
+                ],
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-01-12\n\n\n<claim>\nKlaim Teks: ayo, perbaiki lagi kebijakannya.\n\nKonten Klaim: kejadian ini perlu diperbaiki kembali kebijakannya agar tidak menimbulkan masalah di masa depan.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook oleh akun bernama \"Kopiah Hijau\" yang memuat klaim provokatif terkait insiden kekerasan. Narasi utama dalam postingan tersebut menggunakan bahasa yang emosional dan menyerukan tindakan, dengan teks \"Ayo diralat lagi Kebijakannya...!!! Daripada berabe ke depannya...\". Di bawah teks tersebut, terdapat gambar berita yang menampilkan judul \"Petugas Disdukcapil Banjarmasin Ditampar Orang Gila saat Rekam Data\" dan sebuah video dengan judul \"Pasien Gangguan Jiwa Mulai Didata untuk Pemilu\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Kompas.com pada tanggal 07/05/2023 pukul 18:00 WIB. Artikel tersebut membahas viralnya video yang mengklaim Jalan Pantura Juwana Pati rusak parah, dengan judul utama \"Viral, Video Jalur Pantura Juwana Pati Disebut Rusak Parah, Berlubang, dan Tak Layak Pakai, PPK: Tidak Relevan dengan Kondisi Saat Ini\". Di dalam artikel, terdapat kutipan dari unggahan akun Twitter @dhemit_is_back yang berisi komentar \"Pak Jokowi RI 1 ini bukan Lampung Sumatera pak tapi Jateng, Gubernur skrg lagi sibuk di Jakarta joging\" serta dua video yang menampilkan kondisi jalan dan papan informasi bertuliskan \"Jalan Provinsi Jateng Rusak Parah, Warga Puncak Pati Demo\".\nPotongan Teks Bukti 1:\n[1.2] \"jalannya sudah tidak layak pakai, loh. kemacetannya parah, jalannya ekstrem, loh. sama sekali tidak bergerak. wes, sampai kapan ini?\" ujar pria dalam video. video berikutnya menarasikan bahwa warga pati melakukan demo akibat jalan provinsi jawa tengah yang rusak parah. \"ambil sapu, ambil ekskavator, kita sapu-sapu jalan, kita tutup lubang, kita bersihkan lumpur dari jalanan ini. ini yang sering membuat kecelakaan,\" ujar seorang pria dalam video. hingga minggu, 7 mei 2023 sore, twit tersebut telah dijangkau lebih dari 296.000 kali dan disukai lebih dari 6.000 kali oleh pengguna twitter. lantas, bagaimana penjelasan pihak berwenang? pejabat pembuat komitmen (ppk) 32 balai besar pelaksanaan jalan nasional (bbpjn) jawa tengah dan daerah istimewa yogyakarta (diy), dinar pangayoman, mengatakan bahwa kondisi dalam video yang viral tersebut sudah tidak sesuai dengan situasi saat ini. selain itu, kata dinar, tidak terjadi kemacetan parah seperti yang dinarasikan dalam video.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".\nPotongan Teks Bukti 2:\n[2.5] namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Akurat News\" pada Rabu, 02 Mei 2018 pukul 22:28 WIB. Artikel tersebut berjudul \"Sandiaga Klarifikasi Pengerjaan Proyek 'Maut' bukan Dikerjakan Palyja, tapi PAM Jaya\" dan ditulis oleh Arief Munandar. Di bagian bawah gambar, terlihat seorang pria mengenakan helm proyek bertuliskan \"Safety First\" dan \"WAKIL GUBERNUR\".\nPotongan Teks Bukti 3:\n[3.4] erlan pun menyampaikan bahwa pihaknya sudah berkoordinasi dengan kepolisian dan pemerintah kota jakarta utara untuk menindaklanjuti kejadian ini. \"segera akan dilakukan evaluasi dan tindakan koreksi yang diperlukan agar kejadian seperti ini tidak terulang lagi,\" kata erlan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat teks \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 4:\n[4.1] passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.\nPotongan Teks Bukti 5:\n[5.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n</evidence>\n\n"
+}

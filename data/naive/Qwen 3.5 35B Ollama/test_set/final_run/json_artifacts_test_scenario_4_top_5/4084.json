@@ -1,0 +1,112 @@
+{
+    "id": 4084,
+    "date": "2023-03-20",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: gelombang tinggi menghancurkan kota di indonesia.\n\nKonten Klaim: indonesia hari ini menangis, gelombang tinggi menerjang wilayah ini.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan klaim berita palsu yang memvisualisasikan gelombang tsunami raksasa yang menghantam kawasan perumahan padat penduduk. Narasi provokatif disajikan melalui teks \"Tergulung...\" di pojok kiri atas dan label \"BREAKING NEWS\" yang menandakan urgensi. Teks utama pada gambar berbunyi \"KABAR BURUK INDONESIA\" dan \"GELOMBANG TSUNAMI LANDA 25 KOTA HINGGA TENGGELAM SEKIRIM\", yang diklaim sebagai berita buruk mengenai bencana tsunami.\n",
+    "explanation": "Klaim bahwa gelombang tinggi menghancurkan kota di Indonesia adalah tidak benar karena bukti yang tersedia menunjukkan bahwa peristiwa gelombang tinggi yang viral hanya menyebabkan kendaraan terguling di dalam kapal di Selat Bali tanpa menghancurkan kota, sementara klaim tentang tsunami yang menenggelamkan 25 kota adalah informasi palsu yang tidak didukung fakta.",
+    "retrieved_original_ids": [
+        1859,
+        4388,
+        4269,
+        3148
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4269,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam gambar menyebutkan bahwa gempa berkekuatan magnitudo 5,1 mengguncang kabupaten Malang, Jawa Timur, dan BMKG menyatakan gempa tersebut tidak berpotensi tsunami.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1859,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1859_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dua jendela browser yang menampilkan unggahan media sosial dari Twitter dan Facebook. Di sebelah kiri, unggahan Twitter dari akun @ustadngkuzul pada 21 Maret 2020 menampilkan gambar perbandingan kota dengan label \"WUHAN\", \"ITALY\", \"PHILLIPINE\", dan \"INDONESIA\". Di sebelah kanan, unggahan Facebook dari grup \"Forum Anti Fitnah, Hasut, dan Hoax\" menampilkan tautan YouTube dengan judul \"Traffic Slip and Slide | Kawasan Ninja 250 | Ninja 300 Guntur Wibowo\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "foto itu sudah diunggah ke internet setidaknya sejak tahun 2016. kategori disinformasi juga mencakup informasi yang beredar di media sosial facebook yang mengeklaim bahwa sebuah jembatan di kawasan puncak, kabupaten bogor, provinsi jawa barat, jebol akibat banjir. dalam unggahan tersebut, tampak sebuah kawasan perumahan diterjang banjir bandang, di mana air langsung menerjang jalanan dan menghanyutkan sejumlah barang serta puing-puing."
+                },
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: portal berita infopublik oleh elvira inda sari, senin, 23 maret 2020, 09:24 wib. penjelasan beredar di media sosial mengenai unggahan sebuah gambar yang merupakan gabungan dari empat foto berbeda dengan narasi keadaan kota-kota di dunia saat corona melanda. dalam unggahan tersebut, jakarta disebutkan sebagai yang paling berbeda. masing-masing foto tersebut bertuliskan nama kota dan negara: foto kiri atas tertulis wuhan, foto kanan atas tertulis italia, foto kiri bawah tertulis filipina, dan foto kanan bawah tertulis indonesia. berdasarkan hasil penelusuran, klaim di narasi yang menyertai foto unggahan tersebut adalah klaim yang keliru. foto di kanan bawah yang bertuliskan indonesia bukanlah foto keadaan indonesia ataupun jakarta pada saat virus corona covid-19 diumumkan sudah positif ada di indonesia. foto itu sudah diunggah ke internet setidaknya sejak tahun 2016."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 4388,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4388_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto: \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: sebuah rekaman video viral menampilkan sejumlah kendaraan terguling di dalam kapal akibat terjangan gelombang tinggi di selat bali, khususnya di penyeberangan antara pelabuhan gilimanuk, kabupaten jembrana, bali, dan pelabuhan ketapang, banyuwangi, jawa timur. peristiwa tersebut terjadi pada senin, 27 juni kemarin, dan rekamannya menjadi viral. koordinator satuan pelaksana korsatpel balai pengelola transportasi darat (bptd) pelabuhan gilimanuk, i nyoman sastrawan, saat dikonfirmasi membenarkan peristiwa tersebut. \"informasinya terjadi kemarin sore. kejadiannya itu belum ada laporan ke saya, cuma saya lihat video saja,\" kata sastrawan saat dihubungi pada selasa, 28 juni. ia menyebutkan bahwa dalam tiga bulan ke depan, sesuai pengalaman, akan terjadi cuaca ekstrem seperti gelombang tinggi di perairan selat bali. \"sesuai pengalaman kami di gilimanuk, bulan-bulan juni, juli, dan agustus itu memang cuacanya agak ekstrem. biasanya, september akhir mulai reda,\" imbuhnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 3148,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/3148_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari laporan pemantauan vulkanik untuk Gunung Api Semeru yang diterbitkan pada Jumat, 04 November 2022, periode 06:00-12:00 WIB. Dokumen tersebut mencatat status gunung berapi pada Level III (Siaga) dengan posisi geografis di Latitude -8.108°LU dan Longitude 112.92°BT. Bagian \"Pengamatan Kegempaan\" dalam laporan tersebut memuat data spesifik mengenai 29 kali gempa Letusan/Erupsi dengan amplitudo 20-24 mm dan 8 kali Harmonik dengan amplitudo 5-20 mm.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 8 november 2022, tim kalimasada mengungkapkan bahwa video yang beredar mengenai letusan gunung semeru pada tanggal 4 november 2022 adalah informasi yang salah. video tersebut merupakan keterangan peristiwa erupsi yang terjadi pada sabtu, 4 desember 2021. konten ini termasuk kategori menyesatkan. sumber narasi berita viral menyebutkan bahwa pada hari itu, 4 november 2022, gunung semeru meletus sebanyak 384 kali. dalam video tersebut disebutkan bahwa terdapat 15 orang korban meninggal, 27 orang hilang, 1.027 orang mengungsi, dan 2.700 unit bangunan rusak. namun, hasil penelusuran menunjukkan bahwa video tersebut merujuk pada peristiwa erupsi yang terjadi di gunung semeru pada 4 desember 2021, di mana gunung tersebut mengeluarkan awan panas dan lahar dingin. informasi dari magma indonesia, layanan mitigasi bencana dari kementerian esdm indonesia, menyatakan bahwa saat ini status gunung semeru berada di level iii siaga."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "5265f969-b281-454c-9e03-7f9f5919d949",
+            "6a6fee33-4bf3-4206-9e39-bc382909cadd"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tinggi gelombang 4 sampai 6 meter berpotensi terjadi di beberapa lokasi, antara lain: 1. selat sunda bagian barat dan selatan, 2. perairan selatan pulau jawa, 3. samudra hindia selatan jawa sampai bali, 4. laut natuna utara, 5. perairan kepulauan anambas sampai kepulauan natuna. dalam peringatan dini tersebut, bmkg pusat mengimbau masyarakat, terutama yang tinggal di sekitar perairan yang berpotensi diterjang gelombang tinggi, untuk waspada. harap diperhatikan risiko tinggi terhadap keselamatan pelayaran: - perahu nelayan: kecepatan angin lebih dari 15 knot dan gelombang tinggi di atas 1,25 meter. - kapal tongkang: kecepatan angin lebih dari 16 knot dan gelombang tinggi di atas 1,5 meter. - kapal ferry: kecepatan angin lebih dari 21 knot dan gelombang tinggi di atas 2,5 meter. - kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter.",
+            "- kapal ukuran besar seperti kapal kargo atau kapal pesiar: kecepatan angin lebih dari 27 knot dan gelombang tinggi di atas 4,0 meter. harap diperhatikan, prakirawan bmkg pusat, fadhly ilhami, di bandung, selasa, 28 februari 2023, meminta kepada masyarakat yang tinggal dan beraktivitas di pesisir sekitar area yang berpotensi terjadi gelombang tinggi agar tetap selalu waspada."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 4084,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Judul artikel yang tertera secara verbatim adalah \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\". Di bawah judul, terdapat foto ilustrasi gelombang laut besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "4084_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4084_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Jabarnews.com pada Selasa, 28 Februari 2023 pukul 13:59:05. Judul artikel yang tertera secara verbatim adalah \"Waspada Gelombang Tinggi 1,25 Sampai 6 Meter Berpotensi Menerjang Perairan Indonesia\". Di bawah judul, terdapat foto ilustrasi gelombang laut besar dengan keterangan \"Ilustrasi Gelombang Tinggi. (Foto: istockphoto).\"",
+                "chunk_id": 2,
+                "original_id": 4084
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2023-03-20\n\n\n<claim>\nKlaim Teks: gelombang tinggi menghancurkan kota di indonesia.\n\nKonten Klaim: indonesia hari ini menangis, gelombang tinggi menerjang wilayah ini.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan klaim berita palsu yang memvisualisasikan gelombang tsunami raksasa yang menghantam kawasan perumahan padat penduduk. Narasi provokatif disajikan melalui teks \"Tergulung...\" di pojok kiri atas dan label \"BREAKING NEWS\" yang menandakan urgensi. Teks utama pada gambar berbunyi \"KABAR BURUK INDONESIA\" dan \"GELOMBANG TSUNAMI LANDA 25 KOTA HINGGA TENGGELAM SEKIRIM\", yang diklaim sebagai berita buruk mengenai bencana tsunami.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam gambar menyebutkan bahwa gempa berkekuatan magnitudo 5,1 mengguncang kabupaten Malang, Jawa Timur, dan BMKG menyatakan gempa tersebut tidak berpotensi tsunami.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dua jendela browser yang menampilkan unggahan media sosial dari Twitter dan Facebook. Di sebelah kiri, unggahan Twitter dari akun @ustadngkuzul pada 21 Maret 2020 menampilkan gambar perbandingan kota dengan label \"WUHAN\", \"ITALY\", \"PHILLIPINE\", dan \"INDONESIA\". Di sebelah kanan, unggahan Facebook dari grup \"Forum Anti Fitnah, Hasut, dan Hoax\" menampilkan tautan YouTube dengan judul \"Traffic Slip and Slide | Kawasan Ninja 250 | Ninja 300 Guntur Wibowo\".\nPotongan Teks Bukti 2:\n[2.2] foto itu sudah diunggah ke internet setidaknya sejak tahun 2016. kategori disinformasi juga mencakup informasi yang beredar di media sosial facebook yang mengeklaim bahwa sebuah jembatan di kawasan puncak, kabupaten bogor, provinsi jawa barat, jebol akibat banjir. dalam unggahan tersebut, tampak sebuah kawasan perumahan diterjang banjir bandang, di mana air langsung menerjang jalanan dan menghanyutkan sejumlah barang serta puing-puing.\n[2.1] passage: portal berita infopublik oleh elvira inda sari, senin, 23 maret 2020, 09:24 wib. penjelasan beredar di media sosial mengenai unggahan sebuah gambar yang merupakan gabungan dari empat foto berbeda dengan narasi keadaan kota-kota di dunia saat corona melanda. dalam unggahan tersebut, jakarta disebutkan sebagai yang paling berbeda. masing-masing foto tersebut bertuliskan nama kota dan negara: foto kiri atas tertulis wuhan, foto kanan atas tertulis italia, foto kiri bawah tertulis filipina, dan foto kanan bawah tertulis indonesia. berdasarkan hasil penelusuran, klaim di narasi yang menyertai foto unggahan tersebut adalah klaim yang keliru. foto di kanan bawah yang bertuliskan indonesia bukanlah foto keadaan indonesia ataupun jakarta pada saat virus corona covid-19 diumumkan sudah positif ada di indonesia. foto itu sudah diunggah ke internet setidaknya sejak tahun 2016.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Selasa, 28 Juni 2022 pukul 13:05 WIB. Judul artikel tersebut adalah \"Sejumlah Kendaraan dalam Kapal Terguling Diterjang Ombak di Selat Bali\". Gambar ilustrasi di bawah judul menampilkan pemandangan laut dengan dua kapal dan gunung berapi yang sedang mengeluarkan asap di latar belakang, dengan keterangan foto: \"Ilustrasi. Kapal ferry melintas di Selat Bali. (ANTARA FOTO/Nyoman Budhiana)\".\nPotongan Teks Bukti 3:\n[3.1] passage: sebuah rekaman video viral menampilkan sejumlah kendaraan terguling di dalam kapal akibat terjangan gelombang tinggi di selat bali, khususnya di penyeberangan antara pelabuhan gilimanuk, kabupaten jembrana, bali, dan pelabuhan ketapang, banyuwangi, jawa timur. peristiwa tersebut terjadi pada senin, 27 juni kemarin, dan rekamannya menjadi viral. koordinator satuan pelaksana korsatpel balai pengelola transportasi darat (bptd) pelabuhan gilimanuk, i nyoman sastrawan, saat dikonfirmasi membenarkan peristiwa tersebut. \"informasinya terjadi kemarin sore. kejadiannya itu belum ada laporan ke saya, cuma saya lihat video saja,\" kata sastrawan saat dihubungi pada selasa, 28 juni. ia menyebutkan bahwa dalam tiga bulan ke depan, sesuai pengalaman, akan terjadi cuaca ekstrem seperti gelombang tinggi di perairan selat bali. \"sesuai pengalaman kami di gilimanuk, bulan-bulan juni, juli, dan agustus itu memang cuacanya agak ekstrem. biasanya, september akhir mulai reda,\" imbuhnya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari laporan pemantauan vulkanik untuk Gunung Api Semeru yang diterbitkan pada Jumat, 04 November 2022, periode 06:00-12:00 WIB. Dokumen tersebut mencatat status gunung berapi pada Level III (Siaga) dengan posisi geografis di Latitude -8.108°LU dan Longitude 112.92°BT. Bagian \"Pengamatan Kegempaan\" dalam laporan tersebut memuat data spesifik mengenai 29 kali gempa Letusan/Erupsi dengan amplitudo 20-24 mm dan 8 kali Harmonik dengan amplitudo 5-20 mm.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 8 november 2022, tim kalimasada mengungkapkan bahwa video yang beredar mengenai letusan gunung semeru pada tanggal 4 november 2022 adalah informasi yang salah. video tersebut merupakan keterangan peristiwa erupsi yang terjadi pada sabtu, 4 desember 2021. konten ini termasuk kategori menyesatkan. sumber narasi berita viral menyebutkan bahwa pada hari itu, 4 november 2022, gunung semeru meletus sebanyak 384 kali. dalam video tersebut disebutkan bahwa terdapat 15 orang korban meninggal, 27 orang hilang, 1.027 orang mengungsi, dan 2.700 unit bangunan rusak. namun, hasil penelusuran menunjukkan bahwa video tersebut merujuk pada peristiwa erupsi yang terjadi di gunung semeru pada 4 desember 2021, di mana gunung tersebut mengeluarkan awan panas dan lahar dingin. informasi dari magma indonesia, layanan mitigasi bencana dari kementerian esdm indonesia, menyatakan bahwa saat ini status gunung semeru berada di level iii siaga.\n</evidence>\n\n"
+}

@@ -1,0 +1,165 @@
+{
+    "id": 878,
+    "date": "2019-01-02",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs INFOKEMENDIKBUD.COM yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas gaji antara guru honorer dan guru tetap. Narasi tersebut disertai dengan gambar Sri Mulyani yang memiliki teks provokatif bertuliskan, \"Guru honorer banyak, tapi guru tetapnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer, yang mengajar guru honorer.\" Artikel tersebut mengutip kritik Sri Mulyani terhadap kondisi guru honorer dan keluhan Presiden Joko Widodo terkait beban administrasi kepala sekolah.\n",
+    "explanation": "Bukti 1 dan Bukti 3 secara langsung mengonfirmasi bahwa Menteri Keuangan Sri Mulyani Indrawati pada 10 Juli 2018 mengkritik kondisi di mana guru honorer banyak mengajar sementara guru tetap menerima gaji, yang secara faktual mendukung klaim bahwa guru honorer tidak mendapatkan perhatian yang sama dibandingkan guru tetap.",
+    "retrieved_original_ids": [
+        467,
+        878
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 878,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/878_picture2.png",
+            "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 467,
+            "evidence_id": 9,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/467_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Selasa, 01 Oktober 2019, pukul 14:05 WIB. Judul artikel tersebut berbunyi \"Dilantik Jadi Anggota DPR, Puan Maharani Sudah Mundur dari Menko PMK\" dan ditulis oleh Marlinda Oktavia Erwanti. Foto yang menyertai artikel menampilkan Puan Maharani dengan kredit foto dari Muhammad Ridho/detikcom.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 5 oktober 2019, muhammad khairil. artikel berjudul \"rangkap jabatan menteri dan anggota dpr: puan khan gajinya dobel\" di petroksidotblogspot.com merupakan informasi yang salah. konten isi artikel tersebut mengambil dari tulisan opini yang tayang di mojok.co dengan judul \"puan maharani mau rangkap jabatan menteri dan anggota dpr nih\" pada 1 oktober 2019. puan maharani sudah memberikan keterangan bahwa dirinya telah mengundurkan diri sebagai menteri koordinator bidang pembangunan manusia dan kebudayaan (menko pmk). \"jadi kemarin, tanggal 30, saya sudah izin pamit kepada presiden untuk mengundurkan diri sebagai pmk agar bisa dilantik pada 1 oktober ini sebagai anggota dpr,\" kata puan. konten tersebut termasuk dalam kategori misleading content (konten yang menyesatkan). pada 1 oktober 2019, semua anggota dpr ri 2019-2024 dilantik, termasuk di antaranya ibu puan maharani yang saat ini juga masih menjabat sebagai menko pmk."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 878,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/878_picture2.png",
+            "image_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: jakarta, negara mengalokasikan 20% anggaran belanja dan pendapatan negara (apbn) untuk pendidikan. kendati demikian, hal itu seringkali tidak sejalan dengan peningkatan kualitas pendidikan. hal tersebut diungkapkan menteri keuangan sri mulyani indrawati dalam pidatonya di hadapan ratusan guru pada acara dialog publik pendidikan nasional dan halal bihalal di gedung guru indonesia, jakarta, selasa, 10 juli 2018. menurutnya, seiring dengan peningkatan pendapatan dan belanja negara setiap tahunnya, anggaran pendidikan turut meningkat. kendati demikian, kondisi pendidikan indonesia masih jauh tertinggal dari negara lainnya. pada tahun 2018, anggaran pendidikan sebesar rp444 triliun, meningkat dari tahun 2017 yang sebesar rp419 triliun. dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa."
+                },
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 467,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/467_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Selasa, 01 Oktober 2019, pukul 14:05 WIB. Judul artikel tersebut berbunyi \"Dilantik Jadi Anggota DPR, Puan Maharani Sudah Mundur dari Menko PMK\" dan ditulis oleh Marlinda Oktavia Erwanti. Foto yang menyertai artikel menampilkan Puan Maharani dengan kredit foto dari Muhammad Ridho/detikcom.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: berita berjudul \"rangkap jabatan menteri dan anggota dpr: puan maharani gajinya dobel\" beredar di sebuah situs blogspot pada tanggal 2 oktober 2019. faktanya, setelah ditelusuri, puan maharani telah memberikan keterangan bahwa dirinya telah mengundurkan diri sebagai menteri koordinator bidang pembangunan manusia dan kebudayaan (menko pmk). presiden joko widodo pun telah menunjuk pelaksana tugas sementara (plt) menko pmk, yaitu darmin nasution, yang merupakan menteri koordinator bidang perekonomian. selain itu, puan tidak pernah memberikan pernyataan seperti yang dituliskan pada judul yang dibuat oleh situs blogspot tersebut."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "c375fecd-0157-4b2d-9e39-2582ed568bf3",
+            "7a4359d2-7858-447e-a158-f47fb7448c48",
+            "b90d7023-cf9e-458d-82e8-210cec976b05",
+            "d3c1b7d6-7ccd-4d07-8991-7068df9160e7",
+            "1b094b30-8deb-4864-a05f-61e81ad69fd8",
+            "eb7cbead-2b73-4425-a847-53a259450e24",
+            "8dab6448-0506-43c5-9a54-fd961dd24b3d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani.",
+            "ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani. para guru juga diminta untuk fokus memikirkan pendidikan. pasalnya, pemerintah sudah mengalokasikan 20% dari apbn atau sekitar rp 444 triliun di tahun ini untuk pendidikan. \"kalau guru sibuk memikirkan gaji saja, siapa yang memikirkan pendidikan? karena itu, kami anggarkan 20% apbn untuk perbaikan kualitas guru, sekolah, kelas laboratorium, hingga teknologi,\" kata dia.",
+            "passage: jakarta, negara mengalokasikan 20% anggaran belanja dan pendapatan negara (apbn) untuk pendidikan. kendati demikian, hal itu seringkali tidak sejalan dengan peningkatan kualitas pendidikan. hal tersebut diungkapkan menteri keuangan sri mulyani indrawati dalam pidatonya di hadapan ratusan guru pada acara dialog publik pendidikan nasional dan halal bihalal di gedung guru indonesia, jakarta, selasa, 10 juli 2018. menurutnya, seiring dengan peningkatan pendapatan dan belanja negara setiap tahunnya, anggaran pendidikan turut meningkat. kendati demikian, kondisi pendidikan indonesia masih jauh tertinggal dari negara lainnya. pada tahun 2018, anggaran pendidikan sebesar rp444 triliun, meningkat dari tahun 2017 yang sebesar rp419 triliun. dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa.",
+            "dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa. sehingga, dikhawatirkan anggaran pendidikan hanya sekadar menyebar sesuai konstitusi tetapi tidak dibarengi dengan peningkatan kualitas. \"saya melihat bahayanya alokasi anggaran pendidikan seperti ini membuat kita teledor merancang penggunaan anggaran. sudah mikir 20% anggaran pasti dapat rebutan untuk bisa dapat berapa dananya, tidak memikirkan anggaran yang terus meningkat ini dengan target tujuan apa yang dihubungkan untuk kepentingan anak-anak indonesia,\" jelasnya di gedung guru indonesia, jakarta, selasa, 10 juli 2018. ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal.",
+            "ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja.",
+            "di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja. \"sekarang sering sertifikasi tidak mencerminkan apa-apa, hanya prosedural untuk dapat tunjangan, bukan berarti karena dia profesional dan bertanggung jawab untuk berkualitas pada pekerjaan,\" katanya. bendahara negara ini mencontohkan kualitas siswa indonesia tertinggal dibandingkan siswa vietnam, di mana nilai rata-rata matematika siswa vietnam mencapai 90, sedangkan indonesia hanya 70, bahkan 40. begitu pula dengan kualitas membaca dan ilmu pengetahuan alam siswa indonesia yang masih tertinggal. indonesia sudah masuk industri 4.0. negara yang bisa ikut berkembang dengan revolusi ini adalah negara yang mempunyai sumber daya manusia lebih baik, bisa coding, punya empati, bahasa, bukan cuma indonesia. \"harus ada arah ke perubahan zaman,\" jelasnya.",
+            "\"harus ada arah ke perubahan zaman,\" jelasnya. dia pun menyatakan perlunya perbaikan alokasi anggaran pendidikan dengan berkoordinasi antara kemenristekdikti, kemendikbud, dan kemenag soal arah desain pendidikan indonesia yang baik dan tepat. \"kalau hanya sibuk soal gaji saja, tidak memikirkan pendidikan itu sendiri ke depannya, jadi siapa yang akan memikirkannya? dana 20% dari apbn harus dipikir strategis mau dibawa ke mana,\" katanya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 878,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer."
+            },
+            {
+                "original_id": 878,
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+                "picture2_path": [
+                    "878_picture2.png"
+                ]
+            },
+            {
+                "original_id": 878,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+                "original_id": 878,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "original_id": 878,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "878_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.",
+                "original_id": 878
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "878_picture2.png"
+                ],
+                "original_id": 878,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-01-02\n\n\n<claim>\nKlaim Teks: sri mulyani yang menerima gaji tetap, sementara guru honorer yang lelah mengajar tidak mendapatkan perhatian yang sama.\n\nKonten Klaim: sri mulyani yang menerima gaji tetap, sementara guru honorer k2 mengajar dengan penuh perjuangan. republiku news, jumat, 13 juli 2018. assalamualaikum wrwb, selamat datang di website infokemendikbud.web.id dan salam sejahtera untuk rekan-rekan guru semua. simak informasi terbaru yang sangat penting berikut ini tentang salinan narasi selengkapnya di tiga bagian referensi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs INFOKEMENDIKBUD.COM yang memuat pernyataan Menteri Keuangan Sri Mulyani mengenai disparitas gaji antara guru honorer dan guru tetap. Narasi tersebut disertai dengan gambar Sri Mulyani yang memiliki teks provokatif bertuliskan, \"Guru honorer banyak, tapi guru tetapnya ke mana? Yang terima gaji guru tetap, yang mengajar guru honorer, yang mengajar guru honorer.\" Artikel tersebut mengutip kritik Sri Mulyani terhadap kondisi guru honorer dan keluhan Presiden Joko Widodo terkait beban administrasi kepala sekolah.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.\nPotongan Teks Bukti 1:\n[1.1] passage: menteri keuangan sri mulyani indrawati mengkritisi kualitas guru yang ada di tanah air. sri mulyani menyebutkan bahwa guru dengan status pegawai tetap kerap menerima gaji, namun yang lebih banyak mengajar justru adalah guru honorer. \"karena itu, saya selalu berupaya mendengarkan aspirasi guru dari sisi kesejahteraan. guru honorer banyak, tapi guru tetapnya ke mana? yang terima gaji guru tetap yang mengajar guru honorer ini harus diperhatikan,\" ujar sri mulyani di gedung guru, jakarta pusat, selasa, 10 juli 2018. ia juga mendapatkan keluhan dari presiden joko widodo (jokowi) terkait kepala sekolah dan para guru yang lebih sibuk membuat laporan keuangan dibandingkan menjalankan tugas utamanya. \"presiden pernah mengeluh kepada saya, banyak kepala sekolah dan guru justru sibuk membuat laporan keuangan. ada bos bantuan operasional sekolah yang sebenarnya sederhana, dan anda tidak perlu membuat banyak laporan,\" kata sri mulyani.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Selasa, 01 Oktober 2019, pukul 14:05 WIB. Judul artikel tersebut berbunyi \"Dilantik Jadi Anggota DPR, Puan Maharani Sudah Mundur dari Menko PMK\" dan ditulis oleh Marlinda Oktavia Erwanti. Foto yang menyertai artikel menampilkan Puan Maharani dengan kredit foto dari Muhammad Ridho/detikcom.\nPotongan Teks Bukti 2:\n[2.1] passage: 5 oktober 2019, muhammad khairil. artikel berjudul \"rangkap jabatan menteri dan anggota dpr: puan khan gajinya dobel\" di petroksidotblogspot.com merupakan informasi yang salah. konten isi artikel tersebut mengambil dari tulisan opini yang tayang di mojok.co dengan judul \"puan maharani mau rangkap jabatan menteri dan anggota dpr nih\" pada 1 oktober 2019. puan maharani sudah memberikan keterangan bahwa dirinya telah mengundurkan diri sebagai menteri koordinator bidang pembangunan manusia dan kebudayaan (menko pmk). \"jadi kemarin, tanggal 30, saya sudah izin pamit kepada presiden untuk mengundurkan diri sebagai pmk agar bisa dilantik pada 1 oktober ini sebagai anggota dpr,\" kata puan. konten tersebut termasuk dalam kategori misleading content (konten yang menyesatkan). pada 1 oktober 2019, semua anggota dpr ri 2019-2024 dilantik, termasuk di antaranya ibu puan maharani yang saat ini juga masih menjabat sebagai menko pmk.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan tiga tangkapan layar dari artikel berita online yang diterbitkan oleh detikFinance dan Infokemendikbud.com pada tanggal 13 Juli 2018. Artikel tersebut berjudul \"Sri Mulyani: Yang Terima Gaji Guru Tetap, yang Mengajar Honorer\" dan memuat kutipan dari Menteri Keuangan Sri Mulyani Indrawati. Teks yang disorot dalam gambar mencakup pernyataan bahwa guru honorer banyak, namun guru tetap yang menerima gaji, serta kritik terhadap guru yang mengajar honorer.\nPotongan Teks Bukti 3:\n[3.1] passage: jakarta, negara mengalokasikan 20% anggaran belanja dan pendapatan negara (apbn) untuk pendidikan. kendati demikian, hal itu seringkali tidak sejalan dengan peningkatan kualitas pendidikan. hal tersebut diungkapkan menteri keuangan sri mulyani indrawati dalam pidatonya di hadapan ratusan guru pada acara dialog publik pendidikan nasional dan halal bihalal di gedung guru indonesia, jakarta, selasa, 10 juli 2018. menurutnya, seiring dengan peningkatan pendapatan dan belanja negara setiap tahunnya, anggaran pendidikan turut meningkat. kendati demikian, kondisi pendidikan indonesia masih jauh tertinggal dari negara lainnya. pada tahun 2018, anggaran pendidikan sebesar rp444 triliun, meningkat dari tahun 2017 yang sebesar rp419 triliun. dia menjelaskan, kenaikan alokasi dana untuk pendidikan seringkali diorientasikan hanya mengenai kenaikan gaji guru, bukan peningkatan kualitas guru dan siswa.\n[3.3] ani, panggilan akrabnya, menyatakan anggaran pendidikan dua pertiga diberikan kepada pemerintah daerah untuk dikelola, namun sering kali tidak digunakan secara maksimal. anggaran pendidikan sepertiga dikelola pusat, dua pertiga dikelola daerah karena pendidikan termasuk fungsi yang didelegasikan di pemerintah daerah. \"rekrutmen guru, tapi soal kualifikasinya, wallahualam bisawab,\" tukasnya. dia menyebutkan, sering kali guru hanya sekadar hadir di kelas, melakukan absensi, namun meninggalkan siswa di kelas. ani juga mempertanyakan banyaknya guru honorer yang mengajar, sehingga menunjukkan guru tetap tidak menjalankan tugasnya. \"guru honorer banyak, terus guru tetap ke mana? honorer yang mengajar terus, tapi yang tetap tidak ada tegurnya,\" ujarnya. di sisi lain, sistem sertifikasi guru kini tak lagi mencerminkan peningkatan kualitas guru, hanya menjadi prosedural biasa saja.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform detikNews pada Selasa, 01 Oktober 2019, pukul 14:05 WIB. Judul artikel tersebut berbunyi \"Dilantik Jadi Anggota DPR, Puan Maharani Sudah Mundur dari Menko PMK\" dan ditulis oleh Marlinda Oktavia Erwanti. Foto yang menyertai artikel menampilkan Puan Maharani dengan kredit foto dari Muhammad Ridho/detikcom.\nPotongan Teks Bukti 4:\n[4.1] passage: berita berjudul \"rangkap jabatan menteri dan anggota dpr: puan maharani gajinya dobel\" beredar di sebuah situs blogspot pada tanggal 2 oktober 2019. faktanya, setelah ditelusuri, puan maharani telah memberikan keterangan bahwa dirinya telah mengundurkan diri sebagai menteri koordinator bidang pembangunan manusia dan kebudayaan (menko pmk). presiden joko widodo pun telah menunjuk pelaksana tugas sementara (plt) menko pmk, yaitu darmin nasution, yang merupakan menteri koordinator bidang perekonomian. selain itu, puan tidak pernah memberikan pernyataan seperti yang dituliskan pada judul yang dibuat oleh situs blogspot tersebut.\n</evidence>\n\n"
+}

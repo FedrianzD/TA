@@ -1,0 +1,595 @@
+{
+    "id": 1794,
+    "date": "2020-04-20",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: perjuanganmu, soekarno, akan lebih sulit melawan anak saya.\nKonten Klaim: berita mengenai beredarnya meme sarkasme di akun twitter memefess menunjukkan karikatur wajah presiden pertama, ir. soekarno, disertai narasi yang menyatakan, \"perjuanganku lebih mudah melawan penjajah, perjuanganmu akan lebih sulit karena melawan anak saya.\" anak dari ir. soekarno tersebut adalah ibu megawati soekarnoputri, yang kini menjabat sebagai salah satu petinggi partai pdip. berikut kutipan narasinya: \"halo, bu megatron! perjuanganku lebih mudah melawan penjajah, perjuanganmu akan lebih sulit karena melawan anak saya.\"",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang memuat kutipan inspiratif yang dikaitkan dengan tokoh nasional Bung Hatta, yang menyatakan bahwa perjuangan penerusnya akan lebih sulit karena melawan \"anak saya\". Klaim ini dibingkai secara emosional dengan teks merah besar bertuliskan \"FALSE\" yang dicap di atas gambar, menandakan bahwa pernyataan tersebut adalah informasi palsu. Teks utama dalam gambar berbunyi: \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\".",
+    "explanation": "Klaim yang menyatakan kutipan tersebut berasal dari Soekarno dan ditujukan kepada Megawati sebagai 'anak saya' adalah palsu, karena bukti faktual menunjukkan bahwa kutipan asli Soekarno berbunyi 'melawan bangsamu sendiri', bukan 'melawan anak saya', dan narasi yang menyebutkan 'anak saya' adalah bentuk manipulasi yang telah dikoreksi sebagai informasi palsu.",
+    "retrieved_original_ids": [
+        1794,
+        357,
+        1872,
+        1554,
+        4185
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1794,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1794_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: perjuanganku lebih mudah karena melawan penjajah, tetapi perjuangan kalian akan lebih berat karena melawan saudara sendiri. itulah yang pernah dikatakan oleh ir. soekarno, presiden pertama republik indonesia. kita mungkin tidak akan membayangkan kemungkinan perkataan tersebut; mana mungkin ada yang lebih sulit dari berjuang melawan penjajah? namun, jika kita kembali menelaah apa yang terjadi sekarang ini, kata-kata soekarno kemungkinan besar memang benar adanya. mungkin juga beliau sudah melihat tanda-tanda bagaimana kita kini memiliki tabiat yang tidak biasa. perjuangan bertahun-tahun melawan penjajah memang telah usai. para penjajah berhasil diusir dari bumi indonesia tercinta, tetapi perjuangan kita belum benar-benar selesai. ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 4185,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4185_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020 pukul 21:15 WIB. Artikel tersebut berjudul \"6 Foto Suasana Rumah Duka Idan Separo\" dan memuat foto-foto suasana pemakaman di Jakarta. Teks di bagian bawah gambar mengutip: \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo. (dia/arm)\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 357,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/357_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Artikel tersebut berjudul \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan ditulis oleh Sudrajat. Di bawah judul, terdapat foto hitam putih yang menampilkan empat pria, dengan keterangan di bawahnya yang menyebutkan nama-nama M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: jumat, 26 juni 2020, 14:31 wib. foto hitam putih yang memperlihatkan presiden ri pertama, sukarno, bersama tiga pria beredar di media sosial. salah satu pria dalam foto itu, yakni yang berada di samping bung karno yang dilingkari biru, diklaim sebagai hussein bin muhammad shihab, ayah dari imam besar front pembela islam (fpi) muhammad rizieq shihab. di bawah foto tersebut terdapat narasi yang berbunyi, \"ingat sejarah biar tidak ditipu. mereka yang di lingkaran warna biru adalah habib hussein bin shihab, ayahanda dari habib rizieq shihab, yang membantu memproklamatorkan kemerdekaan nkri untuk memperoleh pengakuan kedaulatan dari negara-negara arab timur tengah.\" salah satu akun yang membagikan foto itu adalah akun facebook pedongkelan bangkit, yang pada 22 juni 2020 menuliskan narasi, \"ingatlah sejarah wahai saudaraku.\" hingga artikel ini dimuat, unggahan akun tersebut telah disukai lebih dari 250 kali dan dibagikan sebanyak 146 kali."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "ab17c4fe-b28f-488a-882d-d91e4fa08b4c",
+            "efa10795-6c95-4b89-aebe-a8fc3ccee7f1",
+            "9cdd2df4-4577-4fec-9693-b947f38053d1",
+            "b2fa729a-9423-4a8f-bd1b-fd1c965dca44",
+            "a5c95633-07a6-4e83-85c2-253ae2451619",
+            "f818a518-ef27-4031-ab0f-b29531c85679",
+            "b946fe61-2bd7-4337-867e-0dd50f1d2369",
+            "bd4f4a69-5eed-47e7-93fb-8eaa91fc3c21",
+            "317cce00-8c37-4219-9ce3-f6e20a428989",
+            "280f1aad-b266-438f-a232-82dba6149595",
+            "f26c9532-dca4-4037-a3b2-4f996105b896",
+            "69db8d52-71c5-4f1c-b6f9-bb4328f6c165",
+            "c110a9b5-2de8-4dc4-81e6-1be4776b23ec",
+            "38887ffc-2a67-4250-b7c7-c8a8fb463e7d",
+            "f26361b2-a7fa-402d-9f56-acb007c2d593",
+            "73383936-91b0-4698-bd50-627e4dec339d",
+            "da1cd84e-6383-4f3a-8a2f-3bad682fd179",
+            "db129895-9e98-4ed4-8880-79fafe7e7408",
+            "d68758c0-a89e-487e-88d2-73dfa63522f7",
+            "5b518936-3f1b-4827-acf3-8b47d809c171",
+            "1195c6ab-b9a2-40be-87b8-a46d0a966db2",
+            "d45617a2-3a39-416e-8842-e3458837d745",
+            "ae82fea0-8eed-4e8d-9ff4-7523636eb17c",
+            "276f16de-9c0a-4163-9c74-6796f4a428e2",
+            "37455be6-9e2b-4890-ba3f-812dac996a12",
+            "1748d094-30c0-46e0-9aeb-cfb3ead70ccc",
+            "0d41e9a7-2970-4cd8-9a86-e7f42a9ee07d",
+            "aba33c04-dbce-4b51-aa4a-c4ab9e184fef",
+            "3fce7a8d-90fa-4aee-8ef6-ac6a5ab9d89f",
+            "3224229c-ee50-405b-8214-16be90238721",
+            "0b674a45-e0ba-475c-ba82-a550e7e98f2f",
+            "6e408883-74a4-4cd9-9a92-6d33d4825f22",
+            "86ee66eb-939b-45a1-9e02-3a0e3cc01104",
+            "8352966b-ab26-426d-af8e-949eefd80de2",
+            "39df8c0a-9bc1-449e-b06d-fb8ebfb4104f",
+            "d3cbcf85-88bf-4e1f-b48f-812cf89dd3de",
+            "b8c23f91-fa45-41d0-906a-93afbcf049b2",
+            "299911fa-ecc6-4fc0-af24-9b614f371e43",
+            "459b66bb-eb31-4802-94e8-f16634a5d745",
+            "399fd8fa-89e4-4e76-9048-33fd15d0d132",
+            "5305fafe-655a-49ee-8240-850daad36256",
+            "7c629e69-0337-468f-81d9-094152d5cacc",
+            "c195da07-ecf9-4699-a72a-d174f9ddf610",
+            "b0c5af63-e625-422d-a57b-ffa1bd7c83b9",
+            "ca7d21b5-196f-4a10-a6b0-7a207eab1f33"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ini adalah versi yang telah diperiksa dari halaman ini. presiden pertama indonesia, soekarno, lahir pada 6 juni 1901 dan meninggal pada 21 juni 1970. ia biasa dipanggil bung karno. soekarno adalah seorang negarawan, orator, dan presiden indonesia pertama yang menjabat sejak tahun 1945 hingga 1967. ia menjabat sebagai presiden setelah memproklamasikan kemerdekaan indonesia bersama wakilnya, mohammad hatta. selain dikenal sebagai bapak proklamator, soekarno juga dikenal sebagai pencetus pancasila, dasar negara dan ideologi bangsa indonesia. soekarno adalah pemimpin perjuangan indonesia untuk meraih kemerdekaan dari penjajah belanda. ia merupakan pemimpin terkemuka gerakan nasionalis indonesia selama masa kolonial dan menghabiskan lebih dari satu dekade di tahanan belanda hingga dibebaskan oleh penjajah jepang dalam perang dunia ii.",
+            "soekarno dan rekan-rekan nasionalisnya berkolaborasi dengan jepang untuk mendapatkan dukungan bagi upaya perang jepang dari penduduk, sebagai imbalan atas bantuan jepang dalam menyebarkan ide-ide nasionalis. setelah jepang menyerah, soekarno dan mohammad hatta mendeklarasikan kemerdekaan indonesia pada tanggal 17 agustus 1945, dan soekarno diangkat menjadi presiden. ia memimpin perlawanan indonesia terhadap upaya penjajahan kembali belanda melalui cara diplomatik dan militer hingga pengakuan belanda atas kemerdekaan indonesia pada tahun 1949. oleh karena itu, ia diberi gelar bapak proklamasi. setelah era demokrasi liberal indonesia atau demokrasi parlementer, soekarno mendirikan sistem otokrasi yang disebut demokrasi terpimpin pada tahun 1959. pada awal tahun 1960-an, soekarno memulai serangkaian kebijakan luar negeri yang agresif dengan tajuk antiimperialisme dan secara pribadi memperjuangkan gerakan nonblok.",
+            "pada awal tahun 1960-an, soekarno memulai serangkaian kebijakan luar negeri yang agresif dengan tajuk antiimperialisme dan secara pribadi memperjuangkan gerakan nonblok. perkembangan ini menyebabkan meningkatnya ketegangan dengan barat dan hubungan yang lebih dekat dengan uni soviet. setelah peristiwa seputar gerakan 30 september tahun 1965, jenderal militer soeharto mengambil alih kendali negara dalam penggulingan pemerintah yang dipimpin soekarno oleh militer yang didukung barat. hal ini diikuti oleh penindasan terhadap kaum kiri yang nyata dan yang dianggap beraliran kiri, termasuk eksekusi terhadap anggota partai komunis dan orang-orang yang diduga bersimpati, dengan dukungan dari cia. hal ini mengakibatkan sekitar 500.000 hingga lebih dari 1.000.000 kematian. pada tahun 1967, soeharto resmi memangku jabatan presiden menggantikan soekarno yang tetap berada dalam tahanan rumah hingga meninggal pada tahun 1970. soekarno lahir di surabaya, jawa timur, dengan nama kusno sosrodihardjo.",
+            "soekarno lahir di surabaya, jawa timur, dengan nama kusno sosrodihardjo. namun, karena ia sering sakit ketika berumur sebelas tahun, namanya diubah menjadi soekarno oleh ayahnya. nama tersebut diambil dari seorang panglima perang dalam kisah bharata yudha, yaitu karna. nama karna menjadi karno karena dalam bahasa jawa huruf \"a\" berubah menjadi \"o\", sedangkan awalan \"su\" memiliki arti baik. di kemudian hari, ketika menjadi presiden, ejaan nama soekarno diganti olehnya sendiri menjadi sukarno karena menurutnya nama tersebut menggunakan ejaan penjajah belanda. ia tetap menggunakan nama soekarno dalam tanda tangannya karena tanda tangan tersebut adalah tanda tangan yang tercantum dalam teks proklamasi kemerdekaan indonesia yang tidak boleh diubah. selain itu, tidak mudah untuk mengubah tanda tangan setelah berumur 50 tahun. sebutan akrab untuk soekarno adalah bung karno. di beberapa negara barat, nama soekarno kadang-kadang ditulis achmed soekarno.",
+            "sebutan akrab untuk soekarno adalah bung karno. di beberapa negara barat, nama soekarno kadang-kadang ditulis achmed soekarno. hal ini terjadi karena ketika soekarno pertama kali berkunjung ke amerika serikat, sejumlah wartawan bertanya siapa nama kecil soekarno karena mereka tidak mengerti kebiasaan sebagian penamaan di indonesia, terutama nama jawa yang hanya menggunakan satu nama saja atau tidak memiliki nama keluarga. soekarno menyebutkan bahwa nama achmed didapatnya ketika menunaikan ibadah haji. soekarno dilahirkan di surabaya pada tanggal 6 juni 1901, dengan seorang ayah yang bernama raden soekemi sosrodihardjo (1873-1945) dan ibunya, yaitu ida ayu nyoman rai (1881-1958). keduanya bertemu ketika raden soekemi, yang merupakan seorang guru, ditempatkan di sekolah dasar pribumi di singaraja, bali. nyoman rai merupakan keturunan bangsawan dari bali dan beragama hindu, sedangkan raden soekemi sendiri beragama islam.",
+            "nyoman rai merupakan keturunan bangsawan dari bali dan beragama hindu, sedangkan raden soekemi sendiri beragama islam. mereka telah memiliki seorang putri yang bernama sukarmini sebelum soekarno lahir. ketika kecil, soekarno tinggal bersama kakeknya, raden hardjokromo, di tulung agung, jawa timur. ia bersekolah pertama kali di tulung agung hingga akhirnya ia pindah ke mojokerto mengikuti orangtuanya yang ditugaskan di kota tersebut. di mojokerto, ayahnya memasukkan soekarno ke eerste inlandse school, sekolah tempat ia bekerja. kemudian, pada juni 1911, soekarno dipindahkan ke europeesche lagere school untuk memudahkannya diterima di hogere burger school (hbs). pada tahun 1915, soekarno telah menyelesaikan pendidikannya di els dan berhasil melanjutkan ke hbs di surabaya, jawa timur. ia dapat diterima di hbs atas bantuan seorang kawan bapaknya yang bernama hos tjokroaminoto, yang bahkan memberi tempat tinggal bagi soekarno di pondokan kediamannya di surabaya.",
+            "ia dapat diterima di hbs atas bantuan seorang kawan bapaknya yang bernama hos tjokroaminoto, yang bahkan memberi tempat tinggal bagi soekarno di pondokan kediamannya di surabaya. soekarno banyak bertemu dengan para pemimpin sarekat islam, organisasi yang dipimpin tjokroaminoto saat itu, seperti alimin, mussodarsono, haji agus salim, dan abdul muis. soekarno kemudian aktif dalam kegiatan organisasi pemuda tri koro dharma yang dibentuk sebagai organisasi dari budi utomo. nama organisasi tersebut kemudian ia ganti menjadi jong java (pemuda jawa) pada 1918. selain itu, soekarno juga aktif menulis di harian oetoesan hindia yang dipimpin oleh tjokroaminoto bersama djoko asmo, rekan satu angkatan di hbs. soekarno melanjutkan ke technische hoogeschool te bandoeng (sekarang itb) di bandung dengan mengambil jurusan teknik sipil pada tahun 1921. setelah dua bulan, ia meninggalkan kuliah, tetapi pada tahun 1922 mendaftar kembali dan tamat pada tahun 1926.",
+            "setelah dua bulan, ia meninggalkan kuliah, tetapi pada tahun 1922 mendaftar kembali dan tamat pada tahun 1926. soekarno dinyatakan lulus ujian insinyur pada tanggal 25 mei 1926, dan pada hari natal di bandung, tanggal 3 juli 1926, ia diwisuda bersama delapan belas insinyur lainnya. saat di bandung, soekarno tinggal di kediaman haji sanusi, yang merupakan anggota sarekat islam dan sahabat karib tjokroaminoto. di sana, ia berinteraksi dengan ki hajar dewantara, tjipto mangunkusumo, dan douwes dekker yang saat itu merupakan pemimpin organisasi national indische partij. soekarno pertama kali mengenal ide-ide nasionalis saat hidup di bawah pemerintahan oemar said tjokroaminoto. kemudian, ketika menjadi mahasiswa di bandung, ia membenamkan dirinya dalam filsafat politik eropa, amerika, nasionalis, komunis, dan agama, yang pada akhirnya mengembangkan karyanya memiliki ideologi politik swasembada ala sosialis indonesia.",
+            "ia mulai menata ide-ide nya sebagai marhaenisme yang diambil dari nama marhaen, seorang petani indonesia yang ia temui di wilayah selatan bandung yang memiliki sebidang tanah kecil dan menggarapnya sendiri sehingga menghasilkan pendapatan yang cukup untuk menghidupi keluarganya. di universitas, soekarno mulai mengorganisir klub belajar untuk mahasiswa indonesia, algemeene studieclub, yang bertentangan dengan klub mahasiswa yang didominasi oleh mahasiswa belanda. pada tanggal 4 juli 1927, soekarno bersama teman-temannya dari algemeene studieclub mendirikan partai prokemerdekaan (partai nasional indonesia, pni) dan soekarno terpilih sebagai pemimpin pertama partai ini. ia menganjurkan kemerdekaan bagi indonesia dan menentang imperialisme serta kapitalisme karena berpendapat bahwa kedua sistem tersebut memperburuk kehidupan rakyat indonesia. partai ini juga menganjurkan sekularisme dan persatuan di antara berbagai etnis di hindia belanda untuk membentuk indonesia yang bersatu.",
+            "partai ini juga menganjurkan sekularisme dan persatuan di antara berbagai etnis di hindia belanda untuk membentuk indonesia yang bersatu. soekarno berharap bahwa jepang akan memulai perang melawan kekuatan barat dan jawa kemudian dapat memperoleh kemerdekaannya dengan bantuan jepang. pni mulai menarik sejumlah besar pengikut, khususnya di kalangan pemuda lulusan universitas yang menginginkan kebebasan dan kesempatan yang lebih luas yang tidak diberikan kepada mereka dalam sistem politik kolonialisme belanda yang rasis dan konstruktif. hal ini terjadi segera setelah disintegrasi sarekat islam pada awal tahun 1920-an dan hancurnya partai komunis indonesia setelah pemberontakan yang gagal pada tahun 1926. kegiatan pni menarik perhatian pemerintah kolonial dan pidato serta pertemuan soekarno sering kali disusupi dan diganggu oleh agen polisi rahasia kolonial, politieke inlichtingendienst.",
+            "kegiatan pni menarik perhatian pemerintah kolonial dan pidato serta pertemuan soekarno sering kali disusupi dan diganggu oleh agen polisi rahasia kolonial, politieke inlichtingendienst. akhirnya, soekarno dan para pemimpin penting pni lainnya ditangkap pada tanggal 29 desember 1929 oleh otoritas kolonial belanda dalam serangkaian penggerebekan di seluruh jawa. soekarno sendiri ditangkap saat sedang berkunjung ke yogyakarta. selama persidangannya di gedung pengadilan landraad bandung dari bulan agustus hingga desember 1930, soekarno menyampaikan serangkaian pidato politik panjang yang menyerang kolonialisme dan imperialisme bertajuk \"indonesia menggugat\". pada bulan desember 1930, soekarno dijatuhi hukuman empat tahun penjara yang dijalani di penjara sukamiskin di bandung. namun, pidatonya mendapat liputan luas dari media, dan karena tekanan kuat dari unsur-unsur liberal di belanda dan hindia belanda, soekarno dibebaskan lebih awal pada tanggal 31 desember 1931.",
+            "namun, pidatonya mendapat liputan luas dari media, dan karena tekanan kuat dari unsur-unsur liberal di belanda dan hindia belanda, soekarno dibebaskan lebih awal pada tanggal 31 desember 1931. saat itu, ia telah menjadi pahlawan populer yang dikenal luas di seluruh indonesia. namun, selama ia dipenjara, pni terpecah belah akibat penindasan pemerintah kolonial dan pertikaian internal. pni yang asli dibubarkan oleh belanda, dan mantan anggotanya membentuk dua partai berbeda: partai indonesia (partindo) di bawah rekan soekarno, sartono, yang mempromosikan agitasi massa dan pendidikan nasionalis indonesia, dan pni baru di bawah mohammad hatta dan soetan sjahrir, dua orang nasionalis yang baru saja kembali dari studi di belanda dan mempromosikan strategi jangka panjang dalam menyediakan pendidikan modern kepada masyarakat indonesia yang tidak berpendidikan untuk mengembangkan elit intelektual yang mampu memberikan perlawanan efektif terhadap pemerintahan belanda.",
+            "setelah berusaha mendamaikan kedua partai untuk membentuk satu front persatuan nasional, soekarno memilih menjadi ketua partindo pada tanggal 28 juli 1932. partindo tetap mempertahankan keselarasan dengan strategi agitasi massa langsung yang dilakukan soekarno, dan soekarno tidak setuju dengan perjuangan jangka panjang berbasis kader hatta. hatta sendiri meyakini kemerdekaan indonesia tidak akan terjadi semasa hidupnya, sedangkan soekarno meyakini strategi hatta mengabaikan fakta bahwa politik hanya dapat melakukan perubahan nyata melalui pembentukan dan pemanfaatan kekuatan. selama periode ini, untuk menghidupi dirinya dan partai secara finansial, soekarno kembali ke dunia arsitektur dengan membuka biro soekarno roosseno bersama junior universitasnya, roosseno. ia juga menulis artikel untuk surat kabar partai pikiran rakyat saat bermarkas di bandung. soekarno sering bepergian ke seluruh jawa untuk menjalin kontak dengan kaum nasionalis lainnya.",
+            "ia juga menulis artikel untuk surat kabar partai pikiran rakyat saat bermarkas di bandung. soekarno sering bepergian ke seluruh jawa untuk menjalin kontak dengan kaum nasionalis lainnya. aktivitasnya semakin menarik perhatian pemerintah belanda. pada pertengahan tahun 1933, soekarno menerbitkan serangkaian tulisan berjudul \"mentjapai indonesia merdeka\". karena tulisan ini, ia ditangkap oleh polisi belanda saat mengunjungi rekannya nasionalis, mohammad hoesni thamrin, di jakarta pada tanggal 1 agustus 1933. kali ini, untuk mencegah pemberian platform kepada soekarno untuk menyampaikan pidato politik, gubernur jenderal garis keras j.n. kheerbonifacius cornelis de jonge menggunakan kekuatan daruratnya untuk mengirim soekarno ke pengasingan internal tanpa pengadilan. pada tahun 1934, soekarno dikapalkan bersama keluarganya, termasuk inggit garnasih, ke kota terpencil ende di pulau flores.",
+            "pada tahun 1934, soekarno dikapalkan bersama keluarganya, termasuk inggit garnasih, ke kota terpencil ende di pulau flores. selama berada di flores, ia memanfaatkan kebebasan bergeraknya yang terbatas untuk mendirikan teater anak-anak. di antara anggotanya adalah politisi masa depan, frans seda. karena wabah malaria di flores, pemerintah belanda memutuskan untuk memindahkan soekarno dan keluarganya ke bencoolen (sekarang bengkulu) di pantai barat sumatra pada bulan februari 1938. di bencoolen, soekarno berkenalan dengan hassan din, ketua organisasi muhammadiyah setempat, dan dia diizinkan untuk mengajar agama di sekolah lokal milik muhammadiyah. salah satu muridnya adalah fatmawati yang berusia 15 tahun, putri hassan din. ia menjalin hubungan asmara dengan fatmawati yang ia beralasan dengan menyatakan ketidakmampuan inggit garnasih menghasilkan anak selama hampir 20 tahun pernikahan mereka.",
+            "ia menjalin hubungan asmara dengan fatmawati yang ia beralasan dengan menyatakan ketidakmampuan inggit garnasih menghasilkan anak selama hampir 20 tahun pernikahan mereka. soekarno masih berada di pengasingan di bencoolen ketika jepang menyerbu kepulauan pada tahun 1942. pada awal tahun 1929, selama kebangkitan nasional indonesia, soekarno dan rekan pemimpin nasionalis indonesia, mohammad hatta, kemudian wakil presiden pertama, meramalkan perang pasifik dan peluang yang mungkin diberikan oleh kemajuan jepang di indonesia demi tujuan kemerdekaan indonesia. pada bulan februari 1942, kekaisaran jepang menginvasi hindia belanda dengan cepat mengalahkan pasukan belanda yang berbaris mengangkut bus dan truk. soekarno dan rombongannya berusaha melarikan diri tiga ratus kilometer dari bencoolen ke padang, sumatera barat, tetapi tiba-tiba meninggalkannya untuk menyelamatkan diri ketika pasukan jepang mendekat. di padang, jepang mempunyai arsip mereka sendiri mengenai soekarno.",
+            "di padang, jepang mempunyai arsip mereka sendiri mengenai soekarno. pada 18 maret 1942, soekarno memenuhi undangan komandan jepang di sumatera, kolonel fujiyama, yang ingin memanfaatkannya untuk mengorganisir dan menenangkan rakyat indonesia. soekarno menyanggupi dan sebaliknya ingin memanfaatkan jepang untuk memperoleh kemerdekaan bagi indonesia. terpujilah tuhan, tuhan menunjukkan kepadaku jalannya di lembah garai sianok. itu aku berkata, \"ya, indonesia merdeka hanya bisa dicapai dengan dai nippon.\" untuk pertama kalinya sepanjang hidupku, aku melihat diriku di cermin asia. pada bulan juli 1942, soekarno tiba di jakarta dan ia bersatu kembali dengan para pemimpin nasionalis lainnya yang baru-baru ini dibebaskan oleh jepang, termasuk mohammad hatta. di sana, ia bertemu dengan panglima jepang, jenderal hitoshi imamura, yang meminta soekarno dan kaum nasionalis lainnya untuk menggalang dukungan dari masyarakat indonesia untuk membantu upaya perang jepang.",
+            "soekarno bersedia mendukung jepang dengan imbalan platform bagi dirinya untuk menyebarkan ide-ide nasionalis kepada masyarakat luas. sebaliknya, jepang membutuhkan tenaga kerja dan sumber daya alam indonesia untuk membantu upaya perangnya. jepang merekrut jutaan orang, terutama dari jawa, untuk melakukan kerja paksa (romusha). mereka terpaksa membangun rel kereta api, lapangan terbang, dan fasilitas lainnya untuk jepang di indonesia hingga burma. selain itu, jepang meminta beras dan makanan lain yang diproduksi oleh petani indonesia untuk memasok pasukan mereka, sekaligus memaksa petani untuk menanam tanaman minyak jarak untuk digunakan sebagai bahan bakar dan pelumas penerbangan. untuk mendapatkan kerja sama dari penduduk indonesia dan untuk mencegah perlawanan terhadap tindakan tersebut, jepang menempatkan soekarno sebagai ketua gerakan organisasi massa 3a.",
+            "untuk mendapatkan kerja sama dari penduduk indonesia dan untuk mencegah perlawanan terhadap tindakan tersebut, jepang menempatkan soekarno sebagai ketua gerakan organisasi massa 3a. pada bulan maret 1943, jepang membentuk organisasi baru bernama poesat tenaga rakjat (poetera) di bawah soekarno, hatta, ki hajar dewantara, dan kh mas mansjoer. organisasi-organisasi ini bertujuan untuk menggalang dukungan rakyat terhadap perekrutan romusha, permintaan produk makanan, dan untuk mempromosikan sentimen pro-jepang dan anti-barat di kalangan masyarakat indonesia. soekarno menciptakan istilah \"amerika kita setrika, inggris kita linggis\" untuk mempromosikan sentimen anti-sekutu. pada tahun-tahun berikutnya, soekarno merasa malu atas perannya dalam pemerintahan romusha. selain itu, permintaan makanan oleh jepang menyebabkan kelaparan yang meluas di jawa yang menewaskan lebih dari satu juta orang.",
+            "selain itu, permintaan makanan oleh jepang menyebabkan kelaparan yang meluas di jawa yang menewaskan lebih dari satu juta orang. pada tahun 1944, menurutnya, hal ini merupakan pengorbanan yang perlu dilakukan demi kemerdekaan indonesia di masa depan. ia juga terlibat dalam pembentukan pembela tanah air (peta) dan heiho, pasukan tentara relawan indonesia, melalui pidato-pidato yang disiarkan di radio jepang dan jaringan pengeras suara di seluruh pulau jawa dan sumatera. pada pertengahan tahun 1945, unit-unit ini berjumlah sekitar dua juta dan bersiap untuk mengalahkan pasukan sekutu yang dikirim untuk merebut kembali jawa. sementara itu, soekarno akhirnya menceraikan inggit yang menolak keinginan suaminya untuk berpoligami. ia diberi rumah di bandung dan uang pensiun seumur hidupnya. pada tahun 1943, ia menikah dengan fatmawati. mereka tinggal di sebuah rumah di jalan pegangsaan timur no. 56 yang disita dari pemilik belanda sebelumnya dan diberikan kepada soekarno oleh jepang.",
+            "pada tahun 1943, ia menikah dengan fatmawati. mereka tinggal di sebuah rumah di jalan pegangsaan timur no. 56 yang disita dari pemilik belanda sebelumnya dan diberikan kepada soekarno oleh jepang. rumah ini nantinya menjadi tempat berlangsungnya proklamasi kemerdekaan indonesia pada tahun 1945. pada tanggal 10 november 1943, soekarno dan hatta dikirim dalam tur 17 hari di jepang, di mana mereka diberi penghargaan oleh kaisar hirohito dan diundang untuk makan malam di rumah perdana menteri hideki tojo di tokyo. pada tanggal 7 september 1944, ketika perang tidak menguntungkan jepang, perdana menteri kuniaki koiso menjanjikan kemerdekaan bagi indonesia, meskipun tanggalnya belum ditentukan. pengumuman ini, menurut sejarah resmi as, dipandang sebagai pembenaran besar atas kolaborasi soekarno dengan jepang.",
+            "pengumuman ini, menurut sejarah resmi as, dipandang sebagai pembenaran besar atas kolaborasi soekarno dengan jepang. pada tanggal 29 april 1945, ketika filipina dibebaskan oleh pasukan amerika, jepang mengizinkan pembentukan badan penyelidik usaha-usaha persiapan kemerdekaan indonesia (bpupki), sebuah kuasi legislatif yang terdiri dari 67 perwakilan dari sebagian besar kelompok etnis di indonesia. soekarno diangkat sebagai ketua bpupki dan ditugaskan memimpin pembahasan untuk mempersiapkan dasar negara indonesia masa depan. untuk memberikan platform yang umum dan dapat diterima untuk menyatukan berbagai faksi yang berselisih di bpupki, soekarno merumuskan pemikiran ideologisnya yang dikembangkan selama dua puluh tahun sebelumnya ke dalam lima prinsip. pada tanggal 1 juni 1945, ia memperkenalkan seperangkat lima prinsip yang dikenal sebagai pancasila dalam sidang gabungan bpupki yang diadakan di bekas gedung volksraad (sekarang disebut gedung pancasila).",
+            "pancasila, seperti yang disampaikan soekarno dalam pidato bpupki, terdiri dari lima prinsip yang menurut soekarno umum dianut oleh seluruh rakyat indonesia. pada tanggal 22 juni, unsur-unsur islam dan nasionalis dari bpupki membentuk sebuah panitia kecil beranggotakan sembilan orang, panitia sembilan, yang merumuskan gagasan soekarno ke dalam lima butir pancasila dalam sebuah dokumen yang dikenal dengan nama piagam jakarta. karena adanya tekanan dari unsur islam, maka sila pertama menyebutkan kewajiban umat islam untuk mengamalkan syariat islam. namun, sila final sebagaimana tertuang dalam uud 1945 yang mulai berlaku pada tanggal 18 agustus 1945 tidak mengacu pada hukum islam demi persatuan bangsa. penghapusan syariat dilakukan oleh mohammad hatta berdasarkan permintaan perwakilan kristen, alexander andries maramis, dan setelah berkonsultasi dengan perwakilan islam moderat, teuku mohammad hassan kasman singodimedjo dan ki bagoes hadikoesoemo.",
+            "pada tanggal 7 agustus 1945, jepang mengizinkan pembentukan badan yang lebih kecil, panitia persiapan kemerdekaan indonesia (ppki), sebuah komite beranggotakan 21 orang yang bertugas menciptakan struktur pemerintahan khusus untuk negara indonesia masa depan. pada tanggal 9 agustus, pimpinan tertinggi ppki, soekarno, hatta, dan krt radjiman wediodiningrat, dipanggil oleh panglima pasukan ekspedisi selatan jepang, marsekal lapangan hisaichi terauchi, ke daerah 100 km dari saigon. marsekal lapangan terauchi memberikan kebebasan kepada soekarno untuk melanjutkan persiapan kemerdekaan indonesia bebas dari campur tangan jepang. setelah minum dan makan, rombongan soekarno diterbangkan kembali ke jakarta. pada 14 agustus, tanpa sepengetahuan para tamu, bom atom telah dijatuhkan di hiroshima dan nagasaki, dan jepang sedang mempersiapkan penyerahan keesokan harinya.",
+            "pada 14 agustus, tanpa sepengetahuan para tamu, bom atom telah dijatuhkan di hiroshima dan nagasaki, dan jepang sedang mempersiapkan penyerahan keesokan harinya. pada tanggal 15 agustus, jepang menyatakan penerimaan mereka terhadap persyaratan deklarasi potsdam dan menyerah tanpa syarat kepada sekutu. sore hari itu, soekarno menerima informasi ini dari para pemimpin kelompok pemuda dan anggota peta, chairul saleh, soekarni, dan wikana, yang telah mendengarkan siaran radio barat. mereka mendesak agar soekarno segera mendeklarasikan kemerdekaan indonesia saat jepang sedang kebingungan dan sebelum kedatangan pasukan sekutu. menghadapi pergantian peristiwa yang cepat ini, soekarno menunda-nunda. ia takut akan pertumpahan darah karena tanggapan bermusuhan dari jepang terhadap tindakan tersebut dan prihatin dengan kemungkinan pembalasan sekutu di masa depan.",
+            "ia takut akan pertumpahan darah karena tanggapan bermusuhan dari jepang terhadap tindakan tersebut dan prihatin dengan kemungkinan pembalasan sekutu di masa depan. pada dini hari tanggal 16 agustus, ketiga pemimpin pemuda tersebut, karena tidak sabar dengan keraguan soekarno, menculiknya dari rumahnya dan membawanya ke sebuah rumah kecil di rengasdengklok, karawang, milik sebuah keluarga tionghoa dan ditempati oleh peta. di sana, mereka memperoleh komitmen soekarno untuk mendeklarasikan kemerdekaan keesokan harinya. malamnya, para pemuda mengantar soekarno kembali ke rumah laksamana tadashi maeda, perwira penghubung angkatan laut jepang di kawasan menteng, jakarta, yang bersimpati dengan kemerdekaan indonesia. di sana, ia dan asistennya, sajoeti melik, menyiapkan teks proklamasi kemerdekaan indonesia. dini hari tanggal 17 agustus 1945, soekarno kembali ke rumahnya di jalan pegangsaan timur no. 56, di mana mohammad hatta bergabung dengannya.",
+            "dini hari tanggal 17 agustus 1945, soekarno kembali ke rumahnya di jalan pegangsaan timur no. 56, di mana mohammad hatta bergabung dengannya. sepanjang pagi, selebaran dadakan yang dicetak oleh peta dan golongan pemuda menginformasikan kepada masyarakat bahwa proklamasi akan segera dilakukan. akhirnya, pada pukul 10 pagi, soekarno dan hatta melangkah ke teras depan tempat soekarno mendeklarasikan kemerdekaan republik indonesia di hadapan 500 orang massa. bangunan paling bersejarah ini kemudian diperintahkan untuk dibongkar oleh soekarno sendiri tanpa alasan yang jelas. keesokan harinya, tanggal 18 agustus, ppki mendeklarasikan susunan dasar pemerintahan negara republik indonesia yang baru. visi soekarno terhadap uud indonesia tahun 1945 terdiri dari pancasila. filsafat politik soekarno pada dasarnya merupakan perpaduan unsur-unsur marxisme, nasionalisme, dan islam.",
+            "visi soekarno terhadap uud indonesia tahun 1945 terdiri dari pancasila. filsafat politik soekarno pada dasarnya merupakan perpaduan unsur-unsur marxisme, nasionalisme, dan islam. hal ini tercermin dalam usulan pancasila versinya yang diajukannya kepada bpupki dalam pidatonya pada tanggal 1 juni 1945. soekarno berpendapat seluruh prinsip bangsa dapat terangkum dalam ungkapan gotong royong. parlemen indonesia yang didirikan berdasarkan konstitusi asli dan kemudian direvisi terbukti tidak dapat diatur. hal ini disebabkan oleh perbedaan yang tidak dapat didamaikan antara berbagai faksi sosial, politik, agama, dan etnis. pada hari-hari setelah proklamasi, berita kemerdekaan indonesia disebarkan melalui radio, surat kabar, selebaran, dan dari mulut ke mulut, meskipun ada upaya dari tentara jepang untuk meredam berita tersebut.",
+            "pada tanggal 19 september, soekarno berpidato di hadapan satu juta orang di lapangan ikada, jakarta (sekarang bagian dari lapangan merdeka) untuk memperingati satu bulan kemerdekaan, yang menunjukkan tingginya tingkat dukungan rakyat terhadap republik baru, setidaknya di jawa dan sumatera. di kedua pulau ini, pemerintahan soekarno dengan cepat membangun kendali pemerintahan sementara, sementara sebagian besar tentara jepang yang tersisa mundur ke barak mereka menunggu kedatangan pasukan sekutu. periode ini ditandai dengan serangan terus-menerus oleh kelompok bersenjata pribumi terhadap orang-orang eropa, tionghoa, kristen, bangsawan pribumi, dan siapa saja yang mereka anggap menentang kemerdekaan indonesia.",
+            "kasus yang paling serius adalah revolusi sosial di aceh dan sumatera utara, di mana sejumlah besar bangsawan aceh dan melayu dibunuh oleh kelompok islam di aceh dan massa yang dipimpin komunis di sumatera utara, serta perselingkuhan tiga wilayah di pantai barat laut jawa tengah, di mana sejumlah besar bangsawan eropa, tionghoa, dan pribumi dibantai oleh massa. insiden berdarah ini berlanjut hingga akhir tahun 1945 hingga awal tahun 1946 dan mulai mereda ketika otoritas partai republik mulai mengerahkan dan mengkonsolidasi kendali pemerintahan. soekarno awalnya menunda pembentukan tentara nasional karena takut akan perlawanan terhadap pasukan pendudukan sekutu dan keraguan mereka mengenai apakah mereka mampu membentuk aparat militer yang memadai untuk mempertahankan kendali atas wilayah yang direbut.",
+            "anggota berbagai kelompok milisi yang terbentuk pada masa pendudukan jepang, seperti peta dan heiho, yang dibubarkan pada saat itu, didorong untuk bergabung dengan badan keamanan rakyat (bkr) yang baru. pada bulan oktober 1945, bkr direformasi menjadi tentara keamanan rakyat (tkr) sebagai respons terhadap meningkatnya kehadiran sekutu dan belanda di indonesia. tkr sebagian besar mempersenjatai diri dengan menyerang pasukan jepang dan menyita senjata mereka. karena pemindahan tiba-tiba jawa dan sumatera dari komando pasifik barat daya yang dipimpin jenderal douglas macarthur yang dikuasai amerika ke komando asia tenggara yang dipimpin lord louis mountbatten yang dikuasai inggris, tentara sekutu pertama, batalion 1 seaforth highlanders, baru tiba di jakarta pada akhir september 1945. pasukan inggris mulai menduduki kota-kota besar di indonesia pada bulan oktober 1945.",
+            "pasukan inggris mulai menduduki kota-kota besar di indonesia pada bulan oktober 1945. komandan divisi 23 inggris, letnan jenderal sir philip christison, mengatur komando di bekas istana gubernur jenderal di jakarta. christison menyatakan bahwa ia bermaksud untuk membebaskan seluruh tawanan perang sekutu dan memungkinkan kembalinya indonesia ke status sebelum perang, yaitu sebagai koloni belanda. pemerintah republik bersedia bekerja sama dalam pembebasan dan pemulangan tawanan perang sipil dan militer sekutu dengan membentuk panitia oeroesan pengangkoetan djepang (popda). untuk tujuan ini, popda bekerja sama dengan inggris memulangkan lebih dari 70.000 tawanan perang dan interniran jepang dan sekutu pada akhir tahun 1946. namun, karena kelemahan militer republik indonesia, soekarno mencari kemerdekaan dengan mendapatkan pengakuan internasional atas negara barunya daripada terlibat dalam pertempuran dengan pasukan militer inggris dan belanda.",
+            "soekarno sadar bahwa masa lalunya sebagai kolaborator jepang dan kepemimpinannya diputer yang disetujui jepang pada masa pendudukan akan membuat negara-negara barat tidak mempercayainya untuk membantu mendapatkan pengakuan internasional. untuk mengakomodasi tuntutan dalam negeri akan keterwakilan, soekarno mengizinkan pembentukan sistem pemerintahan parlementer di mana seorang perdana menteri mengendalikan urusan sehari-hari pemerintahan, sedangkan soekarno sebagai presiden tetap menjadi tokoh boneka. perdana menteri dan kabinetnya akan bertanggung jawab kepada komite nasional indonesia pusat dan bukan kepada presiden. pada tanggal 14 november 1945, soekarno mengangkat soetan sjahrir sebagai perdana menteri pertama. ia adalah seorang politikus lulusan eropa yang tidak pernah terlibat dengan otoritas pendudukan jepang.",
+            "ia adalah seorang politikus lulusan eropa yang tidak pernah terlibat dengan otoritas pendudukan jepang. pada akhir tahun 1945, para administrator belanda yang memimpin pemerintahan di pengasingan hindia belanda dan tentara yang pernah melawan jepang mulai kembali dengan nama administrasi sipil hindia belanda (nica) dengan perlindungan inggris. mereka dipimpin oleh hubertus johannes van mook, seorang administrator kolonial yang telah mengungsi ke brisbane, australia. tentara belanda yang pernah menjadi tawanan perang di bawah pemerintahan jepang dibebaskan dan dipersenjatai kembali. baku tembak antara tentara belanda dan polisi pendukung pemerintahan republik yang baru segera terjadi. hal ini segera meningkat menjadi konflik bersenjata antara pasukan republik yang baru dibentuk, yang dibantu oleh sejumlah massa pro-kemerdekaan, dan pasukan belanda serta inggris.",
+            "hal ini segera meningkat menjadi konflik bersenjata antara pasukan republik yang baru dibentuk, yang dibantu oleh sejumlah massa pro-kemerdekaan, dan pasukan belanda serta inggris. pada tanggal 10 november, pertempuran skala penuh pecah di surabaya antara brigade infanteri ke-49 dari angkatan darat india britania dan milisi nasionalis indonesia. pasukan inggris india didukung oleh angkatan udara dan angkatan laut. sekitar 300 tentara india terbunuh, termasuk komandan mereka, brigadir aubertin walter sothern mallaby, begitu pula ribuan anggota milisi nasionalis dan warga indonesia lainnya. baku tembak terjadi dengan frekuensi yang mengkhawatirkan di jakarta, termasuk percobaan pembunuhan perdana menteri sjahrir oleh orang-orang bersenjata belanda. untuk menghindari ancaman ini, soekarno dan sebagian besar pemerintahannya berangkat ke yogyakarta pada tanggal 4 januari 1946. di sana, pemerintah republik mendapat perlindungan dan dukungan penuh dari sultan yogyakarta, hamengkubuwono ix.",
+            "di sana, pemerintah republik mendapat perlindungan dan dukungan penuh dari sultan yogyakarta, hamengkubuwono ix. yogyakarta akan tetap menjadi ibu kota republik hingga akhir perang pada tahun 1949. sjahrir tetap di jakarta untuk melakukan perundingan dengan inggris. rangkaian awal pertempuran pada akhir tahun 1945 dan awal tahun 1946 membuat inggris menguasai kota-kota pelabuhan besar di jawa dan sumatera. pada masa pendudukan jepang, pulau-pulau terluar, tidak termasuk jawa dan sumatera, diduduki oleh angkatan laut jepang (kaigun) yang tidak mengizinkan mobilisasi politik penduduk pulau. akibatnya, hanya ada sedikit aktivitas partai republik di kepulauan ini pasca proklamasi. pasukan australia dan belanda dapat dengan cepat menguasai pulau-pulau ini tanpa banyak pertempuran pada akhir tahun 1945, tidak termasuk perlawanan i gusti ngurah rai di bali, pemberontakan di sulawesi selatan, dan pertempuran di wilayah hulu sungai kalimantan selatan.",
+            "sementara itu, wilayah pedalaman di jawa dan sumatera tetap berada di bawah kendali partai republik. karena ingin menarik tentaranya keluar dari indonesia, inggris mengizinkan masuknya pasukan belanda dalam jumlah besar ke indonesia sepanjang tahun 1946. pada bulan november 1946, semua tentara inggris telah ditarik dari indonesia. mereka digantikan dengan lebih dari 150.000 tentara belanda. inggris mengirimkan lord archibald clark kerr, 1st baron inverchapel, dan miles lampson, 1st baron killearn, untuk membawa belanda dan indonesia ke meja perundingan. hasil perundingan tersebut adalah perjanjian linggarjati yang ditandatangani pada bulan november 1946, di mana belanda mengakui de facto kedaulatan republik atas jawa, sumatera, dan madura. sebagai imbalannya, partai republik bersedia membahas masa depan kerajaan inggris, belanda, dan indonesia yang mirip persemakmuran. keputusan soekarno untuk berunding dengan belanda mendapat tentangan keras dari berbagai faksi di indonesia.",
+            "keputusan soekarno untuk berunding dengan belanda mendapat tentangan keras dari berbagai faksi di indonesia. tan malaka, seorang politikus komunis, mengorganisir kelompok-kelompok ini menjadi sebuah front persatuan yang disebut persatoean perdjoangan (pp). pp menawarkan program minimum yang menyerukan kemerdekaan penuh, nasionalisasi seluruh properti asing, dan penolakan semua perundingan hingga seluruh pasukan asing ditarik. program-program ini mendapat dukungan luas dari masyarakat, termasuk dari panglima angkatan bersenjata republik, jenderal soedirman. pada tanggal 4 juli 1946, satuan militer yang terkait dengan pp menculik perdana menteri sjahrir yang sedang berkunjung ke yogyakarta untuk memimpin perundingan dengan belanda. soekarno, setelah berhasil mempengaruhi soedirman, berhasil mengamankan pembebasan sjahrir dan menangkap tan malaka serta para pemimpin pp lainnya.",
+            "soekarno, setelah berhasil mempengaruhi soedirman, berhasil mengamankan pembebasan sjahrir dan menangkap tan malaka serta para pemimpin pp lainnya. ketidaksetujuan terhadap masa jabatan linggarjati dalam knip menyebabkan soekarno mengeluarkan dekrit yang menggandakan keanggotaan knip dengan memasukkan banyak anggota yang ditunjuk. sebagai konsekuensinya, knip meratifikasi perjanjian linggarjati pada bulan maret 1947. pada tanggal 21 juli 1947, perjanjian linggarjati dilanggar oleh belanda yang melancarkan operatie product, sebuah invasi militer besar-besaran ke wilayah yang dikuasai republik. meskipun tni yang baru dibentuk tidak mampu memberikan perlawanan militer.",
+            "passage: perjuanganku lebih mudah karena melawan penjajah, tetapi perjuangan kalian akan lebih berat karena melawan saudara sendiri. itulah yang pernah dikatakan oleh ir. soekarno, presiden pertama republik indonesia. kita mungkin tidak akan membayangkan kemungkinan perkataan tersebut; mana mungkin ada yang lebih sulit dari berjuang melawan penjajah? namun, jika kita kembali menelaah apa yang terjadi sekarang ini, kata-kata soekarno kemungkinan besar memang benar adanya. mungkin juga beliau sudah melihat tanda-tanda bagaimana kita kini memiliki tabiat yang tidak biasa. perjuangan bertahun-tahun melawan penjajah memang telah usai. para penjajah berhasil diusir dari bumi indonesia tercinta, tetapi perjuangan kita belum benar-benar selesai. ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur.",
+            "ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur. namun, rupanya hal ini juga sama sekali tidak mudah, dan hal ini membuat kita kembali mengingat kata-kata soekarno yang mungkin memang ada benarnya. kemerdekaan melawan penjajah memang telah usai, tetapi keadilan belum sepenuhnya kita miliki. masih ada yang egois, memikirkan kepentingan diri sendiri di atas kepentingan masyarakat. lebih parah lagi, jika orang-orang yang hanya memandang diri sendiri di atas segalanya tersebut berada di kursi pemerintahan, maka bisa dibayangkan apa yang akan terjadi. perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi.",
+            "perjuangan seperti inilah yang sulit, karena kita tidak tahu siapa lawan dan siapa kawan. nyatanya, sudah ada berapa banyak pejabat yang tersangkut kasus korupsi. di awal kampanye, kita melihat sisi positif dan niat tulus mereka untuk memajukan lingkungan, tetapi siapa yang mengira bahwa mereka kemudian bisa memanfaatkan jabatan untuk kepentingan pribadi? itu masalah di tingkat pemerintahan. lalu, bagaimana dengan tingkat masyarakat yang lain? perjuangan yang dilakukan bukanlah untuk melawan masyarakat atau penduduk indonesia, tetapi untuk merangkul dan mengajak setiap pihak bekerja sama membangun negeri ini. meski begitu, perjuangan ini juga tidak sesederhana kelihatannya. masyarakat masih bisa dengan mudah termakan provokasi tanpa memeriksa lebih jauh fakta-fakta yang ada. setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu.",
+            "setiap berita atau isu yang ada di berbagai media langsung ditangkap sebagai fakta tanpa menganalisisnya terlebih dahulu. tidak cuma itu saja, kebanyakan dari kita masih memiliki mental penghujat, sulit memberikan kritik dengan tata cara yang baik dan memberikan kontribusi untuk membantu lancarnya pemerintahan dan pembangunan negeri ini. dulu, di masa penjajahan, seluruh rakyat bersatu karena mereka memiliki musuh yang sama, yaitu para penjajah. sekarang, kita harus berjuang melawan saudara sendiri untuk memajukan negara kita.",
+            "passage: sebagai pemimpin bangsa indonesia, kata-kata bijak soekarno patut dijadikan acuan dan panutan dalam mencintai negara. betapa tidak, semua perkataan bung karno selalu berkaitan dengan perjuangan untuk menjadi bangsa yang kuat. kata-kata bijak soekarno ini seharusnya kamu jadikan penyemangat dalam membela negara. negara ini, republik indonesia, bukan milik kelompok manapun, juga bukan milik agama atau kelompok etnis manapun, atau kelompok dengan adat dan tradisi apapun, tetapi milik kita semua dari sabang sampai merauke. bangsa yang besar adalah bangsa yang menghormati jasa pahlawannya. itulah konsep nasionalisme yang dibangun indonesia. bukan orang jawa, bukan orang sumatera, bukan orang kalimantan, sulawesi, bali, atau lainnya, tetapi orang indonesia yang bersama-sama menjadi fondasi satu kesatuan nasional. tidak ada satu negara yang benar-benar hidup jika tidak ada seperti kuali yang mendidih dan terbakar, dan jika tidak ada benturan keyakinan di dalamnya.",
+            "tidak ada satu negara yang benar-benar hidup jika tidak ada seperti kuali yang mendidih dan terbakar, dan jika tidak ada benturan keyakinan di dalamnya. bangsa yang tidak percaya kepada kekuatan dirinya sebagai suatu bangsa tidak dapat berdiri sebagai suatu bangsa yang merdeka. kita adalah bangsa besar, kita bukan bangsa tempe. kita tidak akan mengemis, kita tidak akan meminta-minta, apalagi jika bantuan itu disertai dengan syarat ini atau syarat itu. lebih baik makan gaplek tetapi merdeka daripada makan bistik tetapi menjadi budak. jikalau aku, misalnya, diberikan dua hidup oleh tuhan, dua hidup ini pun akan aku persembahkan kepada tanah air dan bangsa. perjuanganku lebih mudah karena mengusir penjajah, tetapi perjuanganmu akan lebih sulit karena melawan bangsamu sendiri."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1794,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "original_id": 1794
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 6,
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1,
+                "original_id": 1794,
+                "chunk_id": 7
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 8,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 1794
+            },
+            {
+                "chunk_id": 9,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 10
+            },
+            {
+                "chunk_id": 11,
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "chunk_id": 12,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1794,
+                "chunk_id": 13,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 1794,
+                "chunk_id": 14,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 15
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 16
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 1794,
+                "chunk_id": 17,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 18,
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 19,
+                "original_id": 1794
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 20,
+                "evidence_id": 1,
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "chunk_id": 21,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 22,
+                "evidence_id": 1,
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "evidence_id": 1,
+                "chunk_id": 23
+            },
+            {
+                "chunk_id": 24,
+                "evidence_id": 1,
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 25
+            },
+            {
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 26,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1794,
+                "chunk_id": 27,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 28,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794
+            },
+            {
+                "chunk_id": 29,
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 30
+            },
+            {
+                "chunk_id": 31,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 1794
+            },
+            {
+                "chunk_id": 32,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "evidence_id": 1,
+                "chunk_id": 33
+            },
+            {
+                "chunk_id": 34,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "chunk_id": 35,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 36,
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 37,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 38,
+                "original_id": 1794,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "chunk_id": 39,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "original_id": 1794
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 1794,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 1794,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".",
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "original_id": 1794,
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            },
+            {
+                "original_id": 1794,
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1794_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2020-04-20\n\n<claim>\nKlaim Teks: perjuanganmu, soekarno, akan lebih sulit melawan anak saya.\nKonten Klaim: berita mengenai beredarnya meme sarkasme di akun twitter memefess menunjukkan karikatur wajah presiden pertama, ir. soekarno, disertai narasi yang menyatakan, \"perjuanganku lebih mudah melawan penjajah, perjuanganmu akan lebih sulit karena melawan anak saya.\" anak dari ir. soekarno tersebut adalah ibu megawati soekarnoputri, yang kini menjabat sebagai salah satu petinggi partai pdip. berikut kutipan narasinya: \"halo, bu megatron! perjuanganku lebih mudah melawan penjajah, perjuanganmu akan lebih sulit karena melawan anak saya.\"\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan media sosial yang memuat kutipan inspiratif yang dikaitkan dengan tokoh nasional Bung Hatta, yang menyatakan bahwa perjuangan penerusnya akan lebih sulit karena melawan \"anak saya\". Klaim ini dibingkai secara emosional dengan teks merah besar bertuliskan \"FALSE\" yang dicap di atas gambar, menandakan bahwa pernyataan tersebut adalah informasi palsu. Teks utama dalam gambar berbunyi: \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan media sosial di platform X (sebelumnya Twitter) yang diposting oleh akun bernama \"memelord\" pada 18 April 2020. Postingan tersebut berisi perbandingan dua versi gambar kutipan yang menampilkan foto seorang pria dengan topi songkok, di mana versi kiri diberi label \"PALSU\" dan versi kanan diberi label \"ASLI\". Teks kutipan pada versi \"PALSU\" berbunyi \"PERJUANGANKU LEBIH MUDAH KARENA MENGUSIR PENJAJAH, PERJUANGANMU AKAN LEBIH SULIT KARENA MELAWAN Anak saya\", sedangkan pada versi \"ASLI\" kata \"Anak saya\" diganti dengan \"BANGSAMU SENDIRI\".\nPotongan Teks Bukti 1:\n[1.1] passage: perjuanganku lebih mudah karena melawan penjajah, tetapi perjuangan kalian akan lebih berat karena melawan saudara sendiri. itulah yang pernah dikatakan oleh ir. soekarno, presiden pertama republik indonesia. kita mungkin tidak akan membayangkan kemungkinan perkataan tersebut; mana mungkin ada yang lebih sulit dari berjuang melawan penjajah? namun, jika kita kembali menelaah apa yang terjadi sekarang ini, kata-kata soekarno kemungkinan besar memang benar adanya. mungkin juga beliau sudah melihat tanda-tanda bagaimana kita kini memiliki tabiat yang tidak biasa. perjuangan bertahun-tahun melawan penjajah memang telah usai. para penjajah berhasil diusir dari bumi indonesia tercinta, tetapi perjuangan kita belum benar-benar selesai. ada banyak pekerjaan rumah bagi setiap lapisan masyarakat untuk membangun negara kita menjadi lebih kuat dan makmur.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 2:\n[2.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 3:\n[3.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"Insertlive\" pada Rabu, 02 September 2020 pukul 21:15 WIB. Artikel tersebut berjudul \"6 Foto Suasana Rumah Duka Idan Separo\" dan memuat foto-foto suasana pemakaman di Jakarta. Teks di bagian bawah gambar mengutip: \"Jakarta, Insertlive - Begini enam potret rumah duka Idan Separo. (dia/arm)\".\nPotongan Teks Bukti 4:\n[4.1] passage: pada 13 mei 2023, akun facebook t8pol fbcom108517788513823 mengunggah sebuah video yang menampilkan foto presiden joko widodo (jokowi) dan basuki tjahaja purnama (ahok) tampak sedang melayat jenazah. dalam narasi disebutkan bahwa kediaman yusuf kalla diselimuti tangis histeris keluarga dan kondisinya tak tertolong. berdasarkan hasil penelusuran, foto yang diklaim sebagai foto jokowi dan ahok sedang melayat jenazah yusuf kalla merupakan konten yang dimanipulasi. faktanya, foto tersebut adalah hasil editan dan bukan foto yusuf kalla. foto dalam video itu adalah manipulasi dari foto suasana rumah duka komedian idan separo yang meninggal dunia pada rabu, 2 september 2020. dalam foto asli, tidak ada presiden jokowi dan ahok. salah satu foto asli diunggah dalam artikel berjudul \"6 foto suasana rumah duka idan separo\" yang dimuat di situs insertlive.com pada 2 september 2023.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Kamis, 17 Agustus 2017 pukul 07.35 WIB. Artikel tersebut berjudul \"Asad Shahab dan APB Kabarkan Proklamasi RI ke Timur Tengah\" dan ditulis oleh Sudrajat. Di bawah judul, terdapat foto hitam putih yang menampilkan empat pria, dengan keterangan di bawahnya yang menyebutkan nama-nama M. Asad Shahab, Presiden Sukarno, serta dua pendiri APB, Muhmmad Alhabsyi dan M. Dhya Shahab.\nPotongan Teks Bukti 5:\n[5.1] passage: jumat, 26 juni 2020, 14:31 wib. foto hitam putih yang memperlihatkan presiden ri pertama, sukarno, bersama tiga pria beredar di media sosial. salah satu pria dalam foto itu, yakni yang berada di samping bung karno yang dilingkari biru, diklaim sebagai hussein bin muhammad shihab, ayah dari imam besar front pembela islam (fpi) muhammad rizieq shihab. di bawah foto tersebut terdapat narasi yang berbunyi, \"ingat sejarah biar tidak ditipu. mereka yang di lingkaran warna biru adalah habib hussein bin shihab, ayahanda dari habib rizieq shihab, yang membantu memproklamatorkan kemerdekaan nkri untuk memperoleh pengakuan kedaulatan dari negara-negara arab timur tengah.\" salah satu akun yang membagikan foto itu adalah akun facebook pedongkelan bangkit, yang pada 22 juni 2020 menuliskan narasi, \"ingatlah sejarah wahai saudaraku.\" hingga artikel ini dimuat, unggahan akun tersebut telah disukai lebih dari 250 kali dan dibagikan sebanyak 146 kali.\n</evidence>"
+}

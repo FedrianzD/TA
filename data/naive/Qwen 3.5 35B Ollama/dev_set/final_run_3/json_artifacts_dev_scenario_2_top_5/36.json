@@ -1,0 +1,189 @@
+{
+    "id": 36,
+    "date": "2018-09-25",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini adalah tangkapan layar sebuah tweet dari akun @hariadhinih yang menyajikan klaim bahwa gambar-gambar di dalamnya adalah \"sumber perpecahan di dalam gera'an tiganti\". Narasi provokatif ini didukung oleh teks overlay pada foto-foto yang memuat pertanyaan retoris seperti \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA AK BAPA YANG LAKI-LAKI\", yang bertujuan untuk memicu perdebatan atau konflik.",
+    "explanation": "Bukti yang disediakan membahas kasus manipulasi foto terkait sholat, kerusuhan di Manokwari, dan video HUT PDIP, namun tidak memuat informasi apa pun mengenai 'gerakan tiganti' atau klaim bahwa gambar tertentu adalah sumber perpecahan di dalamnya, sehingga tidak dapat diverifikasi.",
+    "retrieved_original_ids": [
+        456,
+        716,
+        532,
+        542
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 716,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 456,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/456_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 542,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/542_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy yang menampilkan dua halaman produk berbeda dari toko bernama \"babycreatures\". Halaman kiri menampilkan item yang diberi judul \"Baby Hybrid Pig\" dengan harga €270.00, sementara halaman kanan menampilkan toko \"Laira Maganuco Art Gallery\" yang berlokasi di \"Pavia, Italy\" dan menjual \"Lizzy the Lizard (Chile Red Tegu)\" seharga USD 3,688.34.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pelintiran daur ulang foto yang dibagikan adalah patung silikon babi hibrida karya laira maganuco, seorang seniman patung dari italia. konten ini berasal dari akun eric intermezzo di facebook yang sudah dibagikan empat kali. tangkapan layar dibuat dengan narasi yang ditemukan di kandang ternak warga di chien sy, di mana terdapat seekor babi hutan yang melahirkan tiga ekor anak yang mirip bayi manusia. konon, menurut cerita masyarakat setempat, babi hutan ini sering merusak tanaman warga. namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "730756b9-8d16-4cb0-9df6-d9fed812b89d",
+            "e159f6d8-c51b-4a3c-b28e-4fcf144b8eff",
+            "f48f4dda-ac65-4422-a418-24183a907c2f",
+            "1027e2c3-8cee-49ad-99b5-25e657a3e48a",
+            "b3431d8d-0f14-4f4f-8cba-f43388e13e12",
+            "7ee33aab-9e69-44d3-b009-dda35bf1d7c3",
+            "ae619e4d-c45e-4b4e-b9fc-ee5a08e1af7d",
+            "679b7c0b-cd29-4edc-b1a0-1d57546bf8ac",
+            "01d4b783-0906-4511-9dfb-627302e55857"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: analisis bingkai, yang terkadang disebut juga analisis pembingkaian atau analisis framing, adalah salah satu metode analisis media, seperti halnya analisis isi dan analisis semiotika. secara sederhana, pembingkaian adalah cara membingkai sebuah peristiwa. dengan kata lain, pembingkaian digunakan untuk mengetahui bagaimana perspektif atau cara pandang yang digunakan wartawan atau media massa ketika menyeleksi isu dan menulis berita. pembingkaian merupakan metode penyajian realitas di mana kebenaran tentang suatu kejadian tidak diingkari secara total, melainkan dibelokkan secara halus dengan memberikan penonjolan pada aspek tertentu. penonjolan aspek tertentu dari isu berkaitan dengan penulisan fakta. ketika aspek tertentu dari suatu peristiwa dipilih, cara penulisan aspek tersebut sangat berkaitan dengan pemakaian diksi, kata, kalimat, gambar, atau foto, serta citra tertentu yang ditampilkan kepada khalayak.",
+            "analisis bingkai digunakan untuk mengkaji pembingkaian realitas peristiwa individu, kelompok, dan lainnya yang dilakukan oleh media massa. pembingkaian tersebut merupakan proses konstruksi yang berarti realitas dimaknai dan direkonstruksi dengan cara dan makna tertentu. akibatnya, hanya bagian tertentu saja yang lebih bermakna, lebih diperhatikan, dianggap penting, dan lebih mengena dalam pikiran khalayak. dalam praktiknya, analisis ini banyak digunakan untuk melihat bingkai surat kabar, sehingga dapat dilihat bahwa masing-masing surat kabar sebenarnya memiliki kebijakan politik tersendiri. analisis bingkai sebagai suatu metode analisis teks banyak mendapat pengaruh dari teori sosiologi dan psikologi. dari sosiologi, terutama sumbangan pemikiran peter l. berger dan erving goffman, sedangkan teori psikologi terutama berhubungan dengan skema dan kognisi. analisis bingkai termasuk ke dalam paradigma konstruksionis.",
+            "berger dan erving goffman, sedangkan teori psikologi terutama berhubungan dengan skema dan kognisi. analisis bingkai termasuk ke dalam paradigma konstruksionis. paradigma ini mempunyai posisi dan pandangan terhadap media dan teks berita yang dihasilkannya. konsep konstruksionisme diperkenalkan oleh sosiolog interpretatif peter l. berger. menurut berger, realitas itu tidak dibentuk secara ilmiah, tidak juga sesuatu yang diturunkan oleh tuhan, tetapi sebaliknya, ia dibentuk dan dikonstruksi. analisis bingkai memiliki banyak model, antara lain model murray edelman, robert n. entman, william a. gamson, serta zhongdang pan dan gerald m. kosicki. murray edelman adalah ahli komunikasi yang banyak menulis mengenai bahasa dan simbol politik dalam komunikasi. edelman menyejajarkan pembingkaian sebagai kategorisasi pemakaian perspektif tertentu dengan pemakaian kata-kata tertentu pula yang dapat menandakan bagaimana fakta atau realitas dipahami.",
+            "edelman menyejajarkan pembingkaian sebagai kategorisasi pemakaian perspektif tertentu dengan pemakaian kata-kata tertentu pula yang dapat menandakan bagaimana fakta atau realitas dipahami. kategorisasi itu merupakan kekuatan yang besar dalam memengaruhi pikiran dan kesadaran publik. dalam memengaruhi kesadaran publik, kategorisasi lebih halus dibanding propaganda. kategorisasi merupakan salah satu gagasan utama dari edelman yang dapat mengarahkan pandangan khalayak akan suatu isu dan membentuk pengertian mereka akan suatu isu. untuk itu, dalam melihat suatu peristiwa, elemen paling penting adalah bagaimana orang membuat kategorisasi atas peristiwa. robert n. entman adalah salah seorang ahli yang meletakkan dasar-dasar bagi analisis bingkai untuk studi isu media. konsep pembingkaian oleh entman digunakan untuk menggambarkan proses seleksi dan penonjolan aspek tertentu dari realitas yang dibangun oleh media massa.",
+            "konsep pembingkaian oleh entman digunakan untuk menggambarkan proses seleksi dan penonjolan aspek tertentu dari realitas yang dibangun oleh media massa. framing dapat dipandang sebagai penempatan informasi dalam konteks yang khas, sehingga isu tertentu mendapatkan alokasi lebih besar daripada isu yang lain. selain itu, pembingkaian juga memberi tekanan lebih pada bagaimana teks komunikasi ditampilkan dan bagian mana yang ditonjolkan atau dianggap penting oleh pembuat teks. dengan bentuk seperti itu, sebuah gagasan atau informasi lebih mudah terlihat, lebih mudah diperhatikan, diingat, dan ditafsirkan karena berhubungan dengan skema pandangan khalayak. william a. gamson adalah seorang sosiolog yang menaruh minat besar pada studi media dan salah satu ahli yang paling banyak menulis tentang framing. gagasan gamson terutama menghubungkan wacana media di satu sisi dengan pendapat umum di sisi yang lain.",
+            "gagasan gamson terutama menghubungkan wacana media di satu sisi dengan pendapat umum di sisi yang lain. menurut gamson, wacana media adalah elemen yang penting untuk memahami dan mengerti pendapat umum yang berkembang atas suatu isu atau peristiwa. sebagai sosiolog, titik perhatian gamson terutama pada studi mengenai gerakan sosial. perhatiannya pada studi gerakan sosial mau tidak mau menyinggung studi media karena media merupakan elemen penting dari gerakan sosial. jika dikaitkan dengan pembingkaian, gamson berpendapat bahwa dalam suatu peristiwa, pembingkaian berperan dalam mengorganisasi pengalaman dan petunjuk tindakan, baik secara individu maupun kolektif. dalam pemahaman ini, bingkai tentu saja berperan dan menjadi aspek yang menentukan dalam partisipasi gerakan sosial. misalnya, media massa membingkai sebuah peristiwa sehingga khalayak mempunyai pandangan yang sama atas suatu isu dan memiliki tujuan bersama. model pembingkaian yang diperkenalkan oleh zhongdang pan dan gerald m.",
+            "model pembingkaian yang diperkenalkan oleh zhongdang pan dan gerald m. kosicki adalah model yang paling populer dan banyak dipakai. bagi pan dan kosicki, analisis ini dapat menjadi salah satu alternatif dalam menganalisis teks media di samping analisis isi kuantitatif. pembingkaian didefinisikan sebagai proses membuat suatu pesan lebih menonjol, menempatkan informasi lebih daripada yang lain, sehingga khalayak lebih tertuju pada pesan tersebut. menurut pan dan kosicki, ada dua konsepsi dari framing yang saling berkaitan. pertama adalah konsepsi psikologis dan kedua adalah konsepsi sosiologis. framing dalam konsepsi psikologis lebih menekankan bagaimana seseorang memproses informasi dalam dirinya atau berkaitan dengan struktur dan proses kognitif seseorang dalam mengolah sejumlah informasi dan ditunjukkan dalam skema tertentu.",
+            "sedangkan pembingkaian dalam konsepsi sosiologis lebih melihat pada proses internal seseorang, bagaimana individu secara kognitif menafsirkan suatu peristiwa dalam cara pandang tertentu. maka, pandangan sosiologis lebih melihat konstruksi sosial atas realitas. bingkai di sini dipahami sebagai proses bagaimana seseorang mengklasifikasikan, mengorganisasikan, dan menafsirkan pengalaman sosialnya untuk mengerti dirinya dan realitas luar dirinya. bingkai di sini berfungsi membuat suatu realitas menjadi teridentifikasi karena sudah ditandai dengan label tertentu. dalam analisis bingkai, model ini memiliki tujuh perangkat utama.",
+            "passage: momen ini bermula saat dhani naik ke atas panggung dan mendekati sandi yang tengah bermain gitar bass. secara tiba-tiba, sandi merangkul dhani dan mendaratkan kecupan di pipi kiri dhani. dhani yang mendapatkan perlakuan tersebut hanya tersenyum dan tertawa."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 36,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\"."
+            },
+            {
+                "original_id": 36,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\".",
+                "evidence_id": 1,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36,
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\".",
+                "chunk_id": 4,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\".",
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "original_id": 36,
+                "evidence_id": 1,
+                "chunk_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\"."
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\".",
+                "original_id": 36,
+                "chunk_id": 7,
+                "picture2_path": [
+                    "36_picture2.png"
+                ]
+            },
+            {
+                "original_id": 36,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\".",
+                "chunk_id": 8,
+                "picture2_path": [
+                    "36_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 36,
+                "picture2_path": [
+                    "36_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari tiga jendela berbeda yang menampilkan konten video yang sama: sebuah unggahan media sosial di Instagram, sebuah postingan Facebook dari akun \"Mata News\", dan pemutaran video menggunakan pemutar VLC. Konten tersebut menampilkan adegan kerumunan orang di luar ruangan dengan spanduk berwarna-warni dan logo \"SEJAHTERA\" serta seekor naga merah. Teks yang terlihat di bagian bawah video berbunyi: \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA ANAK BAPA YANG LAKI-LAKI ...\". Tanggal unggahan di Facebook dicantumkan sebagai \"Agustus 21, 2023\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-09-25\n\n<claim>\nKlaim Teks: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\nKonten Klaim: jadi, inilah sumber perpecahan di dalam gerakan tiganti.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini adalah tangkapan layar sebuah tweet dari akun @hariadhinih yang menyajikan klaim bahwa gambar-gambar di dalamnya adalah \"sumber perpecahan di dalam gera'an tiganti\". Narasi provokatif ini didukung oleh teks overlay pada foto-foto yang memuat pertanyaan retoris seperti \"SAYA MINTA BAPA-BAPA ... APAKAH BAPA-BAPA RELA AK BAPA YANG LAKI-LAKI\", yang bertujuan untuk memicu perdebatan atau konflik.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.\nPotongan Teks Bukti 1:\n[1.1] passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".\nPotongan Teks Bukti 2:\n[2.5] namun, keduanya berhasil mengamankan situasi sesaat dan massa pun tenang. massa juga terus membakar ban bekas dan menggunakan pagar daihatsu untuk memblokade jalan sebagai pembatas. tak hanya itu, massa juga merusak gedung dpr papua barat, gedung mrp, dan merusak tiga mobil di halaman dpr papua barat. hingga berita ini diturunkan, situasi di manokwari masih tegang. kepolisian terus siaga.\" dari penjelasan itu, maka gambar yang dibagikan pada media sosial tersebut merupakan hasil suntingan dari foto milik wartaplus.com. penggunaan foto tersebut yang kemudian disunting tanpa izin pihak wartaplus.com tentunya tidak dibenarkan. dengan demikian, postingan tersebut masuk ke dalam kategori konten yang dimanipulasi.\n[2.2] foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.\nPotongan Teks Bukti 3:\n[3.1] passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy yang menampilkan dua halaman produk berbeda dari toko bernama \"babycreatures\". Halaman kiri menampilkan item yang diberi judul \"Baby Hybrid Pig\" dengan harga €270.00, sementara halaman kanan menampilkan toko \"Laira Maganuco Art Gallery\" yang berlokasi di \"Pavia, Italy\" dan menjual \"Lizzy the Lizard (Chile Red Tegu)\" seharga USD 3,688.34.\nPotongan Teks Bukti 4:\n[4.1] passage: pelintiran daur ulang foto yang dibagikan adalah patung silikon babi hibrida karya laira maganuco, seorang seniman patung dari italia. konten ini berasal dari akun eric intermezzo di facebook yang sudah dibagikan empat kali. tangkapan layar dibuat dengan narasi yang ditemukan di kandang ternak warga di chien sy, di mana terdapat seekor babi hutan yang melahirkan tiga ekor anak yang mirip bayi manusia. konon, menurut cerita masyarakat setempat, babi hutan ini sering merusak tanaman warga. namun, babi hutan yang malang itu meninggal setelah melahirkan karena sakit. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2.\n</evidence>"
+}

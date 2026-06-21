@@ -1,0 +1,188 @@
+{
+    "id": 425,
+    "date": "2019-11-18",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: kritik anies william psi dipecat dprd jakarta\nKonten Klaim: william aditya sarana, politisi partai solidaritas indonesia, sampai saat ini masih menjadi anggota dprd dki jakarta. badan kehormatan (bk) dprd dki jakarta akan segera menggelar rapat terkait laporan dugaan pelanggaran kode etik terhadap william. ketua bk dprd dki, achmad nawawi, mengatakan terdapat beberapa sanksi jika william terbukti bersalah, seperti teguran lisan, teguran tertulis, hingga pemecatan. akun youtube 651 safa mengunggah sebuah video dengan judul \"kritik anies: william psi dipecat dprd jakarta\". pada gambar thumbnail video tersebut tertulis narasi \"kritik anies kena muka sendiri: psi dipecat dari dprd dki\".",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua pria yang diidentifikasi sebagai Anies Baswedan dan William PSI, dengan narasi klaim bahwa mereka telah dipecat dari DPRD DKI. Teks utama yang menonjol menyatakan \"KRITIK ANIES KENA MUKA SENDIRI\" dan \"PSI DIPECAT DARI DPRD DKI\", disertai elemen grafis seperti label diskon dan stiker \"OUT\" untuk memperkuat kesan negatif. Di bagian bawah, terdapat kutipan tambahan: \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\".",
+    "explanation": "Klaim bahwa William PSI telah dipecat dari DPRD DKI Jakarta adalah tidak benar karena bukti menunjukkan bahwa pada tanggal 5 November 2019, Badan Kehormatan DPRD DKI Jakarta baru akan menggelar rapat untuk meninjau laporan dugaan pelanggaran kode etik, di mana sanksi pemecatan hanyalah salah satu kemungkinan yang belum diputuskan.",
+    "retrieved_original_ids": [
+        425,
+        2009,
+        532
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 425,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/425_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: badan kehormatan (bk) dprd dki jakarta akan segera menggelar rapat terkait laporan dugaan pelanggaran kode etik terhadap anggota dprd dki jakarta dari fraksi psi, william aditya sarana. bk tidak menutup kemungkinan adanya pemberhentian william sebagai legislator jika terbukti bersalah. ketua bk dprd dki, achmad nawawi, mengatakan pihaknya akan menggelar rapat bersama perwakilan fraksi untuk menentukan nasib william. terdapat beberapa sanksi jika william terbukti bersalah, seperti teguran lisan, teguran tertulis, hingga pemecatan. sanksi bisa berupa teguran lisan, teguran tertulis, dan pemberhentian jika melanggar secara serius, ujar achmad saat dikonfirmasi pada selasa, 5 november 2019. meski demikian, menurutnya, keputusan pemberhentian itu sulit untuk diambil. namun, ia sendiri juga menilai masalah william berhubungan dengan nama baik dprd. \"tapi enggak semudah itu. saya sih berharap tidak ada teguran, tapi kalau demi menjaga nama baik kita, ya mestinya harus hati-hati."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "sebelumnya, seorang warga sungai bambu, tanjung priok, jakarta utara, bernama sugiyanto, melaporkan anggota dprd dki dari fraksi psi, william aditya sarana, ke badan kehormatan (bk) dprd dki. alasannya, karena tindakan william yang membuka anggaran janggal pemerintah provinsi dki, seperti lem aibon senilai rp 82 miliar. menurut sugiyanto, william telah melanggar aturan karena membuka draf anggaran itu bukan saat forum resmi, melainkan lewat jumpa pers dan media sosial. tindakan itu, kata sugiyanto, juga merugikan gubernur dki jakarta, anies baswedan. william aditya dilaporkan ke bk dprd dki karena dianggap membongkar skandal lem aibon. ia menganggap politisi muda ini melanggar peraturan dprd dki jakarta nomor 1 tahun 2014 tentang tata tertib dprd dki jakarta. tindakan william itu dinilainya hanya menimbulkan kegaduhan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 2009,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2009_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 425,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/425_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: bisnis.com, jakarta - politisi partai solidaritas indonesia (psi) dki jakarta, william aditya sarana, dilaporkan ke badan kehormatan dprd dki karena mengungkap anggaran rencana pembelian lem aibon sebesar rp 828 miliar. badan kehormatan dprd dki menerima laporan dari warga dki bernama sugiyanto terkait tindakan william dan berencana segera memanggil anggota dewan termuda tersebut. william dianggap melanggar kode etik dan membuat kegaduhan publik. william aditya sarana diduga melanggar kode etik karena mengunggah rencana kua-ppas 2020 ke media sosial. hal itu menimbulkan persepsi negatif dan kehebohan di publik. sampai saat ini, dia menilai dokumen rencana kua-ppas belum boleh diunggah ke ruang publik karena masih dalam pembahasan dengan komisi dan badan anggaran dprd dki terkait pembuatan apbd 2020 untuk pemprov dki jakarta."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "4ba14646-0c6b-47dd-bf81-f37b4cb8be77",
+            "b7689c4f-54b6-41e2-80c9-f4a4dba0001e",
+            "c6b92675-1d9f-485a-959c-ace1ea953ba4",
+            "fa5b14ba-3667-48bc-8b75-5ef721421621",
+            "34999bc7-9dac-4ccd-9c86-673aef40fd18",
+            "8cfec7a9-05ce-4c6f-b286-a21190632783",
+            "7c0e83a0-5076-497c-8367-c38df7e85c97",
+            "2525d553-8189-4b8f-9aa9-8e78f3b76f1a",
+            "38cfa64d-9790-429e-a6a6-bcb59c6c3899"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: panitia khusus (pansus) sejarah akan mencatat bahwa anies mampu menuntaskan tugas tanpa wakil gubernur. tim redaksi jakarta kompas.com melaporkan bahwa wakil ketua panitia khusus pansus tata tertib pemilihan wakil gubernur dki jakarta, bestari barus, mengatakan bahwa gubernur dki jakarta anies baswedan bisa mengambil hikmah dari lamanya proses pemilihan wagub di dprd dki jakarta. menurut bestari, hikmahnya adalah anies bisa membuktikan bahwa dia mampu menjalankan tugas dengan baik meskipun tanpa didampingi wagub. \"ambil hikmahnya saja bahwa ini juga menjadi satu kesempatan bagi pak gubernur untuk membuktikan atau memperlihatkan kepada publik bahwa beliau masih tetap dapat bekerja keras menyukseskan visi misinya, walaupun wakil gubernur pengganti belum ada,\" ujar bestari saat dihubungi pada minggu, 11 agustus 2019. kata bestari, jika anies berhasil membuktikan hal itu, sejarah akan mencatat kesuksesan anies memimpin jakarta tanpa wagub.",
+            "kata bestari, jika anies berhasil membuktikan hal itu, sejarah akan mencatat kesuksesan anies memimpin jakarta tanpa wagub. \"anies jangan sampai pansus wagub dki tercatat dalam sejarah karena gagal menyelesaikan tugas. sejarah akan mencatat pernah ada seorang gubernur, namanya pak anies baswedan, yang mampu menuntaskan tugas-tugasnya walaupun tanpa didampingi wakil gubernur dalam jangka waktu tertentu. luar biasa beliau,\" kata dia. bestari menyampaikan bahwa proses pemilihan wagub kemungkinan besar tidak bisa diselesaikan oleh dprd dki jakarta periode 2014-2019, sebab masa kerja mereka akan berakhir pada 26 agustus mendatang. dia mengakui masih ada draf tata tertib yang harus direvisi sesuai arahan kementerian dalam negeri, namun revisi itu seharusnya dibahas dalam rapat pimpinan gabungan (rapimgab) dprd dki, bukan lagi dibahas oleh pansus. \"pansus sudah selesai. ada masukan dari kemendagri itu hanya pada pasal i pada suratnya, itulah yang harus disepakati di rapimgab.",
+            "\"pansus sudah selesai. ada masukan dari kemendagri itu hanya pada pasal i pada suratnya, itulah yang harus disepakati di rapimgab. rapimgabnya belum dijadwalkan, itu gimana?\" ucap bestari. gubernur anies sebelumnya menyebut bola pemilihan wagub dki masih di tangan pansus yang menyusun tata tertib pemilihan wagub dki. karena itu, dia meminta pansus segera menyelesaikan tugasnya. \"anies akan tercatat dalam sejarah jika dprd tak laksanakan pemilihan wagub. jangan sampai nanti pansus tercatat dalam sejarah sebagai pansus yang gagal menyelesaikan tugasnya,\" ujar anies di lebak bulus, jakarta selatan, minggu. anies menyampaikan bahwa anggota dprd dki tidak bisa melanjutkan proses pemilihan wagub jika pansus tidak juga menyelesaikan tugasnya. anies berharap pansus segera merampungkan tugasnya agar dprd dki jakarta periode 2014-2019 bisa memilih wagub dki sebelum masa kerja mereka berakhir. menurut sekretaris dprd dki jakarta, m.",
+            "anies berharap pansus segera merampungkan tugasnya agar dprd dki jakarta periode 2014-2019 bisa memilih wagub dki sebelum masa kerja mereka berakhir. menurut sekretaris dprd dki jakarta, m. yuliadi, pansus harus merevisi draf tata tertib yang telah mereka susun sesuai arahan kementerian dalam negeri. pansus belum menjadwalkan pembahasan revisi draf tata tertib itu, karenanya draf tata tertib itu belum bisa dibahas dalam rapimgab dprd dki jakarta.",
+            "passage: badan kehormatan (bk) dprd dki jakarta akan segera menggelar rapat terkait laporan dugaan pelanggaran kode etik terhadap anggota dprd dki jakarta dari fraksi psi, william aditya sarana. bk tidak menutup kemungkinan adanya pemberhentian william sebagai legislator jika terbukti bersalah. ketua bk dprd dki, achmad nawawi, mengatakan pihaknya akan menggelar rapat bersama perwakilan fraksi untuk menentukan nasib william. terdapat beberapa sanksi jika william terbukti bersalah, seperti teguran lisan, teguran tertulis, hingga pemecatan. sanksi bisa berupa teguran lisan, teguran tertulis, dan pemberhentian jika melanggar secara serius, ujar achmad saat dikonfirmasi pada selasa, 5 november 2019. meski demikian, menurutnya, keputusan pemberhentian itu sulit untuk diambil. namun, ia sendiri juga menilai masalah william berhubungan dengan nama baik dprd. \"tapi enggak semudah itu. saya sih berharap tidak ada teguran, tapi kalau demi menjaga nama baik kita, ya mestinya harus hati-hati.",
+            "\"tapi enggak semudah itu. saya sih berharap tidak ada teguran, tapi kalau demi menjaga nama baik kita, ya mestinya harus hati-hati. dalam demokrasi pun tetap saja ada batasan,\" jelasnya. selain itu, tindakan william yang menyebarkan draf anggaran ke media sosial dan jumpa pers merugikan gubernur dki jakarta, anies baswedan. menurutnya, william selaku anggota dprd dki bisa bersinergi dengan menyisir anggaran itu tanpa membuat gaduh masyarakat. anggota dewan dengan gubernur sama-sama merupakan unsur penyelenggara pemerintah di daerah provinsi dan kabupaten/kota, berbeda dengan dpr pusat. jadi, jika ada kekeliruan gubernur, katakanlah keliru, kita bisa telepon dan datang untuk mengingatkan, tidak bisa menyudutkan, pungkasnya. sebelumnya, seorang warga sungai bambu, tanjung priok, jakarta utara, bernama sugiyanto, melaporkan anggota dprd dki dari fraksi psi, william aditya sarana, ke badan kehormatan (bk) dprd dki.",
+            "sebelumnya, seorang warga sungai bambu, tanjung priok, jakarta utara, bernama sugiyanto, melaporkan anggota dprd dki dari fraksi psi, william aditya sarana, ke badan kehormatan (bk) dprd dki. alasannya, karena tindakan william yang membuka anggaran janggal pemerintah provinsi dki, seperti lem aibon senilai rp 82 miliar. menurut sugiyanto, william telah melanggar aturan karena membuka draf anggaran itu bukan saat forum resmi, melainkan lewat jumpa pers dan media sosial. tindakan itu, kata sugiyanto, juga merugikan gubernur dki jakarta, anies baswedan. william aditya dilaporkan ke bk dprd dki karena dianggap membongkar skandal lem aibon. ia menganggap politisi muda ini melanggar peraturan dprd dki jakarta nomor 1 tahun 2014 tentang tata tertib dprd dki jakarta. tindakan william itu dinilainya hanya menimbulkan kegaduhan.",
+            "passage: bisnis.com, jakarta - politisi partai solidaritas indonesia (psi) dki jakarta, william aditya sarana, dilaporkan ke badan kehormatan dprd dki karena mengungkap anggaran rencana pembelian lem aibon sebesar rp 828 miliar. badan kehormatan dprd dki menerima laporan dari warga dki bernama sugiyanto terkait tindakan william dan berencana segera memanggil anggota dewan termuda tersebut. william dianggap melanggar kode etik dan membuat kegaduhan publik. william aditya sarana diduga melanggar kode etik karena mengunggah rencana kua-ppas 2020 ke media sosial. hal itu menimbulkan persepsi negatif dan kehebohan di publik. sampai saat ini, dia menilai dokumen rencana kua-ppas belum boleh diunggah ke ruang publik karena masih dalam pembahasan dengan komisi dan badan anggaran dprd dki terkait pembuatan apbd 2020 untuk pemprov dki jakarta.",
+            "dia menegaskan bahwa rancangan apbd dki dibuat bersama antara dprd dan gubernur dki, sehingga tidak pantas ada anggota dprd dki yang menyalahkan gubernur atau sebaliknya. kua-ppas masih dalam pembahasan dalam rapat-rapat komisi atau rapat badan anggaran dki jakarta. badan kehormatan dprd dki akan menindaklanjuti laporan dugaan pelanggaran etika anggota fraksi psi dki, william aditya sarana, yang kerap disapa william. ketua badan kehormatan dprd dki, achmad nawawi, mengatakan telah menerima laporan seorang warga jakarta tentang william berkaitan dengan pengungkapan anggaran janggal dki. menurut nawawi, seharusnya william tidak membuka langsung anggaran janggal melalui media sosial, sebab william bisa langsung memanggil atau menghubungi eksekutif untuk mempertahankan temuannya terkait anggaran tersebut."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "original_id": 425,
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "original_id": 425,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "original_id": 425,
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "425_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "original_id": 425,
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "original_id": 425,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "original_id": 425,
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 425
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 425
+            },
+            {
+                "picture2_path": [
+                    "425_picture2.png"
+                ],
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+                "original_id": 425,
+                "chunk_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-11-18\n\n<claim>\nKlaim Teks: kritik anies william psi dipecat dprd jakarta\nKonten Klaim: william aditya sarana, politisi partai solidaritas indonesia, sampai saat ini masih menjadi anggota dprd dki jakarta. badan kehormatan (bk) dprd dki jakarta akan segera menggelar rapat terkait laporan dugaan pelanggaran kode etik terhadap william. ketua bk dprd dki, achmad nawawi, mengatakan terdapat beberapa sanksi jika william terbukti bersalah, seperti teguran lisan, teguran tertulis, hingga pemecatan. akun youtube 651 safa mengunggah sebuah video dengan judul \"kritik anies: william psi dipecat dprd jakarta\". pada gambar thumbnail video tersebut tertulis narasi \"kritik anies kena muka sendiri: psi dipecat dari dprd dki\".\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua pria yang diidentifikasi sebagai Anies Baswedan dan William PSI, dengan narasi klaim bahwa mereka telah dipecat dari DPRD DKI. Teks utama yang menonjol menyatakan \"KRITIK ANIES KENA MUKA SENDIRI\" dan \"PSI DIPECAT DARI DPRD DKI\", disertai elemen grafis seperti label diskon dan stiker \"OUT\" untuk memperkuat kesan negatif. Di bagian bawah, terdapat kutipan tambahan: \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 1:\n[1.1] passage: badan kehormatan (bk) dprd dki jakarta akan segera menggelar rapat terkait laporan dugaan pelanggaran kode etik terhadap anggota dprd dki jakarta dari fraksi psi, william aditya sarana. bk tidak menutup kemungkinan adanya pemberhentian william sebagai legislator jika terbukti bersalah. ketua bk dprd dki, achmad nawawi, mengatakan pihaknya akan menggelar rapat bersama perwakilan fraksi untuk menentukan nasib william. terdapat beberapa sanksi jika william terbukti bersalah, seperti teguran lisan, teguran tertulis, hingga pemecatan. sanksi bisa berupa teguran lisan, teguran tertulis, dan pemberhentian jika melanggar secara serius, ujar achmad saat dikonfirmasi pada selasa, 5 november 2019. meski demikian, menurutnya, keputusan pemberhentian itu sulit untuk diambil. namun, ia sendiri juga menilai masalah william berhubungan dengan nama baik dprd. \"tapi enggak semudah itu. saya sih berharap tidak ada teguran, tapi kalau demi menjaga nama baik kita, ya mestinya harus hati-hati.\n[1.3] sebelumnya, seorang warga sungai bambu, tanjung priok, jakarta utara, bernama sugiyanto, melaporkan anggota dprd dki dari fraksi psi, william aditya sarana, ke badan kehormatan (bk) dprd dki. alasannya, karena tindakan william yang membuka anggaran janggal pemerintah provinsi dki, seperti lem aibon senilai rp 82 miliar. menurut sugiyanto, william telah melanggar aturan karena membuka draf anggaran itu bukan saat forum resmi, melainkan lewat jumpa pers dan media sosial. tindakan itu, kata sugiyanto, juga merugikan gubernur dki jakarta, anies baswedan. william aditya dilaporkan ke bk dprd dki karena dianggap membongkar skandal lem aibon. ia menganggap politisi muda ini melanggar peraturan dprd dki jakarta nomor 1 tahun 2014 tentang tata tertib dprd dki jakarta. tindakan william itu dinilainya hanya menimbulkan kegaduhan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.\nPotongan Teks Bukti 2:\n[2.2] fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 3:\n[3.1] passage: bisnis.com, jakarta - politisi partai solidaritas indonesia (psi) dki jakarta, william aditya sarana, dilaporkan ke badan kehormatan dprd dki karena mengungkap anggaran rencana pembelian lem aibon sebesar rp 828 miliar. badan kehormatan dprd dki menerima laporan dari warga dki bernama sugiyanto terkait tindakan william dan berencana segera memanggil anggota dewan termuda tersebut. william dianggap melanggar kode etik dan membuat kegaduhan publik. william aditya sarana diduga melanggar kode etik karena mengunggah rencana kua-ppas 2020 ke media sosial. hal itu menimbulkan persepsi negatif dan kehebohan di publik. sampai saat ini, dia menilai dokumen rencana kua-ppas belum boleh diunggah ke ruang publik karena masih dalam pembahasan dengan komisi dan badan anggaran dprd dki terkait pembuatan apbd 2020 untuk pemprov dki jakarta.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".\nPotongan Teks Bukti 4:\n[4.2] foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh.\n</evidence>"
+}

@@ -1,0 +1,362 @@
+{
+    "id": 148,
+    "date": "2018-08-07",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: pernyataan sikap netral universitas indonesia (ui)",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dokumen resmi berupa pengumuman dari Universitas Indonesia (UI) yang menegaskan bahwa institusi tersebut bebas dari segala bentuk politik praktis dan tidak mendukung partai atau tokoh politik tertentu. Dokumen ini memuat pernyataan tegas bahwa klaim dukungan UI terhadap pihak politik tertentu bukanlah pernyataan resmi. Teks utama yang menjadi fokus adalah judul \"PENGUMUMAN\" dan paragraf yang menyatakan bahwa \"jika terdapat pihak-pihak yang menyebutkan bahwa UI mendukung partai/tokoh politik tertentu maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi UI.\"\n",
+    "explanation": "Bukti 1, 2, dan 3 secara konsisten mengonfirmasi bahwa Universitas Indonesia (UI) telah mengeluarkan pengumuman resmi pada 6 Agustus 2018 yang menegaskan sikap netral dan bebas dari politik praktis, serta membantah klaim dukungan terhadap pihak politik tertentu.",
+    "retrieved_original_ids": [
+        148
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 148,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: menjelang tahun pemilu 2019, universitas indonesia (ui) menegaskan bahwa pihaknya akan bersikap netral. namun, ada pihak yang mengatasnamakan ui untuk mendukung tokoh tertentu di pilpres 2019. kepala humas dan kip ui, rifelly dewi astuti, saat dimintai konfirmasi pada senin, 6 agustus 2018, menyatakan bahwa ada yang mengatasnamakan ui. rifelly tidak menyebutkan secara spesifik siapa yang mengatasnamakan ui tersebut, tetapi menegaskan bahwa pihak ui telah mengeluarkan imbauan kepada para civitas akademika, yang terdiri dari dosen, mahasiswa, dan alumni, untuk menjaga lingkungan kampus terbebas dari politik praktis. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi. dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang ri nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh, tekanan, dan kontaminasi apapun, termasuk kekuatan politik. oleh karena itu, jika terdapat pihak-pihak yang menyebutkan bahwa ui mendukung partai atau tokoh politik tertentu, maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi dari ui. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 148,
+            "evidence_id": 5,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: kampus universitas indonesia menegaskan diri bebas dari politik praktis menjelang pemilihan presiden (pilpres) 2019. sikap bebas itu disampaikan lewat surat pengumuman resmi bertanggal 6 agustus 2018 dengan nomor 537 un2 r24 hmi 04 informatika 2018. kepala humas universitas indonesia, rifelly dewi astuti, menerangkan bahwa surat dan sikap tersebut dibuat sesuai dengan undang-undang ri nomor 12 tahun 2012. dalam penjelasan pasal 8 ayat 1 uu tersebut dinyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh tekanan dan kontaminasi apapun, termasuk kekuatan politik. pada senin, 6 agustus 2018, rifelly memastikan bahwa pernyataan yang ada bahwa universitas indonesia mendukung partai atau tokoh politik tertentu bukanlah pernyataan dan bentuk dukungan resmi kampus."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 148,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: lebih cepat paham, rangkuman informasi berbasis ai membantah klaim ngabalin. universitas indonesia (ui) menegaskan bahwa lembaganya bebas dari politik praktis. sekitar enam tahun yang lalu, mahasiswa ui berdemo di salemba. muhammad luthfi rahman, kepala kantor humas dan kip universitas indonesia, menegaskan bahwa lembaganya bebas dari segala bentuk politik praktis. hal ini menyusul ramainya ucapan tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin yang sedang bersama alumni ui dan mendukung jokowi. ui adalah perguruan tinggi yang bebas dari segala bentuk politik praktis, katanya dalam keterangan resminya pada senin, 6 agustus. dalam surat resmi dengan nomor 537 un2 r24 hm 04 informatika 2018, dituliskan bahwa ui bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 148,
+            "evidence_id": 3,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "sehari setelah ugm, akademisi kampus uii mengeluarkan pernyataan sikap \"indonesia darurat kenegarawanan\". dalam pernyataan tersebut, sivitas akademika uii mengaku prihatin terhadap sikap jokowi yang memperburuk situasi demokrasi indonesia. berikut adalah sikap pernyataan yang disampaikan oleh sejumlah guru besar di ui, ugm, dan uii terkait sikap jokowi dan kondisi demokrasi menjelang pemilihan presiden (pilpres) 2024. melalui deklarasi kebangsaan, sivitas akademika ui mengaku terpanggil untuk mengembalikan marwah demokrasi. menurut mereka, demokrasi saat ini sudah terganggu setelah adanya perebutan kekuasaan yang dinilai nihil etika. jelang pilpres 2024, perwakilan guru besar ui, prof. harkristuti, yang membacakan isi deklarasi kebangsaan, mengaku prihatin atas tergerusnya tatanan demokrasi di indonesia. pihaknya merasa resah dan geram atas sikap serta tindak laku para pejabat elit politik dan hukum yang mengingkari sumpah jabatan mereka untuk menumpuk harta pribadi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "23b614fc-0ead-4e80-9090-cedd7541a698",
+            "7291de96-6fa8-44f4-a039-7cb0a2103fd9",
+            "541d0340-b740-486d-868b-6b5c64317827",
+            "3f37a222-be7f-4313-b5f6-c3206287de99",
+            "287db353-ab24-48c1-841b-26bdd0d62ba4",
+            "caf4c29b-4a04-476a-b7ca-6ed0c73013c6",
+            "e5a2c196-3182-457b-b793-c09b6454cd1d",
+            "d5be44fa-12d7-4955-beb9-f48f7b5a9bd7",
+            "a8333558-32d7-4a3a-9075-2b8adb76f407",
+            "cbc64794-7f72-4533-b3bd-51827de0979b",
+            "d30b2af4-4762-4226-87f6-ecefc15eba4c",
+            "1c5ed56d-7a86-454b-9d12-af128a3ff733",
+            "5832062e-0781-4f7b-a4be-ef5758127f01",
+            "7a2fbeac-e738-4596-9749-73e2ecf4ca92",
+            "0f177eb2-83d5-4b8b-9d3e-3dcd2c7f8d1c",
+            "0192e639-3bf4-4324-afee-680b44cad8a9",
+            "5d86ece4-42b8-4e12-805a-c2d4fa12b194",
+            "4b49d667-fa85-4326-9f1a-8da5549dba09",
+            "169103e7-13a3-43a4-8194-8e0d285ef5ec",
+            "39838cfd-63b8-4300-9fcb-68b21710f27e",
+            "b56d4688-f607-4628-a367-ce54f0758051",
+            "03a5b22e-bcab-42a2-92ba-3917b4cbb1f4",
+            "daf4ab15-3ff1-494f-8a7b-09ad04151a16",
+            "111a84f1-d6a7-4068-91f3-f198fe8c6eb1",
+            "07b93df7-72fc-4f2c-ab78-5af5c0051f3b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menjelang tahun pemilu 2019, universitas indonesia (ui) menegaskan bahwa pihaknya akan bersikap netral. namun, ada pihak yang mengatasnamakan ui untuk mendukung tokoh tertentu di pilpres 2019. kepala humas dan kip ui, rifelly dewi astuti, saat dimintai konfirmasi pada senin, 6 agustus 2018, menyatakan bahwa ada yang mengatasnamakan ui. rifelly tidak menyebutkan secara spesifik siapa yang mengatasnamakan ui tersebut, tetapi menegaskan bahwa pihak ui telah mengeluarkan imbauan kepada para civitas akademika, yang terdiri dari dosen, mahasiswa, dan alumni, untuk menjaga lingkungan kampus terbebas dari politik praktis. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi. dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis.",
+            "dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang ri nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh, tekanan, dan kontaminasi apapun, termasuk kekuatan politik. oleh karena itu, jika terdapat pihak-pihak yang menyebutkan bahwa ui mendukung partai atau tokoh politik tertentu, maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi dari ui. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi.",
+            "ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi. sebagai individu berpendidikan, mari kita ciptakan lingkungan kampus yang bersih dari segala unsur politik dan mendukung pelaksanaan politik negeri yang bersih, jujur, dan adil. depok, 6 agustus 2018 kantor humas dan kip ui",
+            "passage: lebih cepat paham, rangkuman informasi berbasis ai membantah klaim ngabalin. universitas indonesia (ui) menegaskan bahwa lembaganya bebas dari politik praktis. sekitar enam tahun yang lalu, mahasiswa ui berdemo di salemba. muhammad luthfi rahman, kepala kantor humas dan kip universitas indonesia, menegaskan bahwa lembaganya bebas dari segala bentuk politik praktis. hal ini menyusul ramainya ucapan tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin yang sedang bersama alumni ui dan mendukung jokowi. ui adalah perguruan tinggi yang bebas dari segala bentuk politik praktis, katanya dalam keterangan resminya pada senin, 6 agustus. dalam surat resmi dengan nomor 537 un2 r24 hm 04 informatika 2018, dituliskan bahwa ui bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis.",
+            "hal tersebut sesuai dengan undang-undang nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. rifelly juga menjelaskan bahwa statuta ui menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh tekanan dan kontaminasi apapun, termasuk kekuatan politik. masih menurut rifelly, jika terdapat pihak-pihak yang menyebutkan bahwa ui mendukung partai atau tokoh politik tertentu, maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi dari ui. ui mengingatkan dan mengimbau segenap civitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi, artinya tidak menggunakan nama besar institusi. ui juga mengingatkan dan mengimbau segenap civitas ui untuk menciptakan lingkungan kampus yang bersih dari segala unsur politik.",
+            "ui juga mengingatkan dan mengimbau segenap civitas ui untuk menciptakan lingkungan kampus yang bersih dari segala unsur politik. sebagai individu berpendidikan, mari kita ciptakan lingkungan kampus yang bersih dari segala unsur politik dan mendukung pelaksanaan politik negeri yang bersih, jujur, dan adil.",
+            "passage: ui, ugm, dan uii ramai-ramai soroti jokowi dan demokrasi di indonesia tim redaksi kompas.com sivitas akademika universitas indonesia (ui) menyampaikan deklarasi kebangsaan di rotunda ui, depok, pada jumat, 22 februari 2024. deklarasi kebangsaan yang dibacakan oleh ketua dewan guru besar ui, prof. harkristuti harkrisnowo, itu berisi kritik mengenai situasi demokrasi indonesia saat ini. sikap dari akademisi ui ini menyusul rasa keprihatinan serupa yang sebelumnya diungkapkan oleh akademisi di universitas gadjah mada (ugm) dan universitas islam indonesia (uii). sebelumnya, sivitas akademika ugm menyampaikan petisi bulaksumur pada rabu, 31 januari 2024. melalui petisi itu, mereka menuntut agar presiden joko widodo (jokowi) kembali ke koridor demokrasi. sehari setelah ugm, akademisi kampus uii mengeluarkan pernyataan sikap \"indonesia darurat kenegarawanan\".",
+            "sehari setelah ugm, akademisi kampus uii mengeluarkan pernyataan sikap \"indonesia darurat kenegarawanan\". dalam pernyataan tersebut, sivitas akademika uii mengaku prihatin terhadap sikap jokowi yang memperburuk situasi demokrasi indonesia. berikut adalah sikap pernyataan yang disampaikan oleh sejumlah guru besar di ui, ugm, dan uii terkait sikap jokowi dan kondisi demokrasi menjelang pemilihan presiden (pilpres) 2024. melalui deklarasi kebangsaan, sivitas akademika ui mengaku terpanggil untuk mengembalikan marwah demokrasi. menurut mereka, demokrasi saat ini sudah terganggu setelah adanya perebutan kekuasaan yang dinilai nihil etika. jelang pilpres 2024, perwakilan guru besar ui, prof. harkristuti, yang membacakan isi deklarasi kebangsaan, mengaku prihatin atas tergerusnya tatanan demokrasi di indonesia. pihaknya merasa resah dan geram atas sikap serta tindak laku para pejabat elit politik dan hukum yang mengingkari sumpah jabatan mereka untuk menumpuk harta pribadi.",
+            "pihaknya merasa resah dan geram atas sikap serta tindak laku para pejabat elit politik dan hukum yang mengingkari sumpah jabatan mereka untuk menumpuk harta pribadi. selain itu, mereka juga membiarkan negara tanpa tata kelola dan digerus korupsi yang memuncak menjelang pemilihan umum (pemilu). para sivitas akademika ui juga menyinggung soal keserakahan pemerintah dengan dalih pembangunan yang berdampak pada kepunahan sumber daya alam. keserakahan atas nama pembangunan tanpa naskah akademik berbasis data, tanpa kewarasan akal budi, dan kendali nafsu telah menyebabkan semakin punahnya sumber daya alam, hutan, air, kekayaan di bawah tanah dan laut, serta memusnahkan keanekaragaman hayati dan hampir semua kekayaan bangsa kita, kata harkristuti. melalui deklarasi kebangsaan, para sivitas akademika ui juga menyampaikan empat poin utama yang menjadi tuntutan mereka.",
+            "passage: sejumlah civitas akademika di beberapa kampus tanah air melayangkan kritik secara terbuka atas kondisi demokrasi indonesia dalam masa pemerintahan presiden joko widodo (jokowi). petisi yang berisikan kritik tegas kepada jokowi disampaikan oleh empat kampus, yaitu universitas indonesia (ui), universitas padjadjaran (unpad), universitas gadjah mada (ugm), dan universitas islam indonesia (uii). apa sebenarnya yang mereka sampaikan kepada jokowi? deklarasi yang diserukan civitas akademika ui bertajuk \"genderang universitas indonesia bertalu kembali\". ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024.",
+            "ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024. \"kami warga dan alumni universitas indonesia prihatin atas hancurnya tatanan hukum dan demokrasi, hilangnya etika bernegara dan bermasyarakat, terutama korupsi, kolusi, dan nepotisme yang telah menghancurkan kemanusiaan dan merampas akses keadilan,\" tuturnya, dilansir dari detiknews, sabtu, 3 februari 2024. ui menyorot empat poin sikap sivitasnya. petisi juga disampaikan oleh civitas akademika ugm dengan nama \"petisi bulaksumur\". isinya sama, yakni merupakan kritik terhadap pemerintahan presiden jokowi. petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024.",
+            "petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024. \"kami menyesalkan tindakan-tindakan menyimpang yang justru terjadi dalam masa pemerintahan presiden joko widodo, yang juga merupakan bagian dari keluarga besar universitas gadjah mada,\" ucap koentjoro, dikutip dari detikjogja, sabtu, 3 februari 2024. petisi \"seruan padjadaran\" disampaikan oleh para civitas akademika unpad di kampus unpad dipatiukur pada sabtu, 3 februari 2024. sama seperti kampus lainnya, petisi ini berisikan kritik atas pemerintahan presiden jokowi. seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi.",
+            "seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi. \"menyambut pesta politik tahun ini, praktik kuasa untuk melegitimasi kepentingan segelintir elit akan berdampak pada kegagalan pembangunan berkelanjutan untuk mewujudkan cita-cita para pendiri bangsa yang menjadi tujuan bernegara, sebagaimana tercantum dalam pembukaan uud 1945 alinea kedua,\" ucap ketua senat unpad, prof. ganjar kurnia, saat membacakan petisi, dikutip dari detikjabar, sabtu, 3 februari 2024. \"intinya, ini sebuah pesan moral yang bagi kami adalah bagian dari tanggung jawab para kaum intelektual. oleh karena itu, seruan moral ini sesuai dengan pola ilmiah pokok unpad, yaitu bina mulia hukum dan lingkungan hidup,\" ujarnya. tajuk petisi \"indonesia darurat kenegarawan\" dilayangkan oleh civitas akademika uii. mereka menganggap pemerintahan presiden jokowi telah menyalahgunakan wewenang menjelang pemilu 2024.",
+            "tajuk petisi \"indonesia darurat kenegarawan\" dilayangkan oleh civitas akademika uii. mereka menganggap pemerintahan presiden jokowi telah menyalahgunakan wewenang menjelang pemilu 2024. pembacaan petisi dilakukan oleh rektor uii, prof. fathul wahid, di kampus terpadu uii, jalan kaliurang, daerah istimewa yogyakarta (diy), pada kamis, 1 februari 2024. \"perlu dipahami, pernyataan sikap ini sama sekali tidak partisan. ini betul-betul murni seruan moral anak bangsa yang tersadarkan bahwa bangsa indonesia masih mempunyai daftar pr yang sangat banyak,\" kata fathul, dilansir dari detikjogja, sabtu, 3 februari 2024. berikut adalah isi lengkap petisi dari civitas akademika uii.",
+            "passage: kampus universitas indonesia menegaskan diri bebas dari politik praktis menjelang pemilihan presiden (pilpres) 2019. sikap bebas itu disampaikan lewat surat pengumuman resmi bertanggal 6 agustus 2018 dengan nomor 537 un2 r24 hmi 04 informatika 2018. kepala humas universitas indonesia, rifelly dewi astuti, menerangkan bahwa surat dan sikap tersebut dibuat sesuai dengan undang-undang ri nomor 12 tahun 2012. dalam penjelasan pasal 8 ayat 1 uu tersebut dinyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh tekanan dan kontaminasi apapun, termasuk kekuatan politik. pada senin, 6 agustus 2018, rifelly memastikan bahwa pernyataan yang ada bahwa universitas indonesia mendukung partai atau tokoh politik tertentu bukanlah pernyataan dan bentuk dukungan resmi kampus.",
+            "pada senin, 6 agustus 2018, rifelly memastikan bahwa pernyataan yang ada bahwa universitas indonesia mendukung partai atau tokoh politik tertentu bukanlah pernyataan dan bentuk dukungan resmi kampus. kesempatan ini juga dimanfaatkan rifelly untuk mengingatkan dan mengimbau segenap civitas akademika dan warga, termasuk para alumni universitas indonesia, agar tidak menggunakan nama besar institusi dalam menyampaikan hak konstitusional atas nama pribadi. ia juga meminta setiap individu untuk berpendidikan dan menciptakan lingkungan kampus yang bersih dari segala unsur politik.",
+            "passage: sejumlah kampus di indonesia satu per satu menyampaikan sikap mengkritik presiden joko widodo atau jokowi. perwakilan kampus, seperti guru besar, dosen, dan mahasiswa, menilai bahwa pernyataan-pernyataan jokowi telah keluar dari nilai-nilai demokrasi. berikut adalah keprihatinan dari kalangan akademisi di kampus-kampus tersebut, apa yang mereka sesalkan dari jokowi, dan seruan mereka kepadanya: 1. **universitas indonesia (ui)** universitas indonesia (ui) menyampaikan kekhawatiran dan keprihatinan terhadap gejala keruntuhan tatanan hukum dan demokrasi menjelang pemilu 2024. pernyataan sikap yang mengkritik jokowi ini disampaikan oleh ketua dewan guru besar ui, harkristuti harkrisnowo, di pelataran gedung rektorat ui, depok, pada jumat, 2 januari 2024. prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak.",
+            "prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak. sivitas akademika ui merasa prihatin dengan keruntuhan tatanan hukum dan demokrasi. 2. **universitas gadjah mada (ugm)** kritik dari kampus juga datang dari ugm. sivitas kampus ugm yang terdiri dari sejumlah guru besar, dosen, dan mahasiswa menginisiasi petisi bulaksumur sebagai pengingat kepada kepala negara, joko widodo. kritik tersebut disampaikan karena jokowi dianggap melenceng dari prinsip-prinsip demokrasi. melalui petisi bulaksumur, sivitas akademika ugm meminta dan menuntut jokowi, aparat penegak hukum, semua pejabat negara, dan aktor politik yang mendukung presiden untuk kembali pada prinsip-prinsip demokrasi serta mengedepankan nilai-nilai kerakyatan dan keadilan sosial. 3.",
+            "3. **universitas andalas (unand)** unand juga menyampaikan manifesto penyelamatan bangsa pada jumat, 2 februari 2024, berlokasi di area convention hall universitas andalas. seruan petisi tersebut mencerminkan kekhawatiran sivitas akademika unand menjelang pemilu 2024. sivitas unand melihat adanya banyak peristiwa yang dianggap tidak wajar. \"semoga ini dapat menjadi kontribusi dari kita semua untuk mengawal demokrasi indonesia,\" kata charles simabura, dosen dari fakultas hukum unand. ia menambahkan bahwa aksi digelar untuk menyampaikan manifesto dengan harapan untuk kejayaan bangsa dan ini juga merupakan bentuk solidaritas kami terhadap kampus lain yang telah lebih dahulu melakukannya. 4. **universitas islam indonesia (uii)** satu hari setelah ugm, sivitas akademika uii juga menyampaikan kritik terhadap jokowi. mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024.",
+            "mereka berkumpul di halaman auditorium kahar muzakkir di kampus terpadu uii, sleman, yogyakarta, pada kamis, 1 februari 2024. pernyataan sikap \"indonesia darurat kenegarawanan\" tersebut dipimpin oleh rektor uii, profesor fathul wahid. menurut mereka, terdapat setidaknya empat indikator gejala yang menunjukkan bahwa indonesia tengah menghadapi darurat kenegarawanan yang berpotensi merusak sistem hukum dan demokrasi. \"terdapat tanda-tanda bahwa sikap kenegarawanan presiden jokowi semakin pudar,\" ujar fathul yang didampingi oleh para guru besar, dosen, mahasiswa, dan alumni uii. 5. **universitas padjadjaran (unpad)** giliran unpad menyatakan kritik terhadap jokowi pada sabtu, 3 februari 2024. sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya.",
+            "sejumlah sivitas unpad menginisiasi petisi \"seruan padjadjaran\" dan ketua senat unpad, profesor ganjar kurnia, membacakannya. isi petisi mengajak semua pihak untuk mendesak presiden jokowi agar fokus kembali pada tugas-tugas pemerintahannya, yang berarti memprioritaskan kepentingan nasional di atas kepentingan pribadi dan golongan. 6. **universitas islam negeri syarif hidayatullah (uin syarif hidayatullah)** kelompok alumni dan sivitas akademika uin syarif hidayatullah ciputat, kota tangerang selatan, atau uin jakarta, ikut menyatakan sikap terhadap situasi politik tanah air. pernyataan sikap ini sebagai bentuk kekecewaan atas penyelenggaraan pemilu 2024. ada puluhan orang, termasuk mahasiswa, dosen, serta guru besar yang hadir dalam pernyataan sikap di halaman kampus. guru besar uin, saiful mujani, mengatakan bahwa pernyataan sikap ini dilakukan setelah pihaknya menimbang dan memperhatikan perkembangan penyelenggaraan pemilu 2024.",
+            "guru besar uin, saiful mujani, mengatakan bahwa pernyataan sikap ini dilakukan setelah pihaknya menimbang dan memperhatikan perkembangan penyelenggaraan pemilu 2024. \"kami mendesak penyelenggara pemilu, baik kpu, bawaslu, dan dkpp, agar bekerja secara profesional dan bertanggung jawab,\" kata saiful. dalam pernyataan sikap itu, mereka juga meminta penyelenggara pemilu untuk memegang prinsip independen, transparan, adil, dan jujur. 7. **universitas riau (unri)** forum dosen universitas riau (unri) peduli demokrasi menggelar maklumat menjaga marwah demokrasi indonesia pada senin, 5 februari 2024. kegiatan dilakukan di lapangan open space unri dan diikuti oleh dosen, alumni, serta mahasiswa. \"kita ikut prihatin dengan kondisi nasional dan kita berharap masih ada waktu untuk memperbaiki sehingga marwah demokrasi masih berada di jalan yang benar,\" kata arifudin suhaimi ali, dosen fakultas pertanian.",
+            "dinamika politik yang terjadi akhir-akhir ini memunculkan sikap dari berbagai kampus, baik dalam bentuk petisi maupun lainnya. 8. **universitas pendidikan indonesia (upi)** ratusan mahasiswa, dosen, dan guru besar di universitas pendidikan indonesia (upi) berkumpul untuk menyampaikan petisi \"bumi siliwangi\" pada senin pagi, 5 februari 2024. kegiatan mereka kali ini untuk menyuarakan keprihatinan atas kondisi kebangsaan dan sikap presiden jokowi. \"kami sivitas akademika upi mendesak presiden republik indonesia agar mencabut pernyataan yang menunjukkan keberpihakan dan keterlibatannya dalam kampanye politik pada pemilu 2024,\" kata dosen cecep darmawan. 9. **universitas sunan kalijaga (uin kalijaga)** para sivitas uin sunan kalijaga yogyakarta juga menyatakan sikap dan menyoroti potret pemerintahan akhir kekuasaan presiden jokowi. dosen uin sunan kalijaga, achmad uzair, membacakan seruan moral untuk penyelenggara negara jelang pemilu 2024.",
+            "dosen uin sunan kalijaga, achmad uzair, membacakan seruan moral untuk penyelenggara negara jelang pemilu 2024. \"jangan terlena dengan jabatan dan hal-hal yang bersifat duniawi,\" kata achmad. ia mencermati situasi sosial politik indonesia akhir-akhir ini, apalagi jelang pemilu 2024, di mana terdapat banyak perilaku yang menunjukkan sikap bertentangan dengan cita-cita ideal demokrasi. 10. **universitas muhammadiyah yogyakarta (umy)** sivitas akademika universitas muhammadiyah yogyakarta (umy) menyatakan sikap bahwa penyelenggaraan negara di bawah jokowi kian menyimpang. di halaman depan kampus, rektor, guru besar, dan perwakilan mahasiswa umy berkumpul menyerukan pesan kebangsaan dan imbauan moral kepada seluruh penyelenggara negara. \"eskalasi pelanggaran konstitusi dan hilangnya etika bernegara seperti tiada henti dan meningkat tanpa malu-malu lagi,\" kata akif khilmiyah, anggota dewan guru besar umy. 11.",
+            "\"eskalasi pelanggaran konstitusi dan hilangnya etika bernegara seperti tiada henti dan meningkat tanpa malu-malu lagi,\" kata akif khilmiyah, anggota dewan guru besar umy. 11. **institut teknologi bandung (itb)** sivitas institut teknologi bandung (itb) juga turut bersuara atas situasi penyelenggaraan negara belakangan ini. komunitas guru besar dan dosen menyampaikan dukungan untuk pemilihan presiden atau pilpres 2024. mereka mendukung pilpres yang jujur, adil, damai, serta menjunjung hak asasi setiap pemilih. \"kami mendukung pemimpin sebagai negarawan serta menjadi teladan dalam menegakkan aturan hukum dan etika publik untuk membangun demokrasi yang berkualitas,\" kata nedina sari, dosen yang membacakan deklarasi akademik itb."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 148,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "original_id": 148,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "original_id": 148,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "original_id": 148
+            },
+            {
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "original_id": 148,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "evidence_id": 3,
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "chunk_id": 2,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "original_id": 148,
+                "evidence_id": 3
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 148,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "original_id": 148
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "original_id": 148,
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "chunk_id": 4,
+                "evidence_id": 4,
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "chunk_id": 5,
+                "original_id": 148
+            },
+            {
+                "original_id": 148,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "evidence_id": 5,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "original_id": 148,
+                "evidence_id": 5
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "evidence_id": 6,
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "original_id": 148,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 6,
+                "original_id": 148,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "original_id": 148,
+                "chunk_id": 4,
+                "evidence_id": 6,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 148,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "chunk_id": 6,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "original_id": 148,
+                "evidence_id": 6
+            },
+            {
+                "original_id": 148,
+                "chunk_id": 7,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\"."
+            },
+            {
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "evidence_id": 6,
+                "chunk_id": 8
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+                "original_id": 148,
+                "picture2_path": [
+                    "148_picture2.jpg"
+                ],
+                "evidence_id": 6,
+                "chunk_id": 9
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-07\n\n\n<claim>\nKlaim Teks: pernyataan sikap netral universitas indonesia (ui)\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dokumen resmi berupa pengumuman dari Universitas Indonesia (UI) yang menegaskan bahwa institusi tersebut bebas dari segala bentuk politik praktis dan tidak mendukung partai atau tokoh politik tertentu. Dokumen ini memuat pernyataan tegas bahwa klaim dukungan UI terhadap pihak politik tertentu bukanlah pernyataan resmi. Teks utama yang menjadi fokus adalah judul \"PENGUMUMAN\" dan paragraf yang menyatakan bahwa \"jika terdapat pihak-pihak yang menyebutkan bahwa UI mendukung partai/tokoh politik tertentu maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi UI.\"\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: menjelang tahun pemilu 2019, universitas indonesia (ui) menegaskan bahwa pihaknya akan bersikap netral. namun, ada pihak yang mengatasnamakan ui untuk mendukung tokoh tertentu di pilpres 2019. kepala humas dan kip ui, rifelly dewi astuti, saat dimintai konfirmasi pada senin, 6 agustus 2018, menyatakan bahwa ada yang mengatasnamakan ui. rifelly tidak menyebutkan secara spesifik siapa yang mengatasnamakan ui tersebut, tetapi menegaskan bahwa pihak ui telah mengeluarkan imbauan kepada para civitas akademika, yang terdiri dari dosen, mahasiswa, dan alumni, untuk menjaga lingkungan kampus terbebas dari politik praktis. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi. dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis.\n[1.2] dalam pengumuman yang diterbitkan pada hari ini, pihak ui menyatakan bahwa universitas indonesia adalah perguruan tinggi yang bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang ri nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh, tekanan, dan kontaminasi apapun, termasuk kekuatan politik. oleh karena itu, jika terdapat pihak-pihak yang menyebutkan bahwa ui mendukung partai atau tokoh politik tertentu, maka hal tersebut bukanlah pernyataan dan bentuk dukungan resmi dari ui. ui mengingatkan dan mengimbau segenap sivitas akademika dan warga ui, termasuk para alumni, untuk menyampaikan hak konstitusionalnya atas nama pribadi dan tidak menggunakan nama besar institusi.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: kampus universitas indonesia menegaskan diri bebas dari politik praktis menjelang pemilihan presiden (pilpres) 2019. sikap bebas itu disampaikan lewat surat pengumuman resmi bertanggal 6 agustus 2018 dengan nomor 537 un2 r24 hmi 04 informatika 2018. kepala humas universitas indonesia, rifelly dewi astuti, menerangkan bahwa surat dan sikap tersebut dibuat sesuai dengan undang-undang ri nomor 12 tahun 2012. dalam penjelasan pasal 8 ayat 1 uu tersebut dinyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis. statuta ui juga menekankan bahwa dalam menjalankan misi utama tridharma perguruan tinggi yang berasas kebenaran ilmiah dan kebhinekaan, ui harus bebas dari pengaruh tekanan dan kontaminasi apapun, termasuk kekuatan politik. pada senin, 6 agustus 2018, rifelly memastikan bahwa pernyataan yang ada bahwa universitas indonesia mendukung partai atau tokoh politik tertentu bukanlah pernyataan dan bentuk dukungan resmi kampus.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] passage: lebih cepat paham, rangkuman informasi berbasis ai membantah klaim ngabalin. universitas indonesia (ui) menegaskan bahwa lembaganya bebas dari politik praktis. sekitar enam tahun yang lalu, mahasiswa ui berdemo di salemba. muhammad luthfi rahman, kepala kantor humas dan kip universitas indonesia, menegaskan bahwa lembaganya bebas dari segala bentuk politik praktis. hal ini menyusul ramainya ucapan tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin yang sedang bersama alumni ui dan mendukung jokowi. ui adalah perguruan tinggi yang bebas dari segala bentuk politik praktis, katanya dalam keterangan resminya pada senin, 6 agustus. dalam surat resmi dengan nomor 537 un2 r24 hm 04 informatika 2018, dituliskan bahwa ui bebas dari segala bentuk politik praktis. hal tersebut sesuai dengan undang-undang nomor 12 tahun 2012 pada penjelasan pasal 8 ayat 1 yang menyatakan bahwa pendidikan tinggi terbebas dari pengaruh politik praktis.\n\n=== BUKTI 4 ===\nPotongan Teks Bukti 4:\n[4.2] sehari setelah ugm, akademisi kampus uii mengeluarkan pernyataan sikap \"indonesia darurat kenegarawanan\". dalam pernyataan tersebut, sivitas akademika uii mengaku prihatin terhadap sikap jokowi yang memperburuk situasi demokrasi indonesia. berikut adalah sikap pernyataan yang disampaikan oleh sejumlah guru besar di ui, ugm, dan uii terkait sikap jokowi dan kondisi demokrasi menjelang pemilihan presiden (pilpres) 2024. melalui deklarasi kebangsaan, sivitas akademika ui mengaku terpanggil untuk mengembalikan marwah demokrasi. menurut mereka, demokrasi saat ini sudah terganggu setelah adanya perebutan kekuasaan yang dinilai nihil etika. jelang pilpres 2024, perwakilan guru besar ui, prof. harkristuti, yang membacakan isi deklarasi kebangsaan, mengaku prihatin atas tergerusnya tatanan demokrasi di indonesia. pihaknya merasa resah dan geram atas sikap serta tindak laku para pejabat elit politik dan hukum yang mengingkari sumpah jabatan mereka untuk menumpuk harta pribadi.\n</evidence>\n\n"
+}

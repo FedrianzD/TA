@@ -1,0 +1,144 @@
+{
+    "id": 427,
+    "date": "2019-11-12",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: foto korban yang meninggal dunia akibat mendengarkan musik menggunakan headset saat ponselnya diisi daya dan tertidur.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Tangkapan layar ini menampilkan sebuah postingan di grup Facebook \"Info Kejadian Kota Makassar (INKAM)\" yang dibagikan oleh Desy Aryanti. Postingan tersebut menyertakan gambar seorang korban yang sedang ditangani oleh petugas medis dengan wajah yang disensor, disertai teks provokatif \"TERULANG KEMBALI, KORBAN AKIBAT MEMAKAI HP SAMBIL DI CAS\". Di pojok kanan bawah gambar terdapat stiker logo \"TURN BACK HOAX\" yang menandakan bahwa konten ini sedang diverifikasi.",
+    "explanation": "Bukti yang disediakan tidak membahas klaim spesifik mengenai korban yang meninggal akibat mendengarkan musik dengan headset saat ponsel diisi daya, melainkan hanya mengonfirmasi bahwa klaim tersebut muncul dalam sebuah postingan Facebook yang sedang diverifikasi oleh Turn Back Hoax.",
+    "retrieved_original_ids": [
+        356,
+        617,
+        1836,
+        1872,
+        1973
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1973,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1973_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"E-man Syg\" lima jam sebelum waktu tangkapan layar. Postingan tersebut berisi teks panjang yang menuduh pemerintah Tiongkok melakukan berbagai kejahatan, termasuk \"menyiksa dan membunuh suku Uyghur\" dan \"memutilasi tubuh manusia untuk diperjual belikan,\" serta mengklaim bahwa foto yang disertakan adalah \"Foto Mayat mayat orang Cina bergelimpangan di jalan jalan kota Wuhan Cina foto di ambil dari Satelit.\" Foto yang ditampilkan menunjukkan pemandangan udara sebuah alun-alun kota yang dipenuhi oleh ratusan orang yang terbaring di tanah, dengan watermark \"MAYOR SHOT\" yang terlihat di atasnya.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 356,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/356_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari dua halaman web yang berbeda yang ditampilkan secara berdampingan: sebuah postingan Facebook dari pengguna bernama \"Anung Nur Rachmi\" dan halaman hasil pencarian gambar di Getty Images. Postingan Facebook tersebut berisi artikel berjudul \"The Last Wish From A Death Row Inmate\" dan telah mendapatkan 232 komentar serta 52 komentar balasan. Halaman Getty Images menampilkan hasil pencarian untuk \"Jeremy Meeks Court Appearance\" dan menampilkan beberapa foto seorang pria berkulit gelap mengenakan pakaian tahanan oranye di dalam ruang sidang.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "\"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 617,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1872,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 1836,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1836_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah artikel berita dari situs web \"Dream\" dengan sebuah postingan Facebook dari halaman \"Adam Song > MANUSIA MERDEKA\". Artikel berita di sebelah kiri, yang dipublikasikan pada \"Selasa, 14 November 2017\", berjudul \"Cerita Sebenarnya Mayat Masih Berkafan Keluar dari Makam\" dan menyebutkan lokasi kejadian di \"pemakaman Islam Gang Kenari di Pontianak, Kalimantan Barat\". Postingan Facebook di sebelah kanan, yang diunggah \"7 mnt\" sebelum tangkapan layar diambil, menggunakan gambar yang sama dengan teks yang berbeda, termasuk klaim \"Mayat Mamak palsu jokowi kagak diterima bumi\" dan \"Semoga jokowi secepatnya menyusul beliau ke nerakabjahanam.\"",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2. salah satu foto yang berkaitan, warga sekitar pemakaman islam gang kenari di pontianak, kalimantan barat, dikejutkan dengan ditemukannya jenazah yang muncul ke permukaan tanah pada senin kemarin. berbagai spekulasi muncul di seputar desa tempat pemakaman itu berada, terutama di media sosial facebook. sejak kejadian tersebut menjadi viral, bahkan ada beberapa orang yang memanfaatkan insiden tersebut untuk mencari popularitas dengan mengaitkannya dengan agama. referensi: 1. beberapa artikel berkaitan dengan sebuah video yang membuat geger dan viral di media sosial menunjukkan mayat yang muncul di atas permukaan tanah. peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "a9b8f30e-653e-4682-9d0a-26a1b11611fd",
+            "24b09bfb-49c7-4a0e-b60c-74a9d0ad7f43",
+            "abf80d73-8b6e-47c3-a8a8-aded256ce347",
+            "eee73386-b770-474c-8b74-f21d7b8127b9"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: partai oposisi di punjab semakin mengintensifkan serangan terhadap pemerintah negara bagian yang dipimpin oleh akali dal atas penanganan protes di faridkot yang dianggap tidak kompeten. penembakan polisi yang tidak provokatif mengakibatkan dua orang tewas dan puluhan lainnya terluka. situasi di daerah tersebut masih tegang, dengan pemerintah berjuang mengatasi krisis ini. pemimpin aam aadmi party (aap), sanjay singh, mengunjungi daerah yang terkena dampak dan bertemu dengan keluarga korban serta para pengunjuk rasa yang saat ini dirawat di berbagai rumah sakit. singh menegaskan bahwa ada konspirasi besar di balik kejadian ini dan menilai bahwa perilaku pemerintah badal adalah otoriter, serta tindakan preman polisi. aap mengajukan tiga tuntutan: kompensasi yang memadai untuk keluarga korban, penangkapan pelaku penembakan, dan penangkapan mereka yang telah menghina kitab suci.",
+            "aap mengajukan tiga tuntutan: kompensasi yang memadai untuk keluarga korban, penangkapan pelaku penembakan, dan penangkapan mereka yang telah menghina kitab suci. sanjay singh juga menyerukan agar masyarakat dari berbagai agama ikut serta dalam menjaga kedamaian di punjab, menegaskan perlunya bersatu antara umat hindu, muslim, dan sikh. menurutnya, pemerintah badal mungkin menciptakan ketegangan ini untuk mengalihkan perhatian dari protes petani yang semakin meluas. ketua komite kongres punjab, pratap bajwa, menyatakan bahwa mereka meminta diberlakukannya kekuasaan presiden di negara bagian tersebut karena situasi keamanan yang sangat buruk. bajwa juga mengkritik tindakan polisi yang dinilai tidak konstitusional dan hanya mengikuti perintah dari kepala menteri yang berupaya mengalihkan perhatian dari protes petani yang berkembang.",
+            "bajwa juga mengkritik tindakan polisi yang dinilai tidak konstitusional dan hanya mengikuti perintah dari kepala menteri yang berupaya mengalihkan perhatian dari protes petani yang berkembang. peristiwa penembakan ini terjadi setelah ratusan orang berdemonstrasi menuntut penegakan hukum terkait penghinaan terhadap kitab suci guru granth sahib di kotkapura. ketegangan meningkat setelah sejumlah halaman kitab suci ditemukan tersebar di jalan. aksi protes yang awalnya damai berubah menjadi bentrokan antara polisi dan pengunjuk rasa yang mengakibatkan jatuhnya korban jiwa dan cedera. sebagai respons, wakil ketua menteri punjab, sukhbir singh badal, memerintahkan pencopotan pejabat kepolisian senior terkait dugaan kelalaian dalam tugas. namun, kritik terhadap pemerintah semakin meningkat dengan tuduhan bahwa pemerintah sengaja menciptakan ketidakstabilan untuk mengalihkan perhatian publik dari masalah yang lebih besar, termasuk protes petani terkait kerusakan hasil pertanian.",
+            "kelompok-kelompok sikh terkemuka di inggris juga mengungkapkan kemarahan mereka atas penembakan yang terjadi dalam konteks protes keagamaan ini, dengan seruan untuk peningkatan perhatian media terhadap situasi di punjab. menjelang pemilihan umum 2017, pemerintah badal menghadapi tantangan serius terkait penanganan isu-isu ini yang sangat dapat mempengaruhi prospek pemilihan mereka."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita yang memuat peringatan \"WARNING GRAPHIC IMAGES\" dan judul \"Three dead, hundreds injured.\" Teks dalam gambar menyatakan bahwa \"The Panjab police has used bamboo charges, water cannon and live ammunition against peacefully protesting Sikhs in Moga, Panjab.\" Di bagian bawah terdapat watermark \"SCREENSHOT BY TURN 230 HOAX\" dan tautan ke \"fb.com/KhalsaForceInternational\".",
+                "picture2_path": [
+                    "427_picture2.png"
+                ],
+                "original_id": 427,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "427_picture2.png"
+                ],
+                "original_id": 427,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita yang memuat peringatan \"WARNING GRAPHIC IMAGES\" dan judul \"Three dead, hundreds injured.\" Teks dalam gambar menyatakan bahwa \"The Panjab police has used bamboo charges, water cannon and live ammunition against peacefully protesting Sikhs in Moga, Panjab.\" Di bagian bawah terdapat watermark \"SCREENSHOT BY TURN 230 HOAX\" dan tautan ke \"fb.com/KhalsaForceInternational\".",
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita yang memuat peringatan \"WARNING GRAPHIC IMAGES\" dan judul \"Three dead, hundreds injured.\" Teks dalam gambar menyatakan bahwa \"The Panjab police has used bamboo charges, water cannon and live ammunition against peacefully protesting Sikhs in Moga, Panjab.\" Di bagian bawah terdapat watermark \"SCREENSHOT BY TURN 230 HOAX\" dan tautan ke \"fb.com/KhalsaForceInternational\".",
+                "original_id": 427,
+                "picture2_path": [
+                    "427_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "427_picture2.png"
+                ],
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita yang memuat peringatan \"WARNING GRAPHIC IMAGES\" dan judul \"Three dead, hundreds injured.\" Teks dalam gambar menyatakan bahwa \"The Panjab police has used bamboo charges, water cannon and live ammunition against peacefully protesting Sikhs in Moga, Panjab.\" Di bagian bawah terdapat watermark \"SCREENSHOT BY TURN 230 HOAX\" dan tautan ke \"fb.com/KhalsaForceInternational\".",
+                "original_id": 427,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-11-12\n\n<claim>\nKlaim Teks: foto korban yang meninggal dunia akibat mendengarkan musik menggunakan headset saat ponselnya diisi daya dan tertidur.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Tangkapan layar ini menampilkan sebuah postingan di grup Facebook \"Info Kejadian Kota Makassar (INKAM)\" yang dibagikan oleh Desy Aryanti. Postingan tersebut menyertakan gambar seorang korban yang sedang ditangani oleh petugas medis dengan wajah yang disensor, disertai teks provokatif \"TERULANG KEMBALI, KORBAN AKIBAT MEMAKAI HP SAMBIL DI CAS\". Di pojok kanan bawah gambar terdapat stiker logo \"TURN BACK HOAX\" yang menandakan bahwa konten ini sedang diverifikasi.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang diterbitkan oleh akun bernama \"E-man Syg\" lima jam sebelum waktu tangkapan layar. Postingan tersebut berisi teks panjang yang menuduh pemerintah Tiongkok melakukan berbagai kejahatan, termasuk \"menyiksa dan membunuh suku Uyghur\" dan \"memutilasi tubuh manusia untuk diperjual belikan,\" serta mengklaim bahwa foto yang disertakan adalah \"Foto Mayat mayat orang Cina bergelimpangan di jalan jalan kota Wuhan Cina foto di ambil dari Satelit.\" Foto yang ditampilkan menunjukkan pemandangan udara sebuah alun-alun kota yang dipenuhi oleh ratusan orang yang terbaring di tanah, dengan watermark \"MAYOR SHOT\" yang terlihat di atasnya.\nPotongan Teks Bukti 1:\n[1.1] passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari dua halaman web yang berbeda yang ditampilkan secara berdampingan: sebuah postingan Facebook dari pengguna bernama \"Anung Nur Rachmi\" dan halaman hasil pencarian gambar di Getty Images. Postingan Facebook tersebut berisi artikel berjudul \"The Last Wish From A Death Row Inmate\" dan telah mendapatkan 232 komentar serta 52 komentar balasan. Halaman Getty Images menampilkan hasil pencarian untuk \"Jeremy Meeks Court Appearance\" dan menampilkan beberapa foto seorang pria berkulit gelap mengenakan pakaian tahanan oranye di dalam ruang sidang.\nPotongan Teks Bukti 2:\n[2.2] \"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.\nPotongan Teks Bukti 3:\n[3.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 4:\n[4.2] ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar yang membandingkan sebuah artikel berita dari situs web \"Dream\" dengan sebuah postingan Facebook dari halaman \"Adam Song > MANUSIA MERDEKA\". Artikel berita di sebelah kiri, yang dipublikasikan pada \"Selasa, 14 November 2017\", berjudul \"Cerita Sebenarnya Mayat Masih Berkafan Keluar dari Makam\" dan menyebutkan lokasi kejadian di \"pemakaman Islam Gang Kenari di Pontianak, Kalimantan Barat\". Postingan Facebook di sebelah kanan, yang diunggah \"7 mnt\" sebelum tangkapan layar diambil, menggunakan gambar yang sama dengan teks yang berbeda, termasuk klaim \"Mayat Mamak palsu jokowi kagak diterima bumi\" dan \"Semoga jokowi secepatnya menyusul beliau ke nerakabjahanam.\"\nPotongan Teks Bukti 5:\n[5.2] postingan yang dibagikan oleh sumber menambahkan narasi yang tidak berkaitan dengan fakta foto, yang menyebabkan kesimpulan yang salah. 2. salah satu foto yang berkaitan, warga sekitar pemakaman islam gang kenari di pontianak, kalimantan barat, dikejutkan dengan ditemukannya jenazah yang muncul ke permukaan tanah pada senin kemarin. berbagai spekulasi muncul di seputar desa tempat pemakaman itu berada, terutama di media sosial facebook. sejak kejadian tersebut menjadi viral, bahkan ada beberapa orang yang memanfaatkan insiden tersebut untuk mencari popularitas dengan mengaitkannya dengan agama. referensi: 1. beberapa artikel berkaitan dengan sebuah video yang membuat geger dan viral di media sosial menunjukkan mayat yang muncul di atas permukaan tanah. peristiwa itu terjadi di pemakaman kelurahan sei jawi luar, kecamatan pontianak barat, kalimantan barat.\n</evidence>"
+}

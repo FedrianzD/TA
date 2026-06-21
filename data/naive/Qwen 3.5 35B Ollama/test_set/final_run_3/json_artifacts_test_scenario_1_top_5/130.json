@@ -1,0 +1,132 @@
+{
+    "id": 130,
+    "date": "2018-08-15",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: dinas kesehatan aceh membantah isu bahwa pelajar mengalami kelumpuhan setelah menerima vaksin mr.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari detikHealth yang membahas seorang anak di Aceh yang mengalami kelumpuhan setelah menerima imunisasi MR. Narasi yang disajikan dalam headline utama menyatakan bahwa dokter menyatakan kondisi tersebut bukan merupakan efek samping dari vaksin. Teks headline yang dikutip secara verbatim adalah: \"Bocah di Aceh 'Lumpuh' Usai Imunisasi MR, Dokter: Bukan Efek Vaksin\".",
+    "explanation": "Bukti yang disediakan membahas kasus kelumpuhan atau kematian akibat vaksin di Palembang dan Pamekasan, serta kasus keracunan di Aceh yang tidak disebutkan, sehingga tidak ada informasi yang mendukung atau menyangkal klaim spesifik mengenai bantahan Dinas Kesehatan Aceh terkait isu kelumpuhan pelajar setelah vaksin MR.",
+    "retrieved_original_ids": [
+        157,
+        143
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 143,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/143_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform merdeka.com. Artikel tersebut berjudul \"Bukan disebabkan vaksin, siswa MI di Palembang tewas karena radang otak\" dan dipublikasikan pada 16 Januari 2018 pukul 16:54. Teks tambahan di bawah gambar menyebutkan \"Siswi MI di Palembang tewas diduga usai vaksin\" dan mengutip nama pelapor \"Irwanto\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "tim dokter menemukan fakta bahwa korban menderita acute disseminated encephalomyelitis atau radang otak bersamaan dengan imunisasi. tidak ada hubungan sebab akibat antara vaksin dan pasca imunisasi, artinya terjadi koinsiden atau kebetulan kejadian bersamaan dengan pemberian imunisasi terhadap korban, ungkap letizia pada selasa, 16 november. menurut dia, diagnosis tersebut sangat dapat dipercaya karena uji sampel vaksin memenuhi persyaratan saat divaksin. kesehatan korban juga terbilang stabil. kami cocokkan dengan diagnosis saat pasien dirawat di rumah sakit, semisal sampel feses hasilnya karena peradangan pada otak, ujarnya. atas hasil ini, kata dia, masyarakat palembang tidak perlu khawatir lagi untuk memvaksinasi anaknya, sebab petugas di lapangan berpengalaman dan vaksinnya standar pemerintah. ini adalah jawaban dari keraguan masyarakat. kami minta dimaklumi dan dipahami bahwa setiap vaksin atau imunisasi baik bagi kekebalan tubuh, tegasnya."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "ini adalah jawaban dari keraguan masyarakat. kami minta dimaklumi dan dipahami bahwa setiap vaksin atau imunisasi baik bagi kekebalan tubuh, tegasnya. diketahui, jumiarni mengembuskan napas terakhir pada selasa, 14 november pagi setelah menjalani perawatan di rumah sakit. keluarga menduga penyebab kematiannya karena vaksinasi massal di sekolahnya di kelurahan 7 ulu, kecamatan seberang ulu i, palembang, pada jumat, 10 november. beberapa saat usai disuntik, tubuh korban lemas, namun dia tetap memaksakan diri bermain bersama teman-temannya. pulang dari bermain, kondisinya semakin memburuk; tubuhnya panas, lengan kiri bekas disuntik vaksin membengkak, dan kedua kakinya lumpuh. orang tua korban meminta pertolongan ke pihak sekolah karena anaknya baik-baik saja sebelum divaksin. korban dibawa ke puskesmas terdekat dan akhirnya dirujuk ke rumah sakit muhammadiyah palembang karena kondisinya semakin memburuk."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 143,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/143_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform merdeka.com. Artikel tersebut berjudul \"Bukan disebabkan vaksin, siswa MI di Palembang tewas karena radang otak\" dan dipublikasikan pada 16 Januari 2018 pukul 16:54. Teks tambahan di bawah gambar menyebutkan \"Siswi MI di Palembang tewas diduga usai vaksin\" dan mengutip nama pelapor \"Irwanto\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "kata dia, pihaknya masih melakukan penyelidikan lebih lanjut dengan meminta keterangan dari keluarga dan menunggu hasil rekam medis dari rumah sakit muhammadiyah palembang, tempat korban dirawat. \"kami belum bisa menyebut anak itu meninggal dunia karena divaksin atau bukan, tapi untuk penyebabnya belum tahu karena kami masih mencari data lagi,\" ujarnya. dia menambahkan bahwa vaksinasi atau imunisasi memang memiliki efek yang dirasakan beberapa saat usai disuntik, seperti demam. namun, demam itu biasanya tidak menimbulkan dampak buruk atau berkelanjutan. \"setahu saya, baru ini pertama kali terjadi di palembang atau sumsel. saya belasan tahun di puskesmas dan dinkes, makanya saya bingung kenapa bisa terjadi kasus ini,\" kata dia. apalagi, sambungnya, hanya jumiarni yang mengeluhkan sakit usai disuntik, padahal saat suntik itu ada puluhan siswa lain yang juga disuntik dan tidak mengalami apapun. \"ini yang harus jadi pertimbangan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 157,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/157_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada tanggal Minggu, 11 Februari 2018 pukul 14:01 WIB. Artikel tersebut berjudul \"Dinkes Pamekasan: Kasus Santri Kadur Efek ORI Difteri\" dan memuat foto ilustrasi pasien keracunan. Teks dalam artikel menyebutkan Sekretaris Dinas Kesehatan (Dinkes) Pamekasan, Ali Maksum, yang menyatakan kasus puluhan santri di Pesantren Sumber Gayam yang sakit karena efek dari Outbreak Response Immunization (ORI) Difteri.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: sekretaris dinas kesehatan (dinkes) pamekasan, ali maksum, menyatakan bahwa puluhan santri di pesantren sumber gayam tiba-tiba mengalami sakit dengan gejala demam tinggi, mual, dan muntah. hal ini disebabkan oleh efek dari outbreak response immunization (ori) difteri, bukan keracunan, tetapi dampak penyakit bawaan pasca imunisasi difteri. kata maksum kepada antara melalui telepon pada minggu, 11 februari siang, ia menjelaskan bahwa efek imunisasi ini memang dapat menyebabkan anak-anak mengalami gejala seperti keracunan, seperti mual dan muntah, tetapi hanya berlangsung sesaat dan tidak akan menimbulkan bahaya bagi tubuh. selain itu, daerah bekas suntikan terasa sakit, bengkak, dan kemerahan, serta dapat mengalami demam tinggi, sakit perut, dan diare. anak-anak juga bisa menjadi rewel, nafsu makan menurun, dan lemas. namun, hasil koordinasi kami dengan petugas medis menunjukkan bahwa kondisinya terpantau stabil, ujar ali maksum."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 157,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/157_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada tanggal Minggu, 11 Februari 2018 pukul 14:01 WIB. Artikel tersebut berjudul \"Dinkes Pamekasan: Kasus Santri Kadur Efek ORI Difteri\" dan memuat foto ilustrasi pasien keracunan. Teks dalam artikel menyebutkan Sekretaris Dinas Kesehatan (Dinkes) Pamekasan, Ali Maksum, yang menyatakan kasus puluhan santri di Pesantren Sumber Gayam yang sakit karena efek dari Outbreak Response Immunization (ORI) Difteri.",
+            "chunks": [
+                {
+                    "chunk_id": "4.3",
+                    "text_content": "sebagian orang tua santri meminta agar pemerintah provinsi dan pusat hendaknya turun tangan menyelidiki vaksin difteri yang disuntikkan kepada santri di pesantren alfalah. namun, kepala dinkes ismail bey membantah bahwa vaksin yang disuntikkan kepada santri di pesantren alfalah, kadur pamekasan, mengandung racun. menurutnya, vaksin tersebut merupakan vaksin baru dan belum kedaluwarsa, jadi ini murni faktor psikologis saja. ada satu santri yang pingsan, kemudian santri lainnya juga ikut pingsan, ujar ismail. kepala dinkes ismail bey bersedia memberikan keterangan pers setelah jumlah santri yang terdampak imunisasi difteri terus meningkat. sebelumnya, ismail tidak bersedia memberikan keterangan pers dengan dalih sibuk melaksanakan tugas negara dan telepon selulernya tidak diaktifkan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "012156af-08c2-42e8-a58b-ac62edb24b43",
+            "11e642ab-629d-42d7-a3da-969a567ee2a3",
+            "6a67a55b-71f9-4eff-9290-a4a8a0d4c29e",
+            "ecbd5c12-204b-479e-9059-4d4d8ad52343"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: sebelum disuntik, dia memang mengalami demam selama dua hari. setelah itu, saya membawanya ke rumah sakit untuk berobat. setelah panasnya turun, dia kembali pergi ke sekolah. namun, setelah disuntik imunisasi pada 1 agustus lalu, malamnya tubuh helmi kembali demam dan paginya dia tidak bisa berjalan, kata dewi.",
+            "passage: terkait dengan unsur babi, sebagian warga pekanbaru masih menolak vaksin mr. mengenai kedaruratan vaksin mr, menteri kesehatan tidak boleh egois.",
+            "passage: penyakit yang timbul secara bersamaan bukan disebabkan oleh imunisasi mr. sekarang, dia sudah menjalani perawatan di rsudza sejak sabtu, 11 agustus sore lalu. berdasarkan laporan hasil investigasi, pasien ini mengalami demam lima hari sebelum diimunisasi, tetapi sebelum diberikan imunisasi, dia sudah sembuh, ujarnya.",
+            "passage: penyakit yang timbul secara bersamaan bukan disebabkan oleh imunisasi. saat ini, dia sudah menjalani perawatan di rsud sejak sabtu sore, 18. berdasarkan laporan hasil investigasi, pasien ini mengalami demam lima hari sebelum diimunisasi, tetapi sebelum diberikan imunisasi, dia sudah sembuh, ujarnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 130,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada Selasa, 14 Agustus 2018 pukul 22:35. Judul artikel yang tertera secara verbatim adalah \"Dinkes Aceh Bantah Vaksin MR Sebabkan Seorang Siswa Tak Bisa Jalan\". Di bawah judul, terdapat foto yang menampilkan seorang pria berdiri di samping tempat tidur rumah sakit di mana seorang anak duduk.",
+                "picture2_path": [
+                    "130_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "130_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada Selasa, 14 Agustus 2018 pukul 22:35. Judul artikel yang tertera secara verbatim adalah \"Dinkes Aceh Bantah Vaksin MR Sebabkan Seorang Siswa Tak Bisa Jalan\". Di bawah judul, terdapat foto yang menampilkan seorang pria berdiri di samping tempat tidur rumah sakit di mana seorang anak duduk.",
+                "original_id": 130
+            },
+            {
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada Selasa, 14 Agustus 2018 pukul 22:35. Judul artikel yang tertera secara verbatim adalah \"Dinkes Aceh Bantah Vaksin MR Sebabkan Seorang Siswa Tak Bisa Jalan\". Di bawah judul, terdapat foto yang menampilkan seorang pria berdiri di samping tempat tidur rumah sakit di mana seorang anak duduk.",
+                "original_id": 130,
+                "picture2_path": [
+                    "130_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "original_id": 130,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\" pada Selasa, 14 Agustus 2018 pukul 22:35. Judul artikel yang tertera secara verbatim adalah \"Dinkes Aceh Bantah Vaksin MR Sebabkan Seorang Siswa Tak Bisa Jalan\". Di bawah judul, terdapat foto yang menampilkan seorang pria berdiri di samping tempat tidur rumah sakit di mana seorang anak duduk.",
+                "picture2_path": [
+                    "130_picture2.jpg"
+                ],
+                "evidence_id": 4
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-08-15\n\n<claim>\nKlaim Teks: dinas kesehatan aceh membantah isu bahwa pelajar mengalami kelumpuhan setelah menerima vaksin mr.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari detikHealth yang membahas seorang anak di Aceh yang mengalami kelumpuhan setelah menerima imunisasi MR. Narasi yang disajikan dalam headline utama menyatakan bahwa dokter menyatakan kondisi tersebut bukan merupakan efek samping dari vaksin. Teks headline yang dikutip secara verbatim adalah: \"Bocah di Aceh 'Lumpuh' Usai Imunisasi MR, Dokter: Bukan Efek Vaksin\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform merdeka.com. Artikel tersebut berjudul \"Bukan disebabkan vaksin, siswa MI di Palembang tewas karena radang otak\" dan dipublikasikan pada 16 Januari 2018 pukul 16:54. Teks tambahan di bawah gambar menyebutkan \"Siswi MI di Palembang tewas diduga usai vaksin\" dan mengutip nama pelapor \"Irwanto\".\nPotongan Teks Bukti 1:\n[1.2] tim dokter menemukan fakta bahwa korban menderita acute disseminated encephalomyelitis atau radang otak bersamaan dengan imunisasi. tidak ada hubungan sebab akibat antara vaksin dan pasca imunisasi, artinya terjadi koinsiden atau kebetulan kejadian bersamaan dengan pemberian imunisasi terhadap korban, ungkap letizia pada selasa, 16 november. menurut dia, diagnosis tersebut sangat dapat dipercaya karena uji sampel vaksin memenuhi persyaratan saat divaksin. kesehatan korban juga terbilang stabil. kami cocokkan dengan diagnosis saat pasien dirawat di rumah sakit, semisal sampel feses hasilnya karena peradangan pada otak, ujarnya. atas hasil ini, kata dia, masyarakat palembang tidak perlu khawatir lagi untuk memvaksinasi anaknya, sebab petugas di lapangan berpengalaman dan vaksinnya standar pemerintah. ini adalah jawaban dari keraguan masyarakat. kami minta dimaklumi dan dipahami bahwa setiap vaksin atau imunisasi baik bagi kekebalan tubuh, tegasnya.\n[1.3] ini adalah jawaban dari keraguan masyarakat. kami minta dimaklumi dan dipahami bahwa setiap vaksin atau imunisasi baik bagi kekebalan tubuh, tegasnya. diketahui, jumiarni mengembuskan napas terakhir pada selasa, 14 november pagi setelah menjalani perawatan di rumah sakit. keluarga menduga penyebab kematiannya karena vaksinasi massal di sekolahnya di kelurahan 7 ulu, kecamatan seberang ulu i, palembang, pada jumat, 10 november. beberapa saat usai disuntik, tubuh korban lemas, namun dia tetap memaksakan diri bermain bersama teman-temannya. pulang dari bermain, kondisinya semakin memburuk; tubuhnya panas, lengan kiri bekas disuntik vaksin membengkak, dan kedua kakinya lumpuh. orang tua korban meminta pertolongan ke pihak sekolah karena anaknya baik-baik saja sebelum divaksin. korban dibawa ke puskesmas terdekat dan akhirnya dirujuk ke rumah sakit muhammadiyah palembang karena kondisinya semakin memburuk.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform merdeka.com. Artikel tersebut berjudul \"Bukan disebabkan vaksin, siswa MI di Palembang tewas karena radang otak\" dan dipublikasikan pada 16 Januari 2018 pukul 16:54. Teks tambahan di bawah gambar menyebutkan \"Siswi MI di Palembang tewas diduga usai vaksin\" dan mengutip nama pelapor \"Irwanto\".\nPotongan Teks Bukti 2:\n[2.2] kata dia, pihaknya masih melakukan penyelidikan lebih lanjut dengan meminta keterangan dari keluarga dan menunggu hasil rekam medis dari rumah sakit muhammadiyah palembang, tempat korban dirawat. \"kami belum bisa menyebut anak itu meninggal dunia karena divaksin atau bukan, tapi untuk penyebabnya belum tahu karena kami masih mencari data lagi,\" ujarnya. dia menambahkan bahwa vaksinasi atau imunisasi memang memiliki efek yang dirasakan beberapa saat usai disuntik, seperti demam. namun, demam itu biasanya tidak menimbulkan dampak buruk atau berkelanjutan. \"setahu saya, baru ini pertama kali terjadi di palembang atau sumsel. saya belasan tahun di puskesmas dan dinkes, makanya saya bingung kenapa bisa terjadi kasus ini,\" kata dia. apalagi, sambungnya, hanya jumiarni yang mengeluhkan sakit usai disuntik, padahal saat suntik itu ada puluhan siswa lain yang juga disuntik dan tidak mengalami apapun. \"ini yang harus jadi pertimbangan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada tanggal Minggu, 11 Februari 2018 pukul 14:01 WIB. Artikel tersebut berjudul \"Dinkes Pamekasan: Kasus Santri Kadur Efek ORI Difteri\" dan memuat foto ilustrasi pasien keracunan. Teks dalam artikel menyebutkan Sekretaris Dinas Kesehatan (Dinkes) Pamekasan, Ali Maksum, yang menyatakan kasus puluhan santri di Pesantren Sumber Gayam yang sakit karena efek dari Outbreak Response Immunization (ORI) Difteri.\nPotongan Teks Bukti 3:\n[3.1] passage: sekretaris dinas kesehatan (dinkes) pamekasan, ali maksum, menyatakan bahwa puluhan santri di pesantren sumber gayam tiba-tiba mengalami sakit dengan gejala demam tinggi, mual, dan muntah. hal ini disebabkan oleh efek dari outbreak response immunization (ori) difteri, bukan keracunan, tetapi dampak penyakit bawaan pasca imunisasi difteri. kata maksum kepada antara melalui telepon pada minggu, 11 februari siang, ia menjelaskan bahwa efek imunisasi ini memang dapat menyebabkan anak-anak mengalami gejala seperti keracunan, seperti mual dan muntah, tetapi hanya berlangsung sesaat dan tidak akan menimbulkan bahaya bagi tubuh. selain itu, daerah bekas suntikan terasa sakit, bengkak, dan kemerahan, serta dapat mengalami demam tinggi, sakit perut, dan diare. anak-anak juga bisa menjadi rewel, nafsu makan menurun, dan lemas. namun, hasil koordinasi kami dengan petugas medis menunjukkan bahwa kondisinya terpantau stabil, ujar ali maksum.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada tanggal Minggu, 11 Februari 2018 pukul 14:01 WIB. Artikel tersebut berjudul \"Dinkes Pamekasan: Kasus Santri Kadur Efek ORI Difteri\" dan memuat foto ilustrasi pasien keracunan. Teks dalam artikel menyebutkan Sekretaris Dinas Kesehatan (Dinkes) Pamekasan, Ali Maksum, yang menyatakan kasus puluhan santri di Pesantren Sumber Gayam yang sakit karena efek dari Outbreak Response Immunization (ORI) Difteri.\nPotongan Teks Bukti 4:\n[4.3] sebagian orang tua santri meminta agar pemerintah provinsi dan pusat hendaknya turun tangan menyelidiki vaksin difteri yang disuntikkan kepada santri di pesantren alfalah. namun, kepala dinkes ismail bey membantah bahwa vaksin yang disuntikkan kepada santri di pesantren alfalah, kadur pamekasan, mengandung racun. menurutnya, vaksin tersebut merupakan vaksin baru dan belum kedaluwarsa, jadi ini murni faktor psikologis saja. ada satu santri yang pingsan, kemudian santri lainnya juga ikut pingsan, ujar ismail. kepala dinkes ismail bey bersedia memberikan keterangan pers setelah jumlah santri yang terdampak imunisasi difteri terus meningkat. sebelumnya, ismail tidak bersedia memberikan keterangan pers dengan dalih sibuk melaksanakan tugas negara dan telepon selulernya tidak diaktifkan.\n</evidence>"
+}

@@ -1,0 +1,148 @@
+{
+    "id": 1891,
+    "date": "2020-03-17",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: klorokuin, obat malaria, dapat menyembuhkan covid-19.",
+    "claim_image_caption": "",
+    "explanation": "Klaim bahwa klorokuin dapat menyembuhkan COVID-19 ditolak oleh bukti yang menyatakan bahwa belum ada uji klinis lengkap yang membuktikan efektivitasnya, WHO menyatakan tidak ada bukti definitif, dan FDA belum menyetujui obat tersebut untuk menyembuhkan COVID-19.",
+    "retrieved_original_ids": [
+        1891
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1891,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium. ada beberapa bukti anekdotal dari dokter yang mengatakan bahwa obat itu tampaknya membantu, kata james gallagher, koresponden kesehatan bbc. namun, yang harus diperhatikan adalah belum ada uji klinis lengkap yang menunjukkan bagaimana obat tersebut bereaksi pada pasien yang sebenarnya, meskipun uji coba sedang berlangsung di china, as, inggris, dan spanyol. organisasi kesehatan dunia (who) mengatakan bahwa sejauh ini tidak ada bukti definitif terhadap efektivitas klorokuin, tetapi uji coba berkelanjutan sedang dilaksanakan untuk mengetahui terapi mana yang dapat bekerja untuk mengobati infeksi virus. \"kita perlu melakukan uji klinis untuk mendapatkan bukti lengkap untuk mengetahui apakah obat itu bekerja atau tidak,\" kata prof. trudie lang, direktur jaringan kesehatan global di universitas oxford."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter. pemerintah memiliki stok tiga juta, jadi untuk pasien covid-19 yang ada di rumah sakit, jika dianggap dokter klorokuin cocok untuk pasien tersebut, pasti akan diberikan,\" kata jokowi. senada dengan jokowi, presiden amerika serikat donald trump mengklaim obat yang digunakan untuk melawan malaria itu telah disetujui untuk mengobati virus corona baru. namun, efektivitas klorokuin masih dipertanyakan. klorokuin telah ada selama beberapa dekade dan tidak lagi direkomendasikan di banyak negara di afrika karena resistensi yang dibangun oleh parasit malaria. beberapa negara telah membuat aturan untuk membatasi penggunaan obat ini, tetapi obat ini tetap populer di negara-negara dengan pasar obat sektor swasta yang aktif. di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump. di indonesia sendiri, seperti dilansir di laman badan pengawas obat dan makanan (bpom), klorokuin masuk dalam kategori obat generik antimalaria. juru bicara pemerintah untuk penanganan virus corona, achmad yurianto, mengimbau masyarakat tidak membeli dan menyimpan obat jenis klorokuin. \"klorokuin adalah obat yang digunakan untuk penyembuhan, bukan pencegahan, maka masyarakat tidak perlu membeli dan menyimpan klorokuin,\" kata yuri. \"ini obat yang diberikan dengan resep dokter dan dengan pengawasan.\" tidak mengherankan bahwa klorokuin telah menjadi bagian dari pencarian obat untuk membantu pemulihan pasien virus corona. obat itu terkenal murah dan mudah diproduksi. dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: **peranan klorokuin dalam penanganan covid-19** presiden joko widodo telah memesan tiga juta butir pil klorokuin guna membantu penyembuhan pasien covid-19. \"klorokuin ini kita siap tiga juta,\" kata presiden jokowi di istana merdeka, jumat, 20 maret. namun, dalam keterangannya di wisma atlet kemayoran, jakarta, senin, 23 maret, presiden menegaskan bahwa obat tersebut bukanlah obat utama untuk menyembuhkan pasien positif virus corona. \"yang pertama saya sampaikan, klorokuin ini bukan obat first line, tapi obat second line, karena memang obat covid-19 ini belum ada dan juga belum ada antivirusnya,\" jelasnya. pengalaman beberapa negara menunjukkan bahwa klorokuin digunakan dan banyak pasien covid-19 sembuh serta membaik kondisinya. obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter."
+                },
+                {
+                    "chunk_id": "1.7",
+                    "text_content": "belum ada terapi atau obat yang disetujui fda untuk mengobati, menyembuhkan, atau mencegah covid-19. namun, fda mengatakan bahwa penelitian sedang dilakukan untuk melihat apakah klorokuin dapat efektif dalam pengobatan covid-19. fda juga mengatakan telah diarahkan oleh trump untuk membuat uji klinis untuk menyelidiki obat tersebut. pada konferensi pers, trump kemudian mengatakan klorokuin telah disetujui untuk penggunaan belas kasih (compassionate use), di mana dokter dapat memberikan obat yang belum mendapat persetujuan resmi pemerintah untuk pasien dalam keadaan kritis. dokter dapat meresepkan klorokuin dalam keadaan ini karena itu adalah obat terdaftar."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "8963c5dd-d4a6-4170-8463-2640e5adc71e",
+            "07bdbb5b-6ca8-457d-81e9-223b8efccaf0",
+            "b5d686cb-d8fb-4d30-94d6-cda92389b924",
+            "60bb15aa-a75b-46fa-8a8d-e4add054a6d6",
+            "bb6c11fd-55ec-411e-ab94-28109f5b902b",
+            "6ac019cc-efdd-42a0-8a2d-4f48e10683ff",
+            "4abc544f-743a-4ba3-9eaf-3c2cc52d9e2d",
+            "c61b296e-8d11-4e2f-a71a-4beacd4d99a4"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: dalam beberapa jam setelah mhra merilis pernyataannya, situs coronavirusmedicationcouk sudah tidak dapat ditemukan. sejauh ini, pemilik situs tersebut sedang dalam penyelidikan. siapa pun yang berada di balik situs itu jelas telah melakukan tindakan pidana dengan memasok obat-obatan secara ilegal dan menawarkan obat tanpa resep, sehingga membahayakan kesehatan pasien.",
+            "passage: **peranan klorokuin dalam penanganan covid-19** presiden joko widodo telah memesan tiga juta butir pil klorokuin guna membantu penyembuhan pasien covid-19. \"klorokuin ini kita siap tiga juta,\" kata presiden jokowi di istana merdeka, jumat, 20 maret. namun, dalam keterangannya di wisma atlet kemayoran, jakarta, senin, 23 maret, presiden menegaskan bahwa obat tersebut bukanlah obat utama untuk menyembuhkan pasien positif virus corona. \"yang pertama saya sampaikan, klorokuin ini bukan obat first line, tapi obat second line, karena memang obat covid-19 ini belum ada dan juga belum ada antivirusnya,\" jelasnya. pengalaman beberapa negara menunjukkan bahwa klorokuin digunakan dan banyak pasien covid-19 sembuh serta membaik kondisinya. obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter.",
+            "obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter. pemerintah memiliki stok tiga juta, jadi untuk pasien covid-19 yang ada di rumah sakit, jika dianggap dokter klorokuin cocok untuk pasien tersebut, pasti akan diberikan,\" kata jokowi. senada dengan jokowi, presiden amerika serikat donald trump mengklaim obat yang digunakan untuk melawan malaria itu telah disetujui untuk mengobati virus corona baru. namun, efektivitas klorokuin masih dipertanyakan. klorokuin telah ada selama beberapa dekade dan tidak lagi direkomendasikan di banyak negara di afrika karena resistensi yang dibangun oleh parasit malaria. beberapa negara telah membuat aturan untuk membatasi penggunaan obat ini, tetapi obat ini tetap populer di negara-negara dengan pasar obat sektor swasta yang aktif. di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump.",
+            "di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump. di indonesia sendiri, seperti dilansir di laman badan pengawas obat dan makanan (bpom), klorokuin masuk dalam kategori obat generik antimalaria. juru bicara pemerintah untuk penanganan virus corona, achmad yurianto, mengimbau masyarakat tidak membeli dan menyimpan obat jenis klorokuin. \"klorokuin adalah obat yang digunakan untuk penyembuhan, bukan pencegahan, maka masyarakat tidak perlu membeli dan menyimpan klorokuin,\" kata yuri. \"ini obat yang diberikan dengan resep dokter dan dengan pengawasan.\" tidak mengherankan bahwa klorokuin telah menjadi bagian dari pencarian obat untuk membantu pemulihan pasien virus corona. obat itu terkenal murah dan mudah diproduksi. dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium.",
+            "dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium. ada beberapa bukti anekdotal dari dokter yang mengatakan bahwa obat itu tampaknya membantu, kata james gallagher, koresponden kesehatan bbc. namun, yang harus diperhatikan adalah belum ada uji klinis lengkap yang menunjukkan bagaimana obat tersebut bereaksi pada pasien yang sebenarnya, meskipun uji coba sedang berlangsung di china, as, inggris, dan spanyol. organisasi kesehatan dunia (who) mengatakan bahwa sejauh ini tidak ada bukti definitif terhadap efektivitas klorokuin, tetapi uji coba berkelanjutan sedang dilaksanakan untuk mengetahui terapi mana yang dapat bekerja untuk mengobati infeksi virus. \"kita perlu melakukan uji klinis untuk mendapatkan bukti lengkap untuk mengetahui apakah obat itu bekerja atau tidak,\" kata prof. trudie lang, direktur jaringan kesehatan global di universitas oxford.",
+            "trudie lang, direktur jaringan kesehatan global di universitas oxford. pencarian informasi terkait klorokuin telah meningkat dalam sepekan terakhir. menurut data google trends, pengusaha elon musk menyebabkan kegemparan ketika ia menulis dalam akun twitternya tentang beberapa penelitian tentang obat itu. pandemi virus corona sedang menjadi buah bibir di nigeria, baik di gereja, masjid, maupun sekolah, lapor daniel semeniworima dari bbc pidgin di lagos. banyak keluarga nigeria masih menggunakan obat yang mengandung klorokuin untuk mengobati malaria, meskipun obat itu dilarang pada tahun 2005. berita terkait penelitian tentang penggunaan klorokuin untuk mengobati virus corona di china telah memicu debat di lagos, sehingga orang-orang bersiap-siap membeli klorokuin. toko-toko dan apotek menjual obat itu dengan sangat cepat. namun, pusat pengendalian penyakit nigeria telah memberi tahu masyarakat untuk berhenti memakainya.",
+            "toko-toko dan apotek menjual obat itu dengan sangat cepat. namun, pusat pengendalian penyakit nigeria telah memberi tahu masyarakat untuk berhenti memakainya. who belum menyetujui penggunaan klorokuin untuk pengobatan covid-19. daniel semeniworima mengatakan orang-orang berusaha untuk tetap aman, namun tindakan membeli klorokuin memiliki konsekuensi medis yang serius. sejumlah orang dilaporkan mengalami overdosis akibat penggunaan klorokuin. presiden trump pada jumpa pers hariannya mengklaim bahwa klorokuin telah disetujui untuk digunakan dalam pengobatan covid-19 oleh badan pengawasan obat dan makanan as (fda). \"kita akan dapat membuat obat itu segera tersedia, dan di situlah fda begitu hebat, mereka telah melalui proses persetujuan dan sudah disetujui.\" namun, fda telah menegaskan bahwa pihaknya belum menyetujui penggunaan klorokuin untuk pasien covid-19. belum ada terapi atau obat yang disetujui fda untuk mengobati, menyembuhkan, atau mencegah covid-19.",
+            "belum ada terapi atau obat yang disetujui fda untuk mengobati, menyembuhkan, atau mencegah covid-19. namun, fda mengatakan bahwa penelitian sedang dilakukan untuk melihat apakah klorokuin dapat efektif dalam pengobatan covid-19. fda juga mengatakan telah diarahkan oleh trump untuk membuat uji klinis untuk menyelidiki obat tersebut. pada konferensi pers, trump kemudian mengatakan klorokuin telah disetujui untuk penggunaan belas kasih (compassionate use), di mana dokter dapat memberikan obat yang belum mendapat persetujuan resmi pemerintah untuk pasien dalam keadaan kritis. dokter dapat meresepkan klorokuin dalam keadaan ini karena itu adalah obat terdaftar."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 1891,
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "original_id": 1891,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep."
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep.",
+                "original_id": 1891
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 1891,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep.",
+                "picture2_path": [
+                    "1891_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep.",
+                "original_id": 1891,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1891_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep.",
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 1891
+            },
+            {
+                "original_id": 1891,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "chunk_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep."
+            },
+            {
+                "picture2_path": [
+                    "1891_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 7,
+                "original_id": 1891,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh AFP Nigeria pada tanggal 09 Maret 2020. Artikel tersebut berjudul \"Chloroquine has not been approved as a treatment for COVID-19\" dan ditulis oleh Mayowa Tijani. Isi ringkasan artikel menyatakan bahwa pesan suara WhatsApp yang beredar di Nigeria mengklaim bahwa obat klorokuin fosfat adalah obat untuk COVID-19, namun hal ini dianggap menyesatkan karena uji coba masih berlangsung dan para ahli memperingatkan agar tidak mengonsumsi obat tersebut tanpa resep."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-03-17\n\n\n<claim>\nKlaim Teks: klorokuin, obat malaria, dapat menyembuhkan covid-19.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.4] dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium. ada beberapa bukti anekdotal dari dokter yang mengatakan bahwa obat itu tampaknya membantu, kata james gallagher, koresponden kesehatan bbc. namun, yang harus diperhatikan adalah belum ada uji klinis lengkap yang menunjukkan bagaimana obat tersebut bereaksi pada pasien yang sebenarnya, meskipun uji coba sedang berlangsung di china, as, inggris, dan spanyol. organisasi kesehatan dunia (who) mengatakan bahwa sejauh ini tidak ada bukti definitif terhadap efektivitas klorokuin, tetapi uji coba berkelanjutan sedang dilaksanakan untuk mengetahui terapi mana yang dapat bekerja untuk mengobati infeksi virus. \"kita perlu melakukan uji klinis untuk mendapatkan bukti lengkap untuk mengetahui apakah obat itu bekerja atau tidak,\" kata prof. trudie lang, direktur jaringan kesehatan global di universitas oxford.\n[1.2] obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter. pemerintah memiliki stok tiga juta, jadi untuk pasien covid-19 yang ada di rumah sakit, jika dianggap dokter klorokuin cocok untuk pasien tersebut, pasti akan diberikan,\" kata jokowi. senada dengan jokowi, presiden amerika serikat donald trump mengklaim obat yang digunakan untuk melawan malaria itu telah disetujui untuk mengobati virus corona baru. namun, efektivitas klorokuin masih dipertanyakan. klorokuin telah ada selama beberapa dekade dan tidak lagi direkomendasikan di banyak negara di afrika karena resistensi yang dibangun oleh parasit malaria. beberapa negara telah membuat aturan untuk membatasi penggunaan obat ini, tetapi obat ini tetap populer di negara-negara dengan pasar obat sektor swasta yang aktif. di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump.\n[1.3] di nigeria, permintaan klorokuin tinggi hingga mengarah ke kekurangan akibat pernyataan trump. di indonesia sendiri, seperti dilansir di laman badan pengawas obat dan makanan (bpom), klorokuin masuk dalam kategori obat generik antimalaria. juru bicara pemerintah untuk penanganan virus corona, achmad yurianto, mengimbau masyarakat tidak membeli dan menyimpan obat jenis klorokuin. \"klorokuin adalah obat yang digunakan untuk penyembuhan, bukan pencegahan, maka masyarakat tidak perlu membeli dan menyimpan klorokuin,\" kata yuri. \"ini obat yang diberikan dengan resep dokter dan dengan pengawasan.\" tidak mengherankan bahwa klorokuin telah menjadi bagian dari pencarian obat untuk membantu pemulihan pasien virus corona. obat itu terkenal murah dan mudah diproduksi. dalam mengobati pasien malaria, obat ini telah digunakan untuk mengurangi demam dan peradangan. klorokuin tampaknya memblokir virus corona dalam studi laboratorium.\n[1.1] passage: **peranan klorokuin dalam penanganan covid-19** presiden joko widodo telah memesan tiga juta butir pil klorokuin guna membantu penyembuhan pasien covid-19. \"klorokuin ini kita siap tiga juta,\" kata presiden jokowi di istana merdeka, jumat, 20 maret. namun, dalam keterangannya di wisma atlet kemayoran, jakarta, senin, 23 maret, presiden menegaskan bahwa obat tersebut bukanlah obat utama untuk menyembuhkan pasien positif virus corona. \"yang pertama saya sampaikan, klorokuin ini bukan obat first line, tapi obat second line, karena memang obat covid-19 ini belum ada dan juga belum ada antivirusnya,\" jelasnya. pengalaman beberapa negara menunjukkan bahwa klorokuin digunakan dan banyak pasien covid-19 sembuh serta membaik kondisinya. obat yang diproduksi oleh perusahaan kimia farma itu, menurut presiden jokowi, memerlukan resep dokter. \"ini bukan obat bebas, penggunaannya harus dengan resep dokter.\n[1.7] belum ada terapi atau obat yang disetujui fda untuk mengobati, menyembuhkan, atau mencegah covid-19. namun, fda mengatakan bahwa penelitian sedang dilakukan untuk melihat apakah klorokuin dapat efektif dalam pengobatan covid-19. fda juga mengatakan telah diarahkan oleh trump untuk membuat uji klinis untuk menyelidiki obat tersebut. pada konferensi pers, trump kemudian mengatakan klorokuin telah disetujui untuk penggunaan belas kasih (compassionate use), di mana dokter dapat memberikan obat yang belum mendapat persetujuan resmi pemerintah untuk pasien dalam keadaan kritis. dokter dapat meresepkan klorokuin dalam keadaan ini karena itu adalah obat terdaftar.\n</evidence>\n\n"
+}

@@ -1,0 +1,316 @@
+{
+    "id": 315,
+    "date": "2018-05-04",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: kemenristekdikti meluruskan wacana mengenai dosen impor.\n\nKonten Klaim: atas desas-desus mengenai wacana indonesia akan mengimpor dosen dari luar negeri, kementerian riset, teknologi, dan pendidikan tinggi memberikan klarifikasi. dilansir dari berbagai sumber, direktur jenderal sumber daya iptek dan pendidikan tinggi kemenristekdikti, ali ghufron mukti, menegaskan bahwa pihaknya bukan mendatangkan dosen asing, melainkan profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang berfokus pada pernyataan Kementerian Pendidikan dan Kebudayaan (Kemendikti) mengenai dosen asing. Narasi yang disajikan menggunakan judul provokatif untuk menekankan kualitas para dosen tersebut. Teks utama yang dikutip dari gambar adalah: \"Soal Dosen Asing, Kemendikti: Mereka Profesor Kelas Dunia\".\n",
+    "explanation": "Bukti yang disediakan secara konsisten mengonfirmasi bahwa Kemenristekdikti melalui Direktur Jenderal Ali Ghufron Mukti telah memberikan klarifikasi dan membantah wacana impor dosen asing, menegaskan bahwa yang didatangkan adalah profesor kelas dunia dalam program World Class Professor.",
+    "retrieved_original_ids": [
+        315
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 315,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 25 april 2018, muhammad khairil melaporkan bahwa terkait desas-desus mengenai wacana indonesia yang akan mengimpor dosen dari luar negeri, kementerian riset, teknologi, dan pendidikan tinggi memberikan klarifikasi. dilansir dari antara news, tempo.co, republika.co.id, tirto.id, dan medcom.id, direktur jenderal sumber daya iptek dan pendidikan tinggi kemenristekdikti, ali ghufron mukti, menegaskan bahwa pihaknya bukan mendatangkan dosen asing, melainkan profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, ujarnya. kementerian riset, teknologi, dan pendidikan tinggi kemenristekdikti meluruskan wacana impor dosen asing yang telah ramai dibicarakan oleh khalayak."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 315,
+            "evidence_id": 6,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemendikti) mengundang profesor kelas dunia untuk membantu meningkatkan akreditasi perguruan tinggi. tidak hanya dosen asing, tetapi profesor kelas dunia dari indonesia juga dapat mengikuti program ini, asalkan mereka mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel. kata direktur jenderal sumber daya iptek dan pendidikan tinggi, ali ghufron mukti, di jakarta, selasa, 24 april 2018. sempat beredar informasi bahwa pemerintah mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. ghufron membantahnya, tetapi mengatakan bahwa kementerian memang mendatangkan para profesor berkelas dunia ke tanah air dalam rangkaian program world class professor. pada tahun sebelumnya, para profesor tersebut berada di indonesia maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 315,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemristekdikti) membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan ke indonesia murni berkewarganegaraan asing. pemerintah meluruskan soal wacana mengundang pengajar luar negeri ke tanah air. kemristekdikti menegaskan pihaknya tidak mendatangkan dosen asing, tetapi profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa, 24 april 2018. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp)."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 315,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemenristekdikti) memastikan tidak akan mengimpor tenaga pengajar untuk perguruan tinggi di indonesia. mendatangkan dosen asing ditujukan hanya sebagai profesor tamu. \"dosen kok diimpor? enggak ada. adanya kita kan kerja sama, ada joint research atau profesor tamu, itu saja,\" tegas sekretaris jenderal (sesjen) kemenristekdikti, ainun naim, usai menghadiri peresmian simpel dan sosialisasi bagi kalangan perguruan tinggi di gedung krida bhakti setneg, jalan veteran, jakarta pusat, selasa, 24 april 2018. sementara itu, dirjen sumber daya iptek dan dikti (sdid) kemenristekdikti, ali ghufron mukti, membantah bahwa perguruan tinggi tanah air akan mengimpor dosen dari luar negeri. kehadiran dosen asing itu menggunakan skema program world class professor (wcp)."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 315,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/315_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: kementerian riset, teknologi, dan pendidikan tinggi menegaskan tidak mengundang dosen asing untuk mengajar di kampus-kampus di tanah air, tetapi mengundang profesor kelas dunia. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp). jika pada tahun sebelumnya para profesor tersebut hanya berada di tanah air maksimal satu bulan, mulai tahun ini diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukan. perguruan tinggi yang mengajukan minimal akreditasinya b."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "7ae1aaf1-49ad-4656-9967-8b248654dee0",
+            "5b5d6c22-a6b8-44ea-841b-e65b4f749233",
+            "66f52398-9314-4644-a83e-c463ab214d4f",
+            "f9953ccc-6f23-415a-a0dd-fd850a3171ce",
+            "24c7adbd-a0d8-45d9-b99a-1bc617f1b0f7",
+            "de8fd54e-578a-459f-989c-17821f26f358",
+            "dbb65320-0b04-428c-8b92-e869e68347d3",
+            "c78615b2-ee56-4732-b75e-06e04f939b7f",
+            "41f0ad01-613f-4768-9aa5-adf6a3d265f0",
+            "5c22fa26-cdec-4c36-89d9-ae84c71bdcd2",
+            "8bb26b26-a206-41e1-b817-0d118e97f04b",
+            "ed944c5f-d2d5-4dc5-9b1d-70477b3c21d0",
+            "5d98823f-0c04-47c2-bf72-2c62a6984077",
+            "f1884bad-2e50-447e-aae8-0a1a40600e19",
+            "072d8752-f413-4aa0-b06a-36000ea82018",
+            "858771f5-66cd-4e96-aeef-e2ff41e46cbf",
+            "cf4104fc-60d6-4be3-bf12-504c3da5b58b",
+            "4c56645e-e5aa-404a-aaaa-4d25a15a66e8",
+            "2f744cf3-c904-42fa-90ba-0f38524ab106",
+            "93079a07-7105-473c-ba27-05835b3023ce"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemenristekdikti) memastikan tidak akan mengimpor tenaga pengajar untuk perguruan tinggi di indonesia. mendatangkan dosen asing ditujukan hanya sebagai profesor tamu. \"dosen kok diimpor? enggak ada. adanya kita kan kerja sama, ada joint research atau profesor tamu, itu saja,\" tegas sekretaris jenderal (sesjen) kemenristekdikti, ainun naim, usai menghadiri peresmian simpel dan sosialisasi bagi kalangan perguruan tinggi di gedung krida bhakti setneg, jalan veteran, jakarta pusat, selasa, 24 april 2018. sementara itu, dirjen sumber daya iptek dan dikti (sdid) kemenristekdikti, ali ghufron mukti, membantah bahwa perguruan tinggi tanah air akan mengimpor dosen dari luar negeri. kehadiran dosen asing itu menggunakan skema program world class professor (wcp).",
+            "kehadiran dosen asing itu menggunakan skema program world class professor (wcp). wcp merupakan skema khusus yang disediakan kemenristekdikti sejak 2017 bagi dosen kelas dunia, baik asing maupun dalam negeri, dengan tujuan meningkatkan kualitas penelitian melalui jalur kolaborasi. mereka yang datang dipastikan merupakan profesor kelas dunia, bukan sekadar profesor berkewarganegaraan asing. program wcp diharapkan dapat memajukan iklim dan ekosistem riset di perguruan tinggi dalam negeri. dalam program tersebut, para dosen di perguruan tinggi dalam negeri dapat berkolaborasi dengan profesor kelas dunia guna menghasilkan temuan-temuan baru. \"jangan salah, banyak sekali dosen kita yang juga diminta mengajar dan meneliti di berbagai kampus luar negeri. saya pun memiliki pengalaman serupa, seperti mengajar, meneliti, dan menguji di berbagai kampus kelas dunia,\" tegas ali. rumor impor dosen mencuat ketika menristekdikti mohamad nasir berencana mendatangkan sekitar 200 tenaga dosen asing.",
+            "rumor impor dosen mencuat ketika menristekdikti mohamad nasir berencana mendatangkan sekitar 200 tenaga dosen asing. wacana itu muncul menyusul terbitnya peraturan presiden (perpres) nomor 20 tahun 2018 tentang penggunaan tenaga kerja asing. langkah tersebut diyakini mampu memfasilitasi dan mempermudah dosen-dosen asing mengajar di indonesia. ratusan dosen asing dinilai mampu menggenjot pendidikan indonesia sehingga memiliki reputasi terbaik di dunia.",
+            "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemristekdikti) membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan ke indonesia murni berkewarganegaraan asing. pemerintah meluruskan soal wacana mengundang pengajar luar negeri ke tanah air. kemristekdikti menegaskan pihaknya tidak mendatangkan dosen asing, tetapi profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa, 24 april 2018. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp).",
+            "profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp). jika pada tahun sebelumnya para profesor tersebut hanya berada di tanah air maksimal satu bulan, mulai tahun ini diperpanjang hingga dua tahun tergantung permintaan perguruan tinggi yang mengajukan. perguruan tinggi yang mengajukan minimal akreditasinya b. saat ini sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor, katanya. para profesor tersebut akan membantu perguruan tinggi dalam meningkatkan penelitiannya dan juga menulis jurnal internasional. selain itu, kata ghufron, para profesor itu diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. untuk gaji, kata ghufron, tergantung pada pengajuan kampus. pihaknya membatasi maksimal gaji para profesor tersebut sebanyak 4.000 dolar amerika serikat atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat, cetusnya.",
+            "pihaknya membatasi maksimal gaji para profesor tersebut sebanyak 4.000 dolar amerika serikat atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat, cetusnya. keberadaan profesor kelas dunia tersebut harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. pada tahun ini, kemristekdikti berencana mendatangkan sebanyak 200 profesor kelas dunia ke tanah air. pada tahun sebelumnya, profesor kelas dunia yang hadir ke indonesia banyak berasal dari jepang. menariknya, sejumlah ilmuwan diaspora indonesia yang sudah meniti karier akademik di luar negeri juga ikut ambil bagian dalam program ini. tahun lalu terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis, sedangkan dari tiongkok hanya dua orang, sama jumlahnya dengan yang dari arab saudi.",
+            "tahun lalu terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis, sedangkan dari tiongkok hanya dua orang, sama jumlahnya dengan yang dari arab saudi. saya juga mengapresiasi para ilmuwan diaspora kita yang sangat antusias pada program ini, seperti saudara hadi susanto dan saudara oki muraza, ada beberapa lagi serta nama perempuan indonesia, tetapi tidak hafal semua namanya, jelas dirjen ghufron.",
+            "passage: kementerian riset, teknologi, dan pendidikan tinggi menegaskan tidak mengundang dosen asing untuk mengajar di kampus-kampus di tanah air, tetapi mengundang profesor kelas dunia. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp). jika pada tahun sebelumnya para profesor tersebut hanya berada di tanah air maksimal satu bulan, mulai tahun ini diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukan. perguruan tinggi yang mengajukan minimal akreditasinya b.",
+            "perguruan tinggi yang mengajukan minimal akreditasinya b. saat ini sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor, katanya. para profesor tersebut akan membantu perguruan tinggi dalam meningkatkan penelitiannya dan juga menulis jurnal internasional. selain itu, kata ghufron, para profesor itu diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. untuk gaji, kata ghufron, tergantung pada pengajuan kampus. pihaknya membatasi maksimal gaji para profesor tersebut sebanyak 4.000 dolar amerika serikat atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat, cetusnya. keberadaan profesor kelas dunia tersebut harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. pada tahun ini, kemristekdikti berencana mendatangkan sebanyak 200 profesor kelas dunia ke tanah air. pada tahun sebelumnya, profesor kelas dunia yang hadir ke indonesia banyak berasal dari jepang.",
+            "pada tahun ini, kemristekdikti berencana mendatangkan sebanyak 200 profesor kelas dunia ke tanah air. pada tahun sebelumnya, profesor kelas dunia yang hadir ke indonesia banyak berasal dari jepang. menariknya, sejumlah ilmuwan diaspora indonesia yang sudah meniti karier akademik di luar negeri juga ikut ambil bagian dalam program ini. tahun lalu terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis, sedangkan dari tiongkok hanya dua orang, sama jumlahnya dengan yang dari arab saudi. saya juga mengapresiasi para ilmuwan diaspora kita yang sangat antusias pada program ini, seperti saudara hadi susanto dan saudara oki muraza. ada beberapa lagi serta nama perempuan indonesia, tetapi tidak hafal semua namanya, jelas dirjen ghufron.",
+            "passage: jakarta - kementerian riset, teknologi, dan pendidikan tinggi menegaskan tidak mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. namun, pemerintah akan mengundang profesor kelas dunia yang didatangkan ke tanah air dalam rangkaian program world class professor (wcp). \"bukan dosen asing, tetapi profesor kelas dunia,\" kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. \"orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel,\" kata dia. pada tahun sebelumnya, para profesor tersebut hanya berada di tanah air maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukan.",
+            "mulai tahun ini, keberadaan mereka diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukan. perguruan tinggi yang mengajukan minimal akreditasinya adalah b. saat ini, sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor, katanya. para profesor tersebut akan membantu perguruan tinggi dalam meningkatkan penelitiannya dan juga menulis jurnal internasional. selain itu, kata ghufron, para profesor itu diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. untuk gaji, kata ghufron, tergantung pada pengajuan kampus. kemenristekdikti membatasi maksimal gaji para profesor tersebut sebanyak 4.000 dolar amerika serikat atau rp 52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat, cetusnya. keberadaan profesor kelas dunia tersebut harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian.",
+            "keberadaan profesor kelas dunia tersebut harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. pada tahun ini, kemristekdikti berencana mendatangkan sebanyak 200 profesor kelas dunia ke tanah air. pada tahun sebelumnya, profesor kelas dunia yang hadir ke indonesia banyak berasal dari jepang. menariknya, sejumlah ilmuwan diaspora indonesia yang sudah meniti karier akademik di luar negeri juga ikut ambil bagian dalam program ini. tahun lalu, terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis. ada juga dua dari tiongkok dan dua orang dari arab saudi. \"saya juga mengapresiasi para ilmuwan diaspora kita yang sangat antusias pada program ini, seperti saudara hadi susanto dan saudara oki muraza. ada beberapa lagi serta nama perempuan indonesia, tetapi tidak hafal semua namanya,\" kata ghufron.",
+            "passage: pada 25 april 2018, muhammad khairil melaporkan bahwa terkait desas-desus mengenai wacana indonesia yang akan mengimpor dosen dari luar negeri, kementerian riset, teknologi, dan pendidikan tinggi memberikan klarifikasi. dilansir dari antara news, tempo.co, republika.co.id, tirto.id, dan medcom.id, direktur jenderal sumber daya iptek dan pendidikan tinggi kemenristekdikti, ali ghufron mukti, menegaskan bahwa pihaknya bukan mendatangkan dosen asing, melainkan profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, ujarnya. kementerian riset, teknologi, dan pendidikan tinggi kemenristekdikti meluruskan wacana impor dosen asing yang telah ramai dibicarakan oleh khalayak.",
+            "kementerian riset, teknologi, dan pendidikan tinggi kemenristekdikti meluruskan wacana impor dosen asing yang telah ramai dibicarakan oleh khalayak. ghufron menjelaskan bahwa profesor kelas dunia yang akan didatangkan merupakan bagian dari program world class professor (wcp). wcp adalah skema khusus yang disediakan kemenristekdikti sejak 2017 bagi dosen kelas dunia, baik asing maupun dalam negeri, dengan tujuan meningkatkan kualitas penelitian melalui jalur kolaborasi. mereka yang didatangkan merupakan profesor kelas dunia, bukan sekadar profesor berkewarganegaraan asing. jika pada tahun sebelumnya para profesor tersebut hanya berada di tanah air maksimal satu bulan, maka mulai tahun ini diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukannya. perguruan tinggi yang mengajukan harus memiliki akreditasi minimal b. saat ini sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor dalam program tersebut.",
+            "perguruan tinggi yang mengajukan harus memiliki akreditasi minimal b. saat ini sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor dalam program tersebut. menurut ghufron, program ini diharapkan dapat memajukan iklim dan ekosistem riset di perguruan tinggi dalam negeri. dalam program wcp, para dosen di perguruan tinggi dalam negeri dapat berkolaborasi dengan profesor kelas dunia guna menghasilkan temuan-temuan baru. jangan salah, banyak sekali dosen kita yang juga diminta mengajar dan meneliti di berbagai kampus luar negeri. saya pun memiliki pengalaman serupa, seperti mengajar, meneliti, dan menguji di berbagai kampus kelas dunia, jelas ghufron. perihal gaji, ghufron menjelaskan bahwa gaji tergantung pada pengajuan kampus. pihaknya membatasi maksimal gaji para profesor tersebut sebanyak usd 4.000 atau sekitar rp 52 juta. gajinya bisa mulai dari nol hingga maksimal usd 4.000.",
+            "pihaknya membatasi maksimal gaji para profesor tersebut sebanyak usd 4.000 atau sekitar rp 52 juta. gajinya bisa mulai dari nol hingga maksimal usd 4.000. pada tahun sebelumnya, ghufron menceritakan bahwa profesor kelas dunia yang hadir ke indonesia banyak berasal dari jepang. menariknya, sejumlah ilmuwan diaspora indonesia yang sudah meniti karier akademik di luar negeri juga ikut ambil bagian dalam program ini. tahun lalu terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis, sedangkan dari tiongkok hanya dua orang, sama jumlahnya dengan yang dari arab saudi. saya juga mengapresiasi para ilmuwan diaspora kita yang sangat antusias pada program ini, seperti saudara hadi susanto dan saudara oki muraza, ada beberapa lagi serta nama perempuan indonesia, tetapi tidak hafal semua namanya, pungkasnya.",
+            "passage: kementerian riset, teknologi, dan pendidikan tinggi (kemendikti) mengundang profesor kelas dunia untuk membantu meningkatkan akreditasi perguruan tinggi. tidak hanya dosen asing, tetapi profesor kelas dunia dari indonesia juga dapat mengikuti program ini, asalkan mereka mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel. kata direktur jenderal sumber daya iptek dan pendidikan tinggi, ali ghufron mukti, di jakarta, selasa, 24 april 2018. sempat beredar informasi bahwa pemerintah mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. ghufron membantahnya, tetapi mengatakan bahwa kementerian memang mendatangkan para profesor berkelas dunia ke tanah air dalam rangkaian program world class professor. pada tahun sebelumnya, para profesor tersebut berada di indonesia maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan.",
+            "mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan. saat ini, sudah ada 70 perguruan tinggi yang mengajukan keinginan untuk mengundang profesor. kata ghufron, para profesor bertugas meningkatkan penelitian dan juga menulis jurnal internasional. selain itu, mereka diminta untuk mentransfer pengetahuan kepada dosen-dosen di tanah air. gaji mereka, menurut ghufron, tergantung pada pengajuan kampus. kementerian membatasi maksimal gaji bagi para profesor tersebut sebesar 4.000 usd atau rp52 juta. gajinya bisa mulai dari nol hingga maksimal 4.000 dolar amerika serikat. ia menekankan bahwa keberadaan profesor kelas dunia harus bisa menghasilkan jurnal bereputasi internasional serta dana internasional untuk penelitian. rencananya, tahun ini kementerian mendatangkan sebanyak 200 profesor kelas dunia. pada tahun sebelumnya, kebanyakan profesor kelas dunia yang hadir di indonesia berasal dari jepang.",
+            "rencananya, tahun ini kementerian mendatangkan sebanyak 200 profesor kelas dunia. pada tahun sebelumnya, kebanyakan profesor kelas dunia yang hadir di indonesia berasal dari jepang. menariknya, sejumlah ilmuwan diaspora indonesia yang sudah meniti karier akademik di luar negeri juga ikut ambil bagian dalam program ini. tahun lalu, terdapat 26 dosen asal jepang, disusul amerika, australia, malaysia, dan prancis. kata ghufron, sedangkan dari tiongkok hanya dua orang, sama jumlahnya dengan yang dari arab saudi. ia juga mengapresiasi para ilmuwan diaspora yang sangat antusias pada program ini, seperti hadi susanto dan oki muraza, serta beberapa nama perempuan indonesia, meskipun tidak semua namanya diingat."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315,
+                "evidence_id": 1,
+                "chunk_id": 2
+            },
+            {
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning."
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "original_id": 315,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "315_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 315
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315
+            },
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "evidence_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315,
+                "evidence_id": 3,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "original_id": 315,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315,
+                "evidence_id": 4,
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "original_id": 315
+            },
+            {
+                "evidence_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "original_id": 315,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "original_id": 315,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "evidence_id": 5
+            },
+            {
+                "original_id": 315,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "chunk_id": 3,
+                "evidence_id": 5
+            },
+            {
+                "evidence_id": 5,
+                "chunk_id": 4,
+                "original_id": 315,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning."
+            },
+            {
+                "original_id": 315,
+                "chunk_id": 1,
+                "evidence_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "picture2_path": [
+                    "315_picture2.png"
+                ]
+            },
+            {
+                "original_id": 315,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "evidence_id": 6,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "original_id": 315,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "315_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.",
+                "evidence_id": 6
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-05-04\n\n\n<claim>\nKlaim Teks: kemenristekdikti meluruskan wacana mengenai dosen impor.\n\nKonten Klaim: atas desas-desus mengenai wacana indonesia akan mengimpor dosen dari luar negeri, kementerian riset, teknologi, dan pendidikan tinggi memberikan klarifikasi. dilansir dari berbagai sumber, direktur jenderal sumber daya iptek dan pendidikan tinggi kemenristekdikti, ali ghufron mukti, menegaskan bahwa pihaknya bukan mendatangkan dosen asing, melainkan profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang berfokus pada pernyataan Kementerian Pendidikan dan Kebudayaan (Kemendikti) mengenai dosen asing. Narasi yang disajikan menggunakan judul provokatif untuk menekankan kualitas para dosen tersebut. Teks utama yang dikutip dari gambar adalah: \"Soal Dosen Asing, Kemendikti: Mereka Profesor Kelas Dunia\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 25 april 2018, muhammad khairil melaporkan bahwa terkait desas-desus mengenai wacana indonesia yang akan mengimpor dosen dari luar negeri, kementerian riset, teknologi, dan pendidikan tinggi memberikan klarifikasi. dilansir dari antara news, tempo.co, republika.co.id, tirto.id, dan medcom.id, direktur jenderal sumber daya iptek dan pendidikan tinggi kemenristekdikti, ali ghufron mukti, menegaskan bahwa pihaknya bukan mendatangkan dosen asing, melainkan profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, ujarnya. kementerian riset, teknologi, dan pendidikan tinggi kemenristekdikti meluruskan wacana impor dosen asing yang telah ramai dibicarakan oleh khalayak.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.\nPotongan Teks Bukti 2:\n[2.1] passage: kementerian riset, teknologi, dan pendidikan tinggi (kemendikti) mengundang profesor kelas dunia untuk membantu meningkatkan akreditasi perguruan tinggi. tidak hanya dosen asing, tetapi profesor kelas dunia dari indonesia juga dapat mengikuti program ini, asalkan mereka mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel. kata direktur jenderal sumber daya iptek dan pendidikan tinggi, ali ghufron mukti, di jakarta, selasa, 24 april 2018. sempat beredar informasi bahwa pemerintah mengundang dosen asing untuk mengajar di kampus-kampus di tanah air. ghufron membantahnya, tetapi mengatakan bahwa kementerian memang mendatangkan para profesor berkelas dunia ke tanah air dalam rangkaian program world class professor. pada tahun sebelumnya, para profesor tersebut berada di indonesia maksimal satu bulan. mulai tahun ini, keberadaan mereka diperpanjang menjadi dua tahun, bergantung pada permintaan perguruan tinggi berakreditasi b yang mengajukan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.\nPotongan Teks Bukti 3:\n[3.1] passage: kementerian riset, teknologi, dan pendidikan tinggi (kemristekdikti) membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan ke indonesia murni berkewarganegaraan asing. pemerintah meluruskan soal wacana mengundang pengajar luar negeri ke tanah air. kemristekdikti menegaskan pihaknya tidak mendatangkan dosen asing, tetapi profesor kelas dunia, termasuk orang indonesia yang mengajar di kampus luar negeri. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan mempunyai koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa, 24 april 2018. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp).\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.\nPotongan Teks Bukti 4:\n[4.1] passage: kementerian riset, teknologi, dan pendidikan tinggi (kemenristekdikti) memastikan tidak akan mengimpor tenaga pengajar untuk perguruan tinggi di indonesia. mendatangkan dosen asing ditujukan hanya sebagai profesor tamu. \"dosen kok diimpor? enggak ada. adanya kita kan kerja sama, ada joint research atau profesor tamu, itu saja,\" tegas sekretaris jenderal (sesjen) kemenristekdikti, ainun naim, usai menghadiri peresmian simpel dan sosialisasi bagi kalangan perguruan tinggi di gedung krida bhakti setneg, jalan veteran, jakarta pusat, selasa, 24 april 2018. sementara itu, dirjen sumber daya iptek dan dikti (sdid) kemenristekdikti, ali ghufron mukti, membantah bahwa perguruan tinggi tanah air akan mengimpor dosen dari luar negeri. kehadiran dosen asing itu menggunakan skema program world class professor (wcp).\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs tirto.id, yang menampilkan judul \"Kemristekdikti Bantah Datangkan Dosen Asing ke Indonesia\". Di bagian atas halaman terdapat menu navigasi dengan opsi seperti \"JELAJAH\", \"INDEPTH\", \"MILD REPORT\", dan \"CURRENT ISSUE\", serta logo \"Yuk Baca tirto.id\" di pojok kiri atas. Di pojok kanan atas terdapat kutipan \"BELAJAR HAM DARI YAP THIAM HIEN\" dengan tanggal \"25 APRIL 1989\". Gambar utama menampilkan suasana kampus dengan mahasiswa berjalan di antara bangunan bata merah dan pohon berdaun kuning.\nPotongan Teks Bukti 5:\n[5.1] passage: kementerian riset, teknologi, dan pendidikan tinggi menegaskan tidak mengundang dosen asing untuk mengajar di kampus-kampus di tanah air, tetapi mengundang profesor kelas dunia. bukan dosen asing, tetapi profesor kelas dunia. orang indonesia pun bisa mengikuti program ini asalkan dia mengajar di universitas di luar negeri dan memiliki koneksi dengan peraih nobel, kata direktur jenderal sumber daya iptek dan dikti kemristekdikti, ali ghufron mukti, di jakarta, selasa. ghufron membantah pernyataan banyak pihak yang menyebutkan bahwa dosen asing yang didatangkan tersebut murni berkewarganegaraan asing. profesor kelas dunia tersebut didatangkan ke tanah air dalam rangkaian program world class professor (wcp). jika pada tahun sebelumnya para profesor tersebut hanya berada di tanah air maksimal satu bulan, mulai tahun ini diperpanjang hingga dua tahun, tergantung permintaan perguruan tinggi yang mengajukan. perguruan tinggi yang mengajukan minimal akreditasinya b.\n</evidence>\n\n"
+}

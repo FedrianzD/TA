@@ -1,0 +1,190 @@
+{
+    "id": 362,
+    "date": "2019-12-17",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: megawati menjauhkan anak dari agama jika besar nanti hanya untuk membunuh orang.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan cuplikan artikel berita yang memuat pernyataan Megawati mengenai pendidikan anak-anak dan nilai-nilai Pancasila. Teks tersebut menyertakan kutipan provokatif dari Megawati yang mempertanyakan budaya kekerasan, di mana ia bertanya, \"Untuk apa kita diberikan sebagai seorang ibu? Apa itu peran kemanusiaan? Untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti. Bukan hanya beragama, lalu kerjanya setelah besar hanya bunuh orang.\" Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa gambar ini digunakan sebagai bagian dari upaya verifikasi fakta.\n",
+    "explanation": "Klaim bahwa Megawati menjauhkan anak dari agama adalah tidak benar karena bukti verifikasi fakta menunjukkan bahwa pernyataan aslinya adalah 'ajari anak bukan hanya agama', bukan 'jauhkan dari agama', dan judul yang menyiratkan perintah menjauhkan agama adalah keliru yang dibuat oleh blog tidak kredibel.",
+    "retrieved_original_ids": [
+        362
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 362,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/362_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jumat, 13 desember 2019, 11:44 wib. narasi bahwa ketua umum partai demokrasi indonesia (pdi) perjuangan, megawati soekarnoputri, mengimbau agar anak dijauhkan dari agama muncul dalam sebuah artikel. artikel itu dimuat dalam blog operainf pada rabu, 11 desember 2019, dengan judul \"megawati: jauhi anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut dilengkapi dengan foto megawati yang berkemeja hitam didampingi oleh dua kader pdi perjuangan. adapun isi artikel itu adalah mengenai pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil (pns) di kementerian sosial pada 9 desember 2019. sebagian besar isi pidato megawati dalam artikel itu menyinggung maraknya aksi-aksi para teroris dengan target kelompok yang berbeda agama. presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu. namun, benarkah megawati mengimbau agar anak dijauhkan dari agama jika ketika dewasa hanya untuk membunuh orang, sebagaimana judul artikel di blog operainf? untuk memeriksa isi artikel tersebut, tim cek fakta tempo menelusuri pemberitaan media arus utama dalam mesin pencari google. tempo memasukkan kata kunci \"megawati membuka workshop wawasan kebangsaan untuk pns kemensos.\" hasilnya, tempo menemukan berita asli yang dikutip oleh blog operainf. berita itu dipublikasikan oleh situs media kredibel kumparan pada 9 desember 2019. isi artikel dalam blog operainf di atas sama dengan isi berita kumparan tersebut, namun berita di kumparan itu berjudul \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" judul tersebut diambil dari salah satu bagian pidato megawati pada paragraf ketiga berita kumparan."
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "kesimpulan: berdasarkan pemeriksaan fakta di atas, disimpulkan bahwa narasi dalam judul artikel blog operainf bahwa megawati mengimbau agar anak dijauhkan dari agama adalah narasi keliru. judul asli berita di situs kumparan yang dikutip oleh blog tersebut adalah \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" selain itu, dalam badan berita pun tidak ada pernyataan bahwa megawati menyebut \"jauhi anak dari agama.\""
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "dalam berita tersebut, megawati mengatakan, \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan? untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya bunuh orang.\" di gedung konvensi tmpn utama kalibata, jakarta selatan, pada 9 desember 2019, tempo pun membaca isi berita kumparan itu hingga selesai. namun, tidak ada satu pun pernyataan megawati yang menyebutkan \"jauhi anak dari agama\" dalam berita di kumparan tersebut, sebagaimana judul artikel dalam blog operainf. blog operainf bukanlah situs media yang kredibel karena hanya mengambil konten dari situs media lain tanpa menyebutkan sumbernya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 362,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/362_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 13 desember 2019 beredar sebuah artikel yang disebarkan melalui blogspot operainf.blogspot.com dengan judul \"megawati: jauhkan anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut muncul pada 11 desember 2019, namun setelah dilakukan penelusuran lebih lanjut, tidak ditemukan pernyataan dari megawati yang menghimbau agar anak dijauhkan dari agama seperti yang tertera dalam judul artikel tersebut. selengkapnya terdapat dalam kategori konten menyesatkan. artikel ini berisi pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil di kementerian sosial pada 9 desember 2019. sebagian besar isi artikel tersebut menyinggung maraknya aksi teroris dengan target kelompok yang berbeda agama. dalam pemeriksaan lebih lanjut melalui mesin pencari google, diketahui bahwa isi artikel di operainf.blogspot.com sama dengan artikel yang diterbitkan oleh kumparan pada 9 desember 2019."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b02ce0f9-2d75-41d4-aa9f-f78301c4fe7f",
+            "430a9dc2-3e77-437a-8228-75e131eb6924",
+            "d338f672-0247-4af4-a79f-f87b2b87532a",
+            "9da8d776-901d-4efb-ae63-9ed5662f0a85",
+            "8cf5637d-c836-47d5-84dc-bf09e16c15b7",
+            "faf991fd-7098-417e-91a3-f6bf98db0cff",
+            "67dae5b2-5f08-4114-880b-f15431edc365",
+            "96d21fde-c0dc-4609-ba3d-009132aaeb4b",
+            "0f7555a7-e578-4882-9fc3-22f87dc11d74",
+            "b13b860b-8ce8-4824-adeb-850c19d3d7c1",
+            "b82dca72-d210-4ec1-ae47-dee31af1e21e"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: untuk apa kita diberikan peran sebagai seorang ibu? apa itu peri kemanusiaan? tugas kita adalah membesarkan anak-anak kita menjadi orang yang pintar dan memiliki budi pekerti, bukan hanya beragama, lalu setelah besar hanya membunuh orang. kata megawati di gedung konvensi tmpn utama, kalibata, jakarta selatan, senin, 9 september.",
+            "passage: pada 13 desember 2019 beredar sebuah artikel yang disebarkan melalui blogspot operainf.blogspot.com dengan judul \"megawati: jauhkan anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut muncul pada 11 desember 2019, namun setelah dilakukan penelusuran lebih lanjut, tidak ditemukan pernyataan dari megawati yang menghimbau agar anak dijauhkan dari agama seperti yang tertera dalam judul artikel tersebut. selengkapnya terdapat dalam kategori konten menyesatkan. artikel ini berisi pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil di kementerian sosial pada 9 desember 2019. sebagian besar isi artikel tersebut menyinggung maraknya aksi teroris dengan target kelompok yang berbeda agama. dalam pemeriksaan lebih lanjut melalui mesin pencari google, diketahui bahwa isi artikel di operainf.blogspot.com sama dengan artikel yang diterbitkan oleh kumparan pada 9 desember 2019.",
+            "dalam pemeriksaan lebih lanjut melalui mesin pencari google, diketahui bahwa isi artikel di operainf.blogspot.com sama dengan artikel yang diterbitkan oleh kumparan pada 9 desember 2019. kumparan menerbitkan artikel dengan judul \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" judul tersebut diambil dari pidato megawati yang tercantum pada paragraf ketiga artikel kumparan. jika dibaca hingga akhir, tidak ditemukan kutipan atau pernyataan megawati yang menyebutkan untuk menjauhkan anak dari agama sebagaimana yang dituliskan dalam judul oleh operainf.blogspot.com. dengan demikian, dapat disimpulkan bahwa judul yang diberikan oleh operainf.blogspot.com tidak sesuai dengan fakta dan dapat menyesatkan, yang tentunya bisa menggiring opini serta menimbulkan tafsir yang salah.",
+            "passage: jumat, 13 desember 2019, 11:44 wib. narasi bahwa ketua umum partai demokrasi indonesia (pdi) perjuangan, megawati soekarnoputri, mengimbau agar anak dijauhkan dari agama muncul dalam sebuah artikel. artikel itu dimuat dalam blog operainf pada rabu, 11 desember 2019, dengan judul \"megawati: jauhi anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut dilengkapi dengan foto megawati yang berkemeja hitam didampingi oleh dua kader pdi perjuangan. adapun isi artikel itu adalah mengenai pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil (pns) di kementerian sosial pada 9 desember 2019. sebagian besar isi pidato megawati dalam artikel itu menyinggung maraknya aksi-aksi para teroris dengan target kelompok yang berbeda agama. presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu.",
+            "presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu. namun, benarkah megawati mengimbau agar anak dijauhkan dari agama jika ketika dewasa hanya untuk membunuh orang, sebagaimana judul artikel di blog operainf? untuk memeriksa isi artikel tersebut, tim cek fakta tempo menelusuri pemberitaan media arus utama dalam mesin pencari google. tempo memasukkan kata kunci \"megawati membuka workshop wawasan kebangsaan untuk pns kemensos.\" hasilnya, tempo menemukan berita asli yang dikutip oleh blog operainf. berita itu dipublikasikan oleh situs media kredibel kumparan pada 9 desember 2019. isi artikel dalam blog operainf di atas sama dengan isi berita kumparan tersebut, namun berita di kumparan itu berjudul \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" judul tersebut diambil dari salah satu bagian pidato megawati pada paragraf ketiga berita kumparan.",
+            "dalam berita tersebut, megawati mengatakan, \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan? untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya bunuh orang.\" di gedung konvensi tmpn utama kalibata, jakarta selatan, pada 9 desember 2019, tempo pun membaca isi berita kumparan itu hingga selesai. namun, tidak ada satu pun pernyataan megawati yang menyebutkan \"jauhi anak dari agama\" dalam berita di kumparan tersebut, sebagaimana judul artikel dalam blog operainf. blog operainf bukanlah situs media yang kredibel karena hanya mengambil konten dari situs media lain tanpa menyebutkan sumbernya.",
+            "blog operainf bukanlah situs media yang kredibel karena hanya mengambil konten dari situs media lain tanpa menyebutkan sumbernya. selain itu, blog tersebut tidak mencantumkan penanggung jawab dan alamat perusahaan, padahal ketentuan tersebut diatur dalam pasal 12 undang-undang nomor 40 tahun 1999 tentang pers yang berbunyi, \"perusahaan pers wajib mengumumkan nama, alamat, dan penanggung jawab secara terbuka melalui media yang bersangkutan.\" khusus untuk penerbitan pers, ditambah nama dan alamat percetakan. selain itu, dalam blog operainf tidak ditemukan pedoman pemberitaan media siber, padahal kewajiban untuk memuat pedoman pemberitaan media siber oleh perusahaan media juga tercantum dalam pasal 8 undang-undang pers. kesimpulan: berdasarkan pemeriksaan fakta di atas, disimpulkan bahwa narasi dalam judul artikel blog operainf bahwa megawati mengimbau agar anak dijauhkan dari agama adalah narasi keliru.",
+            "kesimpulan: berdasarkan pemeriksaan fakta di atas, disimpulkan bahwa narasi dalam judul artikel blog operainf bahwa megawati mengimbau agar anak dijauhkan dari agama adalah narasi keliru. judul asli berita di situs kumparan yang dikutip oleh blog tersebut adalah \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" selain itu, dalam badan berita pun tidak ada pernyataan bahwa megawati menyebut \"jauhi anak dari agama.\"",
+            "passage: ketua umum dpp pdi perjuangan, megawati soekarnoputri, sebelum pelantikan tri rismaharini sebagai ketua bidang kebudayaan pdi perjuangan di dpp pdip jakarta pada senin, 19 agustus, menyatakan bahwa presiden ke-5 ri, megawati soekarnoputri, yang juga ketua dewan pengarah badan pembinaan ideologi pancasila (bpip), prihatin dengan adanya aksi-aksi teroris yang keji. bahkan lebih miris lagi, semangat aksi-aksi tersebut kadang ditumbuhkan sejak dini dan diturunkan kepada anak-anak pelaku terorisme. menurut megawati, aksi seperti itu bukanlah cerminan dari manusia indonesia yang seharusnya memegang asas pancasila. \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya membunuh orang?\" kata megawati di gedung konvensi tmpn utama kalibata, jakarta selatan, pada senin, 9 desember.",
+            "ia pun heran dengan adanya radikalisme yang masih tumbuh hingga saat ini. radikalisme yang berujung pada melenyapkan nyawa orang lain, memangnya yang radikal itu berapa orang yang mau dibunuh? orang yang nonmuslim mau diapakan? serunya. menurut megawati, orang-orang radikal seperti itu tidak seharusnya tinggal di indonesia yang berdasarkan pancasila. megawati menyoroti kasus penusukan wiranto, katanya hal itu tidak seharusnya terjadi apabila semuanya mengamalkan betul sila kedua, yaitu sila kemanusiaan yang adil dan beradab. \"itu loh, kenapa kita rusak? kalau tidak cocok langsung dibunuh. tidak ngerti saya, apa salah pak wiranto? yang nusuk dia belum tentu kenalan pak wiranto, main tusuk saja,\" ujar megawati kepada para pns kementerian sosial. megawati menyampaikan bagaimana kebanggaan yang mestinya dirasakan oleh orang-orang indonesia yang beragam namun bersatu.",
+            "megawati menyampaikan bagaimana kebanggaan yang mestinya dirasakan oleh orang-orang indonesia yang beragam namun bersatu. \"kita ini manusia percampuran yang datang dari segala penjuru, karena daerah nusantara ini adalah daerah transit beratus tahun yang lalu melalui perdagangan rempah-rempah. kalau saya sih bangga banget jadi orang indonesia. orang indonesia ideologinya pancasila,\" pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 362,
+                "picture2_path": [
+                    "362_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "original_id": 362,
+                "picture2_path": [
+                    "362_picture2.png"
+                ]
+            },
+            {
+                "original_id": 362,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "evidence_id": 3,
+                "original_id": 362,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "362_picture2.png"
+                ]
+            },
+            {
+                "original_id": 362,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 2
+            },
+            {
+                "original_id": 362,
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "chunk_id": 3,
+                "picture2_path": [
+                    "362_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 362,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "evidence_id": 3
+            },
+            {
+                "original_id": 362,
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "chunk_id": 5
+            },
+            {
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "original_id": 362,
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "picture2_path": [
+                    "362_picture2.png"
+                ],
+                "original_id": 362
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.",
+                "original_id": 362,
+                "evidence_id": 4,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "362_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-12-17\n\n\n<claim>\nKlaim Teks: megawati menjauhkan anak dari agama jika besar nanti hanya untuk membunuh orang.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan cuplikan artikel berita yang memuat pernyataan Megawati mengenai pendidikan anak-anak dan nilai-nilai Pancasila. Teks tersebut menyertakan kutipan provokatif dari Megawati yang mempertanyakan budaya kekerasan, di mana ia bertanya, \"Untuk apa kita diberikan sebagai seorang ibu? Apa itu peran kemanusiaan? Untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti. Bukan hanya beragama, lalu kerjanya setelah besar hanya bunuh orang.\" Selain itu, terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" yang menandakan bahwa gambar ini digunakan sebagai bagian dari upaya verifikasi fakta.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.\nPotongan Teks Bukti 1:\n[1.1] passage: jumat, 13 desember 2019, 11:44 wib. narasi bahwa ketua umum partai demokrasi indonesia (pdi) perjuangan, megawati soekarnoputri, mengimbau agar anak dijauhkan dari agama muncul dalam sebuah artikel. artikel itu dimuat dalam blog operainf pada rabu, 11 desember 2019, dengan judul \"megawati: jauhi anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut dilengkapi dengan foto megawati yang berkemeja hitam didampingi oleh dua kader pdi perjuangan. adapun isi artikel itu adalah mengenai pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil (pns) di kementerian sosial pada 9 desember 2019. sebagian besar isi pidato megawati dalam artikel itu menyinggung maraknya aksi-aksi para teroris dengan target kelompok yang berbeda agama. presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu.\n[1.2] presiden ke-5 ri ini juga menyinggung insiden penusukan terhadap mantan menteri koordinator bidang politik, hukum, dan keamanan, wiranto, beberapa bulan yang lalu. namun, benarkah megawati mengimbau agar anak dijauhkan dari agama jika ketika dewasa hanya untuk membunuh orang, sebagaimana judul artikel di blog operainf? untuk memeriksa isi artikel tersebut, tim cek fakta tempo menelusuri pemberitaan media arus utama dalam mesin pencari google. tempo memasukkan kata kunci \"megawati membuka workshop wawasan kebangsaan untuk pns kemensos.\" hasilnya, tempo menemukan berita asli yang dikutip oleh blog operainf. berita itu dipublikasikan oleh situs media kredibel kumparan pada 9 desember 2019. isi artikel dalam blog operainf di atas sama dengan isi berita kumparan tersebut, namun berita di kumparan itu berjudul \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" judul tersebut diambil dari salah satu bagian pidato megawati pada paragraf ketiga berita kumparan.\n[1.5] kesimpulan: berdasarkan pemeriksaan fakta di atas, disimpulkan bahwa narasi dalam judul artikel blog operainf bahwa megawati mengimbau agar anak dijauhkan dari agama adalah narasi keliru. judul asli berita di situs kumparan yang dikutip oleh blog tersebut adalah \"megawati: ajari anak bukan hanya agama, lalu sudah besar bunuh orang.\" selain itu, dalam badan berita pun tidak ada pernyataan bahwa megawati menyebut \"jauhi anak dari agama.\"\n[1.3] dalam berita tersebut, megawati mengatakan, \"untuk apa kita diberikan sebagai seorang ibu? apa itu peri kemanusiaan? untuk membesarkan anak-anak kita menjadi orang yang pintar, orang yang punya budi pekerti, bukan hanya beragama, lalu kerjanya setelah besar hanya bunuh orang.\" di gedung konvensi tmpn utama kalibata, jakarta selatan, pada 9 desember 2019, tempo pun membaca isi berita kumparan itu hingga selesai. namun, tidak ada satu pun pernyataan megawati yang menyebutkan \"jauhi anak dari agama\" dalam berita di kumparan tersebut, sebagaimana judul artikel dalam blog operainf. blog operainf bukanlah situs media yang kredibel karena hanya mengambil konten dari situs media lain tanpa menyebutkan sumbernya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"kumparan\". Artikel tersebut dikategorikan di bawah \"News\" dan memuat judul besar yang berbunyi: \"Megawati: Ajari Anak Bukan Hanya Agama, Lalu Sudah Besar Bunuh Orang\". Di bawah judul, terdapat foto seorang wanita paruh baya yang tersenyum, mengenakan kacamata dan pakaian tradisional, dengan latar belakang bunga.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 13 desember 2019 beredar sebuah artikel yang disebarkan melalui blogspot operainf.blogspot.com dengan judul \"megawati: jauhkan anak dari agama jika besarnya nanti hanya untuk membunuh orang.\" artikel tersebut muncul pada 11 desember 2019, namun setelah dilakukan penelusuran lebih lanjut, tidak ditemukan pernyataan dari megawati yang menghimbau agar anak dijauhkan dari agama seperti yang tertera dalam judul artikel tersebut. selengkapnya terdapat dalam kategori konten menyesatkan. artikel ini berisi pidato megawati saat membuka workshop wawasan kebangsaan untuk para pegawai negeri sipil di kementerian sosial pada 9 desember 2019. sebagian besar isi artikel tersebut menyinggung maraknya aksi teroris dengan target kelompok yang berbeda agama. dalam pemeriksaan lebih lanjut melalui mesin pencari google, diketahui bahwa isi artikel di operainf.blogspot.com sama dengan artikel yang diterbitkan oleh kumparan pada 9 desember 2019.\n</evidence>\n\n"
+}

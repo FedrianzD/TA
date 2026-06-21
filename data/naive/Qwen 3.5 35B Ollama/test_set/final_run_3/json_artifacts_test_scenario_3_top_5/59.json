@@ -1,0 +1,135 @@
+{
+    "id": 59,
+    "date": "2018-09-14",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: revisi deskripsi foto di berita tempo: rumah tahan gempa senilai rp 15 juta mulai dibangun di lombok utara.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat klaim berita mengenai pembangunan rumah tahan gempa seharga Rp 15 juta di Lombok Utara. Narasi tersebut dibingkai dengan teks overlay besar berwarna merah bertuliskan \"HOAX\" yang menutupi sebagian gambar dan teks asli, menandakan bahwa klaim tersebut dianggap sebagai informasi palsu. Judul berita yang dikutip dalam gambar tersebut berbunyi \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\".",
+    "explanation": "Bukti 1 secara eksplisit mengonfirmasi bahwa Tempo.co menerbitkan artikel dengan judul tersebut dan secara resmi menyatakan dalam catatan bahwa keterangan foto telah direvisi pada 13 September 2018 karena adanya kekeliruan penulisan lokasi, yang sesuai dengan klaim bahwa deskripsi foto di berita Tempo telah direvisi.",
+    "retrieved_original_ids": [
+        1554,
+        59,
+        4269
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 59,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/59_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 4269,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4269_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam gambar menyebutkan bahwa gempa berkekuatan magnitudo 5,1 mengguncang kabupaten Malang, Jawa Timur, dan BMKG menyatakan gempa tersebut tidak berpotensi tsunami.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "22410285-0f9c-40f3-bc34-c07b6e07301e",
+            "d9483aae-a9be-4dcd-ab9c-e95991e2ac9e",
+            "a0402bde-8b44-4b8f-89ff-afa23903659b",
+            "779acd35-7d22-4abf-8413-290348d778df",
+            "461fe40f-b000-4219-b057-7bf537de3fd5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter.",
+            "rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali.",
+            "selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali. karena pasokan air setiap desa terbatas, penduduk harus berhemat; mandi cukup sekali dalam sehari, dan selebihnya air diutamakan untuk konsumsi. kegiatan pendidikan belum pulih; murid sekolah dan santri pondok pesantren tidak bisa belajar karena gedung tempat belajarnya roboh. kesulitan sudah sedikit tertangani dengan bantuan dari berbagai kalangan yang telah berdatangan. sejumlah lembaga mengambil bagian dalam memulihkan keadaan, salah satunya johari zein foundation bersama baitul maal muamalat yang konsentrasi membantu memulihkan kondisi bencana di lombok utara. lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak.",
+            "lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak. ada lima program yang dijalankan: membangun tempat tinggal, pengadaan air bersih dan sanitasi, mengatasi sampah, menghidupkan roda ekonomi, serta membangun tempat ibadah dan sekolah, kata andrianto, direktur johari zein foundation, dalam rilisnya yang diterima tempo pada kamis, 6 september 2018. pembangunan masjid dengan rangka baja selesai dalam waktu lima hari. di dekat masjid juga dibangun dua ruang kelas untuk belajar anak-anak usia taman kanak-kanak dan sekolah dasar. kami bekerja cepat membangun rumah warga di kawasan gempa. model rehabilitasi ini sudah kami terapkan di tempat lain, seperti di yogyakarta dan mentawai. di seluruh lombok, sudah berdiri sekitar 1.900 unit rumah permanen bantuan donatur. catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan.",
+            "catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 59,
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\"."
+            },
+            {
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "original_id": 59,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 59,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 59,
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\"."
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "original_id": 59,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-09-14\n\n<claim>\nKlaim Teks: revisi deskripsi foto di berita tempo: rumah tahan gempa senilai rp 15 juta mulai dibangun di lombok utara.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat klaim berita mengenai pembangunan rumah tahan gempa seharga Rp 15 juta di Lombok Utara. Narasi tersebut dibingkai dengan teks overlay besar berwarna merah bertuliskan \"HOAX\" yang menutupi sebagian gambar dan teks asli, menandakan bahwa klaim tersebut dianggap sebagai informasi palsu. Judul berita yang dikutip dalam gambar tersebut berbunyi \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".\nPotongan Teks Bukti 1:\n[1.5] catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini.\n[1.1] passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter.\n[1.2] rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 17 Januari 2023. Artikel tersebut berjudul \"Gempa Hari Ini 17 Januari 2023 Guncang Malang Jawa Timur Magnitudo 5,1, Ini Imbauan BMKG\" dan ditulis oleh Agustina Melani. Teks dalam gambar menyebutkan bahwa gempa berkekuatan magnitudo 5,1 mengguncang kabupaten Malang, Jawa Timur, dan BMKG menyatakan gempa tersebut tidak berpotensi tsunami.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 24 januari 2023, tim kalimasada menemukan bahwa video yang diunggah hanya menjelaskan mengenai bencana gempa bumi yang terjadi di malang, jawa timur. gempa tersebut tidak berpotensi tsunami dan tidak ada keterangan mengenai korban jiwa dalam kejadian tersebut. kategori koneksi yang salah muncul dari narasi bencana hari ini yang hancur berantakan, yang menyebutkan bahwa gempa bumi hari ini menelan ratusan nyawa hingga tidak tertolong lagi. narasi tersebut berasal dari video yang diunggah oleh kanal youtube kiky02 official. dalam judul video tersebut, disampaikan bahwa bencana itu menelan ratusan nyawa hingga tidak tertolong lagi. setelah dilakukan penelusuran, narasi yang dibacakan dalam video identik dengan artikel yang ditulis oleh liputan6 dengan judul \"gempa hari ini, 17 januari 2023, guncang malang, jawa timur, magnitudo 5.1\". artikel tersebut menginformasikan tentang bencana gempa bumi yang terjadi di kabupaten malang pada tanggal 17 januari 2023.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 3:\n[3.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n</evidence>"
+}

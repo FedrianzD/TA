@@ -1,0 +1,166 @@
+{
+    "id": 4499,
+    "date": "2023-02-14",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ahok berhasil ditangkap dan dijebloskan ke penjara.\nKonten Klaim: tepat malam ini, ahok berhasil ditangkap dan dijebloskan ke penjara.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berinteraksi dengan kerumunan anak-anak dan orang dewasa, dengan teks besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian wajah subjek. Di pojok kanan atas terdapat logo bulat berwarna kuning dan biru dengan tulisan \"TURN BACK HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa gambar ini digunakan sebagai bukti dalam konteks verifikasi informasi. Di bagian bawah layar, terdapat teks berita yang berbunyi: \"TEPAT MALAM INI AHOK BERHASIL DI BEKUK DAN DI JEBSLOKAN\".",
+    "explanation": "Klaim bahwa Ahok ditangkap dan dijebloskan ke penjara terkait proyek Sodetan Ciliwung pada malam tersebut telah dibantah oleh fakta bahwa narasi tersebut adalah rekayasa yang mengambil cuplikan berita kunjungan Presiden Jokowi, dan tidak ada penjelasan mengenai penangkapan Ahok dalam video asli.",
+    "retrieved_original_ids": [
+        1872,
+        4499,
+        158
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4499,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4499_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1872,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 158,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/158_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Kompas.com pada Kamis, 24 Agustus 2017 pukul 10:16 WIB. Artikel tersebut berjudul \"Hasil Penjualan Buku 'Ahok di Mata Mereka' Disebut untuk Perjuangan Ahok Setelah Bebas\" dan memuat foto sampul buku dengan judul yang sama. Teks dalam gambar menyebutkan bahwa edisi khusus buku tersebut dijual dengan harga Rp 750.000 per buah dan mencakup tanda tangan serta tulisan tangan mantan Gubernur DKI Jakarta Basuki Tjahaja Purnama.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "orang bisa mengikuti bapak selama di sel, kata dia. kocek terpidana penodaan agama basuki tjahaja purnama alias ahok disebut semakin tebal selama di penjara. adik kandung ahok, fifi lety indra, mengatakan harta kakaknya bertambah lantaran buku berjudul \"ahok di mata mereka\" laris manis dijual di pasaran. sehari bisa sampai 50 buku. bapak ahok harus tanda tangan. bapak dapat banyak dari buku, lebih kaya sih di penjara, kata fifi. di pengadilan negeri jakarta utara, rabu, 28 februari, ahok memiliki buku berjudul \"ahok di mata mereka\" sejak masuk penjara per tanggal 9 mei 2017. buku tersebut berisi cerita sosok ahok dari orang-orang terdekat, seperti aktivis, pengusaha, hingga wartawan. penjualan buku tersebut resmi dilakukan oleh ahok lewat perusahaan yang dibangun bersama keluarganya untuk melegalkan penjualan buku tersebut ada di pt-nya. jumlah pembeli mereka kan bayar pajak, mereka juga resmi kok, ucapnya."
+                },
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: masyarakat babel ditampung di rumah saat banjir. siapa yang memberi makan dan minum? rumah rusak, siapa yang memperbaiki? kami juga terang, fifi, staf ahok, natanael oppusunggu, mengamini hal tersebut. dia menjelaskan banyak keuntungan bersih yang bisa diraup ahok dari penjualan buku tersebut sejak 19 juli 2017, bisa sampai miliaran. ya, lumayanlah untuk menghidupi semua. kalau tidak mau, dari mana lagi? terang nael kepada cnn indonesia. ahok ditahan di rutan mako brimob kelapa dua, depok, jawa barat, sejak mei 2017. selama di tahanan, ia disebut rutin menuliskan hasil permenungannya soal tuhan dan veronica tan. fifi mengungkapkan, dalam waktu dekat, ahok berencana kembali merilis buku ini lagi, menulis buku lagi, renungan alkitab, dan harian nanti 365 hari. orang bisa mengikuti bapak selama di sel, kata dia. kocek terpidana penodaan agama basuki tjahaja purnama alias ahok disebut semakin tebal selama di penjara."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "168c1bba-a581-46a6-b3c1-c45c54136469",
+            "ff5fcd61-9702-4764-b9a0-10afd0beb2a8",
+            "a0ee6db7-f0bc-4bb7-b1a6-142e931dd3ce",
+            "2d75e23a-a9e8-430e-8327-b353046b2781",
+            "2bb8c597-89d3-4e94-9b4e-68d569307996",
+            "59152b35-c6e5-4fdb-97b4-01718c28cb46",
+            "0b04552e-28a9-445f-b037-1eb062514b06"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jakarta, 24 januari 2023 - presiden ri joko widodo (jokowi) meninjau langsung progres pembangunan sodetan kali ciliwung ke kanal banjir timur (kbt) jakarta pada selasa, 24 januari. tiba di area inlet sekitar pukul 09.10 wib, presiden langsung melihat pemaparan proyek sodetan tersebut. sodetan kali ciliwung merupakan satu kesatuan dengan bendungan ciawi, bendungan sukamahi, serta sistem kanal banjir lainnya. pembangunan sodetan ini merupakan bagian dari upaya menyeluruh pemerintah untuk mengendalikan banjir di wilayah dki jakarta. menurut presiden jokowi, penanganan banjir di jakarta harus dilakukan secara menyeluruh dari hulu ke hilir. di hulu, pemerintah membangun bendungan ciawi dan bendungan sukamahi, sementara di hilir, pemerintah tengah menyelesaikan sodetan kali ciliwung ke kanal banjir timur. \"sebentar lagi akan selesai, ini mungkin april, insya allah sudah selesai,\" ujar presiden.",
+            "\"sebentar lagi akan selesai, ini mungkin april, insya allah sudah selesai,\" ujar presiden. ia pun optimis proyek yang sempat terhenti selama enam tahun tersebut akan rampung tepat waktu. menurutnya, masalah pembebasan lahan yang membuat proyek sodetan kali ciliwung terhenti sudah diselesaikan oleh pemerintah provinsi dki jakarta. \"kemarin, 15 bulan telah dibebaskan lahan di sini sehingga bisa dimulai lagi pengeborannya,\" ungkap presiden. presiden juga meyakini pembangunan sodetan kali ciliwung tersebut akan sangat membantu mengurangi debit banjir di jakarta. berdasarkan data yang diterima, sodetan kali ciliwung akan mengurangi hingga 33 meter kubik per detik pada saat status banjir siaga empat, sedangkan pada saat status banjir siaga satu, sodetan ini dapat mengurangi hingga 63 meter kubik per detik.",
+            "tidak hanya sodetan, presiden menyebut penanganan banjir di jakarta juga harus diikuti dengan proyek lainnya yang dapat membantu penanggulangan banjir, mulai dari penyiapan pompa air hingga normalisasi sungai-sungai di jakarta. \"urusan pompa yang ada di sungai-sungai dan juga urusan normalisasi ciliwung, normalisasi 12 sungai yang ada, mookervart, kali pesanggrahan, kali angke, kali cipinang, dan lainnya juga harus dinormalisasi. kalau kita ingin jakarta tidak banjir,\" ucap presiden. \"sebenarnya ini proyek lanjutan yang dulu pernah berjalan dari 2013 sampai dengan 2016, kemudian berhenti karena masalah pembebasan lahan,\" ujar manajer proyek sodetan kali ciliwung ke kanal banjir timur (kbt), farida maharani. menurut farida, saat ini progres pembangunan sodetan tersebut sudah mencapai 77 persen. presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023.",
+            "presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023. presiden jokowi melakukan peninjauan di tiga titik, yakni inlet kali ciliwung di jalan otista, titik pertemuan arriving shaft di jalan otista iii, dan titik outlet di kanal banjir timur (kbt). total panjang terowongan sodetan kali ciliwung menuju kbt ini mencapai 12 kilometer, dan saat ditinjau tengah dilakukan pengerjaan dari inlet menuju arriving shaft sepanjang 590 meter. \"pengerjaan dari inlet ke arriving shaft itu 590 meter dan ini termasuk yang terpanjang di dunia,\" lanjut farida. sodetan kali ciliwung memiliki dua terowongan dengan diameter masing-masing 3,5 meter. kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu.",
+            "kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu. dalam kesempatan terpisah, pj gubernur dki jakarta heru budi hartono mengatakan bahwa penanganan banjir di jakarta akan dilakukan secara menyeluruh, termasuk normalisasi sungai lainnya. \"semua akan dilakukan secara bertahap dengan mempertimbangkan kajian dari berbagai aspek. kita bertahap, kalau kali angke kan sudah beberapa tahun yang lalu, sekitar 2007 sampai 2010 sudah dinormalisasi. berikutnya tinggal sekarang normalisasi kali ciliwung, tentunya bertahap, ya tidak sekaligus,\" jelas heru. turut mendampingi presiden jokowi saat meninjau proyek sodetan kali ciliwung tersebut adalah menteri pekerjaan umum dan perumahan rakyat (pupr) basuki hadimuljono, pj gubernur dki jakarta heru budi hartono, dan wali kota jakarta timur muhammad anwar.",
+            "passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023.",
+            "hingga saat ini, tidak ada pengumuman resmi terkait penangkapan ahok karena proyek sodetan kali ciliwung. kesimpulan: video yang mengklaim ahok ditangkap dan dipenjara karena proyek sodetan kali ciliwung adalah tidak benar. jangan mudah percaya dan cek setiap informasi yang kalian dapatkan. pastikan itu berasal dari sumber terpercaya sehingga bisa dipertanggungjawabkan kebenarannya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 4499,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "picture2_path": [
+                    "4499_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 4499
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 4499,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "original_id": 4499,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "4499_picture2.png"
+                ],
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "evidence_id": 1,
+                "original_id": 4499
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "original_id": 4499,
+                "picture2_path": [
+                    "4499_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 4499,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.",
+                "picture2_path": [
+                    "4499_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2023-02-14\n\n<claim>\nKlaim Teks: ahok berhasil ditangkap dan dijebloskan ke penjara.\nKonten Klaim: tepat malam ini, ahok berhasil ditangkap dan dijebloskan ke penjara.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berinteraksi dengan kerumunan anak-anak dan orang dewasa, dengan teks besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian wajah subjek. Di pojok kanan atas terdapat logo bulat berwarna kuning dan biru dengan tulisan \"TURN BACK HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa gambar ini digunakan sebagai bukti dalam konteks verifikasi informasi. Di bagian bawah layar, terdapat teks berita yang berbunyi: \"TEPAT MALAM INI AHOK BERHASIL DI BEKUK DAN DI JEBSLOKAN\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"PelakuBisnis.com\" pada tanggal 1 Januari 2023. Artikel tersebut berjudul \"Sodetan Ciliwung, Upaya Menyeluruh Pemerintah Kendalikan Banjir Jakarta\" dan menampilkan foto dua pejabat yang mengenakan helm proyek sedang memeriksa sebuah infrastruktur pipa besar di lokasi konstruksi.\nPotongan Teks Bukti 1:\n[1.1] passage: lebih cepat paham rangkuman informasi berbasis ai. cek fakta: tidak benar bahwa basuki tjahaja purnama (ahok) dijebloskan ke penjara karena proyek sodetan kali ciliwung. sekitar dua tahun yang lalu, beredar video yang mengklaim mantan gubernur dki jakarta, basuki tjahaja purnama, ditangkap dan dijebloskan ke penjara terkait proyek sodetan kali ciliwung. dalam video tersebut terdapat cuplikan mengenai progres pembangunan proyek tersebut. video itu berjudul \"tepat malam ini, ahok berhasil dibekuk dan dijebloskan.\" penelusuran setelah menonton keseluruhan video menunjukkan bahwa tidak ada penjelasan mengenai penangkapan ahok. narasi yang dibacakan dalam video justru berisi tentang berita kunjungan presiden joko widodo pada proyek sodetan kali ciliwung. narasi dalam video identik dengan artikel yang diunggah pelaku bisnis dengan judul \"sodetan ciliwung: upaya menyeluruh pemerintah kendalikan banjir jakarta.\" artikel tersebut diunggah pada 24 januari 2023.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 2:\n[2.2] ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Kompas.com pada Kamis, 24 Agustus 2017 pukul 10:16 WIB. Artikel tersebut berjudul \"Hasil Penjualan Buku 'Ahok di Mata Mereka' Disebut untuk Perjuangan Ahok Setelah Bebas\" dan memuat foto sampul buku dengan judul yang sama. Teks dalam gambar menyebutkan bahwa edisi khusus buku tersebut dijual dengan harga Rp 750.000 per buah dan mencakup tanda tangan serta tulisan tangan mantan Gubernur DKI Jakarta Basuki Tjahaja Purnama.\nPotongan Teks Bukti 3:\n[3.2] orang bisa mengikuti bapak selama di sel, kata dia. kocek terpidana penodaan agama basuki tjahaja purnama alias ahok disebut semakin tebal selama di penjara. adik kandung ahok, fifi lety indra, mengatakan harta kakaknya bertambah lantaran buku berjudul \"ahok di mata mereka\" laris manis dijual di pasaran. sehari bisa sampai 50 buku. bapak ahok harus tanda tangan. bapak dapat banyak dari buku, lebih kaya sih di penjara, kata fifi. di pengadilan negeri jakarta utara, rabu, 28 februari, ahok memiliki buku berjudul \"ahok di mata mereka\" sejak masuk penjara per tanggal 9 mei 2017. buku tersebut berisi cerita sosok ahok dari orang-orang terdekat, seperti aktivis, pengusaha, hingga wartawan. penjualan buku tersebut resmi dilakukan oleh ahok lewat perusahaan yang dibangun bersama keluarganya untuk melegalkan penjualan buku tersebut ada di pt-nya. jumlah pembeli mereka kan bayar pajak, mereka juga resmi kok, ucapnya.\n[3.1] passage: masyarakat babel ditampung di rumah saat banjir. siapa yang memberi makan dan minum? rumah rusak, siapa yang memperbaiki? kami juga terang, fifi, staf ahok, natanael oppusunggu, mengamini hal tersebut. dia menjelaskan banyak keuntungan bersih yang bisa diraup ahok dari penjualan buku tersebut sejak 19 juli 2017, bisa sampai miliaran. ya, lumayanlah untuk menghidupi semua. kalau tidak mau, dari mana lagi? terang nael kepada cnn indonesia. ahok ditahan di rutan mako brimob kelapa dua, depok, jawa barat, sejak mei 2017. selama di tahanan, ia disebut rutin menuliskan hasil permenungannya soal tuhan dan veronica tan. fifi mengungkapkan, dalam waktu dekat, ahok berencana kembali merilis buku ini lagi, menulis buku lagi, renungan alkitab, dan harian nanti 365 hari. orang bisa mengikuti bapak selama di sel, kata dia. kocek terpidana penodaan agama basuki tjahaja purnama alias ahok disebut semakin tebal selama di penjara.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 4:\n[4.2] gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games.\n</evidence>"
+}

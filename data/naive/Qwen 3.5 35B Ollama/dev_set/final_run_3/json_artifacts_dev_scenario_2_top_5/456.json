@@ -1,0 +1,122 @@
+{
+    "id": 456,
+    "date": "2019-10-08",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: asik di atas penderitaan rakyat.\nKonten Klaim: asyik di atas penderitaan rakyat.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menyajikan perbandingan antara unggahan Facebook dari akun \"suara SOCIAL media\" dan artikel berita dari detikNews untuk membandingkan konteks foto yang sama. Unggahan Facebook menampilkan video dengan teks provokatif \"Assik di atas penderitaan RAKYAT..\" dan tanggal \"October 5 at 1:26 PM\", yang mengimplikasikan bahwa foto tersebut diambil pada waktu yang berbeda dari yang dilaporkan. Sebaliknya, artikel berita di sebelah kanan menampilkan foto yang sama dengan judul \"Potret Jokowi, Wapres JK dan Megawati Joget Maumere di HUT PDIP\" dan keterangan foto yang menyebutkan tanggal \"Rabu (10/1/2017)\".",
+    "explanation": "Bukti 3 secara langsung mengonfirmasi bahwa unggahan video yang menyertakan narasi 'asyik di atas penderitaan rakyat' adalah konten yang diputarbalikkan (misleading context) karena video tersebut sebenarnya merekam momen HUT PDIP ke-45 pada tahun 2017, bukan peristiwa baru yang terjadi pada waktu klaim dibuat.",
+    "retrieved_original_ids": [
+        456,
+        617,
+        1872,
+        1554,
+        2009
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 617,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 456,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/456_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 2009,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2009_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "530f5ba9-490b-429e-8bfb-dc7b054c39fa",
+            "a92ed66f-753f-4f48-a617-bdf9eb1a12b5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017.",
+            "salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017. joget maumere terjadi di pengujung acara, di mana presiden jokowi, wapres jk, dan ketua umum pdip megawati soekarnoputri berdiri dari tempat duduk mereka dan berjoget. kemeriahan dan keceriaan terasa begitu kental di hut pdip ke-45, saking ramainya para elite pdip, termasuk presiden joko widodo dan wapres jk, bahkan megawati soekarnoputri berjoget maumere bersama."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 456,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+                "picture2_path": [
+                    "456_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "456_picture2.png"
+                ],
+                "original_id": 456,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+                "chunk_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-10-08\n\n<claim>\nKlaim Teks: asik di atas penderitaan rakyat.\nKonten Klaim: asyik di atas penderitaan rakyat.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menyajikan perbandingan antara unggahan Facebook dari akun \"suara SOCIAL media\" dan artikel berita dari detikNews untuk membandingkan konteks foto yang sama. Unggahan Facebook menampilkan video dengan teks provokatif \"Assik di atas penderitaan RAKYAT..\" dan tanggal \"October 5 at 1:26 PM\", yang mengimplikasikan bahwa foto tersebut diambil pada waktu yang berbeda dari yang dilaporkan. Sebaliknya, artikel berita di sebelah kanan menampilkan foto yang sama dengan judul \"Potret Jokowi, Wapres JK dan Megawati Joget Maumere di HUT PDIP\" dan keterangan foto yang menyebutkan tanggal \"Rabu (10/1/2017)\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.\nPotongan Teks Bukti 1:\n[1.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 2:\n[2.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.\nPotongan Teks Bukti 3:\n[3.1] passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 4:\n[4.2] gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.\nPotongan Teks Bukti 5:\n[5.2] fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies.\n</evidence>"
+}

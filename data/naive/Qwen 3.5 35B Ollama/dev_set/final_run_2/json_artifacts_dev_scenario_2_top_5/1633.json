@@ -1,0 +1,199 @@
+{
+    "id": 1633,
+    "date": "2020-06-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar Twitter yang disusun berdampingan untuk menyamakan dua video yang berbeda. Klaim visual dibuat melalui garis merah yang menghubungkan video Gedung Putih di sebelah kiri dengan video gedung parlemen di Ohio di sebelah kanan, menyiratkan bahwa keduanya adalah kejadian yang sama. Narasi ini diperkuat oleh teks besar \"SCREENSHOT BY\" yang menutupi bagian tengah gambar dan kutipan \"I rotated this for you\" di bawah video kanan. Teks utama yang dikutip dari unggahan di sebelah kiri adalah \"GEDUNG PUTIH DIGERUDUK PENDEMO\".\n",
+    "explanation": "Bukti yang disediakan membahas hoaks terkait video HUT PDIP, pemakaman Qasem Soleimani di Iran, jenazah di New York, dan aksi Dayak di Jakarta, namun tidak ada satupun bukti yang secara spesifik membahas atau memverifikasi klaim mengenai kerusuhan dan penjarahan Gedung Putih di Amerika Serikat.",
+    "retrieved_original_ids": [
+        1798,
+        456,
+        716,
+        1581,
+        602
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 456,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/456_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1581,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1581_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks yang membahas tentang demo di Amerika Serikat selama masa pandemi COVID-19 dan menyertakan tagar #COVID_19 serta #ChinaVirusKonspirasi. Di bagian bawah gambar terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" dan logo MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020. video yang sama diunggah pada tanggal 5 januari 2020 di saluran youtube situs berita berbahasa inggris al masdar news dengan rotasi 90 derajat. keterangan video tersebut, jika diterjemahkan ke dalam bahasa indonesia, berbunyi: \"ribuan orang berduyun-duyun ke jalan-jalan di kota ahvaz, iran, pada hari minggu untuk memberikan penghormatan kepada komandan pasukan quds dari korps pengawal revolusi islam, mayor jenderal qassem soleimani.\" video yang sama dengan rotasi yang sama juga diunggah di twitter pada tanggal 5 januari 2020."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1798,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1798_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bawah judul, terdapat logo verifikasi dengan label \"SEBAGIAN BENAR\" dan teks penjelasannya: \"Berdasarkan semua sumber yang secara publik bisa diakses, sebagian pernyataan ini benar.\"",
+            "chunks": [
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto. foto-foto itu kemudian ditelusuri dengan alat pencarian gambar terbalik. dengan cara ini, tempo memperoleh video dalam versi lengkap yang berdurasi 5 menit 15 detik. video itu adalah milik akun facebook sherif khorsheid yang dipublikasikan oleh youm7.com, sebuah situs berita berbahasa arab yang berbasis di mesir pada 7 april 2020. video tersebut diunggah dengan keterangan tentang jumlah mayat muslim yang menjadi korban corona sebelum pemakaman mereka di new york. lewat video itu, tempo memperoleh petunjuk pada menit awal ketika dua pria yang bercakap-cakap dalam bahasa arab hendak masuk ke sebuah kantor. di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 602,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/602_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari dua jendela browser yang menampilkan postingan Facebook dari akun \"Jokowi Bapak Pembangunan\" yang diunggah oleh Nurhayati Diamond. Postingan tersebut, yang diposting kemarin pada pukul 11:42 AM dari Taipei, Taiwan, berisi klaim bahwa \"Para Dayak Berbondong2 Ke Jakarta\" untuk melawan KPU dan FPI demi menjaga NKRI. Postingan ini telah dibagikan sebanyak 1,760 kali dan mendapatkan 4.3K reaksi.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 716,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "22c7d7a5-89f4-44fc-b8e4-2a49df84cae7",
+            "cdf33366-89ba-4e58-a5c5-470f6a441a4f",
+            "2b69cfc2-80cb-4e61-9a76-51d6548346da",
+            "88b011f2-ff4d-4a57-8a69-de63b43d4307",
+            "12599151-2e99-412c-b181-c0af63e03848",
+            "c3c98bef-3572-4976-843b-a55d50f8b7fc",
+            "dd4ef2e0-4f93-411e-b733-b89000a28701",
+            "71090c44-05a4-4008-b588-0aa76a64474e",
+            "3f5c5efb-fa0d-4002-8d99-32c92d0e31e0"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: gedung ohio statehouse adalah gedung ibu kota negara bagian ohio dan tempat pemerintahan untuk negara bagian ohio, as. bangunan bergaya revival yunani ini terletak di capitol square di pusat kota columbus. gedung ini menampung ohio general assembly yang terdiri dari dewan perwakilan dan senat. selain itu, gedung ini juga mengandung kantor seremonial gubernur, wakil gubernur, bendahara negara, dan auditor negara. dibangun antara tahun 1839 dan 1861, ohio statehouse merupakan salah satu gedung negara bagian tertua yang masih berfungsi di amerika serikat. lahan sekitar statehouse mencakup dua bangunan lainnya, yaitu judiciary annex atau gedung senat dan atrium. ketiganya secara kolektif masih dikenal sebagai ohio statehouse hingga saat ini. arsitektur mencolok gedung ini telah memberikannya beberapa penunjukan bersejarah, termasuk sebagai national historic landmark. sekitar 500.000 pengunjung datang ke gedung ini setiap tahun.",
+            "arsitektur mencolok gedung ini telah memberikannya beberapa penunjukan bersejarah, termasuk sebagai national historic landmark. sekitar 500.000 pengunjung datang ke gedung ini setiap tahun. chillicothe adalah ibu kota negara bagian ohio yang pertama dari tahun 1803. karena perseteruan politik di antara para pemimpin ohio general assembly, ibu kota dipindahkan ke zanesville pada tahun 1810. pada tahun yang sama, undang-undang disahkan untuk memilih ibu kota baru tidak lebih dari 40 mil dari pusat umum negara bagian. pada tahun 1812, chillicothe dipulihkan sebagai ibu kota sementara hingga gedung baru dapat dibangun. beberapa pemilik tanah terkemuka di daerah franklinton mengusulkan sebidang tanah kosong yang melewati sungai dari franklinton. mereka menawarkan untuk menyumbangkan dua parcel tanah seluas 10 acre kepada negara dan mengusulkan untuk menghabiskan hingga 50.000 dolar untuk membangun struktur dan meningkatkan area tersebut.",
+            "mereka menawarkan untuk menyumbangkan dua parcel tanah seluas 10 acre kepada negara dan mengusulkan untuk menghabiskan hingga 50.000 dolar untuk membangun struktur dan meningkatkan area tersebut. pada 14 februari 1812, general assembly menciptakan kota ibu kota baru di high banks yang berhadapan dengan franklinton di forks of the scioto, yang paling dikenal sebagai wolfs ridge. sekitar seminggu kemudian, setelah debat intens, legislatif memilih columbus sebagai nama kota baru. dalam bulan-bulan berikutnya, kota baru itu dipetakan dan dibangun dalam kisi kotak tata letaknya, menetapkan dua parcel tanah seluas 10 acre, satu untuk gedung negara bagian di lokasi gedung statehouse saat ini dan parcel lainnya akan menjadi lokasi penjara ohio. penjualan publik lot-lot kota untuk kota baru dimulai pada juni 1812. pada tahun 1816, general assembly mengadakan pertemuan pertama di columbus di sebuah bangunan bata di sudut high dan state streets.",
+            "pada tahun 1816, general assembly mengadakan pertemuan pertama di columbus di sebuah bangunan bata di sudut high dan state streets. tanah untuk gedung negara bagian yang permanen direncanakan selama pemetaan awal kota, 10 acre dipilih dan jarvis pike dipekerjakan untuk membersihkan lahan dan melindunginya dengan pagar tiang. sebagai imbalan, pike diizinkan menanam jagung dan gandum di lahan tersebut selama bertahun-tahun. pada tahun 1838, pemerintah ohio mengumumkan kompetisi untuk memilih desain gedung negara bagian baru. tiga pemenang terpilih dari sekitar lima puluh entri, di mana hadiah pertama diberikan kepada henry walter dari cincinnati, kedua kepada martin thompson dari new york, dan ketiga kepada pelukis thomas cole, juga dari new york. namun, komisi penata yang bertanggung jawab memilih pemenang tidak dapat menyetujui desain akhir untuk pembangunan. ketika batu fondasi diletakkan pada 4 juli 1839, komisi masih tanpa desain akhir.",
+            "namun, komisi penata yang bertanggung jawab memilih pemenang tidak dapat menyetujui desain akhir untuk pembangunan. ketika batu fondasi diletakkan pada 4 juli 1839, komisi masih tanpa desain akhir. konsultasi dengan arsitek new york, alexander jackson davis, menghasilkan desain komposit yang menggabungkan beberapa fitur kunci dari ketiga entri pemenang, tetapi ditolak karena dianggap terlalu mahal. henry walter, pemenang pertama kontes desain, dipilih untuk mengawasi pembangunan gedung baru dan mulai mengerjakan desain komposit lainnya yang sebagian besar berdasarkan desain pemenang ketiga, thomas cole. pekerjaan pada fondasi bangunan dan tingkat bawah baru saja dimulai ketika proyek statehouse menghadapi kesulitan pertama dari banyak masalah. ketentuan legislatif yang menjadikan columbus sebagai ibu kota resmi ohio akan berakhir, sementara berbagai fraksi dalam pemerintahan terlibat dalam perdebatan mengenai pemindahan ibu kota ke kota lain.",
+            "konstruksi statehouse dihentikan, ekskavasi terbuka ditimbun kembali, dan capitol square menjadi padang terbuka untuk ternak. proyek statehouse tetap terbengkalai sampai februari 1848 ketika william russell west dan jo sawyer dari cincinnati diangkat sebagai arsitek dan pengawas umum proyek. pekerjaan pada statehouse berlanjut setelah wabah kolera di columbus, dan statehouse baru dibuka untuk umum pada 7 januari 1857. segera setelahnya, ohio general assembly berkumpul di ruang mereka yang baru. meskipun sebagian besar gedung telah selesai, pengecualian yang mencolok adalah rotunda. ohio statehouse adalah contoh utama gaya revival yunani dan dirancang dengan elemen gaya yang berasal dari sumber-sumber yunani, digabungkan dengan kebutuhan dan fungsi kontemporer. gedung ini berfungsi baik sebagai gedung pemerintahan yang aktif maupun sebagai museum. selain itu, ia berfungsi sebagai tempat untuk berbagai kegiatan dan acara pemerintah.",
+            "gedung ini berfungsi baik sebagai gedung pemerintahan yang aktif maupun sebagai museum. selain itu, ia berfungsi sebagai tempat untuk berbagai kegiatan dan acara pemerintah. dengan dimulainya renovasi besar-besaran pada tahun 1989, banyak perubahan dilakukan untuk mengembalikan gedung-gedung ke kemegahan yang diimpikan oleh para penciptanya serta memastikan mereka tetap fungsional dan praktis. salah satu hiasan menonjol di interior statehouse adalah lukisan yang menghormati para astronot asal ohio, dipajang di rotunda. saat ini, kunjungan hanya tersedia berdasarkan permintaan khusus, dan para pengunjung tradisional menandatangani nama mereka di dinding cupola, yang tertua tertulis \"j. cook 1870\". capitol square yang mengelilingi gedung telah dirombak beberapa kali, termasuk pembangunan garasi parkir di bawah halaman depan pada tahun 1960-an.",
+            "cook 1870\". capitol square yang mengelilingi gedung telah dirombak beberapa kali, termasuk pembangunan garasi parkir di bawah halaman depan pada tahun 1960-an. statehouse ohio memiliki banyak karya seni berskala besar di halaman gedung, termasuk monumen william mckinley yang menghormati mantan gubernur ohio dan presiden as. sebagai bangunan pemerintahan yang aktif, statehouse ohio juga menarik sekitar 70.000 pengunjung setiap tahunnya untuk mengikuti tur. tur ini disediakan tanpa biaya dan dirancang untuk disesuaikan dengan usia dan tingkat minat kelompok pengunjung.",
+            "passage: setiap hari, saya akan berjuang untuk anda dengan setiap napas dalam tubuh saya. saya tidak akan beristirahat sampai kita berhasil memberikan amerika yang kuat, aman, dan sejahtera, yang pantas diterima oleh anak-anak kita. ini benar-benar akan menjadi era keemasan amerika. presiden trump berkomitmen untuk menurunkan biaya bagi semua warga amerika, mengamankan perbatasan kita, memaksimalkan dominasi energi amerika, memulihkan perdamaian melalui kekuatan, dan memastikan semua warga amerika aman dan terlindungi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 1633,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "original_id": 1633,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1633,
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar."
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "original_id": 1633,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar."
+            },
+            {
+                "original_id": 1633,
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "chunk_id": 5,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "original_id": 1633,
+                "chunk_id": 6
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1633,
+                "chunk_id": 7
+            },
+            {
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "original_id": 1633,
+                "chunk_id": 8,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar."
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 1633,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan perbandingan antara sebuah unggahan Twitter dari akun @hudzaifah dan tampilan Google Maps Street View. Unggahan Twitter tersebut, yang diposting pada 31 Mei 2020, berisi klaim teks \"GEDUNG PUTIH DIGERUDUK PENDEMO\" dan menyertakan video yang menunjukkan Gedung Putih pada malam hari. Di sisi kanan, Google Maps menampilkan lokasi \"44 S High St, Columbus, Ohio\" pada siang hari, yang merupakan Gedung Ohio Statehouse, bukan Gedung Putih di Washington D.C. Terdapat juga watermark besar berwarna kuning bertuliskan \"SCREENSHOT BY TURN BACK HOAX\" yang menutupi sebagian gambar.",
+                "picture2_path": [
+                    "1633_picture2.png"
+                ],
+                "evidence_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-06-17\n\n\n<claim>\nKlaim Teks: video gedung putih digeruduk pendemo\n\nKonten Klaim: gedung putih didatangi oleh para pendemo di amerika. kerusuhan terjadi, dan gedung tersebut dirangsek oleh para pendemo. penjarahan terjadi di ritel, dan masyarakat marah atas kematian warga kulit hitam, george floyd, yang lehernya diinjak oleh polisi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar Twitter yang disusun berdampingan untuk menyamakan dua video yang berbeda. Klaim visual dibuat melalui garis merah yang menghubungkan video Gedung Putih di sebelah kiri dengan video gedung parlemen di Ohio di sebelah kanan, menyiratkan bahwa keduanya adalah kejadian yang sama. Narasi ini diperkuat oleh teks besar \"SCREENSHOT BY\" yang menutupi bagian tengah gambar dan kutipan \"I rotated this for you\" di bawah video kanan. Teks utama yang dikutip dari unggahan di sebelah kiri adalah \"GEDUNG PUTIH DIGERUDUK PENDEMO\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.\nPotongan Teks Bukti 1:\n[1.1] passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama Alexandra pada tanggal 6 Juni. Postingan tersebut berisi teks yang membahas tentang demo di Amerika Serikat selama masa pandemi COVID-19 dan menyertakan tagar #COVID_19 serta #ChinaVirusKonspirasi. Di bagian bawah gambar terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" dan logo MAFINDO.\nPotongan Teks Bukti 2:\n[2.2] peristiwa dalam video tersebut bukanlah demonstrasi di amerika serikat, melainkan rekaman ribuan orang di iran yang menghadiri prosesi pemakaman qasem soleimani pada bulan januari 2020. video yang sama diunggah pada tanggal 5 januari 2020 di saluran youtube situs berita berbahasa inggris al masdar news dengan rotasi 90 derajat. keterangan video tersebut, jika diterjemahkan ke dalam bahasa indonesia, berbunyi: \"ribuan orang berduyun-duyun ke jalan-jalan di kota ahvaz, iran, pada hari minggu untuk memberikan penghormatan kepada komandan pasukan quds dari korps pengawal revolusi islam, mayor jenderal qassem soleimani.\" video yang sama dengan rotasi yang sama juga diunggah di twitter pada tanggal 5 januari 2020.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bawah judul, terdapat logo verifikasi dengan label \"SEBAGIAN BENAR\" dan teks penjelasannya: \"Berdasarkan semua sumber yang secara publik bisa diakses, sebagian pernyataan ini benar.\"\nPotongan Teks Bukti 3:\n[3.3] tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto. foto-foto itu kemudian ditelusuri dengan alat pencarian gambar terbalik. dengan cara ini, tempo memperoleh video dalam versi lengkap yang berdurasi 5 menit 15 detik. video itu adalah milik akun facebook sherif khorsheid yang dipublikasikan oleh youm7.com, sebuah situs berita berbahasa arab yang berbasis di mesir pada 7 april 2020. video tersebut diunggah dengan keterangan tentang jumlah mayat muslim yang menjadi korban corona sebelum pemakaman mereka di new york. lewat video itu, tempo memperoleh petunjuk pada menit awal ketika dua pria yang bercakap-cakap dalam bahasa arab hendak masuk ke sebuah kantor. di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari dua jendela browser yang menampilkan postingan Facebook dari akun \"Jokowi Bapak Pembangunan\" yang diunggah oleh Nurhayati Diamond. Postingan tersebut, yang diposting kemarin pada pukul 11:42 AM dari Taipei, Taiwan, berisi klaim bahwa \"Para Dayak Berbondong2 Ke Jakarta\" untuk melawan KPU dan FPI demi menjaga NKRI. Postingan ini telah dibagikan sebanyak 1,760 kali dan mendapatkan 4.3K reaksi.\nPotongan Teks Bukti 4:\n[4.1] passage: 20 mei 2019, aribowo sasmito mengungkapkan bahwa foto yang diedarkan oleh sumber adalah hasil tangkapan layar dari video unggahan tahun 2017, bukan peristiwa sore tadi seperti klaim dalam narasi. selengkapnya di bagian penjelasan dan referensi kategori konten yang salah, postingan tersebut dibagikan ke grup jokowi bapak pembangunan oleh akun nurhayati diamond dan sudah dibagikan 1.760 kali. tangkapan layar tersebut dibuat dengan narasi bahwa sore tadi para dayak berbondong-bondong ke jakarta demi kpu. mereka berbondong-bondong untuk ikut menjaga kpu dan siap melawan people power. puluhan ribu suku dayak antusias berbondong-bondong untuk melawan fpi yang akan membuat rusuh nkri tercinta. pasukan siap mati ini demi menjaga nkri akan berlanjut. penjelasan: 1. konten yang salah ketika konten yang asli dipadankan dengan konteks informasi yang salah. 2. salah satu sumber video yang wajib ditonton adalah \"bocah dilarang nonton ini\" yang dipublikasikan pada 20 mei 2017.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.\nPotongan Teks Bukti 5:\n[5.1] passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita.\n</evidence>\n\n"
+}

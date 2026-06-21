@@ -1,0 +1,101 @@
+{
+    "id": 1557,
+    "date": "2020-07-07",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: anies menyebutkan bahwa solusi untuk mengatasi banjir adalah dengan menunggu musim kemarau.\n\nKonten Klaim: solusi untuk mengatasi banjir itu sederhana, yaitu dengan menunggu musim kemarau.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar hasil pencarian Google yang diframing untuk menyiratkan bahwa solusi banjir Jakarta hanya bersifat sementara atau \"mudah tinggal tunggu musim kemarau\". Narasi ini diperkuat oleh teks overlay besar \"SCREENSHOT BY HCC JABAR\" dan logo \"TURN BACK HOAX\" yang menandakan konteks verifikasi informasi. Teks utama yang dikutip dalam pencarian adalah \"SOLUSI BANJIR ITU MUDAH TINGGAL TUNGGU MUSIM KEMARAU\", yang merujuk pada judul berita \"Cara Atasi Banjir Jakarta, Anies : Simpel kok Cuma Buat Lubang\".\n",
+    "explanation": "Klaim bahwa Anies menyatakan solusi banjir adalah menunggu musim kemarau adalah tidak benar karena bukti yang tersedia menunjukkan Anies justru menekankan solusi teknis seperti normalisasi sungai, pemasangan jaring penutup, dan pembersihan kali, bukan menunggu musim kemarau.",
+    "retrieved_original_ids": [
+        144,
+        145,
+        4499,
+        179
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 145,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.7",
+                    "text_content": "ia menegaskan lebih baik menormalisasi sungai dan mengoptimalkan waduk serta situ-situ yang sudah ada daripada membuat waduk baru seperti yang diwacanakan pemerintah pusat dan pemprov dki jakarta. beberapa hal yang sering diabaikan pemerintah dalam penanganan banjir antara lain perbaikan drainase, normalisasi kali, normalisasi waduk, situ, tidak adanya audit tata ruang, dan belum maksimalnya rekayasa sosial, kata nirwono. ahli hidrologi dari universitas indonesia, firdaus ali, mengingatkan bahwa sebanyak 204 situ yang ada di jabodetabek selama ini tidak terurus dengan baik. jika diurus, paling tidak 20 juta meter kubik air bisa tertampung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 4499,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "tidak hanya sodetan, presiden menyebut penanganan banjir di jakarta juga harus diikuti dengan proyek lainnya yang dapat membantu penanggulangan banjir, mulai dari penyiapan pompa air hingga normalisasi sungai-sungai di jakarta. \"urusan pompa yang ada di sungai-sungai dan juga urusan normalisasi ciliwung, normalisasi 12 sungai yang ada, mookervart, kali pesanggrahan, kali angke, kali cipinang, dan lainnya juga harus dinormalisasi. kalau kita ingin jakarta tidak banjir,\" ucap presiden. \"sebenarnya ini proyek lanjutan yang dulu pernah berjalan dari 2013 sampai dengan 2016, kemudian berhenti karena masalah pembebasan lahan,\" ujar manajer proyek sodetan kali ciliwung ke kanal banjir timur (kbt), farida maharani. menurut farida, saat ini progres pembangunan sodetan tersebut sudah mencapai 77 persen. presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023."
+                },
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu. dalam kesempatan terpisah, pj gubernur dki jakarta heru budi hartono mengatakan bahwa penanganan banjir di jakarta akan dilakukan secara menyeluruh, termasuk normalisasi sungai lainnya. \"semua akan dilakukan secara bertahap dengan mempertimbangkan kajian dari berbagai aspek. kita bertahap, kalau kali angke kan sudah beberapa tahun yang lalu, sekitar 2007 sampai 2010 sudah dinormalisasi. berikutnya tinggal sekarang normalisasi kali ciliwung, tentunya bertahap, ya tidak sekaligus,\" jelas heru. turut mendampingi presiden jokowi saat meninjau proyek sodetan kali ciliwung tersebut adalah menteri pekerjaan umum dan perumahan rakyat (pupr) basuki hadimuljono, pj gubernur dki jakarta heru budi hartono, dan wali kota jakarta timur muhammad anwar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 179,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: anies baswedan, gubernur dki jakarta, menegaskan bahwa pembersihan kali sungai di jakarta terus dilakukan. penggunaan penutup jaring, seperti di kali item dekat wisma atlet kemayoran, merupakan salah satu cara untuk menghambat bau tak sedap dari kali tersebut. rencana cadangan kami adalah dengan memasang jaring di atasnya, sehingga usaha kami untuk membersihkan sungai tetap berjalan. namun, jika kami tidak memiliki penutup, dan pembersihan tidak berhasil, kami tidak memiliki cadangan. oleh karena itu, kami memasang jaring terlebih dahulu agar aman, kata anies di kawasan wisma atlet kemayoran, jakarta pusat, pada sabtu, 21 juli 2018. anies mengatakan semua upaya yang dilakukan pemprov dki diharapkan efektif mengurangi bau kali, termasuk di dekat wisma atlet asian games. ada beberapa usaha yang sedang dikerjakan, tetapi kami ingin memiliki rencana cadangan. alat yang digunakan dapat menghambat bau, tetapi pembersihan di air tetap dilakukan, sebutnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 144,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "4.16",
+                    "text_content": "\"sekarang sudah jauh berkurang,\" ujarnya. sumber polutannya macam-macam, ada yang dari rumah tangga dan industri. anies baswedan mengaku terbuka atas masukan dari masyarakat dalam upaya mempercantik wisma atlet. apabila upaya menangani bau ini berhasil, anies berencana menerapkannya di sungai-sungai lain di jakarta. anies baswedan menyindir salah seorang staf khusus kementerian pekerjaan umum dan perumahan rakyat (pupr) yang memperkeruh masalah di kali sentiong. \"jangan ganggu mereka yang bekerja dengan pernyataan-pernyataan dari staf khusus yang tidak bekerja di lapangan, tidak bekerja membereskan masalah, tapi justru memperumit opini,\" kata anies baswedan di balai kota pada 16 juli 2018. sebelum mengucapkan kalimat sindiran itu, anies baswedan menyatakan bahwa masalah kali item sedang ditangani oleh pemerintah daerah dki jakarta dan pemerintah pusat. untuk itu, anies baswedan meminta agar tidak ada yang mengganggu dengan membangun opini yang memperkeruh."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "bafb7920-235d-40cb-8482-dbcf0af62ede"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: bagaimana tanggapan anda mengenai artikel ini? saat ini, banjir di jakarta terjadi di beberapa titik dan tidak satu pun yang ditinjau oleh gubernur. ini berbeda dengan acara nyanyi di jis yang ditampilkan hingga dua kali. kata gilbert seperti dimuat cnn indonesia pada rabu, 19 januari 2022, yang terbaru di 2021 kemarin, terkait kebijakan sumur resapan yang menelan angka hingga ratusan miliar. selain pengerjaannya yang berantakan, pemilihan lokasinya juga tidak jelas dan terkesan main-main, kata anggara seperti dimuat detikcom pada rabu, 19 januari 2022."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah sebuah postingan media sosial yang menampilkan foto seorang pria berkacamata dengan latar belakang kerumunan orang, serta teks besar di bagian bawah. Teks tersebut berbunyi: \"SOLUSI BANJIR ITU MUDAH TINGGAL TUNGGU\". Di sisi kanan bawah terdapat logo \"HCC JABAR\" dengan tulisan kecil \"HOAX CRISIS CENTER JAWA BARAT\". Tidak ada tanggal atau data numerik spesifik yang terlihat dalam gambar.",
+                "picture2_path": [
+                    "1557_picture2.jpg"
+                ],
+                "original_id": 1557,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-07-07\n\n\n<claim>\nKlaim Teks: anies menyebutkan bahwa solusi untuk mengatasi banjir adalah dengan menunggu musim kemarau.\n\nKonten Klaim: solusi untuk mengatasi banjir itu sederhana, yaitu dengan menunggu musim kemarau.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar hasil pencarian Google yang diframing untuk menyiratkan bahwa solusi banjir Jakarta hanya bersifat sementara atau \"mudah tinggal tunggu musim kemarau\". Narasi ini diperkuat oleh teks overlay besar \"SCREENSHOT BY HCC JABAR\" dan logo \"TURN BACK HOAX\" yang menandakan konteks verifikasi informasi. Teks utama yang dikutip dalam pencarian adalah \"SOLUSI BANJIR ITU MUDAH TINGGAL TUNGGU MUSIM KEMARAU\", yang merujuk pada judul berita \"Cara Atasi Banjir Jakarta, Anies : Simpel kok Cuma Buat Lubang\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.7] ia menegaskan lebih baik menormalisasi sungai dan mengoptimalkan waduk serta situ-situ yang sudah ada daripada membuat waduk baru seperti yang diwacanakan pemerintah pusat dan pemprov dki jakarta. beberapa hal yang sering diabaikan pemerintah dalam penanganan banjir antara lain perbaikan drainase, normalisasi kali, normalisasi waduk, situ, tidak adanya audit tata ruang, dan belum maksimalnya rekayasa sosial, kata nirwono. ahli hidrologi dari universitas indonesia, firdaus ali, mengingatkan bahwa sebanyak 204 situ yang ada di jabodetabek selama ini tidak terurus dengan baik. jika diurus, paling tidak 20 juta meter kubik air bisa tertampung.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.3] tidak hanya sodetan, presiden menyebut penanganan banjir di jakarta juga harus diikuti dengan proyek lainnya yang dapat membantu penanggulangan banjir, mulai dari penyiapan pompa air hingga normalisasi sungai-sungai di jakarta. \"urusan pompa yang ada di sungai-sungai dan juga urusan normalisasi ciliwung, normalisasi 12 sungai yang ada, mookervart, kali pesanggrahan, kali angke, kali cipinang, dan lainnya juga harus dinormalisasi. kalau kita ingin jakarta tidak banjir,\" ucap presiden. \"sebenarnya ini proyek lanjutan yang dulu pernah berjalan dari 2013 sampai dengan 2016, kemudian berhenti karena masalah pembebasan lahan,\" ujar manajer proyek sodetan kali ciliwung ke kanal banjir timur (kbt), farida maharani. menurut farida, saat ini progres pembangunan sodetan tersebut sudah mencapai 77 persen. presiden joko widodo sendiri optimistis bahwa proyek sodetan tersebut bisa rampung dan beroperasi pada april 2023.\n[2.5] kehadiran sodetan tersebut akan mengurangi debit air hingga 33 meter kubik per detik pada saat status banjir siaga empat dan 63 meter kubik per detik pada saat status banjir siaga satu. dalam kesempatan terpisah, pj gubernur dki jakarta heru budi hartono mengatakan bahwa penanganan banjir di jakarta akan dilakukan secara menyeluruh, termasuk normalisasi sungai lainnya. \"semua akan dilakukan secara bertahap dengan mempertimbangkan kajian dari berbagai aspek. kita bertahap, kalau kali angke kan sudah beberapa tahun yang lalu, sekitar 2007 sampai 2010 sudah dinormalisasi. berikutnya tinggal sekarang normalisasi kali ciliwung, tentunya bertahap, ya tidak sekaligus,\" jelas heru. turut mendampingi presiden jokowi saat meninjau proyek sodetan kali ciliwung tersebut adalah menteri pekerjaan umum dan perumahan rakyat (pupr) basuki hadimuljono, pj gubernur dki jakarta heru budi hartono, dan wali kota jakarta timur muhammad anwar.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] passage: anies baswedan, gubernur dki jakarta, menegaskan bahwa pembersihan kali sungai di jakarta terus dilakukan. penggunaan penutup jaring, seperti di kali item dekat wisma atlet kemayoran, merupakan salah satu cara untuk menghambat bau tak sedap dari kali tersebut. rencana cadangan kami adalah dengan memasang jaring di atasnya, sehingga usaha kami untuk membersihkan sungai tetap berjalan. namun, jika kami tidak memiliki penutup, dan pembersihan tidak berhasil, kami tidak memiliki cadangan. oleh karena itu, kami memasang jaring terlebih dahulu agar aman, kata anies di kawasan wisma atlet kemayoran, jakarta pusat, pada sabtu, 21 juli 2018. anies mengatakan semua upaya yang dilakukan pemprov dki diharapkan efektif mengurangi bau kali, termasuk di dekat wisma atlet asian games. ada beberapa usaha yang sedang dikerjakan, tetapi kami ingin memiliki rencana cadangan. alat yang digunakan dapat menghambat bau, tetapi pembersihan di air tetap dilakukan, sebutnya.\n\n=== BUKTI 4 ===\nPotongan Teks Bukti 4:\n[4.16] \"sekarang sudah jauh berkurang,\" ujarnya. sumber polutannya macam-macam, ada yang dari rumah tangga dan industri. anies baswedan mengaku terbuka atas masukan dari masyarakat dalam upaya mempercantik wisma atlet. apabila upaya menangani bau ini berhasil, anies berencana menerapkannya di sungai-sungai lain di jakarta. anies baswedan menyindir salah seorang staf khusus kementerian pekerjaan umum dan perumahan rakyat (pupr) yang memperkeruh masalah di kali sentiong. \"jangan ganggu mereka yang bekerja dengan pernyataan-pernyataan dari staf khusus yang tidak bekerja di lapangan, tidak bekerja membereskan masalah, tapi justru memperumit opini,\" kata anies baswedan di balai kota pada 16 juli 2018. sebelum mengucapkan kalimat sindiran itu, anies baswedan menyatakan bahwa masalah kali item sedang ditangani oleh pemerintah daerah dki jakarta dan pemerintah pusat. untuk itu, anies baswedan meminta agar tidak ada yang mengganggu dengan membangun opini yang memperkeruh.\n</evidence>\n\n"
+}

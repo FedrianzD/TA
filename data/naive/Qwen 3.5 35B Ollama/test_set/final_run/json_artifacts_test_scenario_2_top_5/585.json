@@ -1,0 +1,164 @@
+{
+    "id": 585,
+    "date": "2019-06-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: warga negara china daratan menyerbu indonesia untuk mendaftar menjadi wni secara online.\n\nKonten Klaim: warga negara china daratan menyerbu indonesia untuk mendaftar menjadi wni secara online.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar dari artikel berita yang membandingkan judul asli dengan versi yang dimodifikasi. Narasi yang disajikan mengklaim bahwa warga negara asing (WNA) dapat mendaftar kewarganegaraan Indonesia (WNI) secara online. Teks provokatif yang menonjol dalam klaim tersebut adalah \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\".\n",
+    "explanation": "Klaim bahwa warga negara China daratan 'menyerbu' Indonesia untuk mendaftar secara online adalah tidak benar karena bukti menunjukkan bahwa layanan kewarganegaraan online baru diluncurkan pada tahun 2017 dan 2018 dengan proses verifikasi ketat, serta tidak ada laporan atau data yang mendukung adanya gelombang pendaftaran massal atau 'serbuan' oleh warga negara China.",
+    "retrieved_original_ids": [
+        585,
+        820,
+        46
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 46,
+            "evidence_id": 5,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 20 september 2018, sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok sedang mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd., yang merupakan vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. menurut hanif, jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin dari kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 820,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: ada kabar gembira bagi warga negara asing (wna) atau anak hasil perkawinan campur yang ingin mendapatkan status warga negara indonesia (wni). pasalnya, direktorat jenderal administrasi hukum umum (ditjen ahu) kementerian hukum dan hak asasi manusia (kemenkumham) telah meluncurkan layanan kewarganegaraan secara online yang efektif dan efisien. direktur jenderal ahu kemenkumham, freddy harris, mengatakan bahwa layanan kewarganegaraan online merupakan program untuk masalah kewarganegaraan yang sudah final. \"kami tinggal melakukan pengembangan saja dan mengupgrade aplikasi yang sudah ada. hal ini akan lebih memudahkan masyarakat yang ingin mendapatkan pelayanan di ditjen ahu,\" tuturnya saat peresmian aplikasi online layanan kewarganegaraan di hotel bidakara, selasa, 23 mei. dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 820,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: kementerian hukum dan hak asasi manusia akan meluncurkan aplikasi pengajuan kewarganegaraan secara online untuk memudahkan siapa pun yang ingin mendapatkan kewarganegaraan indonesia, termasuk di luar negeri. hal ini disampaikan oleh sekretaris direktorat jenderal administrasi hukum umum, rinto hakim, usai temu wicara mengenai dinamika kewarganegaraan berdasarkan undang-undang no. 12 tahun 2006 tentang kewarganegaraan di beijing, cina, kamis malam, 24 november. ia menambahkan, dalam aplikasi online tersebut akan disampaikan pula persyaratan untuk menjadi warga negara indonesia dan ujian online untuk memastikan pemohon memahami indonesia. rinto mengemukakan bahwa proses peluncuran aplikasi kewarganegaraan secara online masih dibahas mendalam bersama kementerian terkait, seperti kementerian dalam negeri, kementerian luar negeri, kementerian keuangan, dan lainnya. \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 46,
+            "evidence_id": 6,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: hasil cek fakta sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd. sinohydro adalah vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan, kata menaker."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 585,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "5.6",
+                    "text_content": "kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni. proses klarifikasi dan investigasi penelusuran rekam jejak terhadap calon wni tetap dilakukan secara ketat oleh tim dari direktorat. aplikasi ini hanya untuk pendaftaran saja; nanti kita akan melakukan verifikasi, jelas kepala kantor wilayah. jadi, meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual, dan semua dokumen akan diverifikasi. bagi masyarakat yang membutuhkan pelayanan kewarganegaraan dapat menghubungi perwakilan republik indonesia jika berada di luar negeri, kantor wilayah kementerian hukum dan ham, dan kantor-kantor imigrasi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "5d49bb36-7cfb-40b2-a8d5-fcbde807fe95",
+            "974e5906-9ffa-4c6e-8e45-789529220791",
+            "53d54424-544b-48a1-b17b-ce71d75832bf",
+            "f08231da-a558-4747-9c2e-48f3f1a79a8a",
+            "b220f389-ed28-4985-a343-6a76d706f3b4",
+            "c1ece87f-39d2-43dc-a5f1-174ef90c663d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: aplikasi sake adalah untuk memudahkan proses pengurusan layanan kewarganegaraan, bukan untuk mempermudah warga cina menjadi wni, seperti yang dipaparkan dalam judul artikel sumber akun aji pangestu di facebook yang sudah dibagikan 1.163 kali. seperti yang telah diketahui, direktorat jenderal administrasi hukum umum (ditjen ahu) sejak tahun 2017 meluncurkan layanan kewarganegaraan secara online untuk mempercepat pengurusan izin perubahan status warga negara asing (wna) atau anak hasil perkawinan campur yang memiliki kewarganegaraan indonesia (wni). layanan berbasis online ini diharapkan dapat sangat bermanfaat bagi mereka yang sedang mengurus kewarganegaraan indonesia. aplikasi tersebut bernama aplikasi sistem administrasi kewarganegaraan elektronik, atau lebih dikenal dengan nama aplikasi sake. aplikasi ini memberikan kemudahan akses bagi pemohon dan memberikan kepastian pelayanan.",
+            "aplikasi ini memberikan kemudahan akses bagi pemohon dan memberikan kepastian pelayanan. dengan sistem online ini, pemohon akan mengetahui proses dan estimasi waktu penyelesaian dokumen, terutama terkait estimasi waktu pengurusan dokumen dan keberadaan dokumen. meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual. direktur tata negara ditjen ahu, tehna bana sitepu, mengatakan bahwa layanan kewarganegaraan berbasis online ini memiliki kelebihan yang tidak dimiliki oleh layanan secara manual. setidaknya, kata dia, ada lima keunggulan layanan kewarganegaraan berbasis online tersebut. pertama, pemohon dapat mengajukan permohonan melalui aplikasi yang tersedia kapan saja dan di mana saja. kedua, pemohon dapat mengetahui alur proses permohonan mendapatkan kewarganegaraan indonesia.",
+            "pertama, pemohon dapat mengajukan permohonan melalui aplikasi yang tersedia kapan saja dan di mana saja. kedua, pemohon dapat mengetahui alur proses permohonan mendapatkan kewarganegaraan indonesia. ketiga, penyelesaian permohonan dapat dilakukan paling lama lima hari sejak dokumen persyaratan diterima lengkap, yang sebelumnya secara manual harus diselesaikan dalam waktu paling lama 49 hari. keempat, penandatanganan keputusan menteri oleh dirjen ahu dilakukan secara elektronik. kelima, pemohon dapat mencetak sendiri keputusan menteri mengenai kewarganegaraan indonesia. layanan kewarganegaraan secara online ini berdasarkan peraturan menteri hukum dan ham no. 47 tahun 2016 tentang tata cara penyampaian permohonan kewarganegaraan republik indonesia secara elektronik.",
+            "layanan kewarganegaraan secara online ini berdasarkan peraturan menteri hukum dan ham no. 47 tahun 2016 tentang tata cara penyampaian permohonan kewarganegaraan republik indonesia secara elektronik. dalam peraturan tersebut diatur mengenai aplikasi penyampaian permohonan kewarganegaraan republik indonesia bagi anak berkewarganegaraan ganda, aplikasi penyampaian permohonan tetap sebagai wni, aplikasi laporan kehilangan kewarganegaraan republik indonesia, aplikasi permohonan kehilangan kewarganegaraan republik indonesia kepada presiden republik indonesia, dan aplikasi permohonan surat keterangan kehilangan kewarganegaraan indonesia, baik atas kemauan sendiri atau karena perkawinan. selain itu, terdapat juga aplikasi yang diperuntukkan bagi wna yang menikah sah dengan wni dan ingin menjadi wni, sebagaimana diatur dalam peraturan menteri hukum dan ham no. 26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni.",
+            "26 tahun 2016 tentang tata cara menyampaikan pernyataan menjadi wni. perempuan wni yang ingin mempertahankan kewarganegaraannya dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia kepada pejabat atau perwakilan republik indonesia yang berwenang di tempat tinggal suami wna. surat pernyataan tersebut diajukan oleh perempuan wni setelah tiga tahun sejak tanggal perkawinan berlangsung, sesuai pasal 26 ayat 4 uu kewarganegaraan. perlu diperhatikan bahwa pengajuan tersebut tidak boleh mengakibatkan wni menjadi berkewarganegaraan ganda (bipatride). wni tersebut harus melepaskan status kewarganegaraan yang didapatkan dari perkawinan campuran tersebut, barulah kemudian wni dapat mengajukan surat pernyataan keinginan tetap berkewarganegaraan indonesia. kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni.",
+            "kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni. proses klarifikasi dan investigasi penelusuran rekam jejak terhadap calon wni tetap dilakukan secara ketat oleh tim dari direktorat. aplikasi ini hanya untuk pendaftaran saja; nanti kita akan melakukan verifikasi, jelas kepala kantor wilayah. jadi, meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual, dan semua dokumen akan diverifikasi. bagi masyarakat yang membutuhkan pelayanan kewarganegaraan dapat menghubungi perwakilan republik indonesia jika berada di luar negeri, kantor wilayah kementerian hukum dan ham, dan kantor-kantor imigrasi."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "585_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "original_id": 585,
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "picture2_path": [
+                    "585_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 585
+            },
+            {
+                "original_id": 585,
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "picture2_path": [
+                    "585_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "original_id": 585,
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "585_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 585,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "picture2_path": [
+                    "585_picture2.png"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "picture2_path": [
+                    "585_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang memuat postingan media sosial dari Facebook dan artikel berita dari situs web IDTODAY.CO. Postingan Facebook dari pengguna bernama Aji Pangestu, yang diposting pada 4 Juni pukul 5:47 AM, menyertakan kutipan dari artikel berjudul \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\" yang diterbitkan pada 3 Juni 2019. Artikel tersebut memuat informasi mengenai pendaftaran kewarganegaraan Indonesia (WNI) bagi warga negara asing (WNA) yang dapat dilakukan secara online.",
+                "evidence_id": 1,
+                "chunk_id": 6,
+                "original_id": 585
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-06-17\n\n\n<claim>\nKlaim Teks: warga negara china daratan menyerbu indonesia untuk mendaftar menjadi wni secara online.\n\nKonten Klaim: warga negara china daratan menyerbu indonesia untuk mendaftar menjadi wni secara online.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan dua tangkapan layar dari artikel berita yang membandingkan judul asli dengan versi yang dimodifikasi. Narasi yang disajikan mengklaim bahwa warga negara asing (WNA) dapat mendaftar kewarganegaraan Indonesia (WNI) secara online. Teks provokatif yang menonjol dalam klaim tersebut adalah \"Daftar Jadi WNI Cukup Lewat Online, Warga Cina Daratan Serbu Indonesia\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: pada 20 september 2018, sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok sedang mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd., yang merupakan vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. menurut hanif, jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin dari kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: ada kabar gembira bagi warga negara asing (wna) atau anak hasil perkawinan campur yang ingin mendapatkan status warga negara indonesia (wni). pasalnya, direktorat jenderal administrasi hukum umum (ditjen ahu) kementerian hukum dan hak asasi manusia (kemenkumham) telah meluncurkan layanan kewarganegaraan secara online yang efektif dan efisien. direktur jenderal ahu kemenkumham, freddy harris, mengatakan bahwa layanan kewarganegaraan online merupakan program untuk masalah kewarganegaraan yang sudah final. \"kami tinggal melakukan pengembangan saja dan mengupgrade aplikasi yang sudah ada. hal ini akan lebih memudahkan masyarakat yang ingin mendapatkan pelayanan di ditjen ahu,\" tuturnya saat peresmian aplikasi online layanan kewarganegaraan di hotel bidakara, selasa, 23 mei. dia menambahkan bahwa aplikasi layanan kewarganegaraan itu bisa diakses dari mana saja, termasuk di luar negeri. para pemohon hanya perlu membuka laman resmi ahu.go.id.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] passage: kementerian hukum dan hak asasi manusia akan meluncurkan aplikasi pengajuan kewarganegaraan secara online untuk memudahkan siapa pun yang ingin mendapatkan kewarganegaraan indonesia, termasuk di luar negeri. hal ini disampaikan oleh sekretaris direktorat jenderal administrasi hukum umum, rinto hakim, usai temu wicara mengenai dinamika kewarganegaraan berdasarkan undang-undang no. 12 tahun 2006 tentang kewarganegaraan di beijing, cina, kamis malam, 24 november. ia menambahkan, dalam aplikasi online tersebut akan disampaikan pula persyaratan untuk menjadi warga negara indonesia dan ujian online untuk memastikan pemohon memahami indonesia. rinto mengemukakan bahwa proses peluncuran aplikasi kewarganegaraan secara online masih dibahas mendalam bersama kementerian terkait, seperti kementerian dalam negeri, kementerian luar negeri, kementerian keuangan, dan lainnya. \"jika semua sudah oke, kami berencana meluncurkannya pertengahan maret 2017,\" katanya.\n\n=== BUKTI 4 ===\nPotongan Teks Bukti 4:\n[4.1] passage: hasil cek fakta sebuah video yang memperlihatkan seorang warga negara asing (wna) asal tiongkok mengukur tanah di jatimulya, bekasi, menjadi viral beberapa hari yang lalu. video yang telah dibagikan sebanyak 26 ribu kali itu disertai narasi yang menyebutkan bahwa wna tiongkok tersebut datang tiba-tiba dan langsung mengukur tanah di daerah tersebut. menanggapi viralnya video itu, pihak kementerian ketenagakerjaan (kemnaker) memberikan klarifikasi. dilansir dari berbagai sumber, menteri ketenagakerjaan hanif dhakiri menegaskan bahwa wna asal tiongkok itu merupakan tenaga kerja asing (tka) yang berstatus sebagai tenaga ahli dari perusahaan sinohydro co. ltd. sinohydro adalah vendor atau kontraktor pelaksana proyek kereta api cepat jakarta-bandung dan memiliki izin yang legal. jika dilihat dari jabatan mereka, tka tersebut seluruhnya profesional dan sesuai izin kemnaker. dari sisi keberadaan dan jabatan, tidak ada masalah sesuai aturan, kata menaker.\n\n=== BUKTI 5 ===\nPotongan Teks Bukti 5:\n[5.6] kemudahan fasilitas ini bukan berarti pemerintah menjadi terlalu mudah menerima siapapun yang mengajukan permohonan menjadi wni. proses klarifikasi dan investigasi penelusuran rekam jejak terhadap calon wni tetap dilakukan secara ketat oleh tim dari direktorat. aplikasi ini hanya untuk pendaftaran saja; nanti kita akan melakukan verifikasi, jelas kepala kantor wilayah. jadi, meskipun menggunakan sistem online, syarat yang harus disertakan oleh pemohon sama dengan ketika mengajukan secara manual, dan semua dokumen akan diverifikasi. bagi masyarakat yang membutuhkan pelayanan kewarganegaraan dapat menghubungi perwakilan republik indonesia jika berada di luar negeri, kantor wilayah kementerian hukum dan ham, dan kantor-kantor imigrasi.\n</evidence>\n\n"
+}

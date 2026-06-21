@@ -1,0 +1,155 @@
+{
+    "id": 740,
+    "date": "2019-03-07",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: polri menepis tudingan di media sosial mengenai keberadaan pasukan buzzer polisi yang mendukung jokowi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh pengguna \"Opposite6890\" yang mengklaim bahwa hasil pemindaian aplikasi \"Sambhar\" menunjukkan alamat IP milik kepolisian. Narasi dalam unggahan tersebut menyimpulkan bahwa wasit ikut bermain berdasarkan temuan bahwa setiap buzzer harus menginstal aplikasi tersebut. Unggahan ini menyertakan gambar video dengan teks overlay provokatif berwarna kuning yang berbunyi \"KAMI MENGAMATI ALUMNI SAMBHAR\".\n",
+    "explanation": "Bukti yang disediakan secara langsung mengonfirmasi bahwa Polri (melalui Brigjen Dedi Prasetyo) menepis tuduhan di media sosial mengenai keberadaan pasukan buzzer polisi yang mendukung Jokowi, yang sesuai dengan klaim yang diajukan.",
+    "retrieved_original_ids": [
+        740
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 740,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/740_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: polri menepis tudingan di media sosial yang menyebut polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer berjumlah 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 740,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/740_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: polri menepis tudingan di media sosial yang menyebutkan bahwa polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes polri. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi oleh detikcom di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi. akun twitter @opposite6890 juga mengunggah beberapa video dengan narasi yang sama, menyebutkan bahwa polisi membentuk tim buzzer 100 orang per polres di seluruh indonesia. akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri. aplikasi itu disebut wajib diinstal oleh para buzzer polri di perangkat android masing-masing setelah whistleblower mengungkap bahwa kepolisian mengadakan pelatihan buzzer, di mana setiap buzzer harus menginstal aplikasi sambhar. hasil scan menunjukkan bahwa ip 120.29.226.193 ternyata dimiliki polri, sehingga dapat ditarik kesimpulan bahwa ada keterlibatan pihak kepolisian dalam isu ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 740,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/740_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 7 maret 2019, aribowo sasmito melaporkan bahwa dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. pada selasa, 5 maret 2019, pukul 18.29 wib, polri menepis tudingan di media sosial mengenai pasukan buzzer polisi yang mendukung joko widodo (jokowi) dalam pemilu 2019. polri akan menyelidiki penyebar informasi itu. tudingan tersebut diunggah oleh akun twitter @opposite6890 yang mengunggah video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia yang terorganisir dari polres hingga mabes. akun itu menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi disebut tidak netral karena mendukung calon presiden petahana."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f612c30e-df5d-4f71-bd28-46c1ed0e4e27",
+            "ca40d503-5844-4148-b8fc-b6b04c6e2c22",
+            "30ecf374-7263-456d-ad77-d4deece7acdc",
+            "aae31a75-67b5-4f3d-95a4-53ea74797480",
+            "5287354b-3f40-458c-b0a0-69834ed40209",
+            "7cb32dde-743c-43ca-9439-2ec3a2880652",
+            "de080cfb-55aa-47cc-981b-2636d2b1a49f"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: polri menepis tudingan di media sosial yang menyebutkan bahwa polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes polri. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar.",
+            "menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi oleh detikcom di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi. akun twitter @opposite6890 juga mengunggah beberapa video dengan narasi yang sama, menyebutkan bahwa polisi membentuk tim buzzer 100 orang per polres di seluruh indonesia. akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri.",
+            "akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri. aplikasi itu disebut wajib diinstal oleh para buzzer polri di perangkat android masing-masing setelah whistleblower mengungkap bahwa kepolisian mengadakan pelatihan buzzer, di mana setiap buzzer harus menginstal aplikasi sambhar. hasil scan menunjukkan bahwa ip 120.29.226.193 ternyata dimiliki polri, sehingga dapat ditarik kesimpulan bahwa ada keterlibatan pihak kepolisian dalam isu ini.",
+            "passage: polri menepis tudingan di media sosial yang menyebut polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer berjumlah 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar.",
+            "menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi.",
+            "passage: pada 7 maret 2019, aribowo sasmito melaporkan bahwa dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. pada selasa, 5 maret 2019, pukul 18.29 wib, polri menepis tudingan di media sosial mengenai pasukan buzzer polisi yang mendukung joko widodo (jokowi) dalam pemilu 2019. polri akan menyelidiki penyebar informasi itu. tudingan tersebut diunggah oleh akun twitter @opposite6890 yang mengunggah video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia yang terorganisir dari polres hingga mabes. akun itu menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi disebut tidak netral karena mendukung calon presiden petahana.",
+            "akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi disebut tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, pada selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi. beberapa akun yang menyebarkan informasi tersebut antara lain @opposite6890 di twitter dan channel meuligoe di youtube."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "chunk_id": 1,
+                "original_id": 740,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 740,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 740,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "original_id": 740
+            },
+            {
+                "original_id": 740,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.",
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "original_id": 740,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "740_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 740,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-03-07\n\n\n<claim>\nKlaim Teks: polri menepis tudingan di media sosial mengenai keberadaan pasukan buzzer polisi yang mendukung jokowi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh pengguna \"Opposite6890\" yang mengklaim bahwa hasil pemindaian aplikasi \"Sambhar\" menunjukkan alamat IP milik kepolisian. Narasi dalam unggahan tersebut menyimpulkan bahwa wasit ikut bermain berdasarkan temuan bahwa setiap buzzer harus menginstal aplikasi tersebut. Unggahan ini menyertakan gambar video dengan teks overlay provokatif berwarna kuning yang berbunyi \"KAMI MENGAMATI ALUMNI SAMBHAR\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.\nPotongan Teks Bukti 1:\n[1.1] passage: polri menepis tudingan di media sosial yang menyebut polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer berjumlah 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.\nPotongan Teks Bukti 2:\n[2.1] passage: polri menepis tudingan di media sosial yang menyebutkan bahwa polri memiliki pasukan buzzer yang mendukung joko widodo (jokowi) di pemilu 2019. polri akan menyelidiki penyebar informasi tersebut. tudingan itu diunggah oleh akun twitter @opposite6890 yang memposting video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia, yang terorganisir dari polres hingga mabes polri. akun tersebut menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi dianggap tidak netral karena mendukung calon presiden petahana. menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar.\n[2.2] menanggapi hal itu, karo penmas divisi humas polri brigjen dedi prasetyo menyatakan bahwa apa yang diposting oleh @opposite6890 tidak benar. \"tidak benar,\" tegas dedi saat dimintai konfirmasi oleh detikcom di mabes polri, jalan trunojoyo, kebayoran baru, jakarta selatan, selasa, 5 maret 2019. dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. \"saya akan mengkomunikasikan ini dengan dir siber bareskrim brigjen albertus rachmad wibowo. nanti direktorat siber akan menyelidikinya,\" tutur dedi. akun twitter @opposite6890 juga mengunggah beberapa video dengan narasi yang sama, menyebutkan bahwa polisi membentuk tim buzzer 100 orang per polres di seluruh indonesia. akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri.\n[2.3] akun tersebut juga menganalisis sebuah aplikasi bernama sambhar yang menggunakan alamat ip milik polri. aplikasi itu disebut wajib diinstal oleh para buzzer polri di perangkat android masing-masing setelah whistleblower mengungkap bahwa kepolisian mengadakan pelatihan buzzer, di mana setiap buzzer harus menginstal aplikasi sambhar. hasil scan menunjukkan bahwa ip 120.29.226.193 ternyata dimiliki polri, sehingga dapat ditarik kesimpulan bahwa ada keterlibatan pihak kepolisian dalam isu ini.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Selasa, 05 Maret 2019, pukul 18:29 WIB. Artikel tersebut berjudul \"Polri Tepis Tuduhan di Medsos soal Pasukan Buzzer Polisi Dukung Jokowi\" dan ditulis oleh Audrey Santoso. Foto yang disertakan menampilkan Brigjen Dedi Prasetyo, yang diidentifikasi sebagai Karo Penmas Divisi Humas Polri, sedang memberikan keterangan pers.\nPotongan Teks Bukti 3:\n[3.1] passage: pada 7 maret 2019, aribowo sasmito melaporkan bahwa dedi menuturkan pihaknya akan menyelidiki penyebar informasi tersebut dan akan berkoordinasi dengan direktorat siber bareskrim polri. pada selasa, 5 maret 2019, pukul 18.29 wib, polri menepis tudingan di media sosial mengenai pasukan buzzer polisi yang mendukung joko widodo (jokowi) dalam pemilu 2019. polri akan menyelidiki penyebar informasi itu. tudingan tersebut diunggah oleh akun twitter @opposite6890 yang mengunggah video dengan narasi bahwa polisi membentuk tim buzzer sebanyak 100 orang per polres di seluruh indonesia yang terorganisir dari polres hingga mabes. akun itu menyebut ada akun induk buzzer polisi bernama alumni sambhar yang beralamat di mabes polri. akun instagram @alumnishambar juga disebut hanya mengikuti satu akun, yaitu akun instagram milik presiden joko widodo, sehingga polisi disebut tidak netral karena mendukung calon presiden petahana.\n</evidence>\n\n"
+}

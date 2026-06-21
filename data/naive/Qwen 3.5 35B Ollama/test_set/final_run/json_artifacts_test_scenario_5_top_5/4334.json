@@ -1,0 +1,133 @@
+{
+    "id": 4334,
+    "date": "2023-01-09",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: anies baswedan berselingkuh dengan dhena devanka.\n\nKonten Klaim: anies kadrun ternyata berselingkuh dengan dhena devanka dan sudah menikah siri di singapura.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berbicara dengan gestur tangan terbuka, seolah-olah sedang menjelaskan atau membela sesuatu, sementara di sampingnya terdapat gambar seorang wanita yang tampak seperti foto digital atau hasil editan. Terdapat teks watermark besar berwarna kuning yang menyatakan \"SCREENSHOT\" dan logo TikTok dengan nama pengguna \"@cindymarjone\". Di pojok kanan atas, terdapat stiker bulat bertuliskan \"HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa konten ini dikaitkan dengan klaim palsu atau hoaks.\n",
+    "explanation": "Klaim bahwa Anies Baswedan berselingkuh dan menikah siri dengan Dhena Devanka telah dibantah oleh berbagai sumber verifikasi fakta yang menyatakan tidak ada bukti, tidak ada media terpercaya yang melaporkan hal tersebut, serta keduanya tidak pernah terlihat bersama.",
+    "retrieved_original_ids": [
+        4184,
+        1862,
+        4334
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4334,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4334_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: viva bandung melaporkan kabar kurang sedap yang menyerang mantan gubernur dki jakarta, anies baswedan. belum lama ini, anies disebut menjalin hubungan perselingkuhan dengan selebgram dhena devanka. kabar tersebut diunggah oleh sebuah akun tiktok yang menampilkan narasi bahwa anies, yang dianggap sebagai \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. dalam video tersebut, terlihat gambar calon presiden dari koalisi perubahan itu diedit berdampingan dengan dhena devanka. video yang diunggah pada 31 desember 2022 itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. namun, setelah ditelusuri lebih lanjut oleh tim viva bandung melalui pencarian google, tidak ada media mainstream yang menyebutkan anies baswedan berselingkuh dan telah menikah siri seperti yang disebut dalam video tersebut. selain itu, keduanya tidak pernah terlihat bersama."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1862,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1862_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"The Dallas Morning News\" di bawah kategori \"Arts & Entertainment\". Judul artikel yang terlihat adalah \"Awkward: Texas mayor forgets to turn off his mic during bathroom break\". Di bawah judul, terdapat gambar tanda \"RESTROOMS\" dengan teks \"SCREENSHOT BY\" dan logo \"TURN 2021 HOAX\" yang ditumpuk di atasnya.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 21 maret 2020, muhammad khairil. video yang tersebar melalui whatsapp merupakan video lama dari tahun 2015. sosok dalam video tersebut bukan donald trump, melainkan wali kota texas, dale ross. konten ini termasuk dalam kategori konteks yang salah (false context), yaitu konten yang menyajikan narasi yang keliru. narasi yang beredar melalui whatsapp menyebutkan bahwa donald trump meninggalkan ruang rapat untuk buang hajat ke toilet, tetapi mikrofon yang dipakai lupa dimatikan sehingga suara kentutnya terdengar di speaker ruangan rapat. penjelasan tersebut merujuk pada video seseorang yang tengah memimpin rapat lalu meninggalkan ruangan untuk ke toilet tanpa mematikan mikrofonnya. melalui hasil penelusuran, diketahui bahwa sosok dalam video yang lupa mematikan mikrofon bukanlah donald trump, melainkan wali kota texas, dale ross. kejadian dalam video itu bukanlah baru terjadi saat ini; kejadian tersebut berlangsung pada tahun 2015."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 4334,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4334_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: sebuah akun tiktok mengunggah video yang mengklaim bahwa anies baswedan menjalin hubungan perselingkuhan dengan dhena devanka, mantan istri aktor jonathan frizzy. dalam video tersebut dinyatakan bahwa anies, yang disebut \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. video itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. video tersebut diunggah pada 31 desember 2022. dilansir dari cekfakta.com, menurut suara.com, tidak ada sumber berita terpercaya yang menyebutkan pernikahan siri antara anies dan dhena seperti yang diklaim dalam video. selain itu, keduanya tidak pernah terlihat bersama. hubungan anies baswedan dengan istrinya, fery farhati, juga terlihat baik-baik saja, sebagaimana dibuktikan dengan unggahan video di akun instagram anies dan istrinya yang merayakan momen libur natal dan tahun baru. unggahan tersebut dibagikan keduanya pada 6 januari 2023."
+                },
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "unggahan tersebut dibagikan keduanya pada 6 januari 2023. video yang mengklaim anies baswedan dan dhena devanka berselingkuh dan menikah siri adalah konten yang menyesatkan. faktanya, keduanya tidak pernah terlihat bersama dan rumah tangga anies dikabarkan baik-baik saja."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 4184,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4184_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar perbandingan dua platform media sosial: Facebook Watch dan YouTube. Di sebelah kiri, sebuah unggahan dari akun Facebook \"Pecinta Tuhan\" berjudul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\" dengan tanggal 20 Januari 12:00. Di sebelah kanan, video dari saluran YouTube \"BeritaSatu\" berjudul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 Nov 2016 dengan 4.597 views.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b088f206-3024-4284-8c70-b58ff1256041",
+            "ffd1d4f4-3a2e-48f5-91cf-f8e7a297f9bd",
+            "05914802-c2bf-4735-8446-7a7c6b3b46af",
+            "40cd7eb7-1b17-4973-9aae-bae5a1ed38a0"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: sebuah akun tiktok mengunggah video yang mengklaim bahwa anies baswedan menjalin hubungan perselingkuhan dengan dhena devanka, mantan istri aktor jonathan frizzy. dalam video tersebut dinyatakan bahwa anies, yang disebut \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. video itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. video tersebut diunggah pada 31 desember 2022. dilansir dari cekfakta.com, menurut suara.com, tidak ada sumber berita terpercaya yang menyebutkan pernikahan siri antara anies dan dhena seperti yang diklaim dalam video. selain itu, keduanya tidak pernah terlihat bersama. hubungan anies baswedan dengan istrinya, fery farhati, juga terlihat baik-baik saja, sebagaimana dibuktikan dengan unggahan video di akun instagram anies dan istrinya yang merayakan momen libur natal dan tahun baru. unggahan tersebut dibagikan keduanya pada 6 januari 2023.",
+            "unggahan tersebut dibagikan keduanya pada 6 januari 2023. video yang mengklaim anies baswedan dan dhena devanka berselingkuh dan menikah siri adalah konten yang menyesatkan. faktanya, keduanya tidak pernah terlihat bersama dan rumah tangga anies dikabarkan baik-baik saja.",
+            "passage: viva bandung melaporkan kabar kurang sedap yang menyerang mantan gubernur dki jakarta, anies baswedan. belum lama ini, anies disebut menjalin hubungan perselingkuhan dengan selebgram dhena devanka. kabar tersebut diunggah oleh sebuah akun tiktok yang menampilkan narasi bahwa anies, yang dianggap sebagai \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. dalam video tersebut, terlihat gambar calon presiden dari koalisi perubahan itu diedit berdampingan dengan dhena devanka. video yang diunggah pada 31 desember 2022 itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. namun, setelah ditelusuri lebih lanjut oleh tim viva bandung melalui pencarian google, tidak ada media mainstream yang menyebutkan anies baswedan berselingkuh dan telah menikah siri seperti yang disebut dalam video tersebut. selain itu, keduanya tidak pernah terlihat bersama.",
+            "selain itu, keduanya tidak pernah terlihat bersama. faktanya, hubungan anies baswedan dengan sang istri, fery farhati, kini terlihat baik-baik saja. terbaru, anies dalam akun youtube-nya malah mengunggah momen romantis bersama fery sambil membagikan resep membuat rendang pada sabtu, 25 maret 2023."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 4334,
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "4334_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\"."
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "4334_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4334,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\"."
+            },
+            {
+                "original_id": 4334,
+                "picture2_path": [
+                    "4334_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".",
+                "chunk_id": 1,
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".",
+                "picture2_path": [
+                    "4334_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 4334,
+                "evidence_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2023-01-09\n\n\n<claim>\nKlaim Teks: anies baswedan berselingkuh dengan dhena devanka.\n\nKonten Klaim: anies kadrun ternyata berselingkuh dengan dhena devanka dan sudah menikah siri di singapura.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pria yang sedang berbicara dengan gestur tangan terbuka, seolah-olah sedang menjelaskan atau membela sesuatu, sementara di sampingnya terdapat gambar seorang wanita yang tampak seperti foto digital atau hasil editan. Terdapat teks watermark besar berwarna kuning yang menyatakan \"SCREENSHOT\" dan logo TikTok dengan nama pengguna \"@cindymarjone\". Di pojok kanan atas, terdapat stiker bulat bertuliskan \"HOAX\" dan \"MAFINDO\", yang mengindikasikan bahwa konten ini dikaitkan dengan klaim palsu atau hoaks.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".\nPotongan Teks Bukti 1:\n[1.1] passage: viva bandung melaporkan kabar kurang sedap yang menyerang mantan gubernur dki jakarta, anies baswedan. belum lama ini, anies disebut menjalin hubungan perselingkuhan dengan selebgram dhena devanka. kabar tersebut diunggah oleh sebuah akun tiktok yang menampilkan narasi bahwa anies, yang dianggap sebagai \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. dalam video tersebut, terlihat gambar calon presiden dari koalisi perubahan itu diedit berdampingan dengan dhena devanka. video yang diunggah pada 31 desember 2022 itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. namun, setelah ditelusuri lebih lanjut oleh tim viva bandung melalui pencarian google, tidak ada media mainstream yang menyebutkan anies baswedan berselingkuh dan telah menikah siri seperti yang disebut dalam video tersebut. selain itu, keduanya tidak pernah terlihat bersama.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"The Dallas Morning News\" di bawah kategori \"Arts & Entertainment\". Judul artikel yang terlihat adalah \"Awkward: Texas mayor forgets to turn off his mic during bathroom break\". Di bawah judul, terdapat gambar tanda \"RESTROOMS\" dengan teks \"SCREENSHOT BY\" dan logo \"TURN 2021 HOAX\" yang ditumpuk di atasnya.\nPotongan Teks Bukti 2:\n[2.1] passage: 21 maret 2020, muhammad khairil. video yang tersebar melalui whatsapp merupakan video lama dari tahun 2015. sosok dalam video tersebut bukan donald trump, melainkan wali kota texas, dale ross. konten ini termasuk dalam kategori konteks yang salah (false context), yaitu konten yang menyajikan narasi yang keliru. narasi yang beredar melalui whatsapp menyebutkan bahwa donald trump meninggalkan ruang rapat untuk buang hajat ke toilet, tetapi mikrofon yang dipakai lupa dimatikan sehingga suara kentutnya terdengar di speaker ruangan rapat. penjelasan tersebut merujuk pada video seseorang yang tengah memimpin rapat lalu meninggalkan ruangan untuk ke toilet tanpa mematikan mikrofonnya. melalui hasil penelusuran, diketahui bahwa sosok dalam video yang lupa mematikan mikrofon bukanlah donald trump, melainkan wali kota texas, dale ross. kejadian dalam video itu bukanlah baru terjadi saat ini; kejadian tersebut berlangsung pada tahun 2015.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"mamagini\" di bawah kategori \"POLITAINMENT\". Artikel tersebut, yang ditulis oleh Bella pada Rabu, 04 Januari 2023 pukul 11:24 WIB, memuat judul \"CEK FAKTA: Anies Baswedan Menikah Siri dengan Dhena Devanka di Singapura?\". Gambar utama dalam artikel menampilkan foto Anies Baswedan dan Dhena Devanka dengan teks latar belakang \"BASWEDAN SELINGKUH ?!?!\".\nPotongan Teks Bukti 3:\n[3.1] passage: sebuah akun tiktok mengunggah video yang mengklaim bahwa anies baswedan menjalin hubungan perselingkuhan dengan dhena devanka, mantan istri aktor jonathan frizzy. dalam video tersebut dinyatakan bahwa anies, yang disebut \"kadrun\", ternyata berselingkuh dengan dhena devanka dan telah menikah siri di singapura. video itu menyebutkan bahwa keduanya telah melangsungkan pernikahan siri di singapura pada tahun 2021. video tersebut diunggah pada 31 desember 2022. dilansir dari cekfakta.com, menurut suara.com, tidak ada sumber berita terpercaya yang menyebutkan pernikahan siri antara anies dan dhena seperti yang diklaim dalam video. selain itu, keduanya tidak pernah terlihat bersama. hubungan anies baswedan dengan istrinya, fery farhati, juga terlihat baik-baik saja, sebagaimana dibuktikan dengan unggahan video di akun instagram anies dan istrinya yang merayakan momen libur natal dan tahun baru. unggahan tersebut dibagikan keduanya pada 6 januari 2023.\n[3.2] unggahan tersebut dibagikan keduanya pada 6 januari 2023. video yang mengklaim anies baswedan dan dhena devanka berselingkuh dan menikah siri adalah konten yang menyesatkan. faktanya, keduanya tidak pernah terlihat bersama dan rumah tangga anies dikabarkan baik-baik saja.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar perbandingan dua platform media sosial: Facebook Watch dan YouTube. Di sebelah kiri, sebuah unggahan dari akun Facebook \"Pecinta Tuhan\" berjudul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\" dengan tanggal 20 Januari 12:00. Di sebelah kanan, video dari saluran YouTube \"BeritaSatu\" berjudul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 Nov 2016 dengan 4.597 views.\nPotongan Teks Bukti 4:\n[4.1] passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com.\n</evidence>\n\n"
+}

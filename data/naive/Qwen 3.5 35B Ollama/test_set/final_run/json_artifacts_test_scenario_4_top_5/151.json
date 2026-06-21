@@ -1,0 +1,179 @@
+{
+    "id": 151,
+    "date": "2018-08-06",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: pemelintiran konteks pidato prabowo tentang perampokan terhadap tetangga yang sedang kesusahan.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar halaman pencarian Facebook yang berisi beberapa postingan terkait Prabowo Subianto. Narasi utama yang disajikan dalam postingan tersebut adalah klaim bahwa Prabowo pernah mengatakan \"Rampoklah rumah tetangga mu yang sedang terbakar\" dan \"Rampok lah tetangga mu yg sedang kesusahan\". Teks-teks ini ditampilkan sebagai kutipan langsung dari pidato atau pernyataan Prabowo, yang kemudian dikaitkan dengan strategi politik atau ajakan untuk siap-siap tahun 2019.\n",
+    "explanation": "Bukti secara jelas mengonfirmasi bahwa pidato Prabowo Subianto dikutip dalam konteks strategi militer 'loot a burning house' (menjarah rumah yang terbakar) yang diterjemahkan sebagai 'rampoklah tetangga yang sedang kesusahan', sehingga klaim bahwa konteks pidato tersebut dipelintir untuk menyiratkan ajakan perampokan adalah fakta yang didukung oleh bukti.",
+    "retrieved_original_ids": [
+        28,
+        830,
+        151
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 28,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/28_picture2.png",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar berdampingan dari halaman Wikipedia dalam bahasa Inggris dan terjemahan Google-nya ke dalam bahasa Indonesia, yang berjudul \"Tiga puluh Enam Stratagems\". Halaman tersebut memuat daftar strategi militer, termasuk poin yang disorot berwarna biru yang berbunyi \"Menjarah rumah yang terbakar\" dan \"Buat suara di timur, lalu serang di barat\". Tampilan antarmuka menunjukkan bahwa halaman ini diterjemahkan secara otomatis, dengan teks asli dalam bahasa Mandarin dan Inggris tetap terlihat di bawah terjemahan.",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. \"strategi kelima bunyinya, loot a burning house, rampoklah rumah yang sedang terbakar. arti dari strategi ini, penjelasan aslinya adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya,\" tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: lebih cepat paham, rangkuman informasi berbasis ai. video prabowo subianto kembali menjadi sorotan menjelang pilpres 9 juli mendatang. kali ini, video pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru, muncul di youtube dengan durasi 2 menit 17 detik. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini diunggah oleh abdul haris dengan judul \"cara menjarah santun ala prabowo\". video tersebut heboh lantaran mantan danjen kopassus itu mengungkap sebuah strategi \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak, ibu, kita kalau mengajarkan anak belajar yang baik, jadi orang yang baik. kalau besar, jadi orang baik, membantu orang, membantu tetangga. kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 830,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/830_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar dari dua jendela browser yang berdampingan, di mana jendela kiri menampilkan halaman Wikipedia berjudul \"Thirty-Six Stratagems\" dan jendela kanan menampilkan hasil terjemahan halaman tersebut menggunakan Google Translate. Jendela kiri menyorot bagian teks berjudul \"Loot a burning house\" dan \"Make a sound in the east, then strike in the west,\" sementara jendela kanan menampilkan terjemahan bahasa Indonesia dari bagian yang sama, termasuk judul \"Menjarah rumah yang terbakar\" dan \"Buat suara di timur, lalu serang di barat.\" Teks dalam gambar mencakup istilah-istilah seperti \"Chèn huǒ dǎ jié\" dan \"Shēng dōng jī xī\" serta penjelasan strategi militer dalam bahasa Inggris dan Indonesia.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: lebih cepat paham rangkuman informasi berbasis ai, sebuah video tentang calon presiden prabowo subianto kembali menjadi sorotan menjelang pemilihan presiden pada 9 juli mendatang. kali ini, video tersebut menampilkan pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini muncul di youtube dengan durasi 2 menit 17 detik. video itu diunggah oleh abdul haris dan diberi judul \"cara menjarah santun ala prabowo\". video tersebut menjadi heboh karena mantan danjen kopassus itu mengungkap sebuah strategi yang disebut \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak dan ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan berwarna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, nanti kalau insya allah saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 151,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/151_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "\"bapak ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f986bfb9-1f0b-4bf7-80d3-e312ee8e716a",
+            "88c6df6a-57e8-46cc-9675-62bdec36c8db",
+            "3f5a98a2-1d29-4614-b73f-443ebf0d2a7e",
+            "f206afed-91c7-4ea0-8cd0-0f44510d11cd",
+            "9258abb5-08da-4066-a48e-715f4771fad9",
+            "c15428f9-5608-4079-be7c-d3d4a4dec0ee",
+            "420cb162-9bdf-4c06-829a-48a518186a5e",
+            "5ab595f1-2aa8-4e17-8cd2-b557b09a76ae",
+            "c3299bc5-2958-4fc5-b36a-40da4763120b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tiga puluh enam stratagems adalah esai tiongkok yang menggambarkan serangkaian strategi yang digunakan dalam politik, perang, dan interaksi sipil. fokusnya adalah pada penggunaan kecerdikan dan penipuan di medan perang serta di pengadilan. karya ini sering dibandingkan dengan karya sun tzu, \"the art of war,\" dan karya zhang yingyu, \"the book of swindles,\" yang berasal dari dinasti ming akhir, karena berbagi beberapa kesamaan tema. asal usul nama koleksi ini berasal dari volume biografi ketujuh dari \"book of qi\" yang berjudul \"biography of wang jingze.\" wang adalah seorang jenderal yang melayani dinasti qi selatan ketika kaisar ming berkuasa dan mengeksekusi banyak anggota istana karena takut akan ancaman. wang merasa akan menjadi target berikutnya dan memberontak ketika ia mendengar bahwa xiao baojuan, putra dan pangeran mahkota kaisar ming, melarikan diri setelah mendengar tentang pemberontakan.",
+            "wang merasa akan menjadi target berikutnya dan memberontak ketika ia mendengar bahwa xiao baojuan, putra dan pangeran mahkota kaisar ming, melarikan diri setelah mendengar tentang pemberontakan. ia berkomentar bahwa dari tiga puluh enam stratagems, \"lord tan mundur\" adalah yang terbaik. struktur dan konten tiga puluh enam stratagems dibagi menjadi enam bab, masing-masing memuat enam stratagem. teks aslinya ditulis dengan gaya singkat yang umum dalam sastra tiongkok klasik. setiap pepatah disertai komentar singkat yang menjelaskan bagaimana pepatah tersebut diterapkan dalam taktik militer. **bab 1: strategi menang** 1. menipu langit untuk menyeberangi laut: menyembunyikan tujuan asli dari pihak yang berwenang. 2. menyerang sesuatu yang dianggap penting oleh musuh ketika musuh terlalu kuat. 3. seranglah yang mereka hargai menggunakan kekuatan orang lain. 4. serang menggunakan kekuatan pihak ketiga. 5. menunggu saat yang tepat: memilih waktu dan tempat pertempuran dengan cermat. 6.",
+            "3. seranglah yang mereka hargai menggunakan kekuatan orang lain. 4. serang menggunakan kekuatan pihak ketiga. 5. menunggu saat yang tepat: memilih waktu dan tempat pertempuran dengan cermat. 6. mengambil keuntungan dari situasi yang kacau: menyerang saat musuh dalam keadaan lemah menggunakan umpan. **bab 2: strategi menghadapi musuh** 1. menciptakan sesuatu dari ketiadaan: menggunakan kebohongan untuk menyamarkan niat. 2. memperbaiki jalur yang terlihat: sembunyi di balik pendekatan yang jelas. 3. menunggu musuh bertarung di antara mereka sendiri. 4. masuk saat mereka lemah: mendapatkan kepercayaan dengan menyamar. 5. menarik simpati dari musuh: mengorbankan tujuan jangka pendek untuk tujuan jangka panjang. 6. memanfaatkan peluang kecil: fleksibilitas dalam meraih keuntungan. **bab 3: strategi serangan** 1. mengguncang rumput untuk menakut-nakuti ular: melakukan tindakan yang mencolok untuk mengecoh musuh. 2.",
+            "**bab 3: strategi serangan** 1. mengguncang rumput untuk menakut-nakuti ular: melakukan tindakan yang mencolok untuk mengecoh musuh. 2. menghidupkan kembali teknologi yang terlupakan: mengadaptasi metode lama untuk digunakan kembali. 3. menjauhkan musuh dari kekuatan mereka: memisahkan musuh dari keunggulan posisi mereka. 4. membiarkan musuh merasa berpeluang: memudarkan harapan untuk melemahkan semangat tempur mereka. 5. merebut pemimpin musuh: menyerang jenderal musuh untuk melemahkan pasukannya. **bab 4: strategi perang campuran** 1. menguras sumber daya musuh: mengganggu fondasi mereka. 2. menggunakan kebingungan untuk keuntungan: memanfaatkan keadaan kacau untuk keuntungan. 3. menyamar: menghilangkan ciri khas diri untuk tak terlihat. 4. membatasi jalur pelarian musuh: merencanakan dengan cermat. 5. berkawan dengan negara jauh: membangun aliansi strategis jauh dari medan perang. **bab 5: strategi gabungan** 1. mengganggu formasi musuh: merusak metode pertempuran mereka. 2.",
+            "5. berkawan dengan negara jauh: membangun aliansi strategis jauh dari medan perang. **bab 5: strategi gabungan** 1. mengganggu formasi musuh: merusak metode pertempuran mereka. 2. menggunakan analogi untuk mengontrol: mendisiplinkan musuh tanpa menyebut nama. 3. menyembunyikan niat: membingungkan musuh tentang kemampuan kita. 4. menipiskan jalur pelarian musuh: memerangkap mereka. 5. mengambil alih peran kepemimpinan: menginfiltrasi untuk mempengaruhi dari dalam. **bab 6: strategi kalah** 1. perangkap kecantikan: menggunakan daya tarik untuk memecah fokus musuh. 2. strategi benteng kosong: berpurapura tenang di saat bahaya. 3. menggunakan mata-mata untuk menciptakan kekacauan. 4. mengalami disintegrasi dari dalam: menyakiti diri sendiri untuk mendapatkan kepercayaan. 5. menenangkan musuh agar tidak curiga. rangkaian strategi ini menggunakan beberapa strategi secara bersamaan. jika semua gagal, mundurlah sebagai pilihan terbaik dalam situasi terdesak.",
+            "5. menenangkan musuh agar tidak curiga. rangkaian strategi ini menggunakan beberapa strategi secara bersamaan. jika semua gagal, mundurlah sebagai pilihan terbaik dalam situasi terdesak. tiga puluh enam stratagems dianggap sebagai kumpulan kebijaksanaan dan taktik yang relevan dalam berbagai aspek kehidupan, terutama dalam konteks persaingan dan strategi.",
+            "passage: lebih cepat paham rangkuman informasi berbasis ai, sebuah video tentang calon presiden prabowo subianto kembali menjadi perbincangan menjelang pemilihan presiden pada 9 juli mendatang. kali ini, video tersebut menampilkan pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini muncul di youtube dengan durasi 2 menit 17 detik. video itu diunggah oleh abdul haris dan diberi judul \"cara menjarah santun ala prabowo\". video tersebut menjadi heboh karena mantan danjen kopassus itu mengungkap sebuah strategi yang disebut \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu.",
+            "\"bapak ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004.",
+            "di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, insya allah, jika saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan. meski demikian, sejumlah pihak menyesalkan video ini karena tidak disampaikan secara utuh, sehingga dikhawatirkan lepas dari konteks yang disampaikan prabowo. video tersebut hanya menggambarkan prabowo mengungkap strategi kelima tanpa ada strategi sebelumnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".",
+                "original_id": 151,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".",
+                "original_id": 151
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "original_id": 151,
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\"."
+            },
+            {
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".",
+                "original_id": 151,
+                "evidence_id": 1,
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "chunk_id": 5,
+                "evidence_id": 1,
+                "original_id": 151,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\"."
+            },
+            {
+                "original_id": 151,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".",
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 6
+            },
+            {
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 2,
+                "original_id": 151,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\"."
+            },
+            {
+                "original_id": 151,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\"."
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "151_picture2.png"
+                ],
+                "original_id": 151,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-06\n\n\n<claim>\nKlaim Teks: pemelintiran konteks pidato prabowo tentang perampokan terhadap tetangga yang sedang kesusahan.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar halaman pencarian Facebook yang berisi beberapa postingan terkait Prabowo Subianto. Narasi utama yang disajikan dalam postingan tersebut adalah klaim bahwa Prabowo pernah mengatakan \"Rampoklah rumah tetangga mu yang sedang terbakar\" dan \"Rampok lah tetangga mu yg sedang kesusahan\". Teks-teks ini ditampilkan sebagai kutipan langsung dari pidato atau pernyataan Prabowo, yang kemudian dikaitkan dengan strategi politik atau ajakan untuk siap-siap tahun 2019.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar berdampingan dari halaman Wikipedia dalam bahasa Inggris dan terjemahan Google-nya ke dalam bahasa Indonesia, yang berjudul \"Tiga puluh Enam Stratagems\". Halaman tersebut memuat daftar strategi militer, termasuk poin yang disorot berwarna biru yang berbunyi \"Menjarah rumah yang terbakar\" dan \"Buat suara di timur, lalu serang di barat\". Tampilan antarmuka menunjukkan bahwa halaman ini diterjemahkan secara otomatis, dengan teks asli dalam bahasa Mandarin dan Inggris tetap terlihat di bawah terjemahan.\nPotongan Teks Bukti 1:\n[1.2] kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. \"strategi kelima bunyinya, loot a burning house, rampoklah rumah yang sedang terbakar. arti dari strategi ini, penjelasan aslinya adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya,\" tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004.\n[1.1] passage: lebih cepat paham, rangkuman informasi berbasis ai. video prabowo subianto kembali menjadi sorotan menjelang pilpres 9 juli mendatang. kali ini, video pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru, muncul di youtube dengan durasi 2 menit 17 detik. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini diunggah oleh abdul haris dengan judul \"cara menjarah santun ala prabowo\". video tersebut heboh lantaran mantan danjen kopassus itu mengungkap sebuah strategi \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak, ibu, kita kalau mengajarkan anak belajar yang baik, jadi orang yang baik. kalau besar, jadi orang baik, membantu orang, membantu tetangga. kalau strategi tidak begitu, kalau perlu kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan tangkapan layar dari dua jendela browser yang berdampingan, di mana jendela kiri menampilkan halaman Wikipedia berjudul \"Thirty-Six Stratagems\" dan jendela kanan menampilkan hasil terjemahan halaman tersebut menggunakan Google Translate. Jendela kiri menyorot bagian teks berjudul \"Loot a burning house\" dan \"Make a sound in the east, then strike in the west,\" sementara jendela kanan menampilkan terjemahan bahasa Indonesia dari bagian yang sama, termasuk judul \"Menjarah rumah yang terbakar\" dan \"Buat suara di timur, lalu serang di barat.\" Teks dalam gambar mencakup istilah-istilah seperti \"Chèn huǒ dǎ jié\" dan \"Shēng dōng jī xī\" serta penjelasan strategi militer dalam bahasa Inggris dan Indonesia.\nPotongan Teks Bukti 2:\n[2.1] passage: lebih cepat paham rangkuman informasi berbasis ai, sebuah video tentang calon presiden prabowo subianto kembali menjadi sorotan menjelang pemilihan presiden pada 9 juli mendatang. kali ini, video tersebut menampilkan pidato prabowo di depan pemuda panca marga, organisasi pemuda pendukung orde baru. video yang diduga diambil pada 2004 atau sebelum prabowo mengikuti konvensi partai golkar ini muncul di youtube dengan durasi 2 menit 17 detik. video itu diunggah oleh abdul haris dan diberi judul \"cara menjarah santun ala prabowo\". video tersebut menjadi heboh karena mantan danjen kopassus itu mengungkap sebuah strategi yang disebut \"loot a burning house\" (rampoklah rumah yang sedang terbakar). \"bapak dan ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut.\n[2.2] namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan berwarna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004. \"saya kira bapak-bapak bisa tahu, nanti kalau insya allah saya menang, saya ikut konvensi yang dibuka partai golkar,\" kata prabowo disambut tepuk tangan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari halaman web Wikipedia berjudul \"Thirty-Six Stratagems\" yang ditampilkan dalam browser web dengan antarmuka Google Translate yang diterjemahkan ke Bahasa Indonesia. Konten utama yang terlihat mencakup judul bab \"Menjarah rumah yang terbaik\" dan \"Buat suara di timur, lalu serang di barat,\" serta kutipan strategi dalam bahasa Mandarin \"(趁火打 / 趁火打, Chèn huǒ dǎ jié)\" dan \"(Suara East hit West / Sounds East, West, Sh dng dōng jī xī)\".\nPotongan Teks Bukti 3:\n[3.2] \"bapak ibu kita mengajarkan kita untuk belajar yang baik, jadi orang yang baik. jika besar, jadi orang baik yang membantu orang, membantu tetangga. namun, strategi tidak begitu. jika perlu, kau rampok tetanggamu yang sedang kesusahan,\" tegas prabowo seperti dikutip dalam video tersebut. prabowo, yang dalam video belum segemuk sekarang, menyebut strategi \"loot a burning house\" ini sebagai strategi kelima. arti dari strategi ini, menurut penjelasan aslinya, adalah jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya, tegas mantan menantu soeharto itu. prabowo kemudian mengatakan, \"saya ulangi, jika rumah seseorang sedang terbakar, gunakan kesempatan dari kekacauan yang timbul untuk mencuri harta kekayaannya.\" pidato prabowo itu pun cukup serius disambut riuh hadirin. di akhir pidato, prabowo yang mengenakan kemeja lapangan warna krem menyampaikan kepada hadirin soal niatnya mengikuti konvensi partai golkar 2004.\n</evidence>\n\n"
+}

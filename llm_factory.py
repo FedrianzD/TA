@@ -1,12 +1,13 @@
 import asyncio
 import io
+import json
 import time
 import os
 from PIL import Image
 import base64
 from abc import ABC, abstractmethod
-from typing import Literal
-from pydantic import BaseModel, Field, AliasChoices
+from typing import Any, Literal
+from pydantic import BaseModel, Field, AliasChoices, model_validator
 
 # --- CONFIGURATION ---
 BACKEND = "ollama"  # CHANGE THIS TO SWITCH BACKENDS
@@ -28,6 +29,23 @@ class VerificationResult(BaseModel):
         description="A short, direct explanation of the verdict.",
         validation_alias=AliasChoices('explanation', 'description')
     )
+    @model_validator(mode='before')
+    @classmethod
+    def strip_key_whitespaces(cls, data: Any) -> Any:
+        # If the framework passes a raw JSON string, decode it first
+        if isinstance(data, str):
+            try:
+                data = json.loads(data)
+                print(f"[Debug] Successfully parsed JSON string into dict: {data}")
+            except Exception:
+                # If it's invalid JSON entirely, let Pydantic handle the syntax error
+                return data 
+                
+        # Now strip spaces from keys safely
+        if isinstance(data, dict):
+            return {k.strip(): v for k, v in data.items()}
+            
+        return data
 
 class StanceResult(BaseModel):
     label: Literal["Supported", "Refuted", "Neutral"] = Field(
@@ -37,6 +55,34 @@ class StanceResult(BaseModel):
         description="A short, direct explanation of the stance.",
         validation_alias=AliasChoices('explanation', 'description')
     )
+    @model_validator(mode='before')
+    @classmethod
+    def robust_json_cleaner(cls, data: Any) -> Any:
+        # 1. If it's a raw JSON string, decode it first
+        if isinstance(data, str):
+            try:
+                data = json.loads(data)
+                print(f"[Debug] Successfully parsed JSON string into dict: {data}")
+            except Exception:
+                return data 
+                
+        # 2. Normalize and fix keys if it's a dictionary
+        if isinstance(data, dict):
+            cleaned_data = {}
+            for k, v in data.items():
+                k_str = str(k).strip()
+                
+                # Catch LLM hallucinations like "supernatural_karma_explanation"
+                if "explanation" in k_str and k_str != "explanation":
+                    print(f"[Fix] Remapping hallucinated key '{k_str}' to 'explanation'")
+                    k_str = "explanation"
+                elif "description" in k_str and k_str != "description":
+                    k_str = "description"
+                    
+                cleaned_data[k_str] = v
+            return cleaned_data
+            
+        return data
 
 class InformationCheckResult(BaseModel):
     needs_more_info: bool = Field(

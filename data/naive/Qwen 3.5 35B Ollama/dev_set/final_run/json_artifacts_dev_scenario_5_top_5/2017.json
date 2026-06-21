@@ -1,0 +1,145 @@
+{
+    "id": 2017,
+    "date": "2020-01-02",
+    "true_label": "Impostor Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat artikel berita dari situs Kicaunews.com dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul provokatif \"Makin Gila Kebijakan Pemerintah\" dan \"Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\". Meskipun terdapat stiker peringatan \"TURN BACK HOAX\" dari MAFINDO di bagian kanan, teks utama dalam gambar tetap menyajikan klaim bahwa diskriminasi ini terjadi pada layanan autogate Bandara Soekarno-Hatta.\n",
+    "explanation": "Klaim bahwa imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali terbang telah dibantah secara resmi oleh Direktorat Jenderal Imigrasi pada tahun 2015, yang menyatakan bahwa sistem autogate tidak didesain untuk menolak nama tertentu, sehingga klaim tersebut merupakan hoaks yang tidak sesuai dengan fakta.",
+    "retrieved_original_ids": [
+        16,
+        2017,
+        1872,
+        751
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 2017,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2017_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 16,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/16_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Artikel tersebut berjudul \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\" dan memuat gambar logo \"Royal Oman Police\" dengan tulisan Arab di bawahnya. Di bagian kanan bawah terdapat kotak informasi berjudul \"MENGENAL UPTD PPA\" dan bagian \"PILIHAN REDAKSI\" yang menampilkan berita lain.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 9 oktober 2018, kementerian luar negeri (kemenlu) mengklarifikasi isu mengenai pelarangan anak habieb rizieq untuk masuk ke yaman. dilansir dari detikcom, vivacoid, wartaekonomi, merdekacom, dan okezonecom, direktur perlindungan wni kemenlu, muhammad iqbal, mengatakan bahwa larangan bagi warga negara asing untuk keluar atau masuk perbatasan oman dari dan ke yaman sudah dikeluarkan oleh pemerintah oman sejak mei 2018. semua warga negara asing dilarang menyeberang perbatasan, dan yang melarang mereka adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, kata iqbal. menurut iqbal, alasan pelarangan dari oman adalah karena pertimbangan keamanan nasional oman, mengingat yaman tengah dikecamuk perang. iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 751,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/751_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Senin, 25 Februari 2019, pukul 13:31 WIB. Artikel tersebut berjudul \"Menunggu 41 Tahun, Akhirnya Penghayat Masuk Kolom Agama di KTP\" dan ditulis oleh Andi Saputra. Teks dalam gambar menyebutkan bahwa Kementerian Dalam Negeri (Kemendagri) mencetak e-KTP yang memungkinkan kolom agama diisi dengan 'Penghayat' sesuai perintah Mahkamah Konstitusi (MK), serta mengutip pernyataan Samsul Maarif dari Universitas Gadjah Mada (UGM) mengenai diskriminasi terhadap Penghayat.",
+            "chunks": [
+                {
+                    "chunk_id": "4.4",
+                    "text_content": "saya rasa kita perlu tidak hanya ke departemen agama, tetapi juga ke kementerian pendidikan, di mana hal-hal ini menjadi ranah kementerian yang lain,\" ujar maria. dalam sidang yang digelar pada 6 desember 2016, gugatan itu diajukan oleh nggay mehang tana, pagar demanra sirait, arnol purba, dan carlima. mereka menggugat pasal 61 ayat 1 dan ayat 2 uu administrasi kependudukan ke mk. pasal tersebut berbunyi, \"keterangan mengenai kolom agama sebagaimana dimaksud pada ayat 1 bagi penduduk yang agamanya belum diakui sebagai agama sesuai dengan ketentuan peraturan perundang-undangan atau bagi penghayat kepercayaan tidak diisi tetapi tetap dilayani dan dicatat dalam database kependudukan.\" dengan pasal di atas, penghayat kepercayaan tidak tertulis dalam kolom agama di ktp. dampaknya, para penggugat mengaku mendapatkan diskriminasi dari negara. pada 25 februari 2019, kemendagri mencetak e-ktp dengan membolehkan kolom agama diisi penghayat. hal itu sesuai perintah mahkamah konstitusi (mk)."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "fb9186d9-dfc0-476f-9de6-790d558f001e",
+            "02e9d53b-e8d6-42c6-a3cb-2c3a3170861a",
+            "104f8e20-6f65-4915-82a0-77a16f66ae42",
+            "ed3ee334-7e9f-4c6a-b0fe-a0fe5dd28f71",
+            "44319b54-6d3a-42f0-801b-ecfb78b89d79"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam.",
+            "ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian.",
+            "pada jumat, 20 maret 2015, kepala biro humas ditjen imigrasi kemenkumham, heriyanto, menyebutkan bahwa semua orang tidak akan dipersulit sepanjang mereka telah membawa kelengkapan dokumen yang berlaku dan sah secara hukum. mengenai kasus yang terjadi di bandara soekarno-hatta beberapa waktu lalu, heriyanto menjelaskan bahwa itu merupakan prosedur standar untuk pemeriksaan dalam registrasi. ada nama-nama yang threshold-nya tinggi sehingga mungkin mengalami keterlambatan, namun nama siapapun bisa digunakan asal tidak masuk dalam daftar pencarian. jelas heriyanto, nama-nama yang masuk dalam daftar pencarian berasal dari pusat data keimigrasian yang bersumber dari berbagai instansi berkepentingan, termasuk kepolisian, kementerian keuangan, dan komisi pemberantasan korupsi (kpk). berikut penjelasan lengkap mengenai autogate: 1.",
+            "berikut penjelasan lengkap mengenai autogate: 1. autogate merupakan perangkat yang dirancang untuk melaksanakan perekaman data perlintasan di tempat pemeriksaan imigrasi bagi wni pemegang paspor ri elektronik dan paspor ri non-elektronik. 2. untuk dapat menggunakan fasilitas autogate, pemegang paspor ri non-elektronik harus melakukan proses pendaftaran di tpi yang dalam pelaksanaannya akan dibantu dan dipandu oleh petugas imigrasi. saat ini, direktorat jenderal imigrasi sedang mengembangkan sistem yang memungkinkan pemegang paspor ri non-elektronik menggunakan fasilitas autogate tanpa harus melakukan proses pendaftaran. 3. dalam proses pendaftaran di autogate, akan dilakukan proses verifikasi data pemegang paspor secara real-time ke pusat data keimigrasian terhadap data kepemilikan paspor, data pencegahan dan penangkalan, serta data keimigrasian lainnya. 4.",
+            "4. proses verifikasi data membutuhkan waktu, khususnya untuk nama yang oleh sistem ditemukan adanya kemiripan atau kesesuaian yang memenuhi tingkat kemiripan yang telah ditentukan dengan data pencegahan dan penangkalan maupun data keimigrasian yang telah diinput sebelumnya. 5. sistem dalam autogate tidak didesain untuk mengakomodir secara khusus penolakan terhadap nama-nama yang mengandung kata muhammad atau ali. yang terjadi adalah sistem akan menampilkan hasil proses verifikasi data yang terindikasi memiliki tingkat kemiripan dan atau kesesuaian yang sangat tinggi terhadap data pencegahan dan penangkalan maupun data keimigrasian yang telah diinput sebelumnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.",
+                "evidence_id": 1,
+                "original_id": 2017,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.",
+                "chunk_id": 2,
+                "original_id": 2017,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.",
+                "chunk_id": 3,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "original_id": 2017
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "original_id": 2017,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta."
+            },
+            {
+                "picture2_path": [
+                    "2017_picture2.png"
+                ],
+                "chunk_id": 5,
+                "original_id": 2017,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.",
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-01-02\n\n\n<claim>\nKlaim Teks: judul artikel: nama muhammad dan ali dilarang terbang, kebijakan imigrasi bukti diskriminasi umat islam\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat artikel berita dari situs Kicaunews.com dengan klaim bahwa kebijakan imigrasi Indonesia melarang penumpang bernama Muhammad dan Ali untuk terbang. Narasi tersebut dibingkai secara emosional dengan judul provokatif \"Makin Gila Kebijakan Pemerintah\" dan \"Kebijakan Imigrasi Bukti Diskriminasi Umat Islam\". Meskipun terdapat stiker peringatan \"TURN BACK HOAX\" dari MAFINDO di bagian kanan, teks utama dalam gambar tetap menyajikan klaim bahwa diskriminasi ini terjadi pada layanan autogate Bandara Soekarno-Hatta.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs REPUBLIKA.CO.ID pada Kamis, 19 Maret 2015 pukul 19:45 WIB. Artikel tersebut berjudul \"Imigrasi Bantah Persulit Nama Ali dan Muhammad Via Autogate Bandara\" dan memuat foto ilustrasi suasana pelayanan di kantor imigrasi. Teks di bawah foto menyebutkan bahwa Direktorat Jenderal Imigrasi membantah mempersulit warga dengan nama Ali dan Muhammad saat mendaftar autogate di Bandara Soekarno Hatta.\nPotongan Teks Bukti 1:\n[1.1] passage: berita tahun 2015 telah diklarifikasi oleh direktorat jenderal imigrasi kementerian hukum dan ham pada saat itu, yang membantah mempersulit warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. sistem tersebut tidak didesain untuk menolak nama tertentu. akun inka putri badriyah di facebook mengunggah gambar tangkapan layar dari artikel berjudul \"nama muhammad dan ali dilarang terbang: kebijakan imigrasi bukti diskriminasi umat islam\" yang dimuat di situs kicaunews.com, dengan tambahan narasi yang menyebutkan bahwa kebijakan pemerintah semakin gila. kebijakan baru imigrasi indonesia terhadap diskriminasi nama muhammad dan ali yang tidak boleh terbang di bandara soekarno-hatta menuai kecaman dari anggota komisi iii dpr ri, aboebakar alhabsyi. ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam.\n[1.2] ia mengatakan bahwa diskriminasi yang terjadi di bandara pada peraturan keimigrasian di layanan autogate melukai umat islam. berdasarkan hasil penelusuran, berita tersebut adalah berita tahun 2015 dan bukan berita aktual yang terjadi pada tahun 2019. pada maret 2015, direktorat jenderal imigrasi kementerian hukum dan ham membantah mempersulit atau melarang warga yang memiliki nama ali dan muhammad saat mendaftar di autogate bandara soekarno-hatta. juru bicara direktorat jenderal imigrasi, yan wely wiguna, menyatakan bahwa sistem tidak didesain untuk melakukan penolakan terhadap nama tertentu. yang terjadi adalah sistem akan menampilkan hasil verifikasi data yang terindikasi memiliki tingkat kemiripan serta kesesuaian terhadap data pencegahan dan penangkalan, seperti yang dimuat dalam situs resmi kementerian.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Senin, 8 Oktober 2018 pukul 18:26 WIB. Artikel tersebut berjudul \"Putri Habib Rizieq Susah ke Yaman, Kemlu Sebut Oman yang Larang\" dan memuat gambar logo \"Royal Oman Police\" dengan tulisan Arab di bawahnya. Di bagian kanan bawah terdapat kotak informasi berjudul \"MENGENAL UPTD PPA\" dan bagian \"PILIHAN REDAKSI\" yang menampilkan berita lain.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 9 oktober 2018, kementerian luar negeri (kemenlu) mengklarifikasi isu mengenai pelarangan anak habieb rizieq untuk masuk ke yaman. dilansir dari detikcom, vivacoid, wartaekonomi, merdekacom, dan okezonecom, direktur perlindungan wni kemenlu, muhammad iqbal, mengatakan bahwa larangan bagi warga negara asing untuk keluar atau masuk perbatasan oman dari dan ke yaman sudah dikeluarkan oleh pemerintah oman sejak mei 2018. semua warga negara asing dilarang menyeberang perbatasan, dan yang melarang mereka adalah pemerintah oman. sejak mei 2018, mereka telah memutuskan untuk tidak mengizinkan warga asing mana pun keluar masuk perbatasan oman dari dan ke yaman, kata iqbal. menurut iqbal, alasan pelarangan dari oman adalah karena pertimbangan keamanan nasional oman, mengingat yaman tengah dikecamuk perang. iqbal mengatakan bahwa pemerintah indonesia telah menyampaikan larangan dari oman tersebut lewat situs safe travel. status ini sudah disosialisasikan sejak 2015.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 3:\n[3.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Senin, 25 Februari 2019, pukul 13:31 WIB. Artikel tersebut berjudul \"Menunggu 41 Tahun, Akhirnya Penghayat Masuk Kolom Agama di KTP\" dan ditulis oleh Andi Saputra. Teks dalam gambar menyebutkan bahwa Kementerian Dalam Negeri (Kemendagri) mencetak e-KTP yang memungkinkan kolom agama diisi dengan 'Penghayat' sesuai perintah Mahkamah Konstitusi (MK), serta mengutip pernyataan Samsul Maarif dari Universitas Gadjah Mada (UGM) mengenai diskriminasi terhadap Penghayat.\nPotongan Teks Bukti 4:\n[4.4] saya rasa kita perlu tidak hanya ke departemen agama, tetapi juga ke kementerian pendidikan, di mana hal-hal ini menjadi ranah kementerian yang lain,\" ujar maria. dalam sidang yang digelar pada 6 desember 2016, gugatan itu diajukan oleh nggay mehang tana, pagar demanra sirait, arnol purba, dan carlima. mereka menggugat pasal 61 ayat 1 dan ayat 2 uu administrasi kependudukan ke mk. pasal tersebut berbunyi, \"keterangan mengenai kolom agama sebagaimana dimaksud pada ayat 1 bagi penduduk yang agamanya belum diakui sebagai agama sesuai dengan ketentuan peraturan perundang-undangan atau bagi penghayat kepercayaan tidak diisi tetapi tetap dilayani dan dicatat dalam database kependudukan.\" dengan pasal di atas, penghayat kepercayaan tidak tertulis dalam kolom agama di ktp. dampaknya, para penggugat mengaku mendapatkan diskriminasi dari negara. pada 25 februari 2019, kemendagri mencetak e-ktp dengan membolehkan kolom agama diisi penghayat. hal itu sesuai perintah mahkamah konstitusi (mk).\n</evidence>\n\n"
+}

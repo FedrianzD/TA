@@ -1,0 +1,132 @@
+{
+    "id": 1797,
+    "date": "2020-04-16",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ariel noah menjadi relawan tenaga medis di tengah pandemi virus corona atau covid-19.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan perbandingan antara artikel berita dari situs \"KOMPAS.com\" dan video YouTube dari saluran \"PUCUK ILMU\" yang mengaitkan vokalis NOAH, Ariel, dengan aktivitas relawan medis. Narasi yang disajikan mengklaim bahwa Ariel NOAH menjadi relawan tenaga medis di rumah sakit selama pandemi, didukung oleh tangkapan layar video yang menunjukkan Ariel mengenakan seragam medis lengkap. Teks utama yang dikutip dari artikel tersebut adalah \"Perawat Pasien Corona Histeris Ariel NOAH Jadi Relawan Tenaga Medis\".\n",
+    "explanation": "Klaim bahwa Ariel Noah menjadi relawan tenaga medis selama pandemi COVID-19 telah dibantah oleh fakta bahwa foto yang beredar adalah hasil manipulasi yang diambil saat Ariel mengunjungi PT Cedefindo Martha Tilaar Group pada Desember 2019, bukan saat pandemi.",
+    "retrieved_original_ids": [
+        1872,
+        1820,
+        1476,
+        1797
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1797,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1797_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman Wikipedia Bahasa Indonesia yang membahas profil penyanyi Ariel (penyanyi). Halaman tersebut mencantumkan nama lahirnya sebagai \"Nazril Irham\", tanggal lahir \"16 September 1981\", serta lokasi kelahirannya di \"Pangkalan Brandan, Sumatera Utara\". Selain itu, terdapat foto Ariel yang disertai keterangan \"Ariel ketika berada di Bangkok bersama bandnya,\" dan informasi bahwa ia adalah vokalis dari grup musik \"Noah\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 16 april 2020, adi syafitrah mengungkapkan bahwa foto yang beredar bukanlah bukti bahwa nazril irham, atau lebih dikenal sebagai ariel noah, menjadi relawan tenaga medis. foto tersebut diambil saat ariel mengunjungi pt cedefindo martha tilaar group pada desember 2019. konten yang salah ini menyebar dengan narasi bahwa selebriti papan atas indonesia tersebut memilih menjadi relawan petugas medis di sebuah rumah sakit di tengah pandemi virus corona atau covid-19. salah satu artikel yang memuat informasi keliru ini terbit di situs komentardotid dengan judul \"perawat pasien corona histeris, ariel noah jadi relawan tenaga medis\" pada rabu, 15 april 2020. berdasarkan hasil penelusuran, klaim bahwa foto ariel noah yang dimuat di sumber tersebut adalah saat ia menjadi relawan tenaga medis di tengah pandemi covid-19 adalah salah. foto itu diambil saat ariel berkunjung ke pt cedefindo martha tilaar group pada desember 2019."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1476,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1476_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan media sosial dari akun \"PASUKAN PRIBUMU ANTI KOMUNIS\" dengan artikel berita asli dari situs web VIVA.co.id. Kedua gambar menampilkan judul berita yang sama, \"Ridwan Kamil Ajak Warga Jadi Relawan Uji Vaksin COVID-19 Buatan China,\" yang dipublikasikan pada Rabu, 29 Juli 2020 pukul 09:57 WIB. Artikel tersebut ditulis oleh \"Tim VIVA\" dan menampilkan foto Gubernur Jawa Barat Ridwan Kamil sedang berbicara di sebuah acara.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: akun facebook kaum pribumi membagikan tangkapan layar berita dari vivacoid berjudul \"ridwan kamil ajak abu janda jadi relawan uji vaksin covid-19 buatan china\" pada tanggal 29 juli 2020. berikut narasinya: \"kek gini lebih cakep.\" dalam tangkapan layar tersebut, rk mengajak abu janda untuk menjadi relawan uji vaksin covid-19 buatan china. hasil cek fakta berdasarkan penelusuran yang dilansir cekfakta.com diketahui bahwa gambar tangkapan layar tersebut merupakan hasil suntingan dari tampilan mobile pemberitaan berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020. kesimpulannya, tangkapan layar tersebut adalah hasil suntingan dari tampilan versi mobile berita berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1820,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1820_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com. foto tersebut identik, hanya saja di situs freeart.com foto tersebut berwarna, sedangkan yang diposting oleh akun facebook ayumuchan adalah hitam putih. dalam keterangan foto di situs freeart.com, ditulis bahwa ilustrasi ini adalah konsep penularan virus dan bakteri ketika orang berjabat tangan, dan tidak disebutkan secara spesifik bahwa foto tersebut adalah ilustrasi penyebaran virus covid-19. dilansir dari tempo.co, national institute of allergy and infectious diseases (niaid) yang berada di bawah naungan kementerian kesehatan amerika serikat merilis hasil foto mikroskopis wujud virus corona sars-cov-2. ciri khas pada wujud virus corona adalah duri-duri yang mengelilingi permukaan luarnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 1476,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1476_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan media sosial dari akun \"PASUKAN PRIBUMU ANTI KOMUNIS\" dengan artikel berita asli dari situs web VIVA.co.id. Kedua gambar menampilkan judul berita yang sama, \"Ridwan Kamil Ajak Warga Jadi Relawan Uji Vaksin COVID-19 Buatan China,\" yang dipublikasikan pada Rabu, 29 Juli 2020 pukul 09:57 WIB. Artikel tersebut ditulis oleh \"Tim VIVA\" dan menampilkan foto Gubernur Jawa Barat Ridwan Kamil sedang berbicara di sebuah acara.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: berita yang beredar di media sosial membagikan tangkapan layar dari artikel di vivacoid berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" yang dipublikasikan pada tanggal 29 juli 2020. namun, berdasarkan hasil penelusuran, diketahui bahwa gambar tangkapan layar tersebut merupakan hasil suntingan dari tampilan mobile artikel yang berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "1297346c-f4d7-4c8d-836e-0f51130aa747",
+            "53980167-a04c-4bc5-882a-e3dbc1bf5dcf",
+            "1ab64ee7-57d0-44ee-b070-bdfa78d34e52"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 16 april 2020, adi syafitrah mengungkapkan bahwa foto yang beredar bukanlah bukti bahwa nazril irham, atau lebih dikenal sebagai ariel noah, menjadi relawan tenaga medis. foto tersebut diambil saat ariel mengunjungi pt cedefindo martha tilaar group pada desember 2019. konten yang salah ini menyebar dengan narasi bahwa selebriti papan atas indonesia tersebut memilih menjadi relawan petugas medis di sebuah rumah sakit di tengah pandemi virus corona atau covid-19. salah satu artikel yang memuat informasi keliru ini terbit di situs komentardotid dengan judul \"perawat pasien corona histeris, ariel noah jadi relawan tenaga medis\" pada rabu, 15 april 2020. berdasarkan hasil penelusuran, klaim bahwa foto ariel noah yang dimuat di sumber tersebut adalah saat ia menjadi relawan tenaga medis di tengah pandemi covid-19 adalah salah. foto itu diambil saat ariel berkunjung ke pt cedefindo martha tilaar group pada desember 2019.",
+            "foto itu diambil saat ariel berkunjung ke pt cedefindo martha tilaar group pada desember 2019. penelusuran menggunakan google images menemukan bahwa foto yang diunggah oleh sumber klaim sama dengan foto dan video yang diunggah ke kanal youtube dan instagram pada desember 2019. salah satunya adalah akun instagram @snurjanah131187 yang mengunggah foto dirinya bersama ariel pada 17 desember 2017 dengan narasi, \"with ariel noah hari ini visit ke pabrik. udah ngefans dari jaman sekolah, kan? akhirnya bisa foto. thanks, babang ariel.\" kumpulan foto dan video saat ariel noah berkunjung ke pabrik tersebut juga diunggah oleh kanal youtube pucuk ilmu pada 17 desember 2019 dengan judul \"ariel noah berkunjung ke pabrik pt cedefindo martha tilaar group.\" pt cedefindo adalah perusahaan yang didirikan sebagai distributor kosmetik prancis seperti lancôme dan drakkar pada tahun 1981. pt cedefindo adalah awal dari perusahaan ini sebelum berganti nama pada tahun 1989.",
+            "pt cedefindo adalah awal dari perusahaan ini sebelum berganti nama pada tahun 1989. pada tahun 1999, pt cedefindo secara resmi menjadi bagian dari martha tilaar group."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "1797_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1797,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman Wikipedia Bahasa Indonesia yang membahas profil penyanyi Ariel (penyanyi). Halaman tersebut mencantumkan nama lahirnya sebagai \"Nazril Irham\", tanggal lahir \"16 September 1981\", serta lokasi kelahirannya di \"Pangkalan Brandan, Sumatera Utara\". Selain itu, terdapat foto Ariel yang disertai keterangan \"Ariel ketika berada di Bangkok bersama bandnya,\" dan informasi bahwa ia adalah vokalis dari grup musik \"Noah\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman Wikipedia Bahasa Indonesia yang membahas profil penyanyi Ariel (penyanyi). Halaman tersebut mencantumkan nama lahirnya sebagai \"Nazril Irham\", tanggal lahir \"16 September 1981\", serta lokasi kelahirannya di \"Pangkalan Brandan, Sumatera Utara\". Selain itu, terdapat foto Ariel yang disertai keterangan \"Ariel ketika berada di Bangkok bersama bandnya,\" dan informasi bahwa ia adalah vokalis dari grup musik \"Noah\".",
+                "picture2_path": [
+                    "1797_picture2.png"
+                ],
+                "original_id": 1797,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1797_picture2.png"
+                ],
+                "chunk_id": 3,
+                "original_id": 1797,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman Wikipedia Bahasa Indonesia yang membahas profil penyanyi Ariel (penyanyi). Halaman tersebut mencantumkan nama lahirnya sebagai \"Nazril Irham\", tanggal lahir \"16 September 1981\", serta lokasi kelahirannya di \"Pangkalan Brandan, Sumatera Utara\". Selain itu, terdapat foto Ariel yang disertai keterangan \"Ariel ketika berada di Bangkok bersama bandnya,\" dan informasi bahwa ia adalah vokalis dari grup musik \"Noah\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-04-16\n\n\n<claim>\nKlaim Teks: ariel noah menjadi relawan tenaga medis di tengah pandemi virus corona atau covid-19.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan perbandingan antara artikel berita dari situs \"KOMPAS.com\" dan video YouTube dari saluran \"PUCUK ILMU\" yang mengaitkan vokalis NOAH, Ariel, dengan aktivitas relawan medis. Narasi yang disajikan mengklaim bahwa Ariel NOAH menjadi relawan tenaga medis di rumah sakit selama pandemi, didukung oleh tangkapan layar video yang menunjukkan Ariel mengenakan seragam medis lengkap. Teks utama yang dikutip dari artikel tersebut adalah \"Perawat Pasien Corona Histeris Ariel NOAH Jadi Relawan Tenaga Medis\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari halaman Wikipedia Bahasa Indonesia yang membahas profil penyanyi Ariel (penyanyi). Halaman tersebut mencantumkan nama lahirnya sebagai \"Nazril Irham\", tanggal lahir \"16 September 1981\", serta lokasi kelahirannya di \"Pangkalan Brandan, Sumatera Utara\". Selain itu, terdapat foto Ariel yang disertai keterangan \"Ariel ketika berada di Bangkok bersama bandnya,\" dan informasi bahwa ia adalah vokalis dari grup musik \"Noah\".\nPotongan Teks Bukti 1:\n[1.1] passage: pada 16 april 2020, adi syafitrah mengungkapkan bahwa foto yang beredar bukanlah bukti bahwa nazril irham, atau lebih dikenal sebagai ariel noah, menjadi relawan tenaga medis. foto tersebut diambil saat ariel mengunjungi pt cedefindo martha tilaar group pada desember 2019. konten yang salah ini menyebar dengan narasi bahwa selebriti papan atas indonesia tersebut memilih menjadi relawan petugas medis di sebuah rumah sakit di tengah pandemi virus corona atau covid-19. salah satu artikel yang memuat informasi keliru ini terbit di situs komentardotid dengan judul \"perawat pasien corona histeris, ariel noah jadi relawan tenaga medis\" pada rabu, 15 april 2020. berdasarkan hasil penelusuran, klaim bahwa foto ariel noah yang dimuat di sumber tersebut adalah saat ia menjadi relawan tenaga medis di tengah pandemi covid-19 adalah salah. foto itu diambil saat ariel berkunjung ke pt cedefindo martha tilaar group pada desember 2019.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan media sosial dari akun \"PASUKAN PRIBUMU ANTI KOMUNIS\" dengan artikel berita asli dari situs web VIVA.co.id. Kedua gambar menampilkan judul berita yang sama, \"Ridwan Kamil Ajak Warga Jadi Relawan Uji Vaksin COVID-19 Buatan China,\" yang dipublikasikan pada Rabu, 29 Juli 2020 pukul 09:57 WIB. Artikel tersebut ditulis oleh \"Tim VIVA\" dan menampilkan foto Gubernur Jawa Barat Ridwan Kamil sedang berbicara di sebuah acara.\nPotongan Teks Bukti 2:\n[2.1] passage: akun facebook kaum pribumi membagikan tangkapan layar berita dari vivacoid berjudul \"ridwan kamil ajak abu janda jadi relawan uji vaksin covid-19 buatan china\" pada tanggal 29 juli 2020. berikut narasinya: \"kek gini lebih cakep.\" dalam tangkapan layar tersebut, rk mengajak abu janda untuk menjadi relawan uji vaksin covid-19 buatan china. hasil cek fakta berdasarkan penelusuran yang dilansir cekfakta.com diketahui bahwa gambar tangkapan layar tersebut merupakan hasil suntingan dari tampilan mobile pemberitaan berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020. kesimpulannya, tangkapan layar tersebut adalah hasil suntingan dari tampilan versi mobile berita berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 3:\n[3.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.\nPotongan Teks Bukti 4:\n[4.2] setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com. foto tersebut identik, hanya saja di situs freeart.com foto tersebut berwarna, sedangkan yang diposting oleh akun facebook ayumuchan adalah hitam putih. dalam keterangan foto di situs freeart.com, ditulis bahwa ilustrasi ini adalah konsep penularan virus dan bakteri ketika orang berjabat tangan, dan tidak disebutkan secara spesifik bahwa foto tersebut adalah ilustrasi penyebaran virus covid-19. dilansir dari tempo.co, national institute of allergy and infectious diseases (niaid) yang berada di bawah naungan kementerian kesehatan amerika serikat merilis hasil foto mikroskopis wujud virus corona sars-cov-2. ciri khas pada wujud virus corona adalah duri-duri yang mengelilingi permukaan luarnya.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar yang membandingkan sebuah postingan media sosial dari akun \"PASUKAN PRIBUMU ANTI KOMUNIS\" dengan artikel berita asli dari situs web VIVA.co.id. Kedua gambar menampilkan judul berita yang sama, \"Ridwan Kamil Ajak Warga Jadi Relawan Uji Vaksin COVID-19 Buatan China,\" yang dipublikasikan pada Rabu, 29 Juli 2020 pukul 09:57 WIB. Artikel tersebut ditulis oleh \"Tim VIVA\" dan menampilkan foto Gubernur Jawa Barat Ridwan Kamil sedang berbicara di sebuah acara.\nPotongan Teks Bukti 5:\n[5.1] passage: berita yang beredar di media sosial membagikan tangkapan layar dari artikel di vivacoid berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" yang dipublikasikan pada tanggal 29 juli 2020. namun, berdasarkan hasil penelusuran, diketahui bahwa gambar tangkapan layar tersebut merupakan hasil suntingan dari tampilan mobile artikel yang berjudul \"ridwan kamil ajak warga jadi relawan uji vaksin covid-19 buatan china\" di portal vivacoid yang tayang pada tanggal 29 juli 2020.\n</evidence>\n\n"
+}

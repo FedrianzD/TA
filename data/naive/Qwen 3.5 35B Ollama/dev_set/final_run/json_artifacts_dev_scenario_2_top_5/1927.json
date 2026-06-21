@@ -1,0 +1,236 @@
+{
+    "id": 1927,
+    "date": "2020-03-10",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: erdogan mengirim 5.000 pasukan ke india.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sebuah video YouTube dari saluran \"Top News\" yang mengklaim bahwa Presiden Turki, Recep Tayyip Erdoğan, telah mengirim 5.000 pasukan ke India. Narasi visual didukung oleh teks besar berwarna kuning dan merah yang bertuliskan \"ERDOGAN KIRIM 5000 PASUKAN KE INDIA\" di atas gambar konvoi militer, serta stiker \"TURN BACK HOAX\" dari MAFINDO yang menandakan klaim tersebut sebagai berita palsu. Judul video tersebut adalah \"ERDOGAN KIRIM 5000 PASUKAN KE INDIA !! ERDOGAN KEJAAN ISLAM\".\n",
+    "explanation": "Klaim bahwa Erdogan mengirim 5.000 pasukan ke India telah dibantah oleh fakta bahwa tidak ada pemberitaan atau informasi resmi yang mendukung pengiriman pasukan tersebut, dan video yang menyebarkan klaim tersebut hanyalah kompilasi foto serta narasi yang tidak berdasar.",
+    "retrieved_original_ids": [
+        1927
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1927,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jumat, 6 maret 2020, pukul 12:58 wib, video dengan narasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india beredar di youtube. pengiriman pasukan tersebut diklaim sebagai respons erdogan atas penganiayaan yang dialami oleh kaum muslim di india. pada 23 februari 2020, memang terjadi bentrokan antara kelompok yang pro dan kontra terhadap pemberlakuan amandemen undang-undang kewarganegaraan india. undang-undang kewarganegaraan ini memudahkan non-muslim dari negara tetangga untuk mendapatkan status kewarganegaraan dari pemerintah india. mereka yang menolak menyatakan bahwa undang-undang ini bias terhadap muslim. salah satu kanal youtube yang membagikan video berdurasi 3 menit 11 detik itu adalah kanal daftar fakta. video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi."
+                },
+                {
+                    "chunk_id": "1.9",
+                    "text_content": "dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india."
+                },
+                {
+                    "chunk_id": "1.8",
+                    "text_content": "\"seruan tulus kepada para muslim di seluruh dunia untuk berbicara menentang penganiayaan terhadap saudara-saudari muslim kita di new delhi, india,\" ujar zakir naik di facebook pada 29 februari 2020. zakir naik juga mengajak seluruh umat muslim berjuang sesuai kemampuan untuk melawan tindak penganiayaan yang terus meningkat. \"mari kita semua melakukan segalanya sesuai kemampuan kita untuk membela yang tertindas dan berbicara menentang ketidakadilan ini,\" ujarnya. ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi bahwa presiden turki recep tayyip erdogan mengirim pasukan ke india karena muslim di sana dianiaya adalah keliru. dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya."
+                },
+                {
+                    "chunk_id": "1.6",
+                    "text_content": "artikel viva yang dikutip oleh video itu berjudul \"kemarahan besar erdogan melihat pembantaian umat muslim di india\" yang dimuat pada 29 februari 2020, sementara artikel minanews yang disadur oleh video itu berjudul \"zakir naik serukan pemimpin muslim dunia bela muslim india\" yang dimuat pada 1 maret 2020. setelah kedua artikel itu diperiksa secara menyeluruh, tidak ditemukan informasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. saat dicek di mesin pencarian google, tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india. artikel viva hanya memuat berita mengenai reaksi erdogan ketika mengetahui kabar pembantaian berdarah yang dialami kaum muslim di india. di ankara, erdogan mengatakan india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu, seperti dilansir middle east monitor pada 28 februari 2020."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "bcc4d2a3-0d4f-4456-97da-6ba9c665e50f",
+            "dbb548b8-a1c7-40f6-a2bb-dd7bce3a5aab",
+            "2a349998-c07d-46d3-8c1b-46e44d576292",
+            "a9135ae4-0547-41c1-914d-6133426bff07",
+            "5d772e4b-6596-4ffc-acf3-d9e91f4c5959",
+            "fff3fe1f-a715-46fb-9026-26b0cfe980d9",
+            "b358e1ad-d3a0-437e-9cb1-bd27a30ac07e",
+            "a0f4edad-0409-4e16-a261-4ea60c6b6745",
+            "fcfd64f1-9c18-45cb-93ce-bc513189979d",
+            "f620f01b-04a4-4b5c-84f4-54a445b96f21",
+            "b651d7f1-9626-4cbd-8369-f1478442f29e",
+            "81d89e3b-dd90-452f-9206-e909e2a7b1ec",
+            "5761e4f3-8b94-4d5f-b95b-7b595f808042",
+            "89d7a120-a662-4d8d-a4b8-5acc2321ec23",
+            "c7f75860-8e51-4b9c-b95c-92cd331011f9",
+            "a96dd620-821e-49c0-b261-72f6cdb270bf"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: jumat, 6 maret 2020, pukul 12:58 wib, video dengan narasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india beredar di youtube. pengiriman pasukan tersebut diklaim sebagai respons erdogan atas penganiayaan yang dialami oleh kaum muslim di india. pada 23 februari 2020, memang terjadi bentrokan antara kelompok yang pro dan kontra terhadap pemberlakuan amandemen undang-undang kewarganegaraan india. undang-undang kewarganegaraan ini memudahkan non-muslim dari negara tetangga untuk mendapatkan status kewarganegaraan dari pemerintah india. mereka yang menolak menyatakan bahwa undang-undang ini bias terhadap muslim. salah satu kanal youtube yang membagikan video berdurasi 3 menit 11 detik itu adalah kanal daftar fakta. video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki.",
+            "video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi.",
+            "tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi. ia mengatakan lebih dari 30 muslim telah terbunuh dan lebih dari 250 orang lainnya terluka, kebanyakan karena serangan peluru. bahkan, penyerang juga mengabaikan bayi dan menghancurkan rumah, toko, dan tempat ibadah. melihat kondisi tersebut, zakir mengajak seluruh umat muslim untuk berjuang sesuai dengan kemampuan melawan tindak penganiayaan yang terus meningkat. india memang tengah menjadi sorotan dunia setelah meletus kerusuhan berdarah di new delhi yang menewaskan puluhan korban jiwa tak berdosa. data terakhir menunjukkan korban meninggal mencapai lebih dari 42 orang, sementara korban luka mencapai ratusan.",
+            "data terakhir menunjukkan korban meninggal mencapai lebih dari 42 orang, sementara korban luka mencapai ratusan. kerusuhan yang meletus di new delhi dipicu oleh pro dan kontra undang-undang kewarganegaraan yang anti-muslim, dan ini menjadi kerusuhan berlatar belakang agama yang terburuk setelah tahun 2002, di mana saat itu lebih dari seribu orang meninggal. aksi keji di new delhi tersebut juga mendapat reaksi keras di indonesia. menteri agama fachrul razi prihatin dan mengecam keras peristiwa kekerasan atas nama agama tersebut. menag mengimbau agar umat beragama di india tidak merusak nilai kemanusiaan atas nama agama, sedangkan pengurus besar nahdlatul ulama (pbnu) meminta pemerintah india melakukan langkah-langkah strategis untuk segera mendamaikan masalah-masalah di dalam negerinya terkait bentrokan antara muslim dan kaum hindu garis keras yang merupakan mayoritas. hingga artikel ini dimuat, video tersebut telah ditonton lebih dari 85 ribu kali.",
+            "hingga artikel ini dimuat, video tersebut telah ditonton lebih dari 85 ribu kali. apakah benar presiden turki erdogan mengirim pasukan ke india karena muslim di sana dianiaya? pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo dengan plagiarism checker tool menemukan bahwa narasi pada video tersebut merupakan saduran dari dua artikel berbeda yang dimuat oleh situs viva.co.id dan situs minanews.net. namun, kedua artikel yang narasinya dibacakan oleh narator dalam video itu digabungkan secara tidak berurutan. di bagian awal, narator membacakan paragraf pertama dan kedua artikel viva, selanjutnya narator membacakan artikel minanews secara utuh, kemudian narator membacakan kembali isi artikel viva dari paragraf ketiga hingga selesai.",
+            "artikel viva yang dikutip oleh video itu berjudul \"kemarahan besar erdogan melihat pembantaian umat muslim di india\" yang dimuat pada 29 februari 2020, sementara artikel minanews yang disadur oleh video itu berjudul \"zakir naik serukan pemimpin muslim dunia bela muslim india\" yang dimuat pada 1 maret 2020. setelah kedua artikel itu diperiksa secara menyeluruh, tidak ditemukan informasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. saat dicek di mesin pencarian google, tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india. artikel viva hanya memuat berita mengenai reaksi erdogan ketika mengetahui kabar pembantaian berdarah yang dialami kaum muslim di india. di ankara, erdogan mengatakan india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu, seperti dilansir middle east monitor pada 28 februari 2020.",
+            "pembantaian apa? pembantaian muslim oleh siapa? hindu, seperti dilansir middle east monitor pada 28 februari 2020. selain itu, artikel viva memberitakan pernyataan menteri agama fachrul razi terkait peristiwa yang terjadi di india tersebut. fachrul mengimbau umat beragama di india tidak merusak nilai kemanusiaan atas nama agama. artikel ini pun memuat permintaan dari pengurus besar nahdlatul ulama (pbnu) kepada pemerintah india untuk segera mendamaikan bentrokan antara muslim dan kaum hindu di sana. sementara itu, artikel minanews mempublikasikan seruan zakir naik kepada para pemimpin muslim dunia untuk tidak tinggal diam melihat penganiayaan terhadap kaum muslim di india. \"seruan tulus kepada para muslim di seluruh dunia untuk berbicara menentang penganiayaan terhadap saudara-saudari muslim kita di new delhi, india,\" ujar zakir naik di facebook pada 29 februari 2020.",
+            "\"seruan tulus kepada para muslim di seluruh dunia untuk berbicara menentang penganiayaan terhadap saudara-saudari muslim kita di new delhi, india,\" ujar zakir naik di facebook pada 29 februari 2020. zakir naik juga mengajak seluruh umat muslim berjuang sesuai kemampuan untuk melawan tindak penganiayaan yang terus meningkat. \"mari kita semua melakukan segalanya sesuai kemampuan kita untuk membela yang tertindas dan berbicara menentang ketidakadilan ini,\" ujarnya. ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi bahwa presiden turki recep tayyip erdogan mengirim pasukan ke india karena muslim di sana dianiaya adalah keliru. dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya.",
+            "dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india.",
+            "passage: pada tanggal 7 maret 2020, adi syafitrah melaporkan berita mengenai pengiriman 5.000 tentara oleh presiden turki, recep tayyip erdoğan, ke india karena penganiayaan terhadap muslim di sana. namun, tidak ditemukan informasi yang mendukung klaim tersebut. video yang diunggah oleh kanal top news di youtube pada 5 maret 2020 menyertakan judul \"erdoğan kirim 5.000 pasukan ke india\" dan deskripsi yang sama. narasi lengkap dalam video tersebut dapat ditemukan di bagian penjelasan. penelusuran tim cek fakta tempo menggunakan alat pemeriksa plagiarisme menunjukkan bahwa narasi dalam video tersebut merupakan saduran dari dua artikel berbeda yang dimuat oleh situs viva.co.id dan situs minanews.net. namun, kedua artikel tersebut digabungkan secara tidak berurutan. dalam artikel yang dikutip oleh video itu, tidak ditemukan informasi bahwa erdoğan mengirim 5.000 tentara ke india karena muslim di sana dianiaya.",
+            "dalam artikel yang dikutip oleh video itu, tidak ditemukan informasi bahwa erdoğan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. di bagian awal, narator membacakan paragraf pertama dan kedua dari artikel viva, kemudian melanjutkan dengan artikel minanews secara utuh, dan kembali membacakan isi artikel viva dari paragraf ketiga hingga selesai. artikel viva yang dikutip berjudul \"kemarahan besar erdoğan melihat pembantaian umat muslim di india\" dimuat pada 29 februari 2020, sementara artikel minanews yang disadur berjudul \"zakir naik serukan pemimpin muslim dunia bela muslim india\" dimuat pada 1 maret 2020. setelah kedua artikel tersebut diperiksa secara menyeluruh, tidak ditemukan informasi bahwa presiden turki, recep tayyip erdoğan, mengirim 5.000 tentara ke india karena muslim di sana dianiaya. saat dicari di mesin pencarian google, tidak ada pemberitaan mengenai pengiriman pasukan oleh erdoğan ke india.",
+            "saat dicari di mesin pencarian google, tidak ada pemberitaan mengenai pengiriman pasukan oleh erdoğan ke india. artikel viva hanya memuat berita mengenai reaksi erdoğan ketika mengetahui kabar pembantaian berdarah yang dialami kaum muslim di india. erdoğan menyatakan, \"india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" di ankara, seperti dilansir middle east monitor pada 28 februari 2020. selain itu, artikel viva memberitakan pernyataan menteri agama fachrul razi terkait peristiwa yang terjadi di india tersebut. fachrul mengimbau umat beragama di india untuk tidak merusak nilai kemanusiaan atas nama agama. artikel ini juga memuat permintaan dari pengurus besar nahdlatul ulama (pbnu) kepada pemerintah india untuk segera mendamaikan bentrokan antara muslim dan kaum hindu di sana.",
+            "artikel ini juga memuat permintaan dari pengurus besar nahdlatul ulama (pbnu) kepada pemerintah india untuk segera mendamaikan bentrokan antara muslim dan kaum hindu di sana. sementara itu, artikel minanews mempublikasikan seruan zakir naik kepada para pemimpin muslim dunia untuk tidak tinggal diam melihat penganiayaan terhadap kaum muslim di india. \"seruan tulus kepada para muslim di seluruh dunia untuk berbicara menentang penganiayaan terhadap saudara-saudari muslim kita di new delhi, india,\" ujar zakir naik di facebook pada 29 februari 2020. zakir naik juga mengajak seluruh umat muslim berjuang sesuai kemampuan untuk melawan tindak penganiayaan yang terus meningkat. \"mari kita semua melakukan segalanya sesuai kemampuan kita untuk membela yang tertindas dan berbicara menentang ketidakadilan ini,\" ujarnya. ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya.",
+            "ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdoğan kirim 5.000 pasukan ke india. presiden turki, recep tayyip erdoğan, langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdoğan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdoğan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi. ia mengatakan lebih dari 30 muslim telah terbunuh dan lebih dari 250 orang lainnya terluka, kebanyakan karena serangan peluru.",
+            "ia mengatakan lebih dari 30 muslim telah terbunuh dan lebih dari 250 orang lainnya terluka, kebanyakan karena serangan peluru. penyerang juga mengabaikan bayi dan menghancurkan rumah, toko, dan tempat ibadah umat muslim. melihat kondisi tersebut, zakir mengajak seluruh umat muslim untuk berjuang sesuai dengan kemampuan melawan tindak penganiayaan yang terus meningkat. india memang tengah menjadi sorotan dunia setelah meletus kerusuhan berdarah di new delhi yang menewaskan puluhan korban jiwa tak berdosa. data terakhir menunjukkan korban meninggal mencapai lebih dari 42 orang dengan korban luka mencapai ratusan. kerusuhan yang meletus di new delhi dipicu oleh pro dan kontra uu kewarganegaraan yang antimuslim, dan ini menjadi kerusuhan berlatar belakang agama yang terburuk setelah tahun 2002, di mana lebih dari seribu orang meninggal. kejadian di new delhi tersebut juga mendapat reaksi keras di indonesia.",
+            "kejadian di new delhi tersebut juga mendapat reaksi keras di indonesia. menteri agama fachrul razi prihatin dan mengecam keras peristiwa kekerasan atas nama agama tersebut. fachrul mengimbau agar umat beragama di india tidak merusak nilai kemanusiaan atas nama agama. sementara itu, pengurus besar nahdlatul ulama (pbnu) meminta pemerintah india melakukan langkah-langkah strategis untuk segera mendamaikan masalah di dalam negerinya terkait bentrokan antara muslim dan kaum hindu garis keras yang merupakan mayoritas."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 1927,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "picture2_path": [
+                    "1927_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 1927
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "original_id": 1927,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "chunk_id": 4,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "original_id": 1927
+            },
+            {
+                "original_id": 1927,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "chunk_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "original_id": 1927,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "original_id": 1927,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "chunk_id": 7
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "original_id": 1927,
+                "evidence_id": 1,
+                "chunk_id": 8,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1927,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "chunk_id": 9,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada."
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "original_id": 1927
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 1927,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "original_id": 1927,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "original_id": 1927,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ]
+            },
+            {
+                "original_id": 1927,
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "original_id": 1927,
+                "chunk_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada."
+            },
+            {
+                "picture2_path": [
+                    "1927_picture2.png"
+                ],
+                "original_id": 1927,
+                "evidence_id": 2,
+                "chunk_id": 7,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-03-10\n\n\n<claim>\nKlaim Teks: erdogan mengirim 5.000 pasukan ke india.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sebuah video YouTube dari saluran \"Top News\" yang mengklaim bahwa Presiden Turki, Recep Tayyip Erdoğan, telah mengirim 5.000 pasukan ke India. Narasi visual didukung oleh teks besar berwarna kuning dan merah yang bertuliskan \"ERDOGAN KIRIM 5000 PASUKAN KE INDIA\" di atas gambar konvoi militer, serta stiker \"TURN BACK HOAX\" dari MAFINDO yang menandakan klaim tersebut sebagai berita palsu. Judul video tersebut adalah \"ERDOGAN KIRIM 5000 PASUKAN KE INDIA !! ERDOGAN KEJAAN ISLAM\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: jumat, 6 maret 2020, pukul 12:58 wib, video dengan narasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india beredar di youtube. pengiriman pasukan tersebut diklaim sebagai respons erdogan atas penganiayaan yang dialami oleh kaum muslim di india. pada 23 februari 2020, memang terjadi bentrokan antara kelompok yang pro dan kontra terhadap pemberlakuan amandemen undang-undang kewarganegaraan india. undang-undang kewarganegaraan ini memudahkan non-muslim dari negara tetangga untuk mendapatkan status kewarganegaraan dari pemerintah india. mereka yang menolak menyatakan bahwa undang-undang ini bias terhadap muslim. salah satu kanal youtube yang membagikan video berdurasi 3 menit 11 detik itu adalah kanal daftar fakta. video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki.\n[1.2] video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi.\n[1.9] dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india.\n[1.8] \"seruan tulus kepada para muslim di seluruh dunia untuk berbicara menentang penganiayaan terhadap saudara-saudari muslim kita di new delhi, india,\" ujar zakir naik di facebook pada 29 februari 2020. zakir naik juga mengajak seluruh umat muslim berjuang sesuai kemampuan untuk melawan tindak penganiayaan yang terus meningkat. \"mari kita semua melakukan segalanya sesuai kemampuan kita untuk membela yang tertindas dan berbicara menentang ketidakadilan ini,\" ujarnya. ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi bahwa presiden turki recep tayyip erdogan mengirim pasukan ke india karena muslim di sana dianiaya adalah keliru. dalam artikel yang dikutip oleh video yang memuat narasi itu, tidak ditemukan informasi bahwa erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya.\n[1.6] artikel viva yang dikutip oleh video itu berjudul \"kemarahan besar erdogan melihat pembantaian umat muslim di india\" yang dimuat pada 29 februari 2020, sementara artikel minanews yang disadur oleh video itu berjudul \"zakir naik serukan pemimpin muslim dunia bela muslim india\" yang dimuat pada 1 maret 2020. setelah kedua artikel itu diperiksa secara menyeluruh, tidak ditemukan informasi bahwa presiden turki recep tayyip erdogan mengirim 5.000 tentara ke india karena muslim di sana dianiaya. saat dicek di mesin pencarian google, tidak ditemukan pula pemberitaan mengenai pengiriman pasukan oleh erdogan ke india. artikel viva hanya memuat berita mengenai reaksi erdogan ketika mengetahui kabar pembantaian berdarah yang dialami kaum muslim di india. di ankara, erdogan mengatakan india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu, seperti dilansir middle east monitor pada 28 februari 2020.\n</evidence>\n\n"
+}

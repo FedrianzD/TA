@@ -1,0 +1,179 @@
+{
+    "id": 54,
+    "date": "2018-09-17",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: demokrat menilai iklan jokowi di bioskop mengganggu hak konsumen.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar percakapan di grup Facebook \"Forum Anti Fitnah, Hasut, dan Hoax\" di mana seorang pengguna bernama Rangga Hadi Yansyah mengajukan pertanyaan kepada admin mengenai sebuah berita. Pengguna tersebut merujuk pada sebuah postingan dari akun \"Gema Rakyat\" yang memuat klaim provokatif dengan headline \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\".",
+    "explanation": "Klaim didukung oleh bukti yang secara eksplisit mencatat pernyataan Ferdinand Hutahaean dari Partai Demokrat yang menilai penayangan iklan tersebut mengganggu hak konsumen karena masyarakat membayar untuk hiburan, bukan untuk menonton iklan politik.",
+    "retrieved_original_ids": [
+        54
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 54,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/54_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kepala divisi advokasi dan bantuan hukum dpp partai demokrat, ferdinand hutahaean, menilai penayangan iklan pemerintah di bioskop telah melanggar etika kepatutan. menurutnya, hal tersebut telah mengganggu hak masyarakat sebagai konsumen yang datang dan membayar untuk mendapatkan hiburan dengan menonton film. \"ini mengganggu hak-hak konsumen dan saya pikir harus dihentikan,\" ujar ferdinand kepada cnn indonesia, rabu, 12 september. ferdinand menyarankan pemerintah jokowi untuk beriklan di televisi. menurutnya, beriklan di bioskop akan mengganggu hak masyarakat yang tidak suka dengan jokowi. \"mereka ke bioskop dan membayar masuk bukan untuk menonton jokowi,\" ujarnya. sementara itu, anggota badan komunikasi partai gerindra, andre rosiade, mengatakan penayangan iklan tentang kesuksesan pembangunan infrastruktur di era presiden joko widodo merupakan bentuk kampanye terselubung jelang pemilihan umum (pemilu) 2019."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "menurutnya, jokowi yang merupakan calon presiden petahana telah menggunakan segala sumber daya untuk memenangkan pilpres 2019 mendatang. \"kelebihan petahana menggunakan segala sumber daya yang ada untuk memenangkan pemilu, termasuk berkampanye terselubung di bioskop,\" kata andre kepada cnn indonesia. selain itu, lanjutnya, penayangan iklan pemerintah di bioskop itu tidak etis karena masyarakat membayar untuk menyaksikan film, bukan melihat wajah jokowi. dia pun mempertanyakan sikap komisi pemilihan umum (kpu), badan pengawas pemilu (bawaslu), dan pihak terkait lainnya dalam menyikapi penayangan iklan pemerintah tersebut di layar bioskop. \"enggak etis saja, kita mau nonton bioskop, bukan jokowi,\" ujar andre. iklan keberhasilan pemerintahan jokowi di bioskop menuai protes dari sejumlah penonton melalui media sosial. mereka mempertanyakan iklan tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 54,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/54_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+            "chunks": [
+                {
+                    "chunk_id": "2.4",
+                    "text_content": "iklan yang dibuat oleh kementerian komunikasi dan informatika ini dituding sebagai kampanye terselubung untuk kepentingan joko widodo dalam pemilihan presiden tahun depan. \"kominfo harus tahu batasan-batasan mana yang boleh dilakukan dan mana yang tidak boleh dilakukan. bioskop itu ruang privat karena orang yang membayar yang bisa masuk,\" kata ferdinand kepada bbc news indonesia, kamis, 13 september. menurutnya, semua iklan kinerja pemerintah yang menonjolkan presiden jokowi sudah bisa dikatakan sebagai kampanye karena dia mencalonkan lagi sebagai kandidat presiden. \"jadi kalau ada iklan tentang kinerjanya, itu adalah kampanye dan harus dihentikan dan tidak bisa masuk ke ruang privat seperti bioskop,\" tegas ferdinand. protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop."
+                },
+                {
+                    "chunk_id": "2.7",
+                    "text_content": "\"nah, kami menggunakan kesempatan itu karena ketika kami pasang iklan di situ, itu terukur,\" ujarnya. selain itu, pihaknya memilih memasang iklan di bioskop karena belakangan ini animo penonton terhadap film indonesia mengalami pertumbuhan. \"bayangkan, dari januari sampai agustus, penonton film indonesia itu mencapai 36 juta orang,\" kata ferdinandus. dihubungi secara terpisah, anggota bawaslu ratna dewi pettalolo menyatakan pihaknya tidak bisa bertindak karena iklan tersebut tidak masuk kategori kampanye. \"karena sekarang ini belum ada penetapan pak jokowi sebagai calon presiden, jadi tentu kapasitas yang ditayangkan itu adalah sebagai presiden,\" kata ratna dewi kepada bbc news, kamis, 13 september. \"jadi iklan itu bagian dari program pemerintah,\" tambahnya. dengan demikian, lanjutnya, bawaslu belum memiliki kewenangan untuk menyikapi tayangan iklan kinerja pemerintahan jokowi yang diprotes oleh sejumlah politikus pendukung prabowo-sandiaga."
+                },
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop. kementerian komunikasi dan informatika yang membuat iklan ini membantah iklan kinerja pemerintahan joko widodo tentang pembangunan puluhan bendungan itu sebagai kampanye terselubung. dalam iklan berjudul \"dua musim: 65 bendungan\", ditampilkan video sejumlah bendungan yang sebagian dibangun di masa presiden jokowi. pembuat iklan juga menampilkan seorang petani yang digambarkan mendukung kebijakan pembangunan bendungan karena dianggapnya bermanfaat. dalam tayangan di youtube, video berdurasi empat menit 30 detik itu juga menampilkan video dan suara presiden joko widodo. \"sama sekali tidak benar kalau iklan layanan masyarakat yang kami sampaikan di bioskop beberapa hari ini sebagai bentuk kampanye,\" kata kepala humas kemkominfo ferdinandus setu kepada bbc news indonesia, kamis, 13 september."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "8651faa6-ac54-4592-92b3-414db9665834",
+            "4315c03a-1e4a-4b3d-a10d-86f76f13e0ae",
+            "063eec89-f63a-4930-a39c-d790127928be",
+            "463eee9a-dfc1-45af-a68e-20535ac0e6f0",
+            "5a8638e4-1631-40fa-9bf6-9c8ef794c938",
+            "cede7bc4-bc68-4c26-887e-d473f0648e82",
+            "e7aaaa20-d49f-4499-b931-6ef8d5b9c6b0",
+            "bca5ba57-da17-4181-a3ff-b27a6923be93",
+            "2ebc1263-82df-446d-9098-843ca0dc46f4",
+            "d5ad1cb3-0425-4bc7-851c-e41797edaf2a"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kepala divisi advokasi dan bantuan hukum dpp partai demokrat, ferdinand hutahaean, menilai penayangan iklan pemerintah di bioskop telah melanggar etika kepatutan. menurutnya, hal tersebut telah mengganggu hak masyarakat sebagai konsumen yang datang dan membayar untuk mendapatkan hiburan dengan menonton film. \"ini mengganggu hak-hak konsumen dan saya pikir harus dihentikan,\" ujar ferdinand kepada cnn indonesia, rabu, 12 september. ferdinand menyarankan pemerintah jokowi untuk beriklan di televisi. menurutnya, beriklan di bioskop akan mengganggu hak masyarakat yang tidak suka dengan jokowi. \"mereka ke bioskop dan membayar masuk bukan untuk menonton jokowi,\" ujarnya. sementara itu, anggota badan komunikasi partai gerindra, andre rosiade, mengatakan penayangan iklan tentang kesuksesan pembangunan infrastruktur di era presiden joko widodo merupakan bentuk kampanye terselubung jelang pemilihan umum (pemilu) 2019.",
+            "menurutnya, jokowi yang merupakan calon presiden petahana telah menggunakan segala sumber daya untuk memenangkan pilpres 2019 mendatang. \"kelebihan petahana menggunakan segala sumber daya yang ada untuk memenangkan pemilu, termasuk berkampanye terselubung di bioskop,\" kata andre kepada cnn indonesia. selain itu, lanjutnya, penayangan iklan pemerintah di bioskop itu tidak etis karena masyarakat membayar untuk menyaksikan film, bukan melihat wajah jokowi. dia pun mempertanyakan sikap komisi pemilihan umum (kpu), badan pengawas pemilu (bawaslu), dan pihak terkait lainnya dalam menyikapi penayangan iklan pemerintah tersebut di layar bioskop. \"enggak etis saja, kita mau nonton bioskop, bukan jokowi,\" ujar andre. iklan keberhasilan pemerintahan jokowi di bioskop menuai protes dari sejumlah penonton melalui media sosial. mereka mempertanyakan iklan tersebut.",
+            "iklan keberhasilan pemerintahan jokowi di bioskop menuai protes dari sejumlah penonton melalui media sosial. mereka mempertanyakan iklan tersebut. kementerian komunikasi dan informatika (kemkominfo) mengaku memasang iklan keberhasilan pemerintah di bioskop untuk menyasar generasi milenial. \"iklan itu, kata plt kabiro humas kemkominfo ferdinandus setu, tak perlu dipermasalahkan.\" ferdinandus enggan mengungkapkan anggaran iklan tersebut, namun pada juni 2018, kemkominfo pernah melakukan lelang untuk pekerjaan jasa penayangan konten sosialisasi asian games 2018 selama 30 detik melalui media bioskop berjaringan nasional. pekerjaan jasa penayangan itu dimenangkan oleh pt beework pariwara yang beralamat di jalan tb simatupang, jakarta selatan, dengan nilai pagu anggaran sebesar rp4.000.000.000 dan harga perkiraan sendiri (hps) rp3.811.787.100.",
+            "passage: sumber gambar: foto ahmad subaidi. informasi artikel penulis: heyder affan. peranan bbc news indonesia, 14 september 2018. protes keras kubu prabowo-sandiaga terhadap iklan kinerja pemerintahan joko widodo yang diputar di bioskop tidak perlu terjadi apabila pembuat iklan tidak mengarahkannya kepada keberhasilan individu presiden. kata pengamat, seharusnya jika diniatkan sejak awal sebagai iklan kinerja pemerintah, kementerian komunikasi dan informatika sebagai pihak pembuat iklan akan lebih memberi porsi kepada jajaran kementerian dalam materi iklan program-program, misalnya capaian pembangunan bendungan dan lain-lain. \"itu kan capaian pembangunan oleh kementerian,\" kata direktur eksekutif perkumpulan untuk pemilu dan demokrasi (perludem) titi anggraini kepada bbc news indonesia, kamis, 13 september.",
+            "\"itu kan capaian pembangunan oleh kementerian,\" kata direktur eksekutif perkumpulan untuk pemilu dan demokrasi (perludem) titi anggraini kepada bbc news indonesia, kamis, 13 september. menurutnya, dari beberapa iklan pemerintah yang beredar di masyarakat, terkesan menonjolkan sosok joko widodo sehingga rentan ditafsirkan sebagai kampanye terselubung terkait pilpres. \"cerita terhadap keberhasilan presiden jokowi mungkin akan biasa saja kalau dia tidak dalam proses untuk berkontestasi sebagai bakal calon pasangan presiden,\" katanya. titi menekankan hal itu karena segala hal yang berkaitan dengan kepentingan kontestasi akan menjadi sorotan kedua pihak yang bersaing menjelang pilpres. \"jadi menurut saya, siapa pun itu mestinya menghindari ruang-ruang yang bisa menjadi kontroversi,\" katanya lagi. hal lain yang dikritisi titi anggraini adalah penggunaan bioskop sebagai medium menayangkan iklan kinerja pemerintahan jokowi.",
+            "hal lain yang dikritisi titi anggraini adalah penggunaan bioskop sebagai medium menayangkan iklan kinerja pemerintahan jokowi. \"tidak seperti biasanya, capaian keberhasilan itu ditampilkan sebelum pemutaran film,\" ujarnya. \"sebelumnya kan tidak pernah di sini. apabila memang diniatkan untuk menjelaskan program pembangunan yang sedang dan sudah dilaksanakan pemerintah, dia meminta kementerian komunikasi dan informatika menggunakan jalur yang sudah ada, misalnya melalui mekanisme pelaporan tahunan atau laporan terbuka kepada masyarakat,\" kata titi. politikus partai demokrat ferdinand hutahean mengatakan bioskop itu ruang privat. sebelumnya, tayangan iklan kinerja pemerintahan joko widodo yang diputar semenjak pekan lalu di jaringan bioskop di seluruh indonesia telah diprotes oleh partai pendukung prabowo subianto. iklan yang dibuat oleh kementerian komunikasi dan informatika ini dituding sebagai kampanye terselubung untuk kepentingan joko widodo dalam pemilihan presiden tahun depan.",
+            "iklan yang dibuat oleh kementerian komunikasi dan informatika ini dituding sebagai kampanye terselubung untuk kepentingan joko widodo dalam pemilihan presiden tahun depan. \"kominfo harus tahu batasan-batasan mana yang boleh dilakukan dan mana yang tidak boleh dilakukan. bioskop itu ruang privat karena orang yang membayar yang bisa masuk,\" kata ferdinand kepada bbc news indonesia, kamis, 13 september. menurutnya, semua iklan kinerja pemerintah yang menonjolkan presiden jokowi sudah bisa dikatakan sebagai kampanye karena dia mencalonkan lagi sebagai kandidat presiden. \"jadi kalau ada iklan tentang kinerjanya, itu adalah kampanye dan harus dihentikan dan tidak bisa masuk ke ruang privat seperti bioskop,\" tegas ferdinand. protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop.",
+            "protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop. kementerian komunikasi dan informatika yang membuat iklan ini membantah iklan kinerja pemerintahan joko widodo tentang pembangunan puluhan bendungan itu sebagai kampanye terselubung. dalam iklan berjudul \"dua musim: 65 bendungan\", ditampilkan video sejumlah bendungan yang sebagian dibangun di masa presiden jokowi. pembuat iklan juga menampilkan seorang petani yang digambarkan mendukung kebijakan pembangunan bendungan karena dianggapnya bermanfaat. dalam tayangan di youtube, video berdurasi empat menit 30 detik itu juga menampilkan video dan suara presiden joko widodo. \"sama sekali tidak benar kalau iklan layanan masyarakat yang kami sampaikan di bioskop beberapa hari ini sebagai bentuk kampanye,\" kata kepala humas kemkominfo ferdinandus setu kepada bbc news indonesia, kamis, 13 september.",
+            "menurutnya, pihaknya hanya menjalankan amanat uu sebagai humas pemerintah. \"kami berkewajiban untuk senantiasa menyampaikan kepada publik hal-hal capaian-capaian program yang sedang dan telah dilakukan dan apa yang akan dilakukan pemerintah,\" papar ferdinandus. \"kebetulan saja pemerintahan saat ini adalah pemerintahan jokowi dan kebetulan pula pak jokowi akan mencalonkan lagi dalam pencapresan tahun depan,\" tambahnya. \"tapi sebenarnya tidak ada hubungan sama sekali dengan kampanye politik,\" katanya lagi. iklan terkait pembangunan bendungan ini pertama kali ditayangkan di bioskop sejak 8 september lalu dan akan diakhiri sampai 20 september 2018. \"kami merancangnya pada 2017 lalu,\" ungkap ferdinandus. dia menambahkan pihaknya memilih bioskop karena pihak pengelolanya menyediakan ruang untuk tayangan iklan. \"nah, kami menggunakan kesempatan itu karena ketika kami pasang iklan di situ, itu terukur,\" ujarnya.",
+            "\"nah, kami menggunakan kesempatan itu karena ketika kami pasang iklan di situ, itu terukur,\" ujarnya. selain itu, pihaknya memilih memasang iklan di bioskop karena belakangan ini animo penonton terhadap film indonesia mengalami pertumbuhan. \"bayangkan, dari januari sampai agustus, penonton film indonesia itu mencapai 36 juta orang,\" kata ferdinandus. dihubungi secara terpisah, anggota bawaslu ratna dewi pettalolo menyatakan pihaknya tidak bisa bertindak karena iklan tersebut tidak masuk kategori kampanye. \"karena sekarang ini belum ada penetapan pak jokowi sebagai calon presiden, jadi tentu kapasitas yang ditayangkan itu adalah sebagai presiden,\" kata ratna dewi kepada bbc news, kamis, 13 september. \"jadi iklan itu bagian dari program pemerintah,\" tambahnya. dengan demikian, lanjutnya, bawaslu belum memiliki kewenangan untuk menyikapi tayangan iklan kinerja pemerintahan jokowi yang diprotes oleh sejumlah politikus pendukung prabowo-sandiaga."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 54,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 54,
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media."
+            },
+            {
+                "original_id": 54,
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media."
+            },
+            {
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "original_id": 54,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 54,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media."
+            },
+            {
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "original_id": 54
+            },
+            {
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "evidence_id": 2,
+                "original_id": 54,
+                "picture2_path": [
+                    "54_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "original_id": 54,
+                "evidence_id": 2,
+                "chunk_id": 5
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 6,
+                "original_id": 54,
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.",
+                "picture2_path": [
+                    "54_picture2.png"
+                ],
+                "original_id": 54,
+                "chunk_id": 7
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-09-17\n\n<claim>\nKlaim Teks: demokrat menilai iklan jokowi di bioskop mengganggu hak konsumen.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar percakapan di grup Facebook \"Forum Anti Fitnah, Hasut, dan Hoax\" di mana seorang pengguna bernama Rangga Hadi Yansyah mengajukan pertanyaan kepada admin mengenai sebuah berita. Pengguna tersebut merujuk pada sebuah postingan dari akun \"Gema Rakyat\" yang memuat klaim provokatif dengan headline \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.\nPotongan Teks Bukti 1:\n[1.1] passage: kepala divisi advokasi dan bantuan hukum dpp partai demokrat, ferdinand hutahaean, menilai penayangan iklan pemerintah di bioskop telah melanggar etika kepatutan. menurutnya, hal tersebut telah mengganggu hak masyarakat sebagai konsumen yang datang dan membayar untuk mendapatkan hiburan dengan menonton film. \"ini mengganggu hak-hak konsumen dan saya pikir harus dihentikan,\" ujar ferdinand kepada cnn indonesia, rabu, 12 september. ferdinand menyarankan pemerintah jokowi untuk beriklan di televisi. menurutnya, beriklan di bioskop akan mengganggu hak masyarakat yang tidak suka dengan jokowi. \"mereka ke bioskop dan membayar masuk bukan untuk menonton jokowi,\" ujarnya. sementara itu, anggota badan komunikasi partai gerindra, andre rosiade, mengatakan penayangan iklan tentang kesuksesan pembangunan infrastruktur di era presiden joko widodo merupakan bentuk kampanye terselubung jelang pemilihan umum (pemilu) 2019.\n[1.2] menurutnya, jokowi yang merupakan calon presiden petahana telah menggunakan segala sumber daya untuk memenangkan pilpres 2019 mendatang. \"kelebihan petahana menggunakan segala sumber daya yang ada untuk memenangkan pemilu, termasuk berkampanye terselubung di bioskop,\" kata andre kepada cnn indonesia. selain itu, lanjutnya, penayangan iklan pemerintah di bioskop itu tidak etis karena masyarakat membayar untuk menyaksikan film, bukan melihat wajah jokowi. dia pun mempertanyakan sikap komisi pemilihan umum (kpu), badan pengawas pemilu (bawaslu), dan pihak terkait lainnya dalam menyikapi penayangan iklan pemerintah tersebut di layar bioskop. \"enggak etis saja, kita mau nonton bioskop, bukan jokowi,\" ujar andre. iklan keberhasilan pemerintahan jokowi di bioskop menuai protes dari sejumlah penonton melalui media sosial. mereka mempertanyakan iklan tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Rabu, 12/09/2018 pukul 11:52. Artikel tersebut berjudul \"Demokrat: Iklan Jokowi di Bioskop Mengganggu Hak Konsumen\" dan ditulis oleh Martahan Sohuturon & Feri Agus Setyawan. Foto dalam artikel menampilkan Ferdinand Hutahaean, yang diidentifikasi sebagai Kadiv Advokasi dan Hukum DPP Partai Demokrat, sedang memberikan pernyataan kepada media.\nPotongan Teks Bukti 2:\n[2.4] iklan yang dibuat oleh kementerian komunikasi dan informatika ini dituding sebagai kampanye terselubung untuk kepentingan joko widodo dalam pemilihan presiden tahun depan. \"kominfo harus tahu batasan-batasan mana yang boleh dilakukan dan mana yang tidak boleh dilakukan. bioskop itu ruang privat karena orang yang membayar yang bisa masuk,\" kata ferdinand kepada bbc news indonesia, kamis, 13 september. menurutnya, semua iklan kinerja pemerintah yang menonjolkan presiden jokowi sudah bisa dikatakan sebagai kampanye karena dia mencalonkan lagi sebagai kandidat presiden. \"jadi kalau ada iklan tentang kinerjanya, itu adalah kampanye dan harus dihentikan dan tidak bisa masuk ke ruang privat seperti bioskop,\" tegas ferdinand. protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop.\n[2.7] \"nah, kami menggunakan kesempatan itu karena ketika kami pasang iklan di situ, itu terukur,\" ujarnya. selain itu, pihaknya memilih memasang iklan di bioskop karena belakangan ini animo penonton terhadap film indonesia mengalami pertumbuhan. \"bayangkan, dari januari sampai agustus, penonton film indonesia itu mencapai 36 juta orang,\" kata ferdinandus. dihubungi secara terpisah, anggota bawaslu ratna dewi pettalolo menyatakan pihaknya tidak bisa bertindak karena iklan tersebut tidak masuk kategori kampanye. \"karena sekarang ini belum ada penetapan pak jokowi sebagai calon presiden, jadi tentu kapasitas yang ditayangkan itu adalah sebagai presiden,\" kata ratna dewi kepada bbc news, kamis, 13 september. \"jadi iklan itu bagian dari program pemerintah,\" tambahnya. dengan demikian, lanjutnya, bawaslu belum memiliki kewenangan untuk menyikapi tayangan iklan kinerja pemerintahan jokowi yang diprotes oleh sejumlah politikus pendukung prabowo-sandiaga.\n[2.5] protes serupa juga diteriakkan politikus partai gerindra fadli zon yang juga menuntut agar iklan itu dihentikan dari tayangannya di bioskop. kementerian komunikasi dan informatika yang membuat iklan ini membantah iklan kinerja pemerintahan joko widodo tentang pembangunan puluhan bendungan itu sebagai kampanye terselubung. dalam iklan berjudul \"dua musim: 65 bendungan\", ditampilkan video sejumlah bendungan yang sebagian dibangun di masa presiden jokowi. pembuat iklan juga menampilkan seorang petani yang digambarkan mendukung kebijakan pembangunan bendungan karena dianggapnya bermanfaat. dalam tayangan di youtube, video berdurasi empat menit 30 detik itu juga menampilkan video dan suara presiden joko widodo. \"sama sekali tidak benar kalau iklan layanan masyarakat yang kami sampaikan di bioskop beberapa hari ini sebagai bentuk kampanye,\" kata kepala humas kemkominfo ferdinandus setu kepada bbc news indonesia, kamis, 13 september.\n</evidence>"
+}

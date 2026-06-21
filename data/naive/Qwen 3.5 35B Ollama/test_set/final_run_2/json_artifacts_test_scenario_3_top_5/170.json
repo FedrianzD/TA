@@ -1,0 +1,201 @@
+{
+    "id": 170,
+    "date": "2018-07-26",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: tidak ada klaim dari anies mengenai perancangan lapangan banteng dari nol.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Tangkapan layar ini menampilkan antarmuka Facebook yang berisi beberapa postingan ulang (reshare) dari pengguna berbeda yang menyoroti isu klaim terkait \"lapangan banteng\". Narasi utama yang disajikan dalam teks postingan tersebut menyatakan bahwa \"ada yang klaim lapangan banteng dirancang dari 0 oleh\" pihak tertentu, yang disertai dengan gambar pendukung. Judul pencarian di bagian atas layar juga mengonfirmasi fokus pada klaim ini dengan frasa \"anies klaim lapangan banteng dari 0\".\n",
+    "explanation": "Bukti 1 secara eksplisit menyatakan bahwa klaim Anies Baswedan merancang Lapangan Banteng dari nol adalah tidak benar dan video yang beredar merupakan potongan yang menyesatkan, sementara Anies justru berterima kasih kepada arsitek Yori Antar sebagai perancang, sehingga mendukung klaim bahwa tidak ada klaim dari Anies mengenai perancangan lapangan tersebut dari nol.",
+    "retrieved_original_ids": [
+        170,
+        716,
+        167
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 170,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/170_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: lebih cepat paham, rangkuman informasi berbasis ai. video pidato gubernur dki jakarta, anies baswedan, mengaku merancang grand design lapangan banteng dari nol beredar di media sosial twitter. dalam video berdurasi 34 detik itu, nampak anies sedang berpidato dan menyebut kalimat yang merancang dan menyiapkan grand design dari nol. dalam sambutannya, anies mengaku bahwa rancangan lapangan banteng adalah hasil karyanya. namun, penelusuran merdeka.com menunjukkan bahwa klaim tersebut tidak benar. video yang beredar sudah dipotong dari video aslinya. video tersebut diambil saat anies meresmikan revitalisasi lapangan banteng pada tahun 2018. dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. berikut ini adalah kutipan pidato lengkap anies: \"yang juga perlu secara khusus kita berikan apresiasi adalah yang merancang dan menyiapkan grand design dari nol, bapak yori antar. alhamdulillah, proses rancangan ini telah berjalan dengan baik dan kita sama-sama pada malam ini menyaksikan lapangan banteng sebagai lapangan yang bersejarah kembali ditata. pemanfaatannya pun bervariasi. tadi saya sempat mendengar cerita dari pak yori bagaimana proses inovasi dan kreasi dilakukan di sini. harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini. dengan begitu, tempat ini memungkinkan warga berkegiatan bersama, dan saya percaya kegiatan seperti olahraga, seni, dan budaya semuanya bisa dilakukan di tempat ini.\" kesimpulannya, video pidato anies baswedan yang diklaim mengaku merancang desain lapangan banteng tidak benar. video yang beredar sudah dipotong dari video aslinya. saat itu, anies mengucapkan terima kasih kepada arsitek yori antar. jangan mudah percaya dan cek setiap informasi yang kalian dapatkan. pastikan itu berasal dari sumber terpercaya sehingga bisa dipertanggungjawabkan kebenarannya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 716,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 167,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/167_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy, sebuah platform jual beli barang buatan tangan. Halaman ini menampilkan toko bernama \"babycreatures\" dengan peringkat bintang lima dan 331 ulasan, serta menampilkan beberapa item seperti \"baby Nina\" seharga USD 78.68 dan \"mini monkey Capuchin\" seharga USD 418.84.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "bea7eeee-9491-4e43-b3b4-58ffd5d8fb82",
+            "2dce9b61-ac9d-4d8e-b7e6-012fd8c3d2df",
+            "b230a9c3-ea97-47f1-9e1c-c76e2a1c55fa",
+            "72b340d1-616f-44db-b565-99fdc38c796b",
+            "4546e12c-8f09-4ee9-83a4-f5a23c4602c3",
+            "3e111b4f-1a3e-4b1f-9ab5-172fd35a307a",
+            "632e6091-2021-46af-995e-d066b11d00c3",
+            "61ee4b0b-3ace-41d0-91c6-fa6138ae2116",
+            "f4497bda-055c-4abf-b4fa-49831ff8e4eb",
+            "5d6c595d-87fa-4d41-b658-e9e4cb134f73",
+            "bbee2b8d-6b51-445f-9248-e0e698fb3225"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: dengan demikian, tempat ini memungkinkan warga untuk berinteraksi dan beraktivitas bersama. saya percaya bahwa apa yang disusun oleh pak yori, seperti kegiatan olahraga, seni, dan budaya, semuanya dapat dilakukan di tempat ini.",
+            "passage: dengan begitu, tempat ini memungkinkan warga untuk berinteraksi dan berkegiatan bersama. saya percaya bahwa apa yang disusun oleh pak yori, seperti kegiatan olahraga, seni, dan budaya, semuanya bisa dilakukan di tempat ini.",
+            "passage: 27 juli 2018, aribowo sasmito mengklarifikasi bahwa dalam video dokumentasi tidak ada pernyataan klaim dari anies seperti yang dinarasikan di berbagai pos yang beredar. sumber 1: pos oleh akun-akun di facebook merupakan publikasi campuran antara disinformasi, misinformasi, sanggahan, dan klarifikasi. sumber 2: pos oleh akun-akun di twitter juga merupakan publikasi campuran antara disinformasi, misinformasi, sanggahan, dan klarifikasi. penjelasan: 1. di video yang sebelumnya beredar, pada menit 00:06, anies menyebut \"bapak yori antar\" yang terdengar samar oleh kata-kata \"siapa yang bilang\" yang dilanjutkan dengan teriakan. 2. di menit 22:14 hingga 22:16, suara bapak yori antar jelas terdengar. posisi kamera berbeda dengan posisi kamera di video sebelumnya, sehingga teriakan masih terdengar samar. 3. di menit 00:15, kumparan memperjelas dengan video yang lebih dekat disertai dengan teks bawah (subtitle). referensi: 1. muhammad jowy: rekapan informasi dari mbak elin driana.",
+            "3. di menit 00:15, kumparan memperjelas dengan video yang lebih dekat disertai dengan teks bawah (subtitle). referensi: 1. muhammad jowy: rekapan informasi dari mbak elin driana. jangan hanya sepotong jika menerima informasi, dan nasihat ini berlaku untuk semua orang. 2. elin driana: teman-teman, jangan hanya menonton rekaman video yang cuma sepotong. pak anies tidak menyebut bahwa beliau yang merancang dari nol. yang beliau sebut merancang dari nol adalah arsiteknya. menelusuri kronologi revitalisasi lapangan banteng, kesimpulan saya adalah banyak pihak yang berkontribusi, baik dari pemprov dki maupun swasta, termasuk gubernur dki sebelumnya, yaitu pak ahok, plt gubernur sumarsono, pak djarot, pak anies, dan pak wagub sandi. banyak yang berkontribusi, jadi para pendukung tidak perlu rebutan klaim, apalagi sampai saling mengolok-olok. bersyukurlah gagasan ini bisa terwujud karena adanya kesinambungan. semoga kita bisa ikut menikmati lapangan banteng yang sudah direvitalisasi.",
+            "bersyukurlah gagasan ini bisa terwujud karena adanya kesinambungan. semoga kita bisa ikut menikmati lapangan banteng yang sudah direvitalisasi. jika kita cermati, masterplan-nya sudah ada sejak tahun 2016. sosialisasi juga sudah mulai dilakukan tahun 2016. pak ahok menitipkan revitalisasi lapangan banteng pada plt sumarsono saat cuti menjelang pilgub. groundbreaking dilakukan pada 17 maret 2017 dan penandatanganan kerjasama antara pemprov dki dan pengembang swasta pt rekso nasional food di balai kota dki pada 10 agustus 2017. proses persiapan dan perizinan sudah diselesaikan, dan pembangunan fisiknya memang mayoritas di era anies-sandi. fakta sebenarnya dari pidato anies soal desain lapangan banteng, kumparan, kamis 26 juli 2018, pukul 20:02. foto-foto udara monumen pembebasan irian barat di lapangan banteng jakarta, senin 23 juli, foto oleh akbar nugroho gumay.",
+            "foto-foto udara monumen pembebasan irian barat di lapangan banteng jakarta, senin 23 juli, foto oleh akbar nugroho gumay. beredar video pendukung mantan gubernur dki jakarta, basuki tjahaja purnama alias ahok, yang marah saat peresmian kembali lapangan banteng setelah renovasi. mereka berteriak saat gubernur dki jakarta anies baswedan menyebut kalimat yang merancang dan menyiapkan grand design dari nol dalam sambutannya. dalam video tersebut, beberapa orang terdengar berteriak \"siapa yang bilang, siapa yang bilang, woi, ahok yang rancang semua, ahok tahu nggak lo?\" mereka marah karena menduga anies telah mengklaim pengerjaan dan rancangan lapangan banteng. ternyata, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. anies malah berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. dalam video pidato anies yang diterima kumparan, beliau secara khusus memberikan apresiasi kepada yori antar.",
+            "anies malah berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. dalam video pidato anies yang diterima kumparan, beliau secara khusus memberikan apresiasi kepada yori antar. \"alhamdulillah, proses rancangan ini telah berjalan dengan baik dan kita sama-sama pada malam ini menyaksikan lapangan banteng sebagai lapangan yang bersejarah kembali ditata. pemanfaatannya pun bervariasi. tadi saya sempat mendengar cerita dari pak yori bagaimana proses dan inovasi kreasi dilakukan di sini. harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini. dengan begitu, tempat ini memungkinkan warga berinteraksi dan berkegiatan bersama.",
+            "dengan begitu, tempat ini memungkinkan warga berinteraksi dan berkegiatan bersama. saya percaya yang disusun oleh pak yori antar, kegiatan seperti olahraga, seni, dan budaya semuanya bisa dilakukan di tempat ini.\" yori antar atau gregorius antar adalah arsitek kenamaan asal indonesia, perancang rupa bangunan lulusan universitas indonesia. ia sudah merancang beberapa tempat kenamaan di jakarta, salah satunya adalah ruang terbuka hijau (rth) dan ruang publik terpadu ramah anak (rptra) kalijodo. selain itu, yori juga terlibat dalam konservasi bangunan adat di indonesia dan berupaya melestarikan rumah adat di desa wae rebo, manggarai, nusa tenggara barat. sementara itu, video yang viral dan terpotong adalah video editorial tim.",
+            "passage: lebih cepat paham, rangkuman informasi berbasis ai. video pidato gubernur dki jakarta, anies baswedan, mengaku merancang grand design lapangan banteng dari nol beredar di media sosial twitter. dalam video berdurasi 34 detik itu, nampak anies sedang berpidato dan menyebut kalimat yang merancang dan menyiapkan grand design dari nol. dalam sambutannya, anies mengaku bahwa rancangan lapangan banteng adalah hasil karyanya. namun, penelusuran merdeka.com menunjukkan bahwa klaim tersebut tidak benar. video yang beredar sudah dipotong dari video aslinya. video tersebut diambil saat anies meresmikan revitalisasi lapangan banteng pada tahun 2018. dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu.",
+            "dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. berikut ini adalah kutipan pidato lengkap anies: \"yang juga perlu secara khusus kita berikan apresiasi adalah yang merancang dan menyiapkan grand design dari nol, bapak yori antar. alhamdulillah, proses rancangan ini telah berjalan dengan baik dan kita sama-sama pada malam ini menyaksikan lapangan banteng sebagai lapangan yang bersejarah kembali ditata. pemanfaatannya pun bervariasi. tadi saya sempat mendengar cerita dari pak yori bagaimana proses inovasi dan kreasi dilakukan di sini. harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini.",
+            "harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini. dengan begitu, tempat ini memungkinkan warga berkegiatan bersama, dan saya percaya kegiatan seperti olahraga, seni, dan budaya semuanya bisa dilakukan di tempat ini.\" kesimpulannya, video pidato anies baswedan yang diklaim mengaku merancang desain lapangan banteng tidak benar. video yang beredar sudah dipotong dari video aslinya. saat itu, anies mengucapkan terima kasih kepada arsitek yori antar. jangan mudah percaya dan cek setiap informasi yang kalian dapatkan. pastikan itu berasal dari sumber terpercaya sehingga bisa dipertanggungjawabkan kebenarannya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 170,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "picture2_path": [
+                    "170_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "evidence_id": 2,
+                "original_id": 170
+            },
+            {
+                "original_id": 170,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "original_id": 170,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "evidence_id": 3,
+                "chunk_id": 3,
+                "original_id": 170
+            },
+            {
+                "original_id": 170,
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "evidence_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "original_id": 170,
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 5
+            },
+            {
+                "evidence_id": 3,
+                "original_id": 170,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "chunk_id": 6,
+                "picture2_path": [
+                    "170_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "original_id": 170,
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "evidence_id": 4
+            },
+            {
+                "original_id": 170,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube."
+            },
+            {
+                "picture2_path": [
+                    "170_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 170,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.",
+                "chunk_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-07-26\n\n\n<claim>\nKlaim Teks: tidak ada klaim dari anies mengenai perancangan lapangan banteng dari nol.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Tangkapan layar ini menampilkan antarmuka Facebook yang berisi beberapa postingan ulang (reshare) dari pengguna berbeda yang menyoroti isu klaim terkait \"lapangan banteng\". Narasi utama yang disajikan dalam teks postingan tersebut menyatakan bahwa \"ada yang klaim lapangan banteng dirancang dari 0 oleh\" pihak tertentu, yang disertai dengan gambar pendukung. Judul pencarian di bagian atas layar juga mengonfirmasi fokus pada klaim ini dengan frasa \"anies klaim lapangan banteng dari 0\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah browser web yang menampilkan halaman YouTube dengan judul video \"Anies Sebut Yori Antar, Arsitek yang Ranc...\". Di dalam video, terlihat seorang pria berkacamata mengenakan kemeja batik merah sedang berbicara di atas panggung, dengan teks overlay \"Bapak Yori Antar.\" dan durasi pemutaran \"00:15:38 / 01:48:71\". Di pojok kanan bawah terdapat logo \"U\" berwarna ungu dan biru, serta tombol kontrol pemutar video YouTube.\nPotongan Teks Bukti 1:\n[1.1] passage: lebih cepat paham, rangkuman informasi berbasis ai. video pidato gubernur dki jakarta, anies baswedan, mengaku merancang grand design lapangan banteng dari nol beredar di media sosial twitter. dalam video berdurasi 34 detik itu, nampak anies sedang berpidato dan menyebut kalimat yang merancang dan menyiapkan grand design dari nol. dalam sambutannya, anies mengaku bahwa rancangan lapangan banteng adalah hasil karyanya. namun, penelusuran merdeka.com menunjukkan bahwa klaim tersebut tidak benar. video yang beredar sudah dipotong dari video aslinya. video tersebut diambil saat anies meresmikan revitalisasi lapangan banteng pada tahun 2018. dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu.\n[1.2] dilansir dari kumparan.com, anies tidak mengklaim dirinya telah merancang revitalisasi lapangan banteng. sebaliknya, anies berterima kasih kepada yori antar, arsitek pemugaran kawasan bersejarah itu. berikut ini adalah kutipan pidato lengkap anies: \"yang juga perlu secara khusus kita berikan apresiasi adalah yang merancang dan menyiapkan grand design dari nol, bapak yori antar. alhamdulillah, proses rancangan ini telah berjalan dengan baik dan kita sama-sama pada malam ini menyaksikan lapangan banteng sebagai lapangan yang bersejarah kembali ditata. pemanfaatannya pun bervariasi. tadi saya sempat mendengar cerita dari pak yori bagaimana proses inovasi dan kreasi dilakukan di sini. harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini.\n[1.3] harapannya, tempat ini bukan hanya tempat yang mempesona karena rancangannya baik, tetapi yang lebih penting lagi adalah rancangannya memungkinkan warga berinteraksi bersama di arena ini. dengan begitu, tempat ini memungkinkan warga berkegiatan bersama, dan saya percaya kegiatan seperti olahraga, seni, dan budaya semuanya bisa dilakukan di tempat ini.\" kesimpulannya, video pidato anies baswedan yang diklaim mengaku merancang desain lapangan banteng tidak benar. video yang beredar sudah dipotong dari video aslinya. saat itu, anies mengucapkan terima kasih kepada arsitek yori antar. jangan mudah percaya dan cek setiap informasi yang kalian dapatkan. pastikan itu berasal dari sumber terpercaya sehingga bisa dipertanggungjawabkan kebenarannya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.\nPotongan Teks Bukti 2:\n[2.1] passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari antarmuka situs web Etsy, sebuah platform jual beli barang buatan tangan. Halaman ini menampilkan toko bernama \"babycreatures\" dengan peringkat bintang lima dan 331 ulasan, serta menampilkan beberapa item seperti \"baby Nina\" seharga USD 78.68 dan \"mini monkey Capuchin\" seharga USD 418.84.\nPotongan Teks Bukti 3:\n[3.2] fayant layuk, salah satu pengamat kami dari indonesia, mengatakan bahwa ini adalah metode klasik untuk mendapatkan klik. halaman akan memposting foto yang sangat sedih atau mencolok, sering kali menunjukkan bayi atau orang tua mereka mendoakan orang tersebut, dan kemudian di akhir postingan mereka akan meminta orang untuk menyukai postingan dan mengetik pesan seperti \"amin\" atau \"semoga berhasil\" dan membagikan postingan tersebut. banyak orang terjebak dalam cerita-cerita ini. di brasil, seorang pengguna media sosial membagikan salah satu foto di facebook pada tanggal 12 oktober dengan tulisan, \"kasihan, dan saya mengira saya sudah melihat segalanya.\" postingan tersebut dibagikan lebih dari 29.000 kali. sementara itu, di malaysia, polisi memberi tanggapan terhadap postingan yang paling banyak beredar, yaitu video yang diunggah di saluran youtube pengguna shah r. video bayi manusia serigala ini adalah satu-satunya video di halaman tersebut.\n</evidence>\n\n"
+}

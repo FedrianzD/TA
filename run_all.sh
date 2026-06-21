@@ -11,6 +11,6 @@ bash run_naive.sh
 echo "==========================================="
 echo " STEP 2: Running CoRAG Evaluation"
 echo "==========================================="
-bash run_corag.sh
+bash run_ablation.sh
 
 echo "🎉 All pipelines completed successfully!"

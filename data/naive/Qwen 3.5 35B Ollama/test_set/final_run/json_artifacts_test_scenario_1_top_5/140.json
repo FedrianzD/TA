@@ -1,0 +1,126 @@
+{
+    "id": 140,
+    "date": "2018-08-12",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: pembongkaran masjid china memicu kebuntuan di ningxia",
+    "claim_image_caption": "",
+    "explanation": "Bukti secara langsung mengonfirmasi bahwa pembongkaran Masjid Agung Weizhou di Ningxia telah menyebabkan kebuntuan (jalan buntu) antara pihak berwenang dan komunitas Muslim Hui, di mana pemerintah menolak mundur sementara warga menolak membiarkan masjid tersebut digusur.",
+    "retrieved_original_ids": [
+        140
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 140,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: ratusan muslim di barat laut china terlibat dalam kebuntuan dengan pihak berwenang untuk mencegah penggusuran masjid mereka. pihak berwenang menyatakan bahwa masjid agung weizhou yang baru dibangun di wilayah ningxia tidak memiliki izin bangunan yang sah, namun para jamaah menolak untuk mundur. salah satu penduduk mengatakan bahwa mereka tidak akan membiarkan pemerintah menyentuh masjid tersebut. di china terdapat sekitar 23 juta minoritas muslim, dan islam telah ada di ningxia selama berabad-abad. namun, kelompok hak asasi manusia melaporkan bahwa terdapat semakin banyak permusuhan resmi terhadap muslim di china, terutama terhadap pengaruh agama asing. masjid ini, yang memiliki menara dan kubah menjulang tinggi, dibangun dengan gaya timur tengah, berbeda dengan masjid-masjid hui muslim yang selama ini dibangun dengan gaya yang lebih tradisional cina."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "pada 3 agustus, pihak berwenang mengumumkan bahwa masjid tersebut akan digeser secara paksa karena belum mendapatkan izin perencanaan dan konstruksi yang diperlukan. pengumuman tersebut dibagikan secara online di antara komunitas muslim hui, banyak yang mempertanyakan mengapa pihak berwenang tidak menghentikan pembangunan masjid yang memakan waktu dua tahun untuk diselesaikan jika belum memiliki izin yang relevan. protes dilaksanakan di luar masjid pada hari kamis dan berlanjut hingga jumat. gambar-gambar yang beredar di media sosial china menunjukkan kerumunan besar berkumpul di luar bangunan besar berwarna putih itu. salah satu penduduk mengungkapkan bahwa dialog antara komunitas hui dan pemerintah telah mencapai jalan buntu. \"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur."
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "kelompok hak asasi manusia melaporkan bahwa warga di xinjiang menghadapi pengawasan dan kontrol pemerintah yang semakin ketat, dengan banyak yang dihukum karena perilaku ekstremis seperti mengenakan penutup kepala di tempat umum atau menolak menonton program tv publik. ribuan uighur diyakini telah dipaksa menginap di kamp pendidikan. menurut human rights watch, para tahanan dipaksa untuk melepaskan identitas etnis dan religius mereka. namun, langkah untuk merobohkan masjid di ningxia menunjukkan bahwa pemerintah kini berusaha memperluas kontrol terhadap minoritas muslim lainnya, kata kelompok hak asasi manusia amnesty international. awal tahun ini, di provinsi gansu yang berdekatan, anak-anak di bawah 16 tahun di wilayah linxia dilarang mengikuti kegiatan keagamaan. langkah ini mengkhawatirkan para imam hui. \"jelas bahwa permusuhan pemerintah china terhadap muslim di china tidak hanya terfokus pada uighur,\" kata peneliti patrick poon."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "\"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur. salah satu pejabat dari asosiasi islam setempat mengungkapkan bahwa masjid tidak akan sepenuhnya dihancurkan, melainkan hanya akan direnovasi untuk mengurangi ukurannya. laporan terbaru menyebutkan bahwa pihak berwenang setuju untuk menghapus delapan kubah, namun salah satu demonstran mengatakan bahwa proposal ini tidak dapat diterima oleh komunitas muslim dan menambahkan bahwa masjid tersebut telah melaksanakan ibadah yang dihadiri ribuan orang dan dibangun dengan sumbangan dari jamaah. belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah. gereja-gereja kristen, misalnya, telah dipaksa untuk mencopot salib dari atap mereka setelah pemerintah menyatakan simbol tersebut melanggar aturan perencanaan. dalam beberapa tahun terakhir, partai komunis china yang ateis semakin waspada terhadap pengaruh agama asing dan telah memulai kampanye untuk menyemarakkan agama, yakni menjadikannya lebih cina. sebagai bagian dari itu, mereka menargetkan gereja rumah yang tidak resmi yang terhubung dengan misi keagamaan luar negeri. sementara muslim hui sebagian besar terintegrasi dengan baik dan dibiarkan cukup bebas untuk melaksanakan agama mereka, mereka menyaksikan tekanan yang semakin meningkat terhadap muslim uighur di wilayah xinjiang barat."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "ef7779d2-abd3-4a9b-980c-0e6894f1758f",
+            "df7ecbe0-1dd9-4458-b7a5-99f8583bbcd7",
+            "508a3435-ea95-470a-ab85-67173f4ce9f6",
+            "61dfcdff-bf5d-41cd-ac5a-53f240e5d172",
+            "bdc0a3b4-08dd-4fae-9ca7-d37942f5f885",
+            "63e340f9-4f2c-45bc-8591-0fc7d1c1a818"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ratusan muslim di barat laut china terlibat dalam kebuntuan dengan pihak berwenang untuk mencegah penggusuran masjid mereka. pihak berwenang menyatakan bahwa masjid agung weizhou yang baru dibangun di wilayah ningxia tidak memiliki izin bangunan yang sah, namun para jamaah menolak untuk mundur. salah satu penduduk mengatakan bahwa mereka tidak akan membiarkan pemerintah menyentuh masjid tersebut. di china terdapat sekitar 23 juta minoritas muslim, dan islam telah ada di ningxia selama berabad-abad. namun, kelompok hak asasi manusia melaporkan bahwa terdapat semakin banyak permusuhan resmi terhadap muslim di china, terutama terhadap pengaruh agama asing. masjid ini, yang memiliki menara dan kubah menjulang tinggi, dibangun dengan gaya timur tengah, berbeda dengan masjid-masjid hui muslim yang selama ini dibangun dengan gaya yang lebih tradisional cina.",
+            "pada 3 agustus, pihak berwenang mengumumkan bahwa masjid tersebut akan digeser secara paksa karena belum mendapatkan izin perencanaan dan konstruksi yang diperlukan. pengumuman tersebut dibagikan secara online di antara komunitas muslim hui, banyak yang mempertanyakan mengapa pihak berwenang tidak menghentikan pembangunan masjid yang memakan waktu dua tahun untuk diselesaikan jika belum memiliki izin yang relevan. protes dilaksanakan di luar masjid pada hari kamis dan berlanjut hingga jumat. gambar-gambar yang beredar di media sosial china menunjukkan kerumunan besar berkumpul di luar bangunan besar berwarna putih itu. salah satu penduduk mengungkapkan bahwa dialog antara komunitas hui dan pemerintah telah mencapai jalan buntu. \"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur.",
+            "\"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur. salah satu pejabat dari asosiasi islam setempat mengungkapkan bahwa masjid tidak akan sepenuhnya dihancurkan, melainkan hanya akan direnovasi untuk mengurangi ukurannya. laporan terbaru menyebutkan bahwa pihak berwenang setuju untuk menghapus delapan kubah, namun salah satu demonstran mengatakan bahwa proposal ini tidak dapat diterima oleh komunitas muslim dan menambahkan bahwa masjid tersebut telah melaksanakan ibadah yang dihadiri ribuan orang dan dibangun dengan sumbangan dari jamaah. belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah.",
+            "belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah. gereja-gereja kristen, misalnya, telah dipaksa untuk mencopot salib dari atap mereka setelah pemerintah menyatakan simbol tersebut melanggar aturan perencanaan. dalam beberapa tahun terakhir, partai komunis china yang ateis semakin waspada terhadap pengaruh agama asing dan telah memulai kampanye untuk menyemarakkan agama, yakni menjadikannya lebih cina. sebagai bagian dari itu, mereka menargetkan gereja rumah yang tidak resmi yang terhubung dengan misi keagamaan luar negeri. sementara muslim hui sebagian besar terintegrasi dengan baik dan dibiarkan cukup bebas untuk melaksanakan agama mereka, mereka menyaksikan tekanan yang semakin meningkat terhadap muslim uighur di wilayah xinjiang barat.",
+            "kelompok hak asasi manusia melaporkan bahwa warga di xinjiang menghadapi pengawasan dan kontrol pemerintah yang semakin ketat, dengan banyak yang dihukum karena perilaku ekstremis seperti mengenakan penutup kepala di tempat umum atau menolak menonton program tv publik. ribuan uighur diyakini telah dipaksa menginap di kamp pendidikan. menurut human rights watch, para tahanan dipaksa untuk melepaskan identitas etnis dan religius mereka. namun, langkah untuk merobohkan masjid di ningxia menunjukkan bahwa pemerintah kini berusaha memperluas kontrol terhadap minoritas muslim lainnya, kata kelompok hak asasi manusia amnesty international. awal tahun ini, di provinsi gansu yang berdekatan, anak-anak di bawah 16 tahun di wilayah linxia dilarang mengikuti kegiatan keagamaan. langkah ini mengkhawatirkan para imam hui. \"jelas bahwa permusuhan pemerintah china terhadap muslim di china tidak hanya terfokus pada uighur,\" kata peneliti patrick poon.",
+            "langkah ini mengkhawatirkan para imam hui. \"jelas bahwa permusuhan pemerintah china terhadap muslim di china tidak hanya terfokus pada uighur,\" kata peneliti patrick poon. muslim hui umumnya dianggap kurang rentan terhadap penegakan hukum, namun insiden ini membuktikan bahwa pemerintah bertekad menggunakan pendekatan yang menyeluruh dan keras terhadap semua minoritas muslim di china."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "140_picture2.png"
+                ],
+                "original_id": 140,
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan."
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 140,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan.",
+                "picture2_path": [
+                    "140_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "140_picture2.png"
+                ],
+                "original_id": 140,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan."
+            },
+            {
+                "original_id": 140,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan.",
+                "picture2_path": [
+                    "140_picture2.png"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan.",
+                "original_id": 140,
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "140_picture2.png"
+                ]
+            },
+            {
+                "original_id": 140,
+                "chunk_id": 6,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "140_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh BBC News pada 10 Agustus 2018, dengan judul \"Pembongkaran mesjid China memicu kebuntuan di Ningxia\". Artikel tersebut memuat foto Masjid Weizhou dan menyebutkan bahwa ratusan Muslim di Cina barat laut terlibat dalam kebuntuan untuk mencegah masjid mereka dihancurkan."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-12\n\n\n<claim>\nKlaim Teks: pembongkaran masjid china memicu kebuntuan di ningxia\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: ratusan muslim di barat laut china terlibat dalam kebuntuan dengan pihak berwenang untuk mencegah penggusuran masjid mereka. pihak berwenang menyatakan bahwa masjid agung weizhou yang baru dibangun di wilayah ningxia tidak memiliki izin bangunan yang sah, namun para jamaah menolak untuk mundur. salah satu penduduk mengatakan bahwa mereka tidak akan membiarkan pemerintah menyentuh masjid tersebut. di china terdapat sekitar 23 juta minoritas muslim, dan islam telah ada di ningxia selama berabad-abad. namun, kelompok hak asasi manusia melaporkan bahwa terdapat semakin banyak permusuhan resmi terhadap muslim di china, terutama terhadap pengaruh agama asing. masjid ini, yang memiliki menara dan kubah menjulang tinggi, dibangun dengan gaya timur tengah, berbeda dengan masjid-masjid hui muslim yang selama ini dibangun dengan gaya yang lebih tradisional cina.\n[1.2] pada 3 agustus, pihak berwenang mengumumkan bahwa masjid tersebut akan digeser secara paksa karena belum mendapatkan izin perencanaan dan konstruksi yang diperlukan. pengumuman tersebut dibagikan secara online di antara komunitas muslim hui, banyak yang mempertanyakan mengapa pihak berwenang tidak menghentikan pembangunan masjid yang memakan waktu dua tahun untuk diselesaikan jika belum memiliki izin yang relevan. protes dilaksanakan di luar masjid pada hari kamis dan berlanjut hingga jumat. gambar-gambar yang beredar di media sosial china menunjukkan kerumunan besar berkumpul di luar bangunan besar berwarna putih itu. salah satu penduduk mengungkapkan bahwa dialog antara komunitas hui dan pemerintah telah mencapai jalan buntu. \"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur.\n[1.5] kelompok hak asasi manusia melaporkan bahwa warga di xinjiang menghadapi pengawasan dan kontrol pemerintah yang semakin ketat, dengan banyak yang dihukum karena perilaku ekstremis seperti mengenakan penutup kepala di tempat umum atau menolak menonton program tv publik. ribuan uighur diyakini telah dipaksa menginap di kamp pendidikan. menurut human rights watch, para tahanan dipaksa untuk melepaskan identitas etnis dan religius mereka. namun, langkah untuk merobohkan masjid di ningxia menunjukkan bahwa pemerintah kini berusaha memperluas kontrol terhadap minoritas muslim lainnya, kata kelompok hak asasi manusia amnesty international. awal tahun ini, di provinsi gansu yang berdekatan, anak-anak di bawah 16 tahun di wilayah linxia dilarang mengikuti kegiatan keagamaan. langkah ini mengkhawatirkan para imam hui. \"jelas bahwa permusuhan pemerintah china terhadap muslim di china tidak hanya terfokus pada uighur,\" kata peneliti patrick poon.\n[1.3] \"kami hanya berada dalam kebuntuan,\" kata penduduk yang enggan menyebutkan namanya. publik tidak akan membiarkan pemerintah menyentuh masjid, tetapi pemerintah tidak mundur. salah satu pejabat dari asosiasi islam setempat mengungkapkan bahwa masjid tidak akan sepenuhnya dihancurkan, melainkan hanya akan direnovasi untuk mengurangi ukurannya. laporan terbaru menyebutkan bahwa pihak berwenang setuju untuk menghapus delapan kubah, namun salah satu demonstran mengatakan bahwa proposal ini tidak dapat diterima oleh komunitas muslim dan menambahkan bahwa masjid tersebut telah melaksanakan ibadah yang dihadiri ribuan orang dan dibangun dengan sumbangan dari jamaah. belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah.\n[1.4] belum ada komentar dari media negara. secara teori, konstitusi china menjamin kebebasan beragama, namun dalam praktiknya, kegiatan agama tetap dikendalikan secara ketat oleh pemerintah. gereja-gereja kristen, misalnya, telah dipaksa untuk mencopot salib dari atap mereka setelah pemerintah menyatakan simbol tersebut melanggar aturan perencanaan. dalam beberapa tahun terakhir, partai komunis china yang ateis semakin waspada terhadap pengaruh agama asing dan telah memulai kampanye untuk menyemarakkan agama, yakni menjadikannya lebih cina. sebagai bagian dari itu, mereka menargetkan gereja rumah yang tidak resmi yang terhubung dengan misi keagamaan luar negeri. sementara muslim hui sebagian besar terintegrasi dengan baik dan dibiarkan cukup bebas untuk melaksanakan agama mereka, mereka menyaksikan tekanan yang semakin meningkat terhadap muslim uighur di wilayah xinjiang barat.\n</evidence>\n\n"
+}

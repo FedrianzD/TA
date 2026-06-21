@@ -1,0 +1,199 @@
+{
+    "id": 176,
+    "date": "2018-07-25",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: pertamina tidak bangkrut.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Katadata.co.id yang membahas isu kebangkrutan dan pembatalan proyek Pertamina. Narasi utama disajikan melalui headline yang menyatakan \"Diterpa Isu Kebangkrutan, Pertamina Jamin Tak Ada Pembatalan Proyek,\" yang didukung oleh sub-teks \"Salah satu proyek yang tertunda adalah kilang minyak.\" Visual utama adalah foto papan nama perusahaan Pertamina, yang berfungsi sebagai ilustrasi untuk klaim tersebut.\n",
+    "explanation": "Bukti yang disediakan secara langsung mengonfirmasi klaim bahwa Pertamina tidak bangkrut melalui pernyataan resmi Direktur Keuangan Arief Budiman yang membantah isu kebangkrutan dan menegaskan kondisi keuangan perusahaan masih aman.",
+    "retrieved_original_ids": [
+        176
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 176,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/176_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: berita energi pt pertamina persero menjamin tidak ada pembatalan proyek yang sudah direncanakan meskipun ada isu mengenai kebangkrutan perusahaan pelat merah tersebut. perusahaan hanya menunda beberapa proyek karena dianggap belum mendesak. direktur keuangan pertamina, arief budiman, membantah bahwa perusahaannya saat ini dalam kondisi bangkrut. bahkan, ia optimistis kinerja keuangan semester i tahun 2018 masih dalam tren positif. namun, menurut arief, dengan kondisi saat ini, memang ada beberapa proyek yang mengalami keterlambatan dalam penyerapan belanja modal (capital expenditure/capex). adapun tahun ini, pertamina menargetkan belanja modal sebesar usd 6 miliar. \"kami tidak bangkrut. capital expenditure memang terlambat, tapi tidak ada yang kami batalkan,\" kata arief di kementerian esdm, jakarta, selasa, 24 juli. arief mengatakan salah satu proyek yang mengalami keterlambatan dari jadwal adalah kilang, meskipun tidak menyebutkan spesifik kilang mana."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "menurut arief, semua proyek itu, termasuk balikpapan, akan tetap berjalan meskipun tidak ada mitra. \"kami tetap jalan. yang pasti, jangka panjang investasi tidak ada yang kami batalkan,\" ujarnya. saat ini, pertamina memang diterpa isu kebangkrutan ini karena beredarnya surat tertanggal 29 juni 2018 dari menteri bumn rini soemarno yang memberikan izin prinsip kepada direksi pertamina untuk melakukan tiga aksi korporasi. surat yang merupakan tanggapan dari direksi itu menyebutkan izin prinsip dikeluarkan untuk mempertahankan kondisi keuangan pertamina. aksi korporasi itu antara lain penjualan aset-aset hulu secara selektif, tidak hanya hak kelola, saham kepemilikan, dan bentuk lain. dalam aksi ini, menteri bumn meminta pertamina menjaga pengendalian terhadap aset-aset strategis dan mencari mitra kredibel serta diupayakan memperoleh nilai strategis lain seperti akses ke aset hulu di negara lain."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 176,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/176_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pt pertamina menyatakan bahwa pendapatan perusahaan ditopang oleh efisiensi dan sektor hulu, meskipun pemerintah tidak menyesuaikan harga bahan bakar minyak (bbm). manajemen pt pertamina menyatakan bahwa kinerja keuangan perseroan tetap terkendali. direktur utama pt pertamina persero, arief budiman, menyatakan bahwa pertamina tidak mungkin bangkrut meskipun saat ini mengalami kesulitan akibat berbagai tekanan. arief mengatakan bahwa keuangan pertamina masih terkendali karena pemerintah masih mendukung pertamina untuk tetap sehat, sehingga investasi jangka panjang yang direncanakan tidak ada yang dibatalkan. dukungan pemerintah juga kuat, dan investasi jangka panjang tetap berjalan. arief mengungkapkan bahwa salah satu program yang masih berjalan adalah peremajaan dan pembangunan kilang. dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut. kedua, belanja modal memang terlambat, tetapi tidak ada yang kami batalkan,\" tutur dia. arief menuturkan bahwa meskipun pemerintah tidak menyesuaikan harga bbm bersubsidi, pendapatan pertamina disokong dari sektor hulu dan efisiensi. namun, ketika ditanyakan mengenai keuangan pertamina selama semester pertama 2018, dia belum bisa menyebutkan angka pasti. \"belum dihitung, masih finalisasi. tunggu dari semua dulu, esdm, kemenkeu, bumn, persisnya berapa, kami tidak bisa bilang,\" ujar dia. bila melihat laporan keuangan pertamina yang dikutip dari laman resmi perseroan, mencatatkan laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk turun 19,28 persen menjadi usd 254 miliar pada 2017 dari periode yang sama tahun sebelumnya, yaitu usd 314 miliar."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 176,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/176_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pt pertamina persero menegaskan bahwa kondisi keuangan perusahaan hingga saat ini dalam keadaan aman. pertamina menepis dugaan kebangkrutan dan kerugian pada neraca keuangan perusahaan yang mencapai usd 12 miliar atau setara rp 174 triliun hingga juli 2018 akibat penjualan bbm. keputusan pemerintah yang mempertahankan harga bbm jenis premium di tengah penguatan harga minyak tentu membuat keuangan perusahaan pelat merah ini terbebani. namun, dengan adanya kenaikan subsidi solar yang akan diterapkan selanjutnya, dinilai akan membantu keuangan perusahaan. \"kita tidak bangkrut dan tidak rugi, jelas kan?\" kata direktur keuangan pertamina, arief budiman, yang ditemui di kementerian esdm, jakarta pusat, selasa, 24 juli 2018. arief pun mengatakan bahwa kondisi keuangan semester i masih akan mencatatkan laba, namun dirinya belum bisa menyebutkan apakah laba tersebut mengalami kenaikan atau penurunan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "5452b7fe-5e1f-4a9b-8b8a-daf074566fb8",
+            "e32e3bf7-34d4-47ad-a82b-9ffa51de77cc",
+            "0779896e-c2a5-4f7e-9606-302dcc992b11",
+            "281b1325-f6f2-450d-9364-b35623ea4338",
+            "4a03b8d1-0fe6-46c2-84c6-fbb9ac018557",
+            "9b986de7-a930-4d88-b30a-941462af061a",
+            "a1d04f9b-a1f5-412e-ba95-5a48ad8694d1",
+            "1a3c017d-4bb6-4c1b-b620-75813dc790f6",
+            "146b8d2c-9482-4082-bb7e-66747a6d4dce",
+            "8b5214c9-40cb-4993-b413-adbe571d2917",
+            "dc1a2690-03ff-4cd7-bd90-e15b1b1a7736"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pt pertamina persero menegaskan bahwa kondisi keuangan perusahaan hingga saat ini dalam keadaan aman. pertamina menepis dugaan kebangkrutan dan kerugian pada neraca keuangan perusahaan yang mencapai usd 12 miliar atau setara rp 174 triliun hingga juli 2018 akibat penjualan bbm. keputusan pemerintah yang mempertahankan harga bbm jenis premium di tengah penguatan harga minyak tentu membuat keuangan perusahaan pelat merah ini terbebani. namun, dengan adanya kenaikan subsidi solar yang akan diterapkan selanjutnya, dinilai akan membantu keuangan perusahaan. \"kita tidak bangkrut dan tidak rugi, jelas kan?\" kata direktur keuangan pertamina, arief budiman, yang ditemui di kementerian esdm, jakarta pusat, selasa, 24 juli 2018. arief pun mengatakan bahwa kondisi keuangan semester i masih akan mencatatkan laba, namun dirinya belum bisa menyebutkan apakah laba tersebut mengalami kenaikan atau penurunan.",
+            "arief pun mengatakan bahwa kondisi keuangan semester i masih akan mencatatkan laba, namun dirinya belum bisa menyebutkan apakah laba tersebut mengalami kenaikan atau penurunan. meski diakui pendapatan di kegiatan hilir mengalami penurunan, dia memastikan secara total neraca keuangan berada dalam arah yang positif. lebih lanjut, arief mengatakan perseroan bakal merevisi target laba hingga akhir tahun yang telah ditetapkan dalam rancangan kerja dan anggaran perusahaan (rkap) pertamina sebesar usd 2,5 miliar. \"kita lihat dulu dampaknya sekarang ini, tapi nanti mau direvisi. kita lihat kebijakannya dulu, baru nanti kita hitung,\" jelas arief.",
+            "passage: berita energi pt pertamina persero menjamin tidak ada pembatalan proyek yang sudah direncanakan meskipun ada isu mengenai kebangkrutan perusahaan pelat merah tersebut. perusahaan hanya menunda beberapa proyek karena dianggap belum mendesak. direktur keuangan pertamina, arief budiman, membantah bahwa perusahaannya saat ini dalam kondisi bangkrut. bahkan, ia optimistis kinerja keuangan semester i tahun 2018 masih dalam tren positif. namun, menurut arief, dengan kondisi saat ini, memang ada beberapa proyek yang mengalami keterlambatan dalam penyerapan belanja modal (capital expenditure/capex). adapun tahun ini, pertamina menargetkan belanja modal sebesar usd 6 miliar. \"kami tidak bangkrut. capital expenditure memang terlambat, tapi tidak ada yang kami batalkan,\" kata arief di kementerian esdm, jakarta, selasa, 24 juli. arief mengatakan salah satu proyek yang mengalami keterlambatan dari jadwal adalah kilang, meskipun tidak menyebutkan spesifik kilang mana.",
+            "arief mengatakan salah satu proyek yang mengalami keterlambatan dari jadwal adalah kilang, meskipun tidak menyebutkan spesifik kilang mana. penundaan itu dilakukan karena dianggap belum terlalu mendesak. pertamina juga tetap optimistis proyek kilang tahun ini bisa segera dimulai. \"kilang kan hanya beberapa yang delay, tapi tidak ada yang urgent. semoga tahun ini sudah mulai,\" ujar arief. juni tahun lalu, elia massa manik, ketika masih menjabat sebagai direktur utama, pernah mengatakan penjadwalan ulang proyek kilang. kilang tuban yang awalnya ditargetkan selesai 2021 mundur ke 2024, kilang cilacap juga mundur ke 2023 dari sebelumnya 2021, kilang balongan mundur dari 2020 ke 2021, dan balikpapan tahap 1 mundur dari 2019 ke 2020, sedangkan balikpapan tahap 2 mundur ke 2021 dari sebelumnya 2020. menurut arief, semua proyek itu, termasuk balikpapan, akan tetap berjalan meskipun tidak ada mitra. \"kami tetap jalan. yang pasti, jangka panjang investasi tidak ada yang kami batalkan,\" ujarnya.",
+            "menurut arief, semua proyek itu, termasuk balikpapan, akan tetap berjalan meskipun tidak ada mitra. \"kami tetap jalan. yang pasti, jangka panjang investasi tidak ada yang kami batalkan,\" ujarnya. saat ini, pertamina memang diterpa isu kebangkrutan ini karena beredarnya surat tertanggal 29 juni 2018 dari menteri bumn rini soemarno yang memberikan izin prinsip kepada direksi pertamina untuk melakukan tiga aksi korporasi. surat yang merupakan tanggapan dari direksi itu menyebutkan izin prinsip dikeluarkan untuk mempertahankan kondisi keuangan pertamina. aksi korporasi itu antara lain penjualan aset-aset hulu secara selektif, tidak hanya hak kelola, saham kepemilikan, dan bentuk lain. dalam aksi ini, menteri bumn meminta pertamina menjaga pengendalian terhadap aset-aset strategis dan mencari mitra kredibel serta diupayakan memperoleh nilai strategis lain seperti akses ke aset hulu di negara lain.",
+            "kemudian, ada aksi pemisahan unit kilang minyak di cilacap dan balikpapan ke anak perusahaan serta mengajak mitra di anak perusahaan tersebut yang sejalan dengan rencana pengembangan kilang atau refinery development master plan (rdmp). aksi lainnya adalah investasi tambahan dalam rangka memperluas jaringan untuk menjual bbm umum dengan harga keekonomian seperti pertashop. ada juga peninjauan ulang kebijakan perusahaan yang dapat berdampak keuangan secara signifikan tanpa mengurangi esensi dari tujuan awal.",
+            "passage: pt pertamina menyatakan bahwa pendapatan perusahaan ditopang oleh efisiensi dan sektor hulu, meskipun pemerintah tidak menyesuaikan harga bahan bakar minyak (bbm). manajemen pt pertamina menyatakan bahwa kinerja keuangan perseroan tetap terkendali. direktur utama pt pertamina persero, arief budiman, menyatakan bahwa pertamina tidak mungkin bangkrut meskipun saat ini mengalami kesulitan akibat berbagai tekanan. arief mengatakan bahwa keuangan pertamina masih terkendali karena pemerintah masih mendukung pertamina untuk tetap sehat, sehingga investasi jangka panjang yang direncanakan tidak ada yang dibatalkan. dukungan pemerintah juga kuat, dan investasi jangka panjang tetap berjalan. arief mengungkapkan bahwa salah satu program yang masih berjalan adalah peremajaan dan pembangunan kilang. dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut.",
+            "dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut. kedua, belanja modal memang terlambat, tetapi tidak ada yang kami batalkan,\" tutur dia. arief menuturkan bahwa meskipun pemerintah tidak menyesuaikan harga bbm bersubsidi, pendapatan pertamina disokong dari sektor hulu dan efisiensi. namun, ketika ditanyakan mengenai keuangan pertamina selama semester pertama 2018, dia belum bisa menyebutkan angka pasti. \"belum dihitung, masih finalisasi. tunggu dari semua dulu, esdm, kemenkeu, bumn, persisnya berapa, kami tidak bisa bilang,\" ujar dia. bila melihat laporan keuangan pertamina yang dikutip dari laman resmi perseroan, mencatatkan laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk turun 19,28 persen menjadi usd 254 miliar pada 2017 dari periode yang sama tahun sebelumnya, yaitu usd 314 miliar.",
+            "sementara itu, penjualan dan pendapatan usaha lainnya naik 17,73 persen menjadi usd 4,295 miliar pada 2017 dari periode 2016 sebesar usd 3,648 miliar. beban pokok penjualan perseroan meningkat 28,81 persen menjadi usd 3,111 miliar pada 2017 dari periode yang sama tahun sebelumnya, yaitu usd 2,415 miliar. beban produksi hulu dan lifting meningkat menjadi usd 332 miliar pada 2017 dari periode yang sama tahun sebelumnya, yaitu usd 297 miliar. total liabilitas pertamina naik menjadi usd 2,738 miliar pada 2017 dari periode 2016 sebesar usd 2,515 miliar. ekuitas perseroan naik menjadi usd 2,382 miliar pada 31 desember 2017. sebelumnya, pemerintah memiliki dua cara untuk mengurangi defisit keuangan pt pertamina persero akibat keputusan tidak menaikkan harga bbm jenis premium dan solar subsidi di saat harga minyak dunia meroket.",
+            "menteri energi dan sumber daya mineral (esdm) ignasius jonan mengakui bahwa kebijakan pemerintah terhadap premium dan solar bersubsidi akan berdampak pada kondisi keuangan pertamina sebagai badan usaha yang ditugaskan untuk menyalurkan bbm. \"menurut pandangan kami, pertamina adalah badan usaha untuk melayani masyarakat. bila tidak dinaikkan, akan defisit,\" kata jonan saat rapat dengan komisi vii dpr di gedung dpr jakarta, kamis, 19 juli 2018. jonan mengungkapkan cara untuk mengurangi defisit pertamina atas kebijakan tidak dinaikannya harga premium, yaitu dengan mengonversi keuntungan pertamina dari kegiatan hulu minyak dan gas bumi (migas) dengan memberikan blok migas yang habis kontraknya ke pertamina. dia mencontohkan penugasan ke pertamina untuk mengelola blok mahakam dari produksi migas blok bekas. dari total tersebut, pertamina mendapat keuntungan yang bisa untuk menutupi defisit atas penjualan premium.",
+            "dari total tersebut, pertamina mendapat keuntungan yang bisa untuk menutupi defisit atas penjualan premium. pemerintah menugaskan pertamina mengelola phe onwj dan juga 10 blok kecil terminasi yang jatuh tempo ke pertamina, sehingga tambahan sektor hulu bisa menutupi defisit di distribusi. sedangkan untuk solar, menurut jonan, saat ini harga solar subsidi yang ditetapkan sekitar rp 5.150 per liter berbeda jauh dengan harga pasar. kondisi ini membuat subsidi yang ditetapkan rp 500 per liter tidak cukup lagi untuk menutupi selisih harga."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "evidence_id": 1,
+                "original_id": 176,
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "original_id": 176,
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "original_id": 176,
+                "evidence_id": 2,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "original_id": 176,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\"."
+            },
+            {
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "original_id": 176
+            },
+            {
+                "original_id": 176,
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "evidence_id": 2
+            },
+            {
+                "original_id": 176,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "original_id": 176
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "original_id": 176,
+                "evidence_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "evidence_id": 3,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "original_id": 176
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".",
+                "picture2_path": [
+                    "176_picture2.jpg"
+                ],
+                "original_id": 176,
+                "chunk_id": 5,
+                "evidence_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-07-25\n\n\n<claim>\nKlaim Teks: pertamina tidak bangkrut.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Katadata.co.id yang membahas isu kebangkrutan dan pembatalan proyek Pertamina. Narasi utama disajikan melalui headline yang menyatakan \"Diterpa Isu Kebangkrutan, Pertamina Jamin Tak Ada Pembatalan Proyek,\" yang didukung oleh sub-teks \"Salah satu proyek yang tertunda adalah kilang minyak.\" Visual utama adalah foto papan nama perusahaan Pertamina, yang berfungsi sebagai ilustrasi untuk klaim tersebut.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".\nPotongan Teks Bukti 1:\n[1.1] passage: berita energi pt pertamina persero menjamin tidak ada pembatalan proyek yang sudah direncanakan meskipun ada isu mengenai kebangkrutan perusahaan pelat merah tersebut. perusahaan hanya menunda beberapa proyek karena dianggap belum mendesak. direktur keuangan pertamina, arief budiman, membantah bahwa perusahaannya saat ini dalam kondisi bangkrut. bahkan, ia optimistis kinerja keuangan semester i tahun 2018 masih dalam tren positif. namun, menurut arief, dengan kondisi saat ini, memang ada beberapa proyek yang mengalami keterlambatan dalam penyerapan belanja modal (capital expenditure/capex). adapun tahun ini, pertamina menargetkan belanja modal sebesar usd 6 miliar. \"kami tidak bangkrut. capital expenditure memang terlambat, tapi tidak ada yang kami batalkan,\" kata arief di kementerian esdm, jakarta, selasa, 24 juli. arief mengatakan salah satu proyek yang mengalami keterlambatan dari jadwal adalah kilang, meskipun tidak menyebutkan spesifik kilang mana.\n[1.3] menurut arief, semua proyek itu, termasuk balikpapan, akan tetap berjalan meskipun tidak ada mitra. \"kami tetap jalan. yang pasti, jangka panjang investasi tidak ada yang kami batalkan,\" ujarnya. saat ini, pertamina memang diterpa isu kebangkrutan ini karena beredarnya surat tertanggal 29 juni 2018 dari menteri bumn rini soemarno yang memberikan izin prinsip kepada direksi pertamina untuk melakukan tiga aksi korporasi. surat yang merupakan tanggapan dari direksi itu menyebutkan izin prinsip dikeluarkan untuk mempertahankan kondisi keuangan pertamina. aksi korporasi itu antara lain penjualan aset-aset hulu secara selektif, tidak hanya hak kelola, saham kepemilikan, dan bentuk lain. dalam aksi ini, menteri bumn meminta pertamina menjaga pengendalian terhadap aset-aset strategis dan mencari mitra kredibel serta diupayakan memperoleh nilai strategis lain seperti akses ke aset hulu di negara lain.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".\nPotongan Teks Bukti 2:\n[2.1] passage: pt pertamina menyatakan bahwa pendapatan perusahaan ditopang oleh efisiensi dan sektor hulu, meskipun pemerintah tidak menyesuaikan harga bahan bakar minyak (bbm). manajemen pt pertamina menyatakan bahwa kinerja keuangan perseroan tetap terkendali. direktur utama pt pertamina persero, arief budiman, menyatakan bahwa pertamina tidak mungkin bangkrut meskipun saat ini mengalami kesulitan akibat berbagai tekanan. arief mengatakan bahwa keuangan pertamina masih terkendali karena pemerintah masih mendukung pertamina untuk tetap sehat, sehingga investasi jangka panjang yang direncanakan tidak ada yang dibatalkan. dukungan pemerintah juga kuat, dan investasi jangka panjang tetap berjalan. arief mengungkapkan bahwa salah satu program yang masih berjalan adalah peremajaan dan pembangunan kilang. dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut.\n[2.2] dia pun menjamin pertamina tidak akan bangkrut, hanya belanja modalnya sedikit terlambat untuk direalisasikan. proyek kilang tetap berjalan. \"pertama, kami tidak bangkrut. kedua, belanja modal memang terlambat, tetapi tidak ada yang kami batalkan,\" tutur dia. arief menuturkan bahwa meskipun pemerintah tidak menyesuaikan harga bbm bersubsidi, pendapatan pertamina disokong dari sektor hulu dan efisiensi. namun, ketika ditanyakan mengenai keuangan pertamina selama semester pertama 2018, dia belum bisa menyebutkan angka pasti. \"belum dihitung, masih finalisasi. tunggu dari semua dulu, esdm, kemenkeu, bumn, persisnya berapa, kami tidak bisa bilang,\" ujar dia. bila melihat laporan keuangan pertamina yang dikutip dari laman resmi perseroan, mencatatkan laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk turun 19,28 persen menjadi usd 254 miliar pada 2017 dari periode yang sama tahun sebelumnya, yaitu usd 314 miliar.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com pada 24 Juli 2018 pukul 20:14 WIB. Artikel tersebut berjudul \"Dirkeu Pertamina: Kami Tak Bangkrut\" dan ditulis oleh Pebrianto Eko Wicaksono. Di sisi kanan halaman, terdapat bagian \"Kisah Sukses\" yang menampilkan foto Jeff Bezos dengan judul \"10 Sisi Lain Jeff Bezos yang Jarang Diketahui Banyak Orang, Apa Saja?\".\nPotongan Teks Bukti 3:\n[3.1] passage: pt pertamina persero menegaskan bahwa kondisi keuangan perusahaan hingga saat ini dalam keadaan aman. pertamina menepis dugaan kebangkrutan dan kerugian pada neraca keuangan perusahaan yang mencapai usd 12 miliar atau setara rp 174 triliun hingga juli 2018 akibat penjualan bbm. keputusan pemerintah yang mempertahankan harga bbm jenis premium di tengah penguatan harga minyak tentu membuat keuangan perusahaan pelat merah ini terbebani. namun, dengan adanya kenaikan subsidi solar yang akan diterapkan selanjutnya, dinilai akan membantu keuangan perusahaan. \"kita tidak bangkrut dan tidak rugi, jelas kan?\" kata direktur keuangan pertamina, arief budiman, yang ditemui di kementerian esdm, jakarta pusat, selasa, 24 juli 2018. arief pun mengatakan bahwa kondisi keuangan semester i masih akan mencatatkan laba, namun dirinya belum bisa menyebutkan apakah laba tersebut mengalami kenaikan atau penurunan.\n</evidence>\n\n"
+}

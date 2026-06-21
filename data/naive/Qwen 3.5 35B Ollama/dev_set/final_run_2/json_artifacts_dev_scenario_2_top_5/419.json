@@ -1,0 +1,296 @@
+{
+    "id": 419,
+    "date": "2019-11-18",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: pasti ada yang menaruh bom kepada tukang ojek agar islam disudutkan dan dituduh sebagai teroris.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Postingan Facebook dari pengguna Helmi Chikal mengklaim bahwa seorang pengemudi Gojek yang terlibat dalam ledakan di Poltabes bukanlah pelaku bom bunuh diri, melainkan korban yang mengantar barang. Postingan ini menyertakan tangkapan layar pesan teks yang menyatakan bahwa informasi tersebut bertujuan untuk meluruskan fitnah dan tidak menyangkut pribadi seseorang.\n",
+    "explanation": "Klaim bahwa bom ditanam oleh pihak lain untuk menuduh Islam sebagai teroris telah dibantah oleh bukti faktual yang menyatakan bahwa ledakan tersebut adalah aksi bom bunuh diri yang dilakukan oleh pelaku sendiri (Rabbial Muslim Nasution) yang menyamar sebagai pengemudi ojek, bukan korban yang mengantar paket.",
+    "retrieved_original_ids": [
+        419
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 419,
+            "evidence_id": 6,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 14 november 2019, adi syafitrah melaporkan bahwa polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh seorang pria bernama rabbial muslim nasution. saat itu, rabbial mengenakan jaket pengemudi ojek online grab, meskipun ia sudah tidak menjadi mitra grab sejak 2018. akun helmi chikal di facebook mengunggah beberapa gambar dengan narasi bahwa tuduhannya benar, yaitu ada yang menaruh bom pada tukang ojek agar islam disudutkan dan dituduh sebagai teroris. salah satu gambar adalah tangkapan layar sebuah pesan whatsapp yang berisi bahwa bom yang meledak tersebut adalah pesanan pengantaran paket ke polrestabes medan yang diterima oleh pengemudi ojek online. narasinya menyebutkan bahwa informasi tersebut bukan bom bunuh diri, tetapi driver ojek mendapatkan orderan barang ke polrestabes, namun sampai di sana barang yang dibawa meledak. jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban. akun helmi juga mengunggah dua foto yang diklaimnya sebagai pengemudi ojek online yang menjadi korban. sumber informasi tersebut sudah dibagikan 760 kali. tim cek fakta tempo menelusuri arsip pemberitaan tempo dan media arus utama lainnya untuk memeriksa klaim bahwa bom yang meledak di polrestabes medan merupakan paket yang dikirim dengan jasa ojek online. menurut tayangan berita kompas tv, polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh rabbial muslim nasution. rabbial beralamat di jalan jangka, kelurahan sei putih barat, medan petisah. dalam rekaman cctv yang dirilis oleh polisi, rabbial yang mengenakan jaket pengemudi ojek online terlihat menjauh dari kerumunan orang sebelum ia meledakkan diri di dekat deretan kendaraan polisi yang terparkir."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 419,
+            "evidence_id": 7,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: jakarta, muslim obsession - beredar pesan berantai melalui aplikasi whatsapp yang kemudian juga menyebar di facebook terkait bom bunuh diri di mapolrestabes medan pada rabu, 13 november 2019. dalam pesan tersebut disebutkan bahwa pengemudi ojek online (ojol) yang meledak bukanlah pelaku bom bunuh diri, melainkan korban. pengemudi ojol tersebut disebut-sebut mendapat orderan untuk mengantar barang ke mapolrestabes medan, dan kemudian barang yang dibawanya meledak."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 419,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: ledakan bom bunuh diri terjadi sekitar pukul 08.45 wib di polrestabes medan, sumatera utara. berdasarkan informasi, pelaku menggunakan atribut ojek online (ojol). setelah diselidiki, ketua garda regional sumatera utara, joko pitoyo, mengatakan bahwa pelaku bom bunuh diri di medan merupakan mantan pengemudi ojol grab yang sudah putus mitra sejak tahun 2018. informasi tersebut didapat dari satuan tugas (satgas) grab yang ada di medan. menurut informasi yang kami terima dari satgas grab di medan, pelaku sudah putus mitra dari grab sejak november 2018 dan di gojek beliau tidak pernah terdaftar, kata joko saat dihubungi detikcom, rabu, 13 november 2019. \"dari kawan-kawan komunitas organisasi, saya tanya ada yang kenal? tidak ada, bang, tidak tahu,\" ia juga menambahkan. \"saya tanya ke satgas gojek, gojek tidak ada."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 419,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/419_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "4.4",
+                    "text_content": "polisi masih melakukan pemeriksaan lebih lanjut untuk mengetahui jenis bom yang digunakan. rabbial muslim nasution, yang merupakan terduga pelaku bom bunuh diri di polrestabes medan, disebut mengenakan jaket ojek online saat beraksi. polri menyatakan jaket ojol yang digunakan rabbial hanya untuk penyamaran. saat beraksi, polisi mengatakan rabbial diduga beraksi sendirian alias lone wolf. meski demikian, polisi tetap melacak adanya jaringan rabbial. menurut polisi, rabbial aktif di media sosial. polisi masih mendalami jenis bom yang digunakan dalam aksi bom bunuh diri di polrestabes medan. terduga pelaku rabbial muslim nasution diduga melilitkan bom itu di tubuhnya."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6c09d79c-d6f5-40bb-a3b5-1fe92ed5249a",
+            "dffd9266-f118-487c-b0ab-be89699fd068",
+            "b6204a55-f1c4-404a-b3c9-485ed191dc2b",
+            "6bb36531-da63-4818-9e43-16fefe5fe7d4",
+            "1ebb9c15-9afa-495f-a425-0672bce93e29",
+            "9f19f609-0b72-49c9-ab7e-948b7066a08a",
+            "e7e010b7-cf97-48e4-a9c2-728e5f71454b",
+            "1eabdff3-ce0b-4790-9bd5-39b3d3bd7e0f",
+            "09a05fe1-54b1-4a09-bc35-485260b9fd4f",
+            "0bca0309-971f-407c-98a3-5ac360e08194",
+            "12cd53a7-cf46-4234-abd3-4ce8caa832ad",
+            "fa18cef9-6f29-4a18-854a-da56766b652c",
+            "5da37a32-a22b-4580-a063-e2b325b3318e",
+            "301a43a2-19bc-440e-af35-b1c851eb6a68",
+            "5e8c5776-26ed-4bc3-8130-0a605b50725d",
+            "30b8ce22-5fef-4076-b601-75f62b4c3c75",
+            "6c864c49-69f3-46ac-a646-aced61d17585",
+            "f40da289-3e8d-48fb-91de-41581b77c8d6",
+            "a90d66a4-580b-4a89-80b6-c6cc1901c939"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kepala biro penerangan masyarakat mabes polri, brigadir jenderal dedi prasetyo, mengatakan bahwa anggota yang berjaga di pos depan markas polrestabes medan sempat memeriksa pelaku bom bunuh diri. petugas menanyakan keperluan pelaku, dan pelaku mengaku akan membuat surat keterangan catatan kepolisian (skck). dedi menyampaikan hal ini di kantornya di jakarta selatan pada rabu, 13 november 2019. pelaku saat itu mengenakan atribut jaket ojek online. dedi mengatakan bahwa petugas juga menggeledah tas yang dibawa pelaku, tetapi hanya menemukan sebuah buku. lebih lanjut, pelaku juga diminta untuk melepas jaket, tetapi kemudian ia bergeser ke arah kerumunan masyarakat. bom tersebut meledak 30-40 meter dari pos pengamanan. pelaku belum sempat tiba di area pembuatan skck. dari kejadian itu, enam orang menjadi korban, yakni empat anggota polisi, satu warga sipil, dan satu pekerja harian lepas. selain itu, empat kendaraan rusak.",
+            "dari kejadian itu, enam orang menjadi korban, yakni empat anggota polisi, satu warga sipil, dan satu pekerja harian lepas. selain itu, empat kendaraan rusak. saat ini, densus 88 dan tim inafis labfor masih melakukan olah tempat kejadian perkara (tkp) untuk memastikan identitas pelaku, kata dedi.",
+            "passage: polisi membenarkan bahwa rumah terduga pelaku bom bunuh diri di markas polrestabes medan berada di jalan jangka nomor 98b, kelurahan sei putih barat, kecamatan medan petisah, kota medan, sumatera utara. polisi kemudian menggeledah rumah tersebut. kepala polsek medan baru, komisaris martuasah tobing, menyatakan bahwa ini adalah rumah terduga. adapun terduga pelaku bernama rabbial muslim nasution (rmn). menurut tetangga, rmn alias nas adalah orang yang tertutup. tetangga bernama maya mengatakan bahwa sehari-hari rmn berjualan bakso bakar keliling. nas juga aktif dalam kegiatan keagamaan dan sering pergi ke marelan, kecamatan marelan. namun, akhir-akhir ini dia jarang di rumah. dia juga aktif dalam kegiatan keagamaan, kata maya. pada rabu, 13 november 2019, ledakan keras terjadi di halaman dalam markas polrestabes medan di jalan hm said nomor 1, dekat ruangan urusan surat keterangan catatan kepolisian (skck), satuan intelijen keamanan, dan bagian operasi (bagop).",
+            "ledakan terjadi sekitar pukul 08.30 wib menjelang apel satuan kerja. ledakan tersebut tidak menimbulkan kerusakan gedung, namun membuat kepanikan masyarakat yang sedang mengurus skck. akibat ledakan tersebut, satu orang tewas mengenaskan, diduga orang tersebut adalah pelaku bom bunuh diri.",
+            "passage: kepolisian meringkus istri rmn, seorang pelaku bom bunuh diri di markas polisi resor kota medan, polrestabes medan, berinisial da. penangkapan da dilakukan ketika tim detasemen khusus 88 antiteror menggeledah rumah rmn usai meledakkan diri pada 13 november 2019. kepala biro penerangan masyarakat mabes polri, brigadir jenderal dedi prasetyo, mengatakan bahwa dari hasil pemeriksaan, da diduga terpapar paham radikalisme sebelum sang suami. da ini aktif di media sosial dan secara fisik juga rajin berkomunikasi dengan seorang narapidana teroris bernama i, yang saat ini sedang menjalani hukuman di lembaga pemasyarakatan. dedi menjelaskan bahwa da rutin mengunjungi i. keduanya sudah berencana untuk melakukan aksi di bali. kendati demikian, rencana tersebut masih didalami oleh tim densus 88. semua masih didalami, baik rmn maupun istrinya, da, apakah memiliki jaringan terstruktur atau tidak, ucap dedi. rmn diketahui beraksi dengan mengenakan jaket ojek online.",
+            "semua masih didalami, baik rmn maupun istrinya, da, apakah memiliki jaringan terstruktur atau tidak, ucap dedi. rmn diketahui beraksi dengan mengenakan jaket ojek online. ia menyusup masuk dengan memanfaatkan kerumunan masyarakat yang sedang mengantre pembuatan skck di mapolrestabes medan. dari ledakan bom bunuh diri tersebut, enam orang menjadi korban, yakni empat orang anggota polisi, satu orang warga sipil, dan satu orang pekerja harian lepas. seluruh korban kini tengah mendapat perawatan di rumah sakit bhayangkara sumatera utara.",
+            "passage: ledakan bom bunuh diri terjadi sekitar pukul 08.45 wib di polrestabes medan, sumatera utara. berdasarkan informasi, pelaku menggunakan atribut ojek online (ojol). setelah diselidiki, ketua garda regional sumatera utara, joko pitoyo, mengatakan bahwa pelaku bom bunuh diri di medan merupakan mantan pengemudi ojol grab yang sudah putus mitra sejak tahun 2018. informasi tersebut didapat dari satuan tugas (satgas) grab yang ada di medan. menurut informasi yang kami terima dari satgas grab di medan, pelaku sudah putus mitra dari grab sejak november 2018 dan di gojek beliau tidak pernah terdaftar, kata joko saat dihubungi detikcom, rabu, 13 november 2019. \"dari kawan-kawan komunitas organisasi, saya tanya ada yang kenal? tidak ada, bang, tidak tahu,\" ia juga menambahkan. \"saya tanya ke satgas gojek, gojek tidak ada.",
+            "\"dari kawan-kawan komunitas organisasi, saya tanya ada yang kenal? tidak ada, bang, tidak tahu,\" ia juga menambahkan. \"saya tanya ke satgas gojek, gojek tidak ada. kemudian saya tanya ke satgas grab, dari grab sudah putus mitra sejak 2018, bang, sejak tahun lalu bukan driver lagi.\" sebagai informasi, satgas merupakan seseorang dari aplikator yang ditugaskan untuk menyelesaikan permasalahan pengemudi yang ada di lapangan. polisi sendiri hingga saat ini belum memberikan keterangan terkait kebenaran identitas pelaku bom tersebut. dari pihak polisi belum ada keterangan, cuma saya selaku ketua garda sumut khawatir kalau ini bagian dari kawan-kawan, makanya saya tanya, ujarnya.",
+            "passage: ledakan bom bunuh diri terjadi di polrestabes medan, sumatera utara. akibatnya, terduga pelaku bom bunuh diri bernama rabbial muslim nasution tewas, dan enam orang lainnya menjadi korban luka. peristiwa tersebut terjadi di polrestabes medan, jalan hm said, pada rabu, 13 november 2019, sekitar pukul 08.45 wib. saat itu, polisi baru saja selesai apel, dan banyak warga yang hendak mengurus skck. usai ledakan, polisi langsung melakukan olah tempat kejadian perkara (tkp) dan menemukan sejumlah benda. berikut adalah sederet fakta terkini terkait bom bunuh diri di polrestabes medan. ledakan bom bunuh diri yang terjadi pukul 08.45 wib diduga berasal dari pria yang menggunakan atribut ojek online. pria itu tampak berjalan di lapangan parkir sebelum bom yang diduga dibawanya meledak. usai ledakan, jalan sekitar polrestabes medan ditutup. terduga pelaku bom bunuh diri diduga hanya satu orang dan langsung tewas di lokasi.",
+            "usai ledakan, jalan sekitar polrestabes medan ditutup. terduga pelaku bom bunuh diri diduga hanya satu orang dan langsung tewas di lokasi. polisi langsung melakukan olah tkp di lokasi ledakan untuk mengetahui identitas dan jenis bahan peledak yang digunakan pelaku. polisi mengatakan orang yang dicurigai sebagai terduga pelaku bom bunuh diri sempat ditanyai oleh petugas sebelum masuk ke polrestabes medan. menurut polisi, terduga bomber mengaku hendak mengurus skck. pelaku yang menggunakan atribut ojek online dan mengaku hendak mengurus skck sempat digeledah polisi sebelum masuk polrestabes medan. penggeledahan dilakukan karena gerak-gerik mencurigakan. saat itu, polisi meminta terduga pelaku membuka jaket dan tas ranselnya, namun tidak ditemukan benda mencurigakan, sehingga pria itu diizinkan masuk ke dalam lingkungan polrestabes. polisi bergerak cepat mengungkap identitas pelaku yang diketahui bernama rabbial muslim nasution (rmn).",
+            "polisi bergerak cepat mengungkap identitas pelaku yang diketahui bernama rabbial muslim nasution (rmn). pengungkapan identitas itu dilakukan lewat pemeriksaan sidik jari yang dicocokkan dengan data di dukcapil. rabbial berusia 24 tahun dan berstatus sebagai pelajar/mahasiswa. selain rabbial sebagai terduga pelaku yang tewas, ada enam orang lainnya yang menjadi korban luka, lima di antaranya adalah personel polri dan satu orang sipil. selain itu, ada empat kendaraan yang rusak. polisi juga langsung menggeledah rumah terduga pelaku bom bunuh diri di polrestabes medan, rabbial muslim nasution, yang beralamat di jalan jangka. belum diketahui apa saja yang disita dari penggeledahan itu. olah tkp yang dilakukan di lokasi bom bunuh diri di polrestabes medan, usai polisi mengamankan sejumlah material seperti pelat besi, paku berbagai ukuran, hingga baterai. polisi masih melakukan pemeriksaan lebih lanjut untuk mengetahui jenis bom yang digunakan.",
+            "polisi masih melakukan pemeriksaan lebih lanjut untuk mengetahui jenis bom yang digunakan. rabbial muslim nasution, yang merupakan terduga pelaku bom bunuh diri di polrestabes medan, disebut mengenakan jaket ojek online saat beraksi. polri menyatakan jaket ojol yang digunakan rabbial hanya untuk penyamaran. saat beraksi, polisi mengatakan rabbial diduga beraksi sendirian alias lone wolf. meski demikian, polisi tetap melacak adanya jaringan rabbial. menurut polisi, rabbial aktif di media sosial. polisi masih mendalami jenis bom yang digunakan dalam aksi bom bunuh diri di polrestabes medan. terduga pelaku rabbial muslim nasution diduga melilitkan bom itu di tubuhnya.",
+            "passage: pada 14 november 2019, adi syafitrah melaporkan bahwa polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh seorang pria bernama rabbial muslim nasution. saat itu, rabbial mengenakan jaket pengemudi ojek online grab, meskipun ia sudah tidak menjadi mitra grab sejak 2018. akun helmi chikal di facebook mengunggah beberapa gambar dengan narasi bahwa tuduhannya benar, yaitu ada yang menaruh bom pada tukang ojek agar islam disudutkan dan dituduh sebagai teroris. salah satu gambar adalah tangkapan layar sebuah pesan whatsapp yang berisi bahwa bom yang meledak tersebut adalah pesanan pengantaran paket ke polrestabes medan yang diterima oleh pengemudi ojek online. narasinya menyebutkan bahwa informasi tersebut bukan bom bunuh diri, tetapi driver ojek mendapatkan orderan barang ke polrestabes, namun sampai di sana barang yang dibawa meledak. jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban.",
+            "jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban. akun helmi juga mengunggah dua foto yang diklaimnya sebagai pengemudi ojek online yang menjadi korban. sumber informasi tersebut sudah dibagikan 760 kali. tim cek fakta tempo menelusuri arsip pemberitaan tempo dan media arus utama lainnya untuk memeriksa klaim bahwa bom yang meledak di polrestabes medan merupakan paket yang dikirim dengan jasa ojek online. menurut tayangan berita kompas tv, polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh rabbial muslim nasution. rabbial beralamat di jalan jangka, kelurahan sei putih barat, medan petisah. dalam rekaman cctv yang dirilis oleh polisi, rabbial yang mengenakan jaket pengemudi ojek online terlihat menjauh dari kerumunan orang sebelum ia meledakkan diri di dekat deretan kendaraan polisi yang terparkir.",
+            "kepala badan intelijen strategis (bais) tni, soleman ponto, mengatakan bahwa aksi rabbial itu memang menyasar polisi. dia bekerja sendiri, jadi istilahnya \"lone wolf\". dia sudah bisa merakit bom dan merasa sudah hebat. selama ini, dia melihat temannya ditangkap polisi, sehingga ia merasa perlu menyerang mereka. dalam arsip pemberitaan tempo pada 13 november 2019, pelaku bom bunuh diri \"lone wolf\" seperti rabbial memiliki ciri khas tertentu. mereka ini menyendiri, terlihat dari bagaimana dia masuk dan meninggalkan kerumunan orang yang mengurus skck (surat keterangan catatan kepolisian) menuju ke truk. usai kejadian itu, polisi menangkap istri rabbial yang berinisial da. da ditangkap ketika tim detasemen khusus (densus) 88 antiteror menggeledah rumah rabbial. kepala biro penerangan masyarakat polri, brigadir jenderal dedi prasetyo, mengatakan bahwa dari hasil pemeriksaan, da diduga terpapar paham radikalisme.",
+            "kepala biro penerangan masyarakat polri, brigadir jenderal dedi prasetyo, mengatakan bahwa dari hasil pemeriksaan, da diduga terpapar paham radikalisme. sebelum sang suami, da ini aktif di media sosial dan secara fisik juga rajin berkomunikasi dengan seorang narapidana teroris bernama i yang saat ini sedang menjalani hukuman di lembaga pemasyarakatan. dedi menyebutkan bahwa da rutin mengunjungi i, bahkan keduanya sudah berencana untuk melakukan aksi di bali. kendati demikian, rencana tersebut masih didalami oleh densus 88. berdasarkan pengusutan satuan tugas (satgas) grab di medan, rabbial adalah mantan pengemudi ojek online grab. menurut ketua garda regional sumatera utara, joko pitoyo, rabbial sudah putus mitra dengan grab sejak 2018. \"informasi yang kami dapat dari satgas grab di medan, pelaku sudah putus mitra dari grab sejak november 2018. di gojek, beliau tidak pernah terdaftar,\" kata joko pada 13 november 2019.",
+            "\"informasi yang kami dapat dari satgas grab di medan, pelaku sudah putus mitra dari grab sejak november 2018. di gojek, beliau tidak pernah terdaftar,\" kata joko pada 13 november 2019. menurut tetangga rabbial, maya, pria itu sehari-hari berjualan bakso bakar dan aktif dalam kegiatan keagamaan. \"dia jualan bakso bakar, kami dengar sering ke marelan, kecamatan medan. akhir-akhir ini jarang di rumah. dia juga aktif dalam kegiatan keagamaan,\" kata maya kepada tempo pada 13 november 2019. sementara itu, menurut brigadir jenderal dedi prasetyo, rabbial datang ke polrestabes medan bukan untuk mengantar barang. petugas yang berjaga di pos pengamanan polrestabes medan sempat memeriksa rabbial. petugas menanyakan apa keperluannya, dan pelaku mengaku akan membuat skck. saat itu, petugas juga menggeledah tas yang dibawa rabbial, tetapi hanya menemukan sebuah buku. rabbial pun diminta melepas jaket, tetapi ia malah bergeser ke arah kerumunan orang.",
+            "saat itu, petugas juga menggeledah tas yang dibawa rabbial, tetapi hanya menemukan sebuah buku. rabbial pun diminta melepas jaket, tetapi ia malah bergeser ke arah kerumunan orang. bom itu meledak 30-40 meter dari pos pengamanan, dan saat itu rabbial belum sampai di tempat pembuatan skck. polisi masih mendalami jenis bom yang digunakan dalam aksi bom bunuh diri di polrestabes medan. terduga pelaku, rabbial muslim nasution, diduga melilitkan bom itu di tubuhnya.",
+            "passage: jakarta, muslim obsession - beredar pesan berantai melalui aplikasi whatsapp yang kemudian juga menyebar di facebook terkait bom bunuh diri di mapolrestabes medan pada rabu, 13 november 2019. dalam pesan tersebut disebutkan bahwa pengemudi ojek online (ojol) yang meledak bukanlah pelaku bom bunuh diri, melainkan korban. pengemudi ojol tersebut disebut-sebut mendapat orderan untuk mengantar barang ke mapolrestabes medan, dan kemudian barang yang dibawanya meledak."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "original_id": 419,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 419
+            },
+            {
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 419,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "original_id": 419,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            },
+            {
+                "original_id": 419,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "original_id": 419,
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 419,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 4,
+                "original_id": 419,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "evidence_id": 5,
+                "original_id": 419,
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunk_id": 2,
+                "original_id": 419,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "evidence_id": 5
+            },
+            {
+                "original_id": 419,
+                "evidence_id": 5,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 5,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "original_id": 419
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 6,
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 419
+            },
+            {
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "original_id": 419,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 6
+            },
+            {
+                "picture2_path": [
+                    "419_picture2.png"
+                ],
+                "original_id": 419,
+                "evidence_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunk_id": 3
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 419,
+                "chunk_id": 4,
+                "evidence_id": 6,
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 5,
+                "original_id": 419,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 6,
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 6,
+                "chunk_id": 6,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 419,
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 1,
+                "evidence_id": 7,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 419,
+                "picture2_path": [
+                    "419_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-11-18\n\n\n<claim>\nKlaim Teks: pasti ada yang menaruh bom kepada tukang ojek agar islam disudutkan dan dituduh sebagai teroris.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Postingan Facebook dari pengguna Helmi Chikal mengklaim bahwa seorang pengemudi Gojek yang terlibat dalam ledakan di Poltabes bukanlah pelaku bom bunuh diri, melainkan korban yang mengantar barang. Postingan ini menyertakan tangkapan layar pesan teks yang menyatakan bahwa informasi tersebut bertujuan untuk meluruskan fitnah dan tidak menyangkut pribadi seseorang.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 1:\n[1.1] passage: pada 14 november 2019, adi syafitrah melaporkan bahwa polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh seorang pria bernama rabbial muslim nasution. saat itu, rabbial mengenakan jaket pengemudi ojek online grab, meskipun ia sudah tidak menjadi mitra grab sejak 2018. akun helmi chikal di facebook mengunggah beberapa gambar dengan narasi bahwa tuduhannya benar, yaitu ada yang menaruh bom pada tukang ojek agar islam disudutkan dan dituduh sebagai teroris. salah satu gambar adalah tangkapan layar sebuah pesan whatsapp yang berisi bahwa bom yang meledak tersebut adalah pesanan pengantaran paket ke polrestabes medan yang diterima oleh pengemudi ojek online. narasinya menyebutkan bahwa informasi tersebut bukan bom bunuh diri, tetapi driver ojek mendapatkan orderan barang ke polrestabes, namun sampai di sana barang yang dibawa meledak. jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban.\n[1.2] jadi, bukan driver ojek yang bunuh diri, tetapi driver ojek yang menjadi korban. akun helmi juga mengunggah dua foto yang diklaimnya sebagai pengemudi ojek online yang menjadi korban. sumber informasi tersebut sudah dibagikan 760 kali. tim cek fakta tempo menelusuri arsip pemberitaan tempo dan media arus utama lainnya untuk memeriksa klaim bahwa bom yang meledak di polrestabes medan merupakan paket yang dikirim dengan jasa ojek online. menurut tayangan berita kompas tv, polri telah memastikan bahwa ledakan di polrestabes medan merupakan aksi bom bunuh diri yang dilakukan oleh rabbial muslim nasution. rabbial beralamat di jalan jangka, kelurahan sei putih barat, medan petisah. dalam rekaman cctv yang dirilis oleh polisi, rabbial yang mengenakan jaket pengemudi ojek online terlihat menjauh dari kerumunan orang sebelum ia meledakkan diri di dekat deretan kendaraan polisi yang terparkir.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.1] passage: jakarta, muslim obsession - beredar pesan berantai melalui aplikasi whatsapp yang kemudian juga menyebar di facebook terkait bom bunuh diri di mapolrestabes medan pada rabu, 13 november 2019. dalam pesan tersebut disebutkan bahwa pengemudi ojek online (ojol) yang meledak bukanlah pelaku bom bunuh diri, melainkan korban. pengemudi ojol tersebut disebut-sebut mendapat orderan untuk mengantar barang ke mapolrestabes medan, dan kemudian barang yang dibawanya meledak.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 3:\n[3.1] passage: ledakan bom bunuh diri terjadi sekitar pukul 08.45 wib di polrestabes medan, sumatera utara. berdasarkan informasi, pelaku menggunakan atribut ojek online (ojol). setelah diselidiki, ketua garda regional sumatera utara, joko pitoyo, mengatakan bahwa pelaku bom bunuh diri di medan merupakan mantan pengemudi ojol grab yang sudah putus mitra sejak tahun 2018. informasi tersebut didapat dari satuan tugas (satgas) grab yang ada di medan. menurut informasi yang kami terima dari satgas grab di medan, pelaku sudah putus mitra dari grab sejak november 2018 dan di gojek beliau tidak pernah terdaftar, kata joko saat dihubungi detikcom, rabu, 13 november 2019. \"dari kawan-kawan komunitas organisasi, saya tanya ada yang kenal? tidak ada, bang, tidak tahu,\" ia juga menambahkan. \"saya tanya ke satgas gojek, gojek tidak ada.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 14 November 2019 pukul 16:04 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Bom yang Meledak di Medan adalah Paket yang Dikirim dengan Jasa Ojol?\". Di bawah judul, terdapat grafik lingkaran berwarna-warni dengan label \"KELIRU\" dan teks penjelasan yang menyatakan, \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 4:\n[4.4] polisi masih melakukan pemeriksaan lebih lanjut untuk mengetahui jenis bom yang digunakan. rabbial muslim nasution, yang merupakan terduga pelaku bom bunuh diri di polrestabes medan, disebut mengenakan jaket ojek online saat beraksi. polri menyatakan jaket ojol yang digunakan rabbial hanya untuk penyamaran. saat beraksi, polisi mengatakan rabbial diduga beraksi sendirian alias lone wolf. meski demikian, polisi tetap melacak adanya jaringan rabbial. menurut polisi, rabbial aktif di media sosial. polisi masih mendalami jenis bom yang digunakan dalam aksi bom bunuh diri di polrestabes medan. terduga pelaku rabbial muslim nasution diduga melilitkan bom itu di tubuhnya.\n</evidence>\n\n"
+}

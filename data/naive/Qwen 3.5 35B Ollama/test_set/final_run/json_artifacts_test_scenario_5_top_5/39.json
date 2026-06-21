@@ -1,0 +1,252 @@
+{
+    "id": 39,
+    "date": "2018-09-22",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: infografis integrasi tarif tol jorr\n\nKonten Klaim: setelah ditunda beberapa kali, akhirnya integrasi tarif transaksi di tol jakarta outer ring road (jorr) dengan akses tanjung priok, roro tanjung priok, dan jalan tol ulujami pondok aren ditetapkan. jadwal penerapannya berlaku mulai 22 september 2018 pukul 00.00 wib.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook dari akun InfoJakarta.net yang menginformasikan penetapan tarif tol integrasi baru untuk ruas Jakarta Outer Ring Road (JORR) dan akses tol Ulujami-Pondok Aren. Narasi utama dalam gambar adalah pengumuman resmi mengenai kenaikan tarif yang berlaku mulai 22 September 2018 pukul 00.00 WIB. Teks utama pada poster berwarna kuning dan biru tersebut berbunyi \"TARIF TOL INTEGRASI\" dan \"MULAI BERLAKU 22 SEPTEMBER 2018 PUKUL 00.00 WIB\".\n",
+    "explanation": "Klaim yang menyatakan integrasi tarif tol JORR berlaku mulai 22 September 2018 telah dibantah secara resmi oleh PT Jasa Marga karena informasi tersebut keliru dan belum ada kepastian tanggal resmi dari Kementerian PUPR.",
+    "retrieved_original_ids": [
+        39
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 39,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/39_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+            "chunks": [
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp19.000, sedangkan golongan v turun sebesar rp64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp15.000 atau naik rp2.500 dari yang saat ini sebesar rp12.500. integrasi transaksi tol jorr akan dilakukan mulai dari seksi w1 ss penjaringan-kebon jeruk, seksi w2 utara kebon jeruk-ulujami, seksi w2 selatan ulujami-pondok pinang, seksi s pondok pinang-taman mini, seksi e1 taman mini-cikunir, seksi e2 cikunir-cakung, seksi e3 cakung-rorotan, jalan tol akses tanjung priok, rorotan-kebon bawang, dan jalan tol ulujami-pondok aren. tujuan dilakukannya integrasi adalah untuk meningkatkan pelayanan dan mendukung sistem logistik nasional agar lebih efisien dan berdaya saing."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "sebelumnya, pengguna dibebankan sistem transaksi tertutup sehingga harus melakukan dua hingga tiga transaksi untuk menggunakan tol jorr sepanjang 76 km. tol jorr terdiri dari empat ruas tol dan dikelola oleh badan usaha jalan tol (bujt) yang berbeda. kementerian pupr menunda integrasi transaksi tol jorr. konsekuensinya, jika sudah terintegrasi, akan terjadi perubahan tarif, yakni tarifnya adalah tarif rata-rata ruas tol tersebut dikalikan dengan penggunaan rata-rata jalan tol. untuk pengguna tol jorr jarak jauh, akan diuntungkan dari perubahan tarif tersebut dibandingkan dengan pengguna tol jarak dekat. tarif integrasi penggunaan tol jorr sepanjang 76 km adalah rp15.000 untuk kendaraan golongan i, rp22.500 untuk golongan ii dan iii, serta rp30.000 untuk golongan iv dan v. sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp34.000, sedangkan kendaraan golongan v sebesar rp94.500."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 39,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/39_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pttbk menegaskan belum mengantongi tanggal pasti implementasi penyatuan tarif lingkar luar jakarta menjadi rp15.000. kendati demikian, jasa marga menyebut penyatuan tarif tersebut bakal berlaku paling lambat akhir bulan ini. hal ini berdasarkan pembahasan yang belakangan ini intens dilakukan antara kementerian pupr bersama jasa marga dan bujt jor lainnya. kami informasikan bahwa pemberlakuan integrasi jorr paling lambat akhir september, ujar avp corporate communication dwimawan heru dalam keterangan resmi, jumat, 21 september. dwimawan pun sekaligus membantah tanggal pemberlakuan resmi penyatuan tarif tol, yakni pada 22 september 2018, dalam bentuk infografis yang belakangan marak beredar. adapun kepastian implementasi tarif tol jorr menjadi rp15.000 tersebut akan ditetapkan menteri pupr jika telah memperoleh tanggal kepastian. \"kami akan informasikan kepada masyarakat,\" jelasnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 39,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/39_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+            "chunks": [
+                {
+                    "chunk_id": "3.4",
+                    "text_content": "sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp 34.000, sedangkan kendaraan golongan v sebesar rp 94.500. dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp 19.000, sedangkan golongan v turun sebesar rp 64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp 3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp 15.000 atau naik rp 2.500 dari yang saat ini sebesar rp 12.500."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 39,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/39_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: jangan percaya infografis integrasi tol jorr ini. tim redaksi jakarta kompas.com pt jasa marga membantah infografis seputar integrasi tol jakarta outer ring road (jorr) yang beredar di media sosial. mereka menyatakan bahwa infografis tersebut memuat informasi yang keliru. jasa marga menyatakan bahwa waktu pemberlakuan integrasi di tol jorr bukan merupakan tanggal pemberlakuan resmi. pasalnya, jasa marga bersama dengan badan usaha jalan tol (bujt) dan pengelola ruas jorr lainnya masih berkoordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr). mohon kerja samanya untuk tidak mendistribusikan infografis ini, tulis jasa marga melalui keterangan tertulisnya pada jumat, 21 september 2018. dalam infografis yang dibantah, jasa marga menyebutkan bahwa integrasi di tol jorr akan dimulai pada sabtu, 22 september 2018, mulai pukul 00.00. diuraikan pula tarif yang harus dibayar pengguna jalan tol dari golongan i hingga v."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "97d34fe4-40cd-4230-a534-3a17a4946353",
+            "d3b0925d-c312-4d9f-b4bf-ae99d9c35acf",
+            "26cd4ea0-5d10-47b4-8ef4-45ae9090dc13",
+            "63a0adc1-ec3b-41d1-8dfe-ef23b1e11e4a",
+            "72dd6908-a382-4576-a116-1f47d985ff90",
+            "46cc3fe9-caf7-4808-8266-5713f721d938",
+            "8b045ce5-8e85-43aa-b7cd-f213e341791b",
+            "575b1f58-858c-4990-88c9-e5163ab1704a",
+            "fc3b9b57-2854-4f23-90d0-788db5d5e61e",
+            "ac32d124-af95-477b-9619-3dc1031259e2",
+            "4eb9bb66-b859-458a-96a3-1013062fe3bb",
+            "948577d5-bd28-4041-81f8-ff49d4a42792",
+            "9ffdd84c-35bd-444b-9871-dff280f641d3",
+            "c7031cbf-34ec-4542-b3e4-c33ecb971152",
+            "6f1344ce-0ed9-4d21-b896-53f3fd071b2d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pttbk menegaskan belum mengantongi tanggal pasti implementasi penyatuan tarif lingkar luar jakarta menjadi rp15.000. kendati demikian, jasa marga menyebut penyatuan tarif tersebut bakal berlaku paling lambat akhir bulan ini. hal ini berdasarkan pembahasan yang belakangan ini intens dilakukan antara kementerian pupr bersama jasa marga dan bujt jor lainnya. kami informasikan bahwa pemberlakuan integrasi jorr paling lambat akhir september, ujar avp corporate communication dwimawan heru dalam keterangan resmi, jumat, 21 september. dwimawan pun sekaligus membantah tanggal pemberlakuan resmi penyatuan tarif tol, yakni pada 22 september 2018, dalam bentuk infografis yang belakangan marak beredar. adapun kepastian implementasi tarif tol jorr menjadi rp15.000 tersebut akan ditetapkan menteri pupr jika telah memperoleh tanggal kepastian. \"kami akan informasikan kepada masyarakat,\" jelasnya.",
+            "adapun kepastian implementasi tarif tol jorr menjadi rp15.000 tersebut akan ditetapkan menteri pupr jika telah memperoleh tanggal kepastian. \"kami akan informasikan kepada masyarakat,\" jelasnya. dihubungi terpisah, anggota badan pengelola jalan tol (bpjt) eka pias anas mengaku integrasi tarif tol memang seharusnya diterapkan dalam waktu dekat. namun, menurut dia, kemungkinan besar penyatuan tarif belum akan berlaku besok karena masih perlu dilakukan koordinasi antara pemerintah dengan jasa marga dan bujt lainnya. pemerintah sebelumnya sudah dua kali membatalkan penerapan integrasi ruas tol jorr pada 13 juni 2018 dan 20 juni 2018. pembatalan implementasi tarif tol jorr menjadi rp15.000 tersebut dilakukan lantaran banyak pihak yang kontra terhadap kebijakan tersebut.",
+            "pembatalan implementasi tarif tol jorr menjadi rp15.000 tersebut dilakukan lantaran banyak pihak yang kontra terhadap kebijakan tersebut. rencananya, penyatuan tarif tol akan berlaku untuk seksi w1 penjaringan-kebon jeruk, seksi w2 utara kebon jeruk, seksi w2 selatan ulujami-pondok pinang, dan seksi s pondok pinang-taman mini, serta seksi e1 taman mini-cikunir. kebijakan tersebut juga akan berlaku ke seksi e2 cikunir-cakung, seksi e3 cakung-rorotan, jalan tol akses tanjung priok seksi e1, e2, e2a, ns rorotan-kebon bawang, dan jalan tol pondok aren-bintaro viaduct-ulujami. rencananya, tarif tol jorr akan ditetapkan rp15.000 untuk golongan i, rp22.500 untuk golongan ii dan iii, serta rp30.000 untuk golongan iv dan v.",
+            "passage: jakarta, antara news - pt jasa marga (persero) tbk membantah bahwa integrasi jakarta outer ring road (jorr) akan mulai berlaku sejak sabtu, 22 september 2018, mulai pukul 00.00 wib. hingga saat ini, masih dilakukan koordinasi dengan pihak terkait. \"tidak benar integrasi tol jorr mulai 22 september,\" kata avp corporate communication pt jasa marga (persero) tbk, dwimawan heru, saat dikonfirmasi di jakarta, jumat. penegasan tersebut terkait dengan pemberitaan situs berita terbitan jakarta yang menyebutkan bahwa berdasarkan infografis berlogo resmi bumn, tol tersebut akan mulai diberlakukan pada 22 september. menurut heru, tanggal pemberlakuan integrasi jorr yang terdapat dalam infografis tersebut bukan merupakan tanggal pemberlakuan resmi. \"kami bersama badan usaha jalan tol (bujt) pengelola ruas jorr lainnya masih melakukan koordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr),\" katanya.",
+            "\"kami bersama badan usaha jalan tol (bujt) pengelola ruas jorr lainnya masih melakukan koordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr),\" katanya. heru juga menegaskan bahwa berdasarkan pembahasan yang belakangan ini intens dilakukan antara kementerian pupr bersama dengan jasa marga dan para bujt jorr lainnya, disepakati bahwa pemberlakuan integrasi jorr paling lambat akhir september 2018. meskipun demikian, tambah heru, kepastian terhadap tanggal pemberlakuan akan ditetapkan oleh menteri pupr, dan jika telah memperoleh tanggal kepastian tersebut, segera akan disampaikan kepada masyarakat. rencana integrasi jorr ini memang mengalami beberapa kali penundaan. jika nanti diberlakukan, maka sistem pembayaran tol akan menjadi sistem terbuka, yakni pengguna tol hanya melakukan satu kali transaksi pada gerbang tol masuk (on-ramp payment) alias jauh dekat satu tarif.",
+            "sebelumnya, pengguna dibebankan sistem transaksi tertutup sehingga harus melakukan dua hingga tiga transaksi untuk menggunakan tol jorr sepanjang 76 km. tol jorr terdiri dari empat ruas tol dan dikelola oleh badan usaha jalan tol (bujt) yang berbeda. kementerian pupr menunda integrasi transaksi tol jorr. konsekuensinya, jika sudah terintegrasi, akan terjadi perubahan tarif, yakni tarifnya adalah tarif rata-rata ruas tol tersebut dikalikan dengan penggunaan rata-rata jalan tol. untuk pengguna tol jorr jarak jauh, akan diuntungkan dari perubahan tarif tersebut dibandingkan dengan pengguna tol jarak dekat. tarif integrasi penggunaan tol jorr sepanjang 76 km adalah rp15.000 untuk kendaraan golongan i, rp22.500 untuk golongan ii dan iii, serta rp30.000 untuk golongan iv dan v. sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp34.000, sedangkan kendaraan golongan v sebesar rp94.500.",
+            "dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp19.000, sedangkan golongan v turun sebesar rp64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp15.000 atau naik rp2.500 dari yang saat ini sebesar rp12.500. integrasi transaksi tol jorr akan dilakukan mulai dari seksi w1 ss penjaringan-kebon jeruk, seksi w2 utara kebon jeruk-ulujami, seksi w2 selatan ulujami-pondok pinang, seksi s pondok pinang-taman mini, seksi e1 taman mini-cikunir, seksi e2 cikunir-cakung, seksi e3 cakung-rorotan, jalan tol akses tanjung priok, rorotan-kebon bawang, dan jalan tol ulujami-pondok aren. tujuan dilakukannya integrasi adalah untuk meningkatkan pelayanan dan mendukung sistem logistik nasional agar lebih efisien dan berdaya saing.",
+            "tujuan dilakukannya integrasi adalah untuk meningkatkan pelayanan dan mendukung sistem logistik nasional agar lebih efisien dan berdaya saing. kebijakan integrasi transaksi tol juga sebagai tahapan menuju transaksi tol menerus atau multi lane free flow (mlff) pada 2019. pewarta: edy sujatmiko editor: unggul tri ratomo copyright: antara 2018",
+            "passage: jakarta - pt jasa marga (persero) tbk membantah bahwa integrasi jakarta outer ring road (jorr) akan mulai berlaku sejak sabtu, 22 september 2018, mulai pukul 00.00 wib. hingga saat ini, masih dilakukan koordinasi dengan pihak terkait. \"tidak benar integrasi tol jorr mulai 22 september,\" kata avp corporate communication pt jasa marga (persero) tbk, dwimawan heru, saat dikonfirmasi di jakarta, jumat, 21 september. penegasan tersebut terkait dengan pemberitaan situs berita terbitan jakarta yang menyebutkan bahwa berdasarkan infografis berlogo resmi bumn, tol tersebut mulai 22 september, sabtu, integrasi tol jorr secara resmi akan diberlakukan. menurut heru, tanggal pemberlakuan integrasi jorr yang terdapat dalam infografis tersebut bukan merupakan tanggal pemberlakuan resmi. kami bersama badan usaha jalan tol (bujt) pengelola ruas jorr lainnya masih melakukan koordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr), katanya.",
+            "kami bersama badan usaha jalan tol (bujt) pengelola ruas jorr lainnya masih melakukan koordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr), katanya. heru juga menegaskan bahwa berdasarkan pembahasan yang belakangan ini intens dilakukan antara kementerian pupr bersama dengan pt jasa marga dan para bujt jorr lainnya, disepakati bahwa pemberlakuan integrasi jorr paling lambat akhir september 2018. meskipun demikian, tambah heru, kepastian terhadap tanggal pemberlakuan akan ditetapkan oleh menteri pupr basuki hadimuljono, dan jika telah memperoleh tanggal kepastian tersebut, segera akan disampaikan kepada masyarakat. rencana integrasi jorr ini memang mengalami beberapa kali penundaan. jika nanti diberlakukan, maka sistem pembayaran tol menjadi sistem terbuka, yakni pengguna tol hanya melakukan satu kali transaksi pada gerbang tol masuk (on-ramp payment) alias jauh dekat satu tarif.",
+            "sebelumnya, pengguna dibebankan sistem transaksi tertutup, sehingga pengguna tol harus melakukan dua hingga tiga transaksi untuk menggunakan tol jorr sepanjang 76 km. tol jorr terdiri atas empat ruas tol dan dikelola oleh badan usaha jalan tol (bujt) yang berbeda. konsekuensinya, jika sudah integrasi, maka terjadi perubahan tarif, yakni tarifnya adalah tarif rata-rata ruas tol tersebut dikalikan dengan penggunaan rata-rata jalan tol tersebut. untuk pengguna tol jorr jarak jauh, akan diuntungkan dari perubahan tarif tersebut dibandingkan dengan pengguna tol jarak dekat. tarif integrasi penggunaan tol jorr sepanjang 76 km adalah rp 15.000 untuk kendaraan golongan i, kendaraan golongan ii dan iii dikenakan tarif sama yakni rp 22.500, serta golongan iv dan v juga membayar besaran tarif yang sama yakni rp 30.000.",
+            "sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp 34.000, sedangkan kendaraan golongan v sebesar rp 94.500. dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp 19.000, sedangkan golongan v turun sebesar rp 64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp 3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp 15.000 atau naik rp 2.500 dari yang saat ini sebesar rp 12.500.",
+            "integrasi transaksi tol jorr akan dilakukan mulai dari seksi w1 ss penjaringan-kebon jeruk, seksi w2 utara kebon jeruk-ulujami, seksi w2 selatan ulujami-pondok pinang, seksi s pondok pinang-taman mini, seksi e1 taman mini-cikunir, seksi e2 cikunir-cakung, seksi e3 cakung-rorotan, jalan tol akses tanjung priok, rorotan-kebon bawang, dan jalan tol ulujami-pondok aren. tujuan dilakukannya integrasi adalah meningkatkan pelayanan dan mendukung sistem logistik nasional agar lebih efisien dan berdaya saing. kebijakan integrasi transaksi tol juga sebagai tahapan menuju transaksi tol menerus atau multi lane free flow (mlff) pada 2019.",
+            "passage: jangan percaya infografis integrasi tol jorr ini. tim redaksi jakarta kompas.com pt jasa marga membantah infografis seputar integrasi tol jakarta outer ring road (jorr) yang beredar di media sosial. mereka menyatakan bahwa infografis tersebut memuat informasi yang keliru. jasa marga menyatakan bahwa waktu pemberlakuan integrasi di tol jorr bukan merupakan tanggal pemberlakuan resmi. pasalnya, jasa marga bersama dengan badan usaha jalan tol (bujt) dan pengelola ruas jorr lainnya masih berkoordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr). mohon kerja samanya untuk tidak mendistribusikan infografis ini, tulis jasa marga melalui keterangan tertulisnya pada jumat, 21 september 2018. dalam infografis yang dibantah, jasa marga menyebutkan bahwa integrasi di tol jorr akan dimulai pada sabtu, 22 september 2018, mulai pukul 00.00. diuraikan pula tarif yang harus dibayar pengguna jalan tol dari golongan i hingga v.",
+            "diuraikan pula tarif yang harus dibayar pengguna jalan tol dari golongan i hingga v. menurut jasa marga, pemberlakuan integrasi jorr paling lambat dilakukan pada akhir september 2018. saat ini, kementerian pupr bersama dengan jasa marga dan para bujt jorr lainnya masih terlibat dalam pembahasan yang intens seputar integrasi tersebut. meskipun demikian, kepastian terhadap tanggal pemberlakuan akan ditetapkan oleh menteri pupr, dan jika telah memperoleh tanggal kepastian tersebut, akan kami informasikan kepada masyarakat, sebut jasa marga."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "original_id": 39,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 39,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat."
+            },
+            {
+                "original_id": 39,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 39,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "original_id": 39,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 39
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "original_id": 39
+            },
+            {
+                "chunk_id": 5,
+                "original_id": 39,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "original_id": 39,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 3,
+                "original_id": 39
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 3,
+                "original_id": 39,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "original_id": 39,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "chunk_id": 5,
+                "original_id": 39
+            },
+            {
+                "evidence_id": 4,
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ],
+                "original_id": 39,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "chunk_id": 1
+            },
+            {
+                "original_id": 39,
+                "chunk_id": 2,
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.",
+                "picture2_path": [
+                    "39_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-22\n\n\n<claim>\nKlaim Teks: infografis integrasi tarif tol jorr\n\nKonten Klaim: setelah ditunda beberapa kali, akhirnya integrasi tarif transaksi di tol jakarta outer ring road (jorr) dengan akses tanjung priok, roro tanjung priok, dan jalan tol ulujami pondok aren ditetapkan. jadwal penerapannya berlaku mulai 22 september 2018 pukul 00.00 wib.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook dari akun InfoJakarta.net yang menginformasikan penetapan tarif tol integrasi baru untuk ruas Jakarta Outer Ring Road (JORR) dan akses tol Ulujami-Pondok Aren. Narasi utama dalam gambar adalah pengumuman resmi mengenai kenaikan tarif yang berlaku mulai 22 September 2018 pukul 00.00 WIB. Teks utama pada poster berwarna kuning dan biru tersebut berbunyi \"TARIF TOL INTEGRASI\" dan \"MULAI BERLAKU 22 SEPTEMBER 2018 PUKUL 00.00 WIB\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.\nPotongan Teks Bukti 1:\n[1.4] dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp19.000, sedangkan golongan v turun sebesar rp64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp15.000 atau naik rp2.500 dari yang saat ini sebesar rp12.500. integrasi transaksi tol jorr akan dilakukan mulai dari seksi w1 ss penjaringan-kebon jeruk, seksi w2 utara kebon jeruk-ulujami, seksi w2 selatan ulujami-pondok pinang, seksi s pondok pinang-taman mini, seksi e1 taman mini-cikunir, seksi e2 cikunir-cakung, seksi e3 cakung-rorotan, jalan tol akses tanjung priok, rorotan-kebon bawang, dan jalan tol ulujami-pondok aren. tujuan dilakukannya integrasi adalah untuk meningkatkan pelayanan dan mendukung sistem logistik nasional agar lebih efisien dan berdaya saing.\n[1.3] sebelumnya, pengguna dibebankan sistem transaksi tertutup sehingga harus melakukan dua hingga tiga transaksi untuk menggunakan tol jorr sepanjang 76 km. tol jorr terdiri dari empat ruas tol dan dikelola oleh badan usaha jalan tol (bujt) yang berbeda. kementerian pupr menunda integrasi transaksi tol jorr. konsekuensinya, jika sudah terintegrasi, akan terjadi perubahan tarif, yakni tarifnya adalah tarif rata-rata ruas tol tersebut dikalikan dengan penggunaan rata-rata jalan tol. untuk pengguna tol jorr jarak jauh, akan diuntungkan dari perubahan tarif tersebut dibandingkan dengan pengguna tol jarak dekat. tarif integrasi penggunaan tol jorr sepanjang 76 km adalah rp15.000 untuk kendaraan golongan i, rp22.500 untuk golongan ii dan iii, serta rp30.000 untuk golongan iv dan v. sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp34.000, sedangkan kendaraan golongan v sebesar rp94.500.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.\nPotongan Teks Bukti 2:\n[2.1] passage: pttbk menegaskan belum mengantongi tanggal pasti implementasi penyatuan tarif lingkar luar jakarta menjadi rp15.000. kendati demikian, jasa marga menyebut penyatuan tarif tersebut bakal berlaku paling lambat akhir bulan ini. hal ini berdasarkan pembahasan yang belakangan ini intens dilakukan antara kementerian pupr bersama jasa marga dan bujt jor lainnya. kami informasikan bahwa pemberlakuan integrasi jorr paling lambat akhir september, ujar avp corporate communication dwimawan heru dalam keterangan resmi, jumat, 21 september. dwimawan pun sekaligus membantah tanggal pemberlakuan resmi penyatuan tarif tol, yakni pada 22 september 2018, dalam bentuk infografis yang belakangan marak beredar. adapun kepastian implementasi tarif tol jorr menjadi rp15.000 tersebut akan ditetapkan menteri pupr jika telah memperoleh tanggal kepastian. \"kami akan informasikan kepada masyarakat,\" jelasnya.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.\nPotongan Teks Bukti 3:\n[3.4] sebelum dilakukan integrasi, kendaraan dari simpang susun penjaringan yang menuju tol akses pelabuhan tanjung priok golongan i membayar sebesar rp 34.000, sedangkan kendaraan golongan v sebesar rp 94.500. dengan pemberlakuan integrasi jorr, akan terdapat penurunan tarif tol, yaitu tarif golongan i turun sebesar rp 19.000, sedangkan golongan v turun sebesar rp 64.500. namun, untuk pengguna jalan tol ruas ulujami-pondok aren dari bintaro viaduct menuju bintaro tetap akan membayar tarif tol ulujami-pondok aren sebesar rp 3.000 untuk golongan i, sedangkan ruas tol ulujami-pondok aren yang menuju ulujami dikenakan tarif rp 15.000 atau naik rp 2.500 dari yang saat ini sebesar rp 12.500.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online di situs web \"Metropolitan\" yang diterbitkan pada Jumat, 21 September 2018 pukul 14:37 WIB. Judul artikel tersebut berbunyi \"Integrasi tol JORR mulai 22 September dibantah\". Di bawah judul, terdapat foto lalu lintas padat di jalan tol yang dilihat melalui pagar kawat.\nPotongan Teks Bukti 4:\n[4.1] passage: jangan percaya infografis integrasi tol jorr ini. tim redaksi jakarta kompas.com pt jasa marga membantah infografis seputar integrasi tol jakarta outer ring road (jorr) yang beredar di media sosial. mereka menyatakan bahwa infografis tersebut memuat informasi yang keliru. jasa marga menyatakan bahwa waktu pemberlakuan integrasi di tol jorr bukan merupakan tanggal pemberlakuan resmi. pasalnya, jasa marga bersama dengan badan usaha jalan tol (bujt) dan pengelola ruas jorr lainnya masih berkoordinasi dengan kementerian pekerjaan umum dan perumahan rakyat (kementerian pupr). mohon kerja samanya untuk tidak mendistribusikan infografis ini, tulis jasa marga melalui keterangan tertulisnya pada jumat, 21 september 2018. dalam infografis yang dibantah, jasa marga menyebutkan bahwa integrasi di tol jorr akan dimulai pada sabtu, 22 september 2018, mulai pukul 00.00. diuraikan pula tarif yang harus dibayar pengguna jalan tol dari golongan i hingga v.\n</evidence>\n\n"
+}

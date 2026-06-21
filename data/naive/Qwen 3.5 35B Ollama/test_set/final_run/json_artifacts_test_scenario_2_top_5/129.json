@@ -1,0 +1,145 @@
+{
+    "id": 129,
+    "date": "2018-08-15",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: mike pompeo tidak menemui jokowi, tanda kuat akan adanya perpisahan.\n\nKonten Klaim: baru saja saya mengetahui bahwa menteri luar negeri as, mike pompeo, pada sabtu, 4 agustus 2018, datang ke jakarta tetapi tidak menemui presiden jokowi. ini menjadi tanda kuat bahwa jokowi akan menghadapi situasi yang sulit. situasi ini sangat berbeda dengan tahun 2011 dan 2014 ketika pejabat tinggi as bolak-balik menemui jokowi, tetapi sekarang tidak.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah tweet dari akun Twitter \"Batak Modern\" (@albertpanjaitn) yang memuat klaim politik. Narasi utama tweet tersebut menyatakan bahwa Menteri Luar Negeri AS Mike Pompeo tidak bertemu Presiden Jokowi saat berkunjung ke Jakarta pada 4 Agustus 2018, dan mengaitkan hal ini dengan dugaan bahwa Jokowi akan \"wasalam\".\n\nTeks provokatif dalam tweet tersebut menggunakan frasa \"Tanda kuat Jokowi bakal wasalam ...\" dan \"Sekarang? Nehi !\" untuk memberikan kesan emosional dan kontras dengan situasi tahun 2011-2014.\n",
+    "explanation": "Klaim bahwa Mike Pompeo tidak menemui Presiden Jokowi pada 4 Agustus 2018 adalah tidak akurat karena bukti menunjukkan Pompeo memang berkunjung ke Jakarta pada tanggal tersebut dan melakukan pertemuan resmi dengan Menteri Luar Negeri Retno Marsudi, meskipun tidak ada catatan bahwa ia bertemu langsung dengan Presiden Jokowi dalam agenda tersebut.",
+    "retrieved_original_ids": [
+        129,
+        721
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 129,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: menteri luar negeri amerika serikat, mike pompeo, dan menteri luar negeri ri, retno marsudi, melakukan perbincangan secara tertutup. diperbarui 4 agustus 2018, pukul 19.45 wib. jakarta, menteri luar negeri amerika serikat, mike pompeo, tiba di jakarta hari ini, sabtu, 4 agustus 2018, dalam rangka kunjungan kerjanya ke negara-negara asia tenggara. sebelumnya, menteri luar negeri amerika serikat tersebut telah mengunjungi singapura dan malaysia. menurut pantauan liputan6.com, pompeo datang ke kementerian luar negeri ri sekitar pukul 18.00 wib dengan pengawalan ketat. ia langsung bertemu dengan menlu ri, retno marsudi. menurut sebuah sumber, kedua menlu ini sempat berbincang sesaat terkait pertemuan mereka saat retno bertandang ke washington, d.c., pada 5 juni 2018. \"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "\"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut. sementara itu, retno menyampaikan rasa terima kasihnya kepada mike pompeo karena telah memenuhi undangan yang diberikan saat keduanya bersua di washington, d.c. \"kami di asean berterima kasih kepada pompeo karena sudah bertemu. tahun depan adalah tahun yang penting untuk kedua negara, as dan indonesia, karena kita akan merayakan 60 tahun hubungan diplomatik. ada banyak kerja sama yang sudah dibuat,\" tutur menlu retno usai bertemu secara tertutup selama sekitar 10 menit. mike pompeo langsung meninggalkan gedung pancasila kemenlu ri. ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak. sebelumnya, menlu ri retno marsudi melakukan pertemuan dengan menlu as mike pompeo di washington, d.c., pada selasa, 5 juni 2018. menlu pompeo menyambut menlu retno marsudi di kementerian luar negeri as di washington, d.c. menlu pompeo dan menlu marsudi menegaskan kembali kemitraan strategis as-indonesia dan menyetujui bahwa amerika serikat dan indonesia harus terus bekerja sama sebagai dua negara demokrasi besar dalam mengembangkan indo-pasifik yang bebas dan terbuka. menlu pompeo dan menlu marsudi juga membahas masalah-masalah regional seperti korea utara dan laut cina selatan serta komitmen untuk memperdalam kerja sama kontra terorisme."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 129,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: usulkan di sini. menteri luar negeri retno lp marsudi melakukan pertemuan bilateral dengan menteri luar negeri amerika serikat, michael richard pompeo, di kementerian luar negeri as, washington dc. pertemuan itu membahas kerja sama ekonomi, penanggulangan terorisme, dan pertahanan. dalam kaitan ini, menlu ri menyampaikan undangan kepada menlu as untuk melakukan kunjungan ke indonesia dalam rangka pertemuan annual ministerial strategic dialogue sebagai salah satu implementasi kemitraan strategis. demikian keterangan pers dari kementerian luar negeri yang diterima pada rabu, 6 juni 2018. pertemuan itu dilakukan di kementerian luar negeri amerika, washington dc, pada selasa, 5 juni. retno menekankan pentingnya isu pemberdayaan perempuan dalam upaya pemberantasan terorisme. kunjungan retno ke amerika serikat juga dalam rangka pencalonan indonesia sebagai anggota tidak tetap dewan keamanan pbb."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 721,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.4",
+                    "text_content": "selain itu, presiden jokowi juga bertemu dengan ketua partai oposisi dari partai nasional, simon bridges, yang baru saja terpilih. setelah melaksanakan aktivitas resmi, malam harinya, presiden dan ibu negara bertemu dengan kurang lebih 1.000 masyarakat indonesia di museum te papa. jadwal yang tadinya hanya dialokasikan 1 jam ternyata menjadi 2 jam. acara ini merupakan agenda terakhir presiden jokowi di selandia baru. selanjutnya, presiden jokowi beserta rombongan langsung bertolak ke jakarta menggunakan pesawat kepresidenan indonesia dan dijadwalkan tiba di tanah air pada selasa, 20 maret 2018. presiden jokowi tiba di selandia baru pada 18 maret 2018 pukul 22.20 waktu setempat. kunjungan kenegaraan tersebut sekaligus menandai peringatan 60 tahun hubungan diplomatik indonesia-selandia baru."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6ee7c63d-d8fb-4af6-840f-a3d2c7f9eef8",
+            "f047e5eb-a736-4357-a561-90a625fe3208",
+            "cbb671c6-7f17-4bb4-ad4c-149fefa914a5",
+            "4996d333-2844-4dc5-9156-1d02639efe6b",
+            "a7f95872-8320-48cd-a4ba-0ba1a8fb982b",
+            "6f87083b-c23e-43e3-a1a1-ea495f73624d"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: usulkan di sini. menteri luar negeri retno lp marsudi melakukan pertemuan bilateral dengan menteri luar negeri amerika serikat, michael richard pompeo, di kementerian luar negeri as, washington dc. pertemuan itu membahas kerja sama ekonomi, penanggulangan terorisme, dan pertahanan. dalam kaitan ini, menlu ri menyampaikan undangan kepada menlu as untuk melakukan kunjungan ke indonesia dalam rangka pertemuan annual ministerial strategic dialogue sebagai salah satu implementasi kemitraan strategis. demikian keterangan pers dari kementerian luar negeri yang diterima pada rabu, 6 juni 2018. pertemuan itu dilakukan di kementerian luar negeri amerika, washington dc, pada selasa, 5 juni. retno menekankan pentingnya isu pemberdayaan perempuan dalam upaya pemberantasan terorisme. kunjungan retno ke amerika serikat juga dalam rangka pencalonan indonesia sebagai anggota tidak tetap dewan keamanan pbb.",
+            "kunjungan retno ke amerika serikat juga dalam rangka pencalonan indonesia sebagai anggota tidak tetap dewan keamanan pbb. dalam kaitan ini, menlu ri mengharapkan dukungan as pada pemilihan di majelis umum pbb pada 8 juni 2018 yang akan datang. selain isu bilateral, kedua menlu membahas perkembangan berbagai isu kawasan dan global, termasuk isu palestina. retno menyampaikan kembali posisi indonesia yang mendukung perjuangan palestina. indonesia mengharapkan as dapat menjadi teman dan memperhatikan kepentingan dunia islam. dalam pertemuan itu, kedua menlu juga membahas isu lain, antara lain situasi di semenanjung korea dan indo-pasifik. indonesia mengharapkan rencana ktt as-korea utara dapat membuahkan hasil menuju denuklirisasi semenanjung korea. perdamaian di semenanjung korea akan berkontribusi terhadap stabilitas di kawasan yang lebih luas, termasuk di asia tenggara.",
+            "perdamaian di semenanjung korea akan berkontribusi terhadap stabilitas di kawasan yang lebih luas, termasuk di asia tenggara. kedua menlu juga menegaskan pentingnya terus menjalin komunikasi mengenai pengembangan indo-pasifik yang inklusif, mengedepankan kerja sama dan penghormatan terhadap hukum internasional.",
+            "passage: menteri luar negeri amerika serikat, mike pompeo, dan menteri luar negeri ri, retno marsudi, melakukan perbincangan secara tertutup. diperbarui 4 agustus 2018, pukul 19.45 wib. jakarta, menteri luar negeri amerika serikat, mike pompeo, tiba di jakarta hari ini, sabtu, 4 agustus 2018, dalam rangka kunjungan kerjanya ke negara-negara asia tenggara. sebelumnya, menteri luar negeri amerika serikat tersebut telah mengunjungi singapura dan malaysia. menurut pantauan liputan6.com, pompeo datang ke kementerian luar negeri ri sekitar pukul 18.00 wib dengan pengawalan ketat. ia langsung bertemu dengan menlu ri, retno marsudi. menurut sebuah sumber, kedua menlu ini sempat berbincang sesaat terkait pertemuan mereka saat retno bertandang ke washington, d.c., pada 5 juni 2018. \"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut.",
+            "\"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut. sementara itu, retno menyampaikan rasa terima kasihnya kepada mike pompeo karena telah memenuhi undangan yang diberikan saat keduanya bersua di washington, d.c. \"kami di asean berterima kasih kepada pompeo karena sudah bertemu. tahun depan adalah tahun yang penting untuk kedua negara, as dan indonesia, karena kita akan merayakan 60 tahun hubungan diplomatik. ada banyak kerja sama yang sudah dibuat,\" tutur menlu retno usai bertemu secara tertutup selama sekitar 10 menit. mike pompeo langsung meninggalkan gedung pancasila kemenlu ri. ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak.",
+            "ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak. sebelumnya, menlu ri retno marsudi melakukan pertemuan dengan menlu as mike pompeo di washington, d.c., pada selasa, 5 juni 2018. menlu pompeo menyambut menlu retno marsudi di kementerian luar negeri as di washington, d.c. menlu pompeo dan menlu marsudi menegaskan kembali kemitraan strategis as-indonesia dan menyetujui bahwa amerika serikat dan indonesia harus terus bekerja sama sebagai dua negara demokrasi besar dalam mengembangkan indo-pasifik yang bebas dan terbuka. menlu pompeo dan menlu marsudi juga membahas masalah-masalah regional seperti korea utara dan laut cina selatan serta komitmen untuk memperdalam kerja sama kontra terorisme."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 129,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "129_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara.",
+                "picture2_path": [
+                    "129_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 129
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "129_picture2.png"
+                ],
+                "original_id": 129,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara."
+            },
+            {
+                "original_id": 129,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara.",
+                "picture2_path": [
+                    "129_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara.",
+                "original_id": 129,
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "129_picture2.png"
+                ]
+            },
+            {
+                "original_id": 129,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "129_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Liputan6.com. Artikel tersebut berjudul \"Penuhi Undangan Menlu Retno Marsudi, Menlu AS Mike Pompeo Tiba di Jakarta\" dan dipublikasikan pada tanggal 04 Agustus 2018 pukul 19:45 WIB. Teks dalam gambar menyebutkan bahwa Menteri Luar Negeri Amerika Serikat, Mike Pompeo, tiba di Jakarta pada Sabtu (4/8/2018) untuk kunjungan kerja ke negara-negara Asia Tenggara.",
+                "evidence_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-15\n\n\n<claim>\nKlaim Teks: mike pompeo tidak menemui jokowi, tanda kuat akan adanya perpisahan.\n\nKonten Klaim: baru saja saya mengetahui bahwa menteri luar negeri as, mike pompeo, pada sabtu, 4 agustus 2018, datang ke jakarta tetapi tidak menemui presiden jokowi. ini menjadi tanda kuat bahwa jokowi akan menghadapi situasi yang sulit. situasi ini sangat berbeda dengan tahun 2011 dan 2014 ketika pejabat tinggi as bolak-balik menemui jokowi, tetapi sekarang tidak.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah tweet dari akun Twitter \"Batak Modern\" (@albertpanjaitn) yang memuat klaim politik. Narasi utama tweet tersebut menyatakan bahwa Menteri Luar Negeri AS Mike Pompeo tidak bertemu Presiden Jokowi saat berkunjung ke Jakarta pada 4 Agustus 2018, dan mengaitkan hal ini dengan dugaan bahwa Jokowi akan \"wasalam\".\n\nTeks provokatif dalam tweet tersebut menggunakan frasa \"Tanda kuat Jokowi bakal wasalam ...\" dan \"Sekarang? Nehi !\" untuk memberikan kesan emosional dan kontras dengan situasi tahun 2011-2014.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: menteri luar negeri amerika serikat, mike pompeo, dan menteri luar negeri ri, retno marsudi, melakukan perbincangan secara tertutup. diperbarui 4 agustus 2018, pukul 19.45 wib. jakarta, menteri luar negeri amerika serikat, mike pompeo, tiba di jakarta hari ini, sabtu, 4 agustus 2018, dalam rangka kunjungan kerjanya ke negara-negara asia tenggara. sebelumnya, menteri luar negeri amerika serikat tersebut telah mengunjungi singapura dan malaysia. menurut pantauan liputan6.com, pompeo datang ke kementerian luar negeri ri sekitar pukul 18.00 wib dengan pengawalan ketat. ia langsung bertemu dengan menlu ri, retno marsudi. menurut sebuah sumber, kedua menlu ini sempat berbincang sesaat terkait pertemuan mereka saat retno bertandang ke washington, d.c., pada 5 juni 2018. \"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut.\n[1.2] \"kami baru beberapa hari lalu bertemu dan itu adalah pertemuan yang bermanfaat. kami berbagi pemikiran, semoga ke depannya akan lebih baik,\" ujar sumber tersebut. sementara itu, retno menyampaikan rasa terima kasihnya kepada mike pompeo karena telah memenuhi undangan yang diberikan saat keduanya bersua di washington, d.c. \"kami di asean berterima kasih kepada pompeo karena sudah bertemu. tahun depan adalah tahun yang penting untuk kedua negara, as dan indonesia, karena kita akan merayakan 60 tahun hubungan diplomatik. ada banyak kerja sama yang sudah dibuat,\" tutur menlu retno usai bertemu secara tertutup selama sekitar 10 menit. mike pompeo langsung meninggalkan gedung pancasila kemenlu ri. ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak.\n[1.3] ia dijadwalkan singgah di indonesia pada 4-5 agustus 2018. keputusan presiden amerika serikat, donald trump, memecat menteri luar negeri rex tillerson cukup mengejutkan khalayak. sebelumnya, menlu ri retno marsudi melakukan pertemuan dengan menlu as mike pompeo di washington, d.c., pada selasa, 5 juni 2018. menlu pompeo menyambut menlu retno marsudi di kementerian luar negeri as di washington, d.c. menlu pompeo dan menlu marsudi menegaskan kembali kemitraan strategis as-indonesia dan menyetujui bahwa amerika serikat dan indonesia harus terus bekerja sama sebagai dua negara demokrasi besar dalam mengembangkan indo-pasifik yang bebas dan terbuka. menlu pompeo dan menlu marsudi juga membahas masalah-masalah regional seperti korea utara dan laut cina selatan serta komitmen untuk memperdalam kerja sama kontra terorisme.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: usulkan di sini. menteri luar negeri retno lp marsudi melakukan pertemuan bilateral dengan menteri luar negeri amerika serikat, michael richard pompeo, di kementerian luar negeri as, washington dc. pertemuan itu membahas kerja sama ekonomi, penanggulangan terorisme, dan pertahanan. dalam kaitan ini, menlu ri menyampaikan undangan kepada menlu as untuk melakukan kunjungan ke indonesia dalam rangka pertemuan annual ministerial strategic dialogue sebagai salah satu implementasi kemitraan strategis. demikian keterangan pers dari kementerian luar negeri yang diterima pada rabu, 6 juni 2018. pertemuan itu dilakukan di kementerian luar negeri amerika, washington dc, pada selasa, 5 juni. retno menekankan pentingnya isu pemberdayaan perempuan dalam upaya pemberantasan terorisme. kunjungan retno ke amerika serikat juga dalam rangka pencalonan indonesia sebagai anggota tidak tetap dewan keamanan pbb.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.4] selain itu, presiden jokowi juga bertemu dengan ketua partai oposisi dari partai nasional, simon bridges, yang baru saja terpilih. setelah melaksanakan aktivitas resmi, malam harinya, presiden dan ibu negara bertemu dengan kurang lebih 1.000 masyarakat indonesia di museum te papa. jadwal yang tadinya hanya dialokasikan 1 jam ternyata menjadi 2 jam. acara ini merupakan agenda terakhir presiden jokowi di selandia baru. selanjutnya, presiden jokowi beserta rombongan langsung bertolak ke jakarta menggunakan pesawat kepresidenan indonesia dan dijadwalkan tiba di tanah air pada selasa, 20 maret 2018. presiden jokowi tiba di selandia baru pada 18 maret 2018 pukul 22.20 waktu setempat. kunjungan kenegaraan tersebut sekaligus menandai peringatan 60 tahun hubungan diplomatik indonesia-selandia baru.\n</evidence>\n\n"
+}

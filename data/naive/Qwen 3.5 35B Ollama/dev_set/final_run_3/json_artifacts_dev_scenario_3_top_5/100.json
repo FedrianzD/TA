@@ -1,0 +1,112 @@
+{
+    "id": 100,
+    "date": "2018-08-27",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: rio rizki bukanlah peraih medali emas termuda di asian games 2018.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan sekelompok atlet dayung Indonesia yang sedang merayakan kemenangan dengan memegang medali emas dan bendera Merah Putih. Narasi yang disajikan oleh situs berita \"tirto.id\" adalah sebuah klarifikasi terkait pernyataan Rio Rizki mengenai atlet peraih emas termuda di Asean Games. Judul artikel yang menjadi fokus klaim tersebut tertulis: \"Klarifikasi Rio Rizki Soal Atlet Peraih Emas Termuda di Asean Games\".",
+    "explanation": "Klaim didukung oleh Bukti 1 yang secara eksplisit menyatakan bahwa Rio Rizki Darmawan bukanlah peraih medali emas termuda di Asian Games 2018 karena usianya yang tercatat tidak akurat dan ada atlet lain yang lebih muda, Tiara Andini Prastika, yang meraih emas lebih dulu.",
+    "retrieved_original_ids": [
+        90,
+        100
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 100,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/100_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"MERCUSUAR\" dengan tagline \"Koranmya Rakyat Sulteng\". Artikel tersebut berjudul \"Atlet Sulteng yang Mengharumkan Merah Putih\" dan dipublikasikan pada tanggal 27 Agustus 2018 oleh \"Redaksi Harian Merc\". Halaman ini juga menampilkan tanggal \"SENIN, 27 AGUSTUS 2018\" di bagian atas dan kategori \"KRIMINAL\" di bawah judul.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: atlet dayung rio rizki darmawan memberikan klarifikasi bahwa dirinya bukanlah atlet termuda yang menyumbang medali emas di asian games kali ini. rio rizki darmawan sempat viral di media sosial sebagai atlet termuda yang meraih emas di asian games kali ini. pasalnya, di situs resmi asian games 2018, rio rizki darmawan tercatat lahir pada 11 februari 2003. namun, ternyata data itu tidak akurat. rio mengaku kaget dengan usianya yang ditulis masih 15 tahun oleh panitia. ia lahir di daerah tompi bugis, desa di provinsi sulawesi tengah. menurutnya, saat umurnya masih 15 tahun, ia baru masuk ke sma dan mulai belajar dayung. \"saya kaget, orang tua juga. umur segitu saya smp 3 mau ke sma, baru belajar dayung,\" katanya. rio lahir pada 27 november 1998, berbeda dengan atlet dayung indonesia yang biasanya berasal dari daerah wakatobi dan sering berinteraksi dengan air. rio justru tidak mengenalnya sama sekali secara fisik."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "rio bukanlah peraih medali emas termuda di asian games 2018 kali ini. masih ada nama tiara andini prastika dari cabang downhill yang meraih medali emas beberapa hari lebih cepat daripada rio. tiara merupakan atlet kelahiran semarang, maret 1996. atlet dayung akhirnya berhasil menyumbang emas untuk indonesia."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "rio justru tidak mengenalnya sama sekali secara fisik. rio memang menonjol untuk ukuran pelajar smp saat itu dengan perawakan besar. inilah salah satu alasan dinas olahraga setempat yang mencari bibit atlet masa depan menawarkan rio bergabung ke pusat pendidikan dan latihan pelajar. saat itu, ia berusia 15 tahun dan memang belum mencatatkan medali apapun. aksinya baru dikenal pada saat pekan olahraga nasional jawa barat 2016 silam. \"semoga kemenangan di asian games ini bisa memberi saya dan tim kesempatan lebih besar untuk main di olimpiade 2020 nanti,\" harapnya. namun, fakta bahwa rio adalah anggota termuda dari tim dayung adalah benar. tahun ini, ia baru akan memasuki umur yang ke-20, tetapi sejauh ini ia masih berusia 19 tahun dan merupakan atlet termuda di tim dayung yang terdiri dari 8 orang, sebagian besar berusia 20 tahun ke atas. rio bukanlah peraih medali emas termuda di asian games 2018 kali ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 90,
+            "evidence_id": 5,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai artikel menampilkan dua pria di atas panggung, salah satunya sedang berbicara di podium.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: indonesia meraih 14 medali emas dari cabang olahraga pencak silat pada asian games 2018. ketua panitia penyelenggara asian games 2018, inasgoc, erick thohir, menyesalkan keluhan negara lain terkait dominasi indonesia di cabang pencak silat. ia menyebut tuduhan kecurangan tidak adil bagi kontingen tuan rumah. indonesia memang merajai cabang pencak silat dengan 14 medali emas dari 16 medali emas yang diperebutkan dalam asian games tahun ini. keluhan disampaikan oleh ketua federasi pencak silat asia, sheik alauddin. ia menyebut juri bertindak curang sehingga banyak atlet tuan rumah yang meraih medali emas. alauddin, yang juga menjabat manajer tim singapura, menyampaikan keluhan yang sama dirasakan oleh tim malaysia. bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 90,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/90_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai artikel menampilkan dua pria di atas panggung, salah satunya sedang berbicara di podium.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b7e8086f-e72d-4c2c-aa8d-12ff0ab8ec07",
+            "9257d554-3af1-45e4-ba22-e0ea036cff77",
+            "c6321a63-c943-449d-8fb6-cb83a7fac872"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: atlet dayung rio rizki darmawan memberikan klarifikasi bahwa dirinya bukanlah atlet termuda yang menyumbang medali emas di asian games kali ini. rio rizki darmawan sempat viral di media sosial sebagai atlet termuda yang meraih emas di asian games kali ini. pasalnya, di situs resmi asian games 2018, rio rizki darmawan tercatat lahir pada 11 februari 2003. namun, ternyata data itu tidak akurat. rio mengaku kaget dengan usianya yang ditulis masih 15 tahun oleh panitia. ia lahir di daerah tompi bugis, desa di provinsi sulawesi tengah. menurutnya, saat umurnya masih 15 tahun, ia baru masuk ke sma dan mulai belajar dayung. \"saya kaget, orang tua juga. umur segitu saya smp 3 mau ke sma, baru belajar dayung,\" katanya. rio lahir pada 27 november 1998, berbeda dengan atlet dayung indonesia yang biasanya berasal dari daerah wakatobi dan sering berinteraksi dengan air. rio justru tidak mengenalnya sama sekali secara fisik.",
+            "rio justru tidak mengenalnya sama sekali secara fisik. rio memang menonjol untuk ukuran pelajar smp saat itu dengan perawakan besar. inilah salah satu alasan dinas olahraga setempat yang mencari bibit atlet masa depan menawarkan rio bergabung ke pusat pendidikan dan latihan pelajar. saat itu, ia berusia 15 tahun dan memang belum mencatatkan medali apapun. aksinya baru dikenal pada saat pekan olahraga nasional jawa barat 2016 silam. \"semoga kemenangan di asian games ini bisa memberi saya dan tim kesempatan lebih besar untuk main di olimpiade 2020 nanti,\" harapnya. namun, fakta bahwa rio adalah anggota termuda dari tim dayung adalah benar. tahun ini, ia baru akan memasuki umur yang ke-20, tetapi sejauh ini ia masih berusia 19 tahun dan merupakan atlet termuda di tim dayung yang terdiri dari 8 orang, sebagian besar berusia 20 tahun ke atas. rio bukanlah peraih medali emas termuda di asian games 2018 kali ini.",
+            "rio bukanlah peraih medali emas termuda di asian games 2018 kali ini. masih ada nama tiara andini prastika dari cabang downhill yang meraih medali emas beberapa hari lebih cepat daripada rio. tiara merupakan atlet kelahiran semarang, maret 1996. atlet dayung akhirnya berhasil menyumbang emas untuk indonesia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 100,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"MERCUSUAR\" dengan tagline \"Koranmya Rakyat Sulteng\". Artikel tersebut berjudul \"Atlet Sulteng yang Mengharumkan Merah Putih\" dan dipublikasikan pada tanggal 27 Agustus 2018 oleh \"Redaksi Harian Merc\". Halaman ini juga menampilkan tanggal \"SENIN, 27 AGUSTUS 2018\" di bagian atas dan kategori \"KRIMINAL\" di bawah judul.",
+                "picture2_path": [
+                    "100_picture2.jpg"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "100_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"MERCUSUAR\" dengan tagline \"Koranmya Rakyat Sulteng\". Artikel tersebut berjudul \"Atlet Sulteng yang Mengharumkan Merah Putih\" dan dipublikasikan pada tanggal 27 Agustus 2018 oleh \"Redaksi Harian Merc\". Halaman ini juga menampilkan tanggal \"SENIN, 27 AGUSTUS 2018\" di bagian atas dan kategori \"KRIMINAL\" di bawah judul.",
+                "original_id": 100,
+                "chunk_id": 2,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"MERCUSUAR\" dengan tagline \"Koranmya Rakyat Sulteng\". Artikel tersebut berjudul \"Atlet Sulteng yang Mengharumkan Merah Putih\" dan dipublikasikan pada tanggal 27 Agustus 2018 oleh \"Redaksi Harian Merc\". Halaman ini juga menampilkan tanggal \"SENIN, 27 AGUSTUS 2018\" di bagian atas dan kategori \"KRIMINAL\" di bawah judul.",
+                "original_id": 100,
+                "picture2_path": [
+                    "100_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-08-27\n\n<claim>\nKlaim Teks: rio rizki bukanlah peraih medali emas termuda di asian games 2018.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan sekelompok atlet dayung Indonesia yang sedang merayakan kemenangan dengan memegang medali emas dan bendera Merah Putih. Narasi yang disajikan oleh situs berita \"tirto.id\" adalah sebuah klarifikasi terkait pernyataan Rio Rizki mengenai atlet peraih emas termuda di Asean Games. Judul artikel yang menjadi fokus klaim tersebut tertulis: \"Klarifikasi Rio Rizki Soal Atlet Peraih Emas Termuda di Asean Games\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"MERCUSUAR\" dengan tagline \"Koranmya Rakyat Sulteng\". Artikel tersebut berjudul \"Atlet Sulteng yang Mengharumkan Merah Putih\" dan dipublikasikan pada tanggal 27 Agustus 2018 oleh \"Redaksi Harian Merc\". Halaman ini juga menampilkan tanggal \"SENIN, 27 AGUSTUS 2018\" di bagian atas dan kategori \"KRIMINAL\" di bawah judul.\nPotongan Teks Bukti 1:\n[1.1] passage: atlet dayung rio rizki darmawan memberikan klarifikasi bahwa dirinya bukanlah atlet termuda yang menyumbang medali emas di asian games kali ini. rio rizki darmawan sempat viral di media sosial sebagai atlet termuda yang meraih emas di asian games kali ini. pasalnya, di situs resmi asian games 2018, rio rizki darmawan tercatat lahir pada 11 februari 2003. namun, ternyata data itu tidak akurat. rio mengaku kaget dengan usianya yang ditulis masih 15 tahun oleh panitia. ia lahir di daerah tompi bugis, desa di provinsi sulawesi tengah. menurutnya, saat umurnya masih 15 tahun, ia baru masuk ke sma dan mulai belajar dayung. \"saya kaget, orang tua juga. umur segitu saya smp 3 mau ke sma, baru belajar dayung,\" katanya. rio lahir pada 27 november 1998, berbeda dengan atlet dayung indonesia yang biasanya berasal dari daerah wakatobi dan sering berinteraksi dengan air. rio justru tidak mengenalnya sama sekali secara fisik.\n[1.3] rio bukanlah peraih medali emas termuda di asian games 2018 kali ini. masih ada nama tiara andini prastika dari cabang downhill yang meraih medali emas beberapa hari lebih cepat daripada rio. tiara merupakan atlet kelahiran semarang, maret 1996. atlet dayung akhirnya berhasil menyumbang emas untuk indonesia.\n[1.2] rio justru tidak mengenalnya sama sekali secara fisik. rio memang menonjol untuk ukuran pelajar smp saat itu dengan perawakan besar. inilah salah satu alasan dinas olahraga setempat yang mencari bibit atlet masa depan menawarkan rio bergabung ke pusat pendidikan dan latihan pelajar. saat itu, ia berusia 15 tahun dan memang belum mencatatkan medali apapun. aksinya baru dikenal pada saat pekan olahraga nasional jawa barat 2016 silam. \"semoga kemenangan di asian games ini bisa memberi saya dan tim kesempatan lebih besar untuk main di olimpiade 2020 nanti,\" harapnya. namun, fakta bahwa rio adalah anggota termuda dari tim dayung adalah benar. tahun ini, ia baru akan memasuki umur yang ke-20, tetapi sejauh ini ia masih berusia 19 tahun dan merupakan atlet termuda di tim dayung yang terdiri dari 8 orang, sebagian besar berusia 20 tahun ke atas. rio bukanlah peraih medali emas termuda di asian games 2018 kali ini.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai artikel menampilkan dua pria di atas panggung, salah satunya sedang berbicara di podium.\nPotongan Teks Bukti 2:\n[2.1] passage: indonesia meraih 14 medali emas dari cabang olahraga pencak silat pada asian games 2018. ketua panitia penyelenggara asian games 2018, inasgoc, erick thohir, menyesalkan keluhan negara lain terkait dominasi indonesia di cabang pencak silat. ia menyebut tuduhan kecurangan tidak adil bagi kontingen tuan rumah. indonesia memang merajai cabang pencak silat dengan 14 medali emas dari 16 medali emas yang diperebutkan dalam asian games tahun ini. keluhan disampaikan oleh ketua federasi pencak silat asia, sheik alauddin. ia menyebut juri bertindak curang sehingga banyak atlet tuan rumah yang meraih medali emas. alauddin, yang juga menjabat manajer tim singapura, menyampaikan keluhan yang sama dirasakan oleh tim malaysia. bahkan, atlet malaysia, mohd al jufferi, memilih mundur ketika melawan komang harif di final putra kelas 65-70 kg. \"saya membantah kami melakukan kecurangan di pencak silat.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh CNN Indonesia pada Kamis, 30/08/2018 pukul 20:42 WIB. Artikel tersebut berjudul \"Erick Sesalkan Sesama Negara Muslim Tuduh Asian Games Curang\" dan ditulis oleh Gloria Safira Taylor & ctr. Foto yang menyertai artikel menampilkan dua pria di atas panggung, salah satunya sedang berbicara di podium.\nPotongan Teks Bukti 3:\n[3.1] passage: indonesia meraih 14 dari 16 medali emas cabang olahraga pencak silat di asian games 2018. atlet silat malaysia, al jufferi, mengamuk setelah dikalahkan oleh pesilat dari indonesia. ketua panitia penyelenggara inasgoc, erick thohir, menolak keras tudingan bahwa wasit di pertandingan cabang olahraga pencak silat curang. ia menyesalkan tudingan tersebut datang dari sesama negara mayoritas penduduk muslim. sebelumnya, tudingan kecurangan wasit dan juri pencak silat datang dari presiden federasi pencak silat asia asal singapura, sheik alauddin yacoob marican. presiden komite olimpiade nasional iran, reza salehi amiri, juga mengecam dipertandingkannya pencak silat di asian games 2018. ia menilai komite olimpiade asia (oca) sengaja memberikan banyak medali emas untuk tuan rumah dengan menyetujui pencak silat di ajang tersebut. total 14 dari 16 medali emas yang disediakan di cabang itu diraih oleh indonesia.\n</evidence>"
+}

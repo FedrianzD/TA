@@ -1,0 +1,125 @@
+{
+    "id": 59,
+    "date": "2018-09-14",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: revisi deskripsi foto di berita tempo: rumah tahan gempa senilai rp 15 juta mulai dibangun di lombok utara.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat klaim berita mengenai pembangunan rumah tahan gempa seharga Rp 15 juta di Lombok Utara. Narasi tersebut dibingkai dengan teks overlay besar berwarna merah bertuliskan \"HOAX\" yang menutupi sebagian gambar dan teks asli, menandakan bahwa klaim tersebut dianggap sebagai informasi palsu. Judul berita yang dikutip dalam gambar tersebut berbunyi \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\".\n",
+    "explanation": "Klaim bahwa foto tersebut menampilkan rumah di Lombok Utara adalah salah karena bukti menunjukkan keterangan foto telah dikoreksi pada 13 September 2018 karena kekeliruan, di mana foto tersebut sebenarnya menampilkan model rumah tahan gempa di Merapi, bukan di Lombok Utara.",
+    "retrieved_original_ids": [
+        59,
+        134
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 59,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak. ada lima program yang dijalankan: membangun tempat tinggal, pengadaan air bersih dan sanitasi, mengatasi sampah, menghidupkan roda ekonomi, serta membangun tempat ibadah dan sekolah, kata andrianto, direktur johari zein foundation, dalam rilisnya yang diterima tempo pada kamis, 6 september 2018. pembangunan masjid dengan rangka baja selesai dalam waktu lima hari. di dekat masjid juga dibangun dua ruang kelas untuk belajar anak-anak usia taman kanak-kanak dan sekolah dasar. kami bekerja cepat membangun rumah warga di kawasan gempa. model rehabilitasi ini sudah kami terapkan di tempat lain, seperti di yogyakarta dan mentawai. di seluruh lombok, sudah berdiri sekitar 1.900 unit rumah permanen bantuan donatur. catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 134,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo (jokowi) dalam pengantar rapatnya memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang. sementara itu, jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "22410285-0f9c-40f3-bc34-c07b6e07301e",
+            "d9483aae-a9be-4dcd-ab9c-e95991e2ac9e",
+            "a0402bde-8b44-4b8f-89ff-afa23903659b",
+            "779acd35-7d22-4abf-8413-290348d778df",
+            "461fe40f-b000-4219-b057-7bf537de3fd5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter.",
+            "rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali.",
+            "selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali. karena pasokan air setiap desa terbatas, penduduk harus berhemat; mandi cukup sekali dalam sehari, dan selebihnya air diutamakan untuk konsumsi. kegiatan pendidikan belum pulih; murid sekolah dan santri pondok pesantren tidak bisa belajar karena gedung tempat belajarnya roboh. kesulitan sudah sedikit tertangani dengan bantuan dari berbagai kalangan yang telah berdatangan. sejumlah lembaga mengambil bagian dalam memulihkan keadaan, salah satunya johari zein foundation bersama baitul maal muamalat yang konsentrasi membantu memulihkan kondisi bencana di lombok utara. lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak.",
+            "lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak. ada lima program yang dijalankan: membangun tempat tinggal, pengadaan air bersih dan sanitasi, mengatasi sampah, menghidupkan roda ekonomi, serta membangun tempat ibadah dan sekolah, kata andrianto, direktur johari zein foundation, dalam rilisnya yang diterima tempo pada kamis, 6 september 2018. pembangunan masjid dengan rangka baja selesai dalam waktu lima hari. di dekat masjid juga dibangun dua ruang kelas untuk belajar anak-anak usia taman kanak-kanak dan sekolah dasar. kami bekerja cepat membangun rumah warga di kawasan gempa. model rehabilitasi ini sudah kami terapkan di tempat lain, seperti di yogyakarta dan mentawai. di seluruh lombok, sudah berdiri sekitar 1.900 unit rumah permanen bantuan donatur. catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan.",
+            "catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 59,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 59,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\"."
+            },
+            {
+                "original_id": 59,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "evidence_id": 1,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "59_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 59,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "59_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "59_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 59,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada 6 September 2018 pukul 21:18 WIB. Artikel tersebut berjudul \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\" dan ditulis oleh Tempo.co dengan editor Elik Susanto. Foto yang disertakan menampilkan model rumah tahan gempa di Merapi, Lombok Utara, dengan keterangan \"Model rumah tahan gempa di Merapi. Foto: Sunaryo\".",
+                "chunk_id": 5
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-14\n\n\n<claim>\nKlaim Teks: revisi deskripsi foto di berita tempo: rumah tahan gempa senilai rp 15 juta mulai dibangun di lombok utara.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang memuat klaim berita mengenai pembangunan rumah tahan gempa seharga Rp 15 juta di Lombok Utara. Narasi tersebut dibingkai dengan teks overlay besar berwarna merah bertuliskan \"HOAX\" yang menutupi sebagian gambar dan teks asli, menandakan bahwa klaim tersebut dianggap sebagai informasi palsu. Judul berita yang dikutip dalam gambar tersebut berbunyi \"Rumah Tahan Gempa Rp 15 Juta Mulai Berdiri di Lombok Utara\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.5] catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan. semula caption foto tertulis \"rumah tahan gempa di lombok utara\" (foto dok joko intarto), seharusnya \"model rumah tahan gempa di merapi\" (foto sunaryo). kami mohon maaf atas kesalahan ini.\n[1.1] passage: hujan mulai turun di beberapa lokasi bencana gempa di lombok, nusa tenggara barat. meskipun belum lebat, hujan dapat menimbulkan masalah baru bagi pengungsi, terutama anak-anak yang tinggal di tenda-tenda mereka yang mudah terserang penyakit. solusi tempat tinggal permanen bagi mereka sangat dibutuhkan di kabupaten lombok utara. ratusan rumah rusak akibat gempa pada juli 2018. bagi pemilik rumah, kondisi rusak sedang maupun berat tidak ada bedanya; keduanya sama-sama tidak bisa ditempati dan menimbulkan trauma. penduduk masih khawatir gempa yang bertubi-tubi dalam sebulan tiba-tiba kembali mengguncang, sehingga mereka memilih tinggal di tenda pengungsian. saat ini, sudah berdiri sebanyak 80 unit rumah di desa obelobel yang dibangun secara gotong royong. adapun di dusun orong rumput, desa wedana, pembangunannya baru memasuki persiapan untuk 230 unit rumah. rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter.\n[1.2] rumah tahan gempa tersebut berbahan kayu untuk rangka dan dinding, dengan dasar batu bata setinggi 60 sentimeter. dinding rumah terbuat dari bambu yang dianyam atau gedek. model rumah tahan gempa di merapi memiliki ukuran sederhana permanen 6 x 6 meter, beratap seng, dan berlantai semen, cukup untuk satu keluarga yang terdiri dari suami, istri, dan dua anak. proses pembuatannya dilakukan secara gotong royong, dengan sebagian bahan bangunan mendaur ulang rumah lama. waktu pengerjaan tergolong cepat, hanya tiga hari, dengan biaya cukup murah, yaitu rp 15 juta per unit. proses pembuatannya cepat, dengan setiap rumah bisa diselesaikan dalam tiga hari dan jumlah pekerjanya pun hanya empat orang untuk satu unit. selain tempat tinggal, pengungsi juga menghadapi persoalan air bersih. sumur mendadak mengering setelah gempa, sehingga warga mengandalkan kiriman dengan truk tangki dua hari sekali.\n[1.4] lembaga tersebut memprioritaskan kebutuhan penduduk yang paling mendesak. ada lima program yang dijalankan: membangun tempat tinggal, pengadaan air bersih dan sanitasi, mengatasi sampah, menghidupkan roda ekonomi, serta membangun tempat ibadah dan sekolah, kata andrianto, direktur johari zein foundation, dalam rilisnya yang diterima tempo pada kamis, 6 september 2018. pembangunan masjid dengan rangka baja selesai dalam waktu lima hari. di dekat masjid juga dibangun dua ruang kelas untuk belajar anak-anak usia taman kanak-kanak dan sekolah dasar. kami bekerja cepat membangun rumah warga di kawasan gempa. model rehabilitasi ini sudah kami terapkan di tempat lain, seperti di yogyakarta dan mentawai. di seluruh lombok, sudah berdiri sekitar 1.900 unit rumah permanen bantuan donatur. catatan: keterangan foto dalam artikel ini sudah diperbaiki pada kamis, 13 september 2018, sehubungan dengan adanya kekeliruan penulisan.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.3] masyarakat penerima bantuan ini, kata basuki, wajib menerapkan model konstruksi tahan gempa jika hendak membangun kembali rumahnya. \"itu harus, kalau tidak, itu mengulangi kesalahan yang lalu dengan konstruksi yang tidak tahan gempa,\" ujarnya. presiden joko widodo (jokowi) dalam pengantar rapatnya memerintahkan agar evakuasi para korban tetap menjadi prioritas. selain itu, ia meminta agar warga mendapat bantuan menyeluruh. \"saya minta untuk dipastikan ketersediaan logistik, tenda, selimut, makanan, terutama makanan untuk bayi, obat-obatan, pasokan air, serta yang berkaitan dengan listrik,\" kata dia. berdasarkan catatan bnpb, jumlah korban tewas akibat gempa lombok telah mencapai 321 orang. sementara itu, jumlah pengungsi akibat gempa mencapai 270.168 orang yang tersebar di ribuan titik.\n</evidence>\n\n"
+}

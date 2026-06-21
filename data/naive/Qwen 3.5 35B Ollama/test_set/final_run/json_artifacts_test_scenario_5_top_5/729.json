@@ -1,0 +1,156 @@
+{
+    "id": 729,
+    "date": "2019-03-16",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi dari keluarga zulfirman syah, korban penembakan brutal di masjid christchurch.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Kompas.com yang berfokus pada permintaan keluarga korban penembakan di Selandia Baru. Narasi yang disajikan dalam gambar adalah permintaan agar berita bohong (hoaks) mengenai kematian adik korban dihentikan. Judul utama artikel tersebut tertulis secara verbatim: \"Kakak Korban Penembakan Selandia Baru Minta Hoaks soal Kematian Adiknya Dihentikan\".\n",
+    "explanation": "Bukti 1 dan Bukti 3 secara jelas mengonfirmasi bahwa keluarga Zulfirman Syah, melalui kakaknya Hendra Yaspita, telah membantah kabar bohong mengenai kematian Zulfirman Syah dan menyatakan bahwa korban tersebut masih hidup serta menjalani perawatan di rumah sakit, yang sesuai dengan klaim adanya klarifikasi dari keluarga korban.",
+    "retrieved_original_ids": [
+        729,
+        617
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 729,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/729_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+            "chunks": [
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "\"masih urus-urus persyaratan untuk ke sana,\" tambahnya. \"semalam orang tua sudah diberitahu dan langsung syok. kami sekeluarga masih prihatin dengan kondisi ayah saya yang sudah berusia 70 tahun. kami takut beliau kenapa-kenapa, jadi setiap tanya masih dialihkan.\" zulfirman syah dan anaknya menjadi korban dalam peristiwa penembakan di dua masjid di kota christchurch, selandia baru, pada jumat, 15 maret. saat ini mereka menjalani perawatan di christchurch hospital. dalam peristiwa itu sendiri, diperkirakan 41 orang tewas di masjid al noor, tujuh di masjid linwood islamic center, dan satu korban lainnya tewas di rumah sakit. demikian ujar mike bush, komisaris kepolisian selandia baru, seperti diberitakan reuters. di antara 49 korban itu, delapan orang di antaranya merupakan wni."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kakak wni korban penembakan di selandia baru, hendra yaspita, memastikan bahwa saat ini zulfirman syah masih hidup dan tengah menjalani perawatan intensif di rumah sakit. pernyataan itu sekaligus membantah kabar meninggalnya zulfirman yang tersebar melalui pesan singkat pada sabtu, 16 maret. \"tidak benar meninggal dunia. tadi pagi saya sudah menghubungi istri beliau, katanya mau dioperasi. anak-anaknya, alhamdulillah, sudah membaik,\" katanya saat dihubungi cnn indonesia. hal yang sama juga dikatakan oleh duta besar republik indonesia untuk selandia baru, yang mengungkapkan bahwa salah satu wni yang terluka parah karena penembakan di masjid linwood pada jumat, 15 maret siang, baru menjalani operasi kedua. sementara itu, anaknya dilaporkan sudah dalam kondisi stabil. \"belum ada perkembangan berarti. dua orang itu masih di rumah sakit. bapak zulfirman syah baru saja melakukan operasi kedua dari beberapa operasi lagi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 617,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 729,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/729_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: hendra yaspita tak pernah menyangka bahwa adiknya, zulfirman syah, dan keponakannya, anak zulfirman, menjadi korban setelah salat jumat di kota selandia baru ketika tragedi penembakan terjadi. video-video penembakan pun bertebaran di aplikasi pesan singkat. dia berinisiatif untuk menghubungi keluarga adiknya yang tinggal di kota tersebut. dia teringat bahwa masjid yang menjadi lokasi penembakan ini berada dekat rumah zul, yang juga kerap salat jumat di situ. awalnya, hendra hanya ingin memastikan keluarga adiknya dalam kondisi selamat, namun kenyataannya dia justru mendapat kabar buruk. adiknya, zulfirman syah, dan anaknya, m, yang tengah melakukan salat jumat di linwood, juga turut menjadi korban semburan peluru dari pelaku teror. sejumlah peluru bersarang di tubuh zul, dan dia pun dilarikan ke rumah sakit terdekat untuk mendapat perawatan. saat ini, dia berada dalam kondisi koma. peluru tersebut bahkan mengenai organ vital tubuh dan membuat paru-parunya bocor."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "007f6c94-468b-4495-aa16-a5b4d49c9171",
+            "877674cd-a55c-4b0b-9a79-752c27705f08",
+            "305a4cca-1cd5-4c93-8c74-314aaad25e4e",
+            "417396a7-588b-47eb-b7f7-5e6f690b1fc3",
+            "fa785b58-b030-4771-8332-7652e4c387be",
+            "bf1b0af5-cee5-4ca8-a2da-4c80995f6243",
+            "ad373cea-a681-4c0d-a563-6e9defeb6405"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: hendra yaspita tak pernah menyangka bahwa adiknya, zulfirman syah, dan keponakannya, anak zulfirman, menjadi korban setelah salat jumat di kota selandia baru ketika tragedi penembakan terjadi. video-video penembakan pun bertebaran di aplikasi pesan singkat. dia berinisiatif untuk menghubungi keluarga adiknya yang tinggal di kota tersebut. dia teringat bahwa masjid yang menjadi lokasi penembakan ini berada dekat rumah zul, yang juga kerap salat jumat di situ. awalnya, hendra hanya ingin memastikan keluarga adiknya dalam kondisi selamat, namun kenyataannya dia justru mendapat kabar buruk. adiknya, zulfirman syah, dan anaknya, m, yang tengah melakukan salat jumat di linwood, juga turut menjadi korban semburan peluru dari pelaku teror. sejumlah peluru bersarang di tubuh zul, dan dia pun dilarikan ke rumah sakit terdekat untuk mendapat perawatan. saat ini, dia berada dalam kondisi koma. peluru tersebut bahkan mengenai organ vital tubuh dan membuat paru-parunya bocor.",
+            "saat ini, dia berada dalam kondisi koma. peluru tersebut bahkan mengenai organ vital tubuh dan membuat paru-parunya bocor. sementara itu, anak zul, m, terkena tembakan di bagian kaki dan tangan. jiwanya terguncang pascatragedi tersebut. keduanya saat ini masih berada di bawah pengawasan tim medis. \"kami berdoa agar keduanya segera sehat kembali,\" kata hendra. hendra mengatakan bahwa zul dan keluarganya baru saja pindah ke christchurch, selandia baru. zul, yang berprofesi sebagai pekerja seni, menikahi perempuan asal amerika serikat, alta marie, pada 2015. mereka pun tinggal di yogyakarta. pada november 2018, zul dan keluarganya datang ke padang untuk berpamitan sebelum pindah ke selandia baru. namun, dua bulan berselang sejak kepindahan zul dan keluarganya, peristiwa nahas ini pun menimpa zul. dia mengaku selalu berkomunikasi dengan istri zul untuk mengetahui kondisi terkini zul dan anaknya.",
+            "dia mengaku selalu berkomunikasi dengan istri zul untuk mengetahui kondisi terkini zul dan anaknya. hendra juga sempat mendapat kabar bahwa adiknya sudah menjalani serangkaian operasi dan kondisinya stabil, hanya saja masih belum sadar sampai saat ini. hendra belum berani mengabarkan kondisi zul kepada orang tuanya. \"kami mohon kepada awak media untuk tidak datang ke rumah kami, khawatir orang tua kami terguncang,\" katanya. sebanyak dua warga negara indonesia (wni) menjadi korban dalam aksi teror penembakan massal yang terjadi di masjid di kota christchurch, selandia baru, pada jumat, 15 maret, pukul 13.40 waktu setempat. juru bicara kementerian luar negeri ri, arrmanatha nasir, mengatakan pihaknya baru menerima informasi bahwa terdapat dua wni yang menjadi korban dalam peristiwa penembakan di masjid di kota christchurch.",
+            "berdasarkan informasi yang dikumpulkan oleh kbri di wellington dari kelompok wni di christchurch, bahwa dua wni yang tertembak dalam peristiwa tersebut adalah seorang ayah dan anaknya. keduanya sekarang masih mendapatkan perawatan di christchurch public hospital. ayahnya saat ini dirawat di ruang icu, dan anaknya juga dirawat di rumah sakit yang sama, tetapi di ruang perawatan biasa, ujar dia.",
+            "passage: kakak wni korban penembakan di selandia baru, hendra yaspita, memastikan bahwa saat ini zulfirman syah masih hidup dan tengah menjalani perawatan intensif di rumah sakit. pernyataan itu sekaligus membantah kabar meninggalnya zulfirman yang tersebar melalui pesan singkat pada sabtu, 16 maret. \"tidak benar meninggal dunia. tadi pagi saya sudah menghubungi istri beliau, katanya mau dioperasi. anak-anaknya, alhamdulillah, sudah membaik,\" katanya saat dihubungi cnn indonesia. hal yang sama juga dikatakan oleh duta besar republik indonesia untuk selandia baru, yang mengungkapkan bahwa salah satu wni yang terluka parah karena penembakan di masjid linwood pada jumat, 15 maret siang, baru menjalani operasi kedua. sementara itu, anaknya dilaporkan sudah dalam kondisi stabil. \"belum ada perkembangan berarti. dua orang itu masih di rumah sakit. bapak zulfirman syah baru saja melakukan operasi kedua dari beberapa operasi lagi.",
+            "\"belum ada perkembangan berarti. dua orang itu masih di rumah sakit. bapak zulfirman syah baru saja melakukan operasi kedua dari beberapa operasi lagi. anak-anaknya sudah stabil,\" ungkap tantowi kepada cnn indonesia via telepon pada sabtu, 16 maret. meski demikian, tantowi mengatakan bahwa dirinya tidak mengetahui secara pasti soal operasi apa saja yang harus dilakukan tim dokter untuk menangani zulfirman. di samping itu, ia juga mengatakan bahwa pihak kedutaan ri untuk selandia baru telah menghubungi kerabat dan keluarga korban di indonesia. \"semua keluarga sudah dihubungi, tapi belum ada arahan apakah keluarga akan menyusul ke selandia baru atau bagaimana,\" tambahnya. dikatakan hendra, saat ini ia dan sang kakak sedang mengurus proses keberangkatan ke selandia baru untuk mengecek kondisi adiknya secara langsung. \"masih urus-urus persyaratan untuk ke sana,\" tambahnya. \"semalam orang tua sudah diberitahu dan langsung syok.",
+            "\"masih urus-urus persyaratan untuk ke sana,\" tambahnya. \"semalam orang tua sudah diberitahu dan langsung syok. kami sekeluarga masih prihatin dengan kondisi ayah saya yang sudah berusia 70 tahun. kami takut beliau kenapa-kenapa, jadi setiap tanya masih dialihkan.\" zulfirman syah dan anaknya menjadi korban dalam peristiwa penembakan di dua masjid di kota christchurch, selandia baru, pada jumat, 15 maret. saat ini mereka menjalani perawatan di christchurch hospital. dalam peristiwa itu sendiri, diperkirakan 41 orang tewas di masjid al noor, tujuh di masjid linwood islamic center, dan satu korban lainnya tewas di rumah sakit. demikian ujar mike bush, komisaris kepolisian selandia baru, seperti diberitakan reuters. di antara 49 korban itu, delapan orang di antaranya merupakan wni."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 729,
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "original_id": 729,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama."
+            },
+            {
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+                "original_id": 729,
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 729,
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama."
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+                "evidence_id": 2,
+                "original_id": 729,
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "evidence_id": 2,
+                "original_id": 729,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "729_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.",
+                "original_id": 729
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-03-16\n\n\n<claim>\nKlaim Teks: klarifikasi dari keluarga zulfirman syah, korban penembakan brutal di masjid christchurch.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Kompas.com yang berfokus pada permintaan keluarga korban penembakan di Selandia Baru. Narasi yang disajikan dalam gambar adalah permintaan agar berita bohong (hoaks) mengenai kematian adik korban dihentikan. Judul utama artikel tersebut tertulis secara verbatim: \"Kakak Korban Penembakan Selandia Baru Minta Hoaks soal Kematian Adiknya Dihentikan\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.\nPotongan Teks Bukti 1:\n[1.3] \"masih urus-urus persyaratan untuk ke sana,\" tambahnya. \"semalam orang tua sudah diberitahu dan langsung syok. kami sekeluarga masih prihatin dengan kondisi ayah saya yang sudah berusia 70 tahun. kami takut beliau kenapa-kenapa, jadi setiap tanya masih dialihkan.\" zulfirman syah dan anaknya menjadi korban dalam peristiwa penembakan di dua masjid di kota christchurch, selandia baru, pada jumat, 15 maret. saat ini mereka menjalani perawatan di christchurch hospital. dalam peristiwa itu sendiri, diperkirakan 41 orang tewas di masjid al noor, tujuh di masjid linwood islamic center, dan satu korban lainnya tewas di rumah sakit. demikian ujar mike bush, komisaris kepolisian selandia baru, seperti diberitakan reuters. di antara 49 korban itu, delapan orang di antaranya merupakan wni.\n[1.1] passage: kakak wni korban penembakan di selandia baru, hendra yaspita, memastikan bahwa saat ini zulfirman syah masih hidup dan tengah menjalani perawatan intensif di rumah sakit. pernyataan itu sekaligus membantah kabar meninggalnya zulfirman yang tersebar melalui pesan singkat pada sabtu, 16 maret. \"tidak benar meninggal dunia. tadi pagi saya sudah menghubungi istri beliau, katanya mau dioperasi. anak-anaknya, alhamdulillah, sudah membaik,\" katanya saat dihubungi cnn indonesia. hal yang sama juga dikatakan oleh duta besar republik indonesia untuk selandia baru, yang mengungkapkan bahwa salah satu wni yang terluka parah karena penembakan di masjid linwood pada jumat, 15 maret siang, baru menjalani operasi kedua. sementara itu, anaknya dilaporkan sudah dalam kondisi stabil. \"belum ada perkembangan berarti. dua orang itu masih di rumah sakit. bapak zulfirman syah baru saja melakukan operasi kedua dari beberapa operasi lagi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.\nPotongan Teks Bukti 2:\n[2.1] passage: 8 mei 2019 muhammad khairil. sebuah postingan dengan tangkapan layar artikel tempo.co berjudul \"jokowi: korban meninggal itu sudah takdir, jangan diperpanjang lagi\" merupakan gambar hasil suntingan atau rekayasa. sebab, artikel aslinya berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. artikel tersebut ditulis oleh fajar pebrianto dan editornya adalah rahma tri. kategori: konten yang dimanipulasi. sumber: media sosial facebook. narasi yang menyertai postingan tersebut menyatakan, \"enteng bener lu ngomongnya, jok. kayak nggak ada harganya nyawa rakyat korban ini. ratusan, bukan satu dua yang meninggal.\" sebuah postingan dari akun atas nama ade ade menampilkan tangkapan layar portal berita tempo.co dengan judul yang sama. postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia.\n[2.2] postingan itu sudah dibagikan 18 ribu kali dan ditambah dengan narasi yang mendorong wacana pernyataan pada judul tangkapan layar itu terkait anggota kpps yang meninggal dunia. berdasarkan penelusuran, pihak tempo pun sudah memberikan bantahan melalui artikel \"periksa faktanya\". hasil pemaparan tempo menunjukkan bahwa tangkapan layar yang diunggah oleh akun ade ade merupakan hasil suntingan dari artikel berjudul \"jokowi diminta tak hanya pindahkan ibu kota\" yang tayang pada 4 mei 2019 pukul 17.52. suntingan itu terlihat dari font teks judul yang berbeda dengan font teks yang selama ini dipakai oleh tempo.co dalam berita asli. foto yang dimuat tempo berasal dari antara dengan keterangan presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019. rapat itu membahas tindak lanjut rencana pemindahan ibu kota.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform VIVA pada Sabtu, 16 Maret 2019 pukul 13:41 WIB. Artikel tersebut berjudul \"Keluarga Bantah Kabar WNI Korban Penembakan Selandia Baru Meninggal\" dan memuat foto keluarga dengan keterangan \"Zulfirman Syah (paling kiri), WNI jadi korban penembakan di Selandia Baru\". Di sebelah kanan artikel terdapat iklan acara \"WADIMOR Primer\" yang dijadwalkan pada tanggal yang sama.\nPotongan Teks Bukti 3:\n[3.1] passage: hendra yaspita tak pernah menyangka bahwa adiknya, zulfirman syah, dan keponakannya, anak zulfirman, menjadi korban setelah salat jumat di kota selandia baru ketika tragedi penembakan terjadi. video-video penembakan pun bertebaran di aplikasi pesan singkat. dia berinisiatif untuk menghubungi keluarga adiknya yang tinggal di kota tersebut. dia teringat bahwa masjid yang menjadi lokasi penembakan ini berada dekat rumah zul, yang juga kerap salat jumat di situ. awalnya, hendra hanya ingin memastikan keluarga adiknya dalam kondisi selamat, namun kenyataannya dia justru mendapat kabar buruk. adiknya, zulfirman syah, dan anaknya, m, yang tengah melakukan salat jumat di linwood, juga turut menjadi korban semburan peluru dari pelaku teror. sejumlah peluru bersarang di tubuh zul, dan dia pun dilarikan ke rumah sakit terdekat untuk mendapat perawatan. saat ini, dia berada dalam kondisi koma. peluru tersebut bahkan mengenai organ vital tubuh dan membuat paru-parunya bocor.\n</evidence>\n\n"
+}

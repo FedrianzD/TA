@@ -1,0 +1,114 @@
+{
+    "id": 360,
+    "date": "2019-12-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.",
+    "claim_image_caption": "",
+    "explanation": "Klaim menyebutkan 'Bapak Mistadi' sebagai korban, namun bukti yang tersedia hanya mencatat dua insiden berbeda dengan korban bernama 'Abusali Hasibuan' di Sumatera Utara dan 'Surianda' di Kalimantan Timur, tanpa menyebutkan nama Mistadi sama sekali.",
+    "retrieved_original_ids": [
+        360,
+        383
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 383,
+            "evidence_id": 3,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kisah ini mengenai gambar-gambar mengejutkan seorang pekerja yang dilaporkan diterkam hingga tewas oleh seekor harimau, yang memisahkan kepalanya dari tubuhnya dan meninggalkannya sejauh 50 meter. insiden yang mengganggu ini terjadi di distrik ulu barumun, kabupaten padang lawas, provinsi sumatera utara, indonesia. saat abusali hasibuan yang berusia 61 tahun sedang bekerja di perkebunan karet, media lokal melaporkan bahwa hasibuan tidak kembali ke rumah setelah jam kerjanya, sehingga keluarganya mulai mencarinya bersama warga setempat. saudara abusali, sapran, mengungkapkan bahwa mereka menghabiskan berjam-jam untuk mencari saudaranya sebelum menemukan kepala yang terpenggal dekat sebuah gubuk. mereka kemudian menemukan tubuh abusali yang terpotong 50 meter jaraknya, dengan lengan kanannya hilang. gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau. lengan kanan pekerja karet itu hilang, dan leher serta kepalanya telah terenggut. dilaporkan bahwa seekor harimau telah meneror area tersebut dalam beberapa minggu terakhir, dan kucing besar itu diyakini telah membunuh ternak. sebuah video yang diambil oleh warga menunjukkan harimau yang dipercaya menjadi penyebab serangan tersebut. kepala polisi setempat, komandan sudirman, mengatakan bahwa penyelidikan telah diluncurkan untuk mencoba menemukan harimau tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 360,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "\"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "a adalah pemilik hewan buas tersebut. \"pemilik sudah ditetapkan sebagai tersangka,\" ujar kasat reskrim polresta samarinda, kompol rengga puspo saputro, kepada wartawan, minggu, 19 november 2023. rengga mengatakan a dikenakan pasal 359 kuhpidana atau pasal 21 ayat 2 juncto pasal 40 ayat 2 uu nomor 5 tahun 1990 tentang hewan yang dilindungi negara. polisi telah memeriksa lima orang saksi dalam kasus ini. harimau milik a, 41 tahun, menerkam seorang pemuda hingga tewas. diketahui a telah memelihara harimau sumatera tersebut sejak kecil, namun polisi belum mengetahui dari mana a mendapatkan hewan buas tersebut. \"dari kecil dipelihara dan sudah 3 tahun tahap pengembangan asal harimau didapat dan hewan lainnya,\" kata rengga. balai konservasi sumber daya alam (bksda) kalimantan timur mengevakuasi harimau sumatera yang menerkam pemuda bernama suprianda, 27 tahun, di samarinda hingga tewas. hewan buas itu dievakuasi dengan cara dibius."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "e33faece-3e16-4319-8645-49f08e42b695",
+            "357d8a47-a1ef-46d3-af43-e3017af55269",
+            "3d9ccf90-be07-40b6-977c-8dad02787604",
+            "ed5db6a5-9784-4325-ac81-d2b998953393"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang.",
+            "\"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut.",
+            "a adalah pemilik hewan buas tersebut. \"pemilik sudah ditetapkan sebagai tersangka,\" ujar kasat reskrim polresta samarinda, kompol rengga puspo saputro, kepada wartawan, minggu, 19 november 2023. rengga mengatakan a dikenakan pasal 359 kuhpidana atau pasal 21 ayat 2 juncto pasal 40 ayat 2 uu nomor 5 tahun 1990 tentang hewan yang dilindungi negara. polisi telah memeriksa lima orang saksi dalam kasus ini. harimau milik a, 41 tahun, menerkam seorang pemuda hingga tewas. diketahui a telah memelihara harimau sumatera tersebut sejak kecil, namun polisi belum mengetahui dari mana a mendapatkan hewan buas tersebut. \"dari kecil dipelihara dan sudah 3 tahun tahap pengembangan asal harimau didapat dan hewan lainnya,\" kata rengga. balai konservasi sumber daya alam (bksda) kalimantan timur mengevakuasi harimau sumatera yang menerkam pemuda bernama suprianda, 27 tahun, di samarinda hingga tewas. hewan buas itu dievakuasi dengan cara dibius.",
+            "hewan buas itu dievakuasi dengan cara dibius. \"iya, dievakuasi dengan cara dibius,\" ujar dokter hewan badan riset dan inovasi nasional (brin) kaltim, dr. amir maaruf, kepada detikcom, minggu, 19 november 2023. harimau sumatera itu dievakuasi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada minggu, 19 november 2023, sekitar pukul 16.00 wita. harimau itu lalu diangkut menggunakan kren untuk dipindahkan ke kandang khusus. \"nanti setelah dibius biasanya menunggu sampai 15 menit, setelah itu 30 menit kemudian. kalau sudah mulai bisa bergerak, baru bisa dimobilisasi,\" terangnya. harimau itu akan langsung dikirim ke lembaga konservasi umum bksda kaltim di kutai kartanegara (kukar). \"di sana sudah tersedia tempat khusus untuk harimau,\" pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 1 Februari 2017, yang melaporkan insiden seorang pria bernama Zhang tewas diserang harimau di Kebun Binatang Youngor Ningbo, Tiongkok. Artikel tersebut menyebutkan bahwa Zhang, berusia 40 tahun, memanjat dua dinding setinggi 3 meter dan pagar kawat untuk menghindari membayar biaya masuk sebesar 130 yuan (S$27).",
+                "original_id": 360,
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "360_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 1 Februari 2017, yang melaporkan insiden seorang pria bernama Zhang tewas diserang harimau di Kebun Binatang Youngor Ningbo, Tiongkok. Artikel tersebut menyebutkan bahwa Zhang, berusia 40 tahun, memanjat dua dinding setinggi 3 meter dan pagar kawat untuk menghindari membayar biaya masuk sebesar 130 yuan (S$27).",
+                "original_id": 360,
+                "evidence_id": 1
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 1 Februari 2017, yang melaporkan insiden seorang pria bernama Zhang tewas diserang harimau di Kebun Binatang Youngor Ningbo, Tiongkok. Artikel tersebut menyebutkan bahwa Zhang, berusia 40 tahun, memanjat dua dinding setinggi 3 meter dan pagar kawat untuk menghindari membayar biaya masuk sebesar 130 yuan (S$27).",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "original_id": 360
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari artikel berita online yang diterbitkan oleh *The Straits Times* pada 1 Februari 2017, yang melaporkan insiden seorang pria bernama Zhang tewas diserang harimau di Kebun Binatang Youngor Ningbo, Tiongkok. Artikel tersebut menyebutkan bahwa Zhang, berusia 40 tahun, memanjat dua dinding setinggi 3 meter dan pagar kawat untuk menghindari membayar biaya masuk sebesar 130 yuan (S$27).",
+                "picture2_path": [
+                    "360_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "original_id": 360
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-12-17\n\n\n<claim>\nKlaim Teks: detik-detik bapak mistadi diterkam harimau sumatera.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: kisah ini mengenai gambar-gambar mengejutkan seorang pekerja yang dilaporkan diterkam hingga tewas oleh seekor harimau, yang memisahkan kepalanya dari tubuhnya dan meninggalkannya sejauh 50 meter. insiden yang mengganggu ini terjadi di distrik ulu barumun, kabupaten padang lawas, provinsi sumatera utara, indonesia. saat abusali hasibuan yang berusia 61 tahun sedang bekerja di perkebunan karet, media lokal melaporkan bahwa hasibuan tidak kembali ke rumah setelah jam kerjanya, sehingga keluarganya mulai mencarinya bersama warga setempat. saudara abusali, sapran, mengungkapkan bahwa mereka menghabiskan berjam-jam untuk mencari saudaranya sebelum menemukan kepala yang terpenggal dekat sebuah gubuk. mereka kemudian menemukan tubuh abusali yang terpotong 50 meter jaraknya, dengan lengan kanannya hilang. gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau.\n[1.2] gambar-gambar yang mengejutkan menunjukkan bagaimana kepala abusali terpisah dari tubuhnya dalam sebuah serangan yang diduga dilakukan oleh harimau. lengan kanan pekerja karet itu hilang, dan leher serta kepalanya telah terenggut. dilaporkan bahwa seekor harimau telah meneror area tersebut dalam beberapa minggu terakhir, dan kucing besar itu diyakini telah membunuh ternak. sebuah video yang diambil oleh warga menunjukkan harimau yang dipercaya menjadi penyebab serangan tersebut. kepala polisi setempat, komandan sudirman, mengatakan bahwa penyelidikan telah diluncurkan untuk mencoba menemukan harimau tersebut.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: seekor harimau menerkam seorang pria di samarinda, kalimantan timur, hingga tewas. diketahui bahwa hewan tersebut adalah harimau sumatera milik majikan korban. kini, harimau tersebut sudah dievakuasi dan pemiliknya ditetapkan sebagai tersangka. pria bernama surianda, 27 tahun, tewas dengan luka di sekujur tubuh, hingga sebagian organnya hilang. \"tadi sudah kita lakukan pengecekan, kemudian kita ke rumah sakit. memang ada korban yang tewas diterkam harimau,\" kata kapolresta samarinda, kombes ary fadli, seperti dilansir detik sulsel, sabtu, 18 november 2023. peristiwa itu terjadi di jalan wahid hasyim, kecamatan samarinda utara, kota samarinda, pada sabtu, 18 november 2023, sekitar pukul 10.00 wita. korban diterkam saat membersihkan kolam di rumah majikannya. \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang.\n[2.2] \"iya, saat membersihkan kolam, korban ini bekerja di situ dan yang memberikan makan harimau,\" ucap ary. ary menyebut saat dievakuasi ke rumah sakit, sebagian tubuh korban telah hilang. dugaan sementara, surianda tewas lantaran luka gigitan di bagian leher. \"penyebab kematiannya mungkin karena gigitan di leher dan ada juga organ tubuh yang hilang,\" ungkapnya. polisi mengamankan pemilik harimau sumatera yang menerkam manusia di samarinda. diketahui, pemilik harimau itu adalah majikan korban. \"untuk pemiliknya sudah kita amankan dan sedang dilakukan pemeriksaan untuk kita cek apakah ada izin untuk memelihara hewan yang termasuk binatang buas,\" jelas kombes ary fadli. polisi menetapkan pria berinisial a, 41 tahun, di samarinda, kalimantan timur, sebagai tersangka atas tewasnya pemuda bernama suprianda, 27 tahun, yang diterkam harimau sumatera. a adalah pemilik hewan buas tersebut.\n[2.3] a adalah pemilik hewan buas tersebut. \"pemilik sudah ditetapkan sebagai tersangka,\" ujar kasat reskrim polresta samarinda, kompol rengga puspo saputro, kepada wartawan, minggu, 19 november 2023. rengga mengatakan a dikenakan pasal 359 kuhpidana atau pasal 21 ayat 2 juncto pasal 40 ayat 2 uu nomor 5 tahun 1990 tentang hewan yang dilindungi negara. polisi telah memeriksa lima orang saksi dalam kasus ini. harimau milik a, 41 tahun, menerkam seorang pemuda hingga tewas. diketahui a telah memelihara harimau sumatera tersebut sejak kecil, namun polisi belum mengetahui dari mana a mendapatkan hewan buas tersebut. \"dari kecil dipelihara dan sudah 3 tahun tahap pengembangan asal harimau didapat dan hewan lainnya,\" kata rengga. balai konservasi sumber daya alam (bksda) kalimantan timur mengevakuasi harimau sumatera yang menerkam pemuda bernama suprianda, 27 tahun, di samarinda hingga tewas. hewan buas itu dievakuasi dengan cara dibius.\n</evidence>\n\n"
+}

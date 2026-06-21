@@ -1,0 +1,125 @@
+{
+    "id": 1895,
+    "date": "2020-03-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: china mengakui dokter palestina sebagai penemu vaksin corona yang terbukti ampuh 100 persen.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang mengklaim bahwa China mengakui seorang dokter Palestina sebagai penemu vaksin Corona yang terbukti ampuh 100 persen. Narasi ini diperkuat oleh teks provokatif \"SCREENSHOT BY\" dan logo \"TUTUP BUKU\" yang menutupi sebagian visual, serta kutipan di bagian bawah yang menyebutkan keberhasilan serum Palestina yang diberikan kepada Dr. Manar Saadi Al-Shenawi. Judul utama artikel tersebut berbunyi: \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\".\n",
+    "explanation": "Klaim tersebut telah dibantah oleh berbagai sumber fakta yang menyatakan tidak ada pengakuan resmi dari pemerintah China mengenai penemuan vaksin oleh dokter Palestina, serta tidak adanya bukti valid mengenai keberadaan Dr. Manar Saadi Al-Shenawi atau efektivitas 100 persen dari serum tersebut.",
+    "retrieved_original_ids": [
+        1872,
+        1895
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1895,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. lebih lanjut, pemerintah china secara terang-terangan mengakui bahwa para ilmuwan medis palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan, dan hak untuk menciptakan serum palestina telah menjadi 100% hak paten yang diekspor ke semua negara di dunia. otoritas harga ditentukan oleh kementerian kesehatan palestina yang diharapkan akan menjadi booming ekonomi dalam sejarah kedokteran palestina dan mungkin dapat digunakan untuk membayar utang palestina serta meningkatkan ekonomi china dalam waktu dekat. berdasarkan hasil penelusuran tim cek fakta liputan6.com, tidak ada artikel yang menjelaskan mengenai klaim \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\". begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 16 maret 2020, adi syafitrah. berita mengenai vaksin virus corona yang diklaim ditemukan oleh dokter palestina dan negara-negara arab lainnya belum dapat dibuktikan kebenarannya. tidak ada sumber informasi yang mendukung berita tersebut, termasuk tidak adanya sumber resmi dari kementerian kesehatan china yang dikutip dalam pemberitaan itu. artikel berjudul \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\" dimuat di situs asianmuslim.com pada sabtu, 14 maret 2020, pukul 17.37. artikel ini berisi klaim sebagai berikut: china secara resmi mengumumkan keberhasilan serum palestina yang diberikan kepada dr. manar saadi alshenawi melalui kementerian kesehatan china. temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona. liputan6.com juga tidak menemukan nama tersebut di mesin pencari google. ternyata ada warganet yang membantah klaim tersebut dalam komentar di artikel itu. akun facebook bernama moh sofwan abbas memberikan tautan artikel yang membantah klaim bahwa china mengakui dokter palestina menemukan vaksin virus corona. berikut isi artikel yang diterjemahkan menggunakan google terjemahan: palestina, mesir, atau lebanon belum berhasil menciptakan perawatan untuk corona. akun-akun di media sosial telah melaporkan sejak 7 maret bahwa china secara resmi mengumumkan keberhasilan vaksin palestina yang diserahkan dr. manar saadi alshenawi kepada kementerian kesehatan china untuk mengobati virus corona. berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. china mengumumkan bahwa dokter palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan dan telah mendapatkan hak untuk menciptakan serum palestina yang diekspor ke semua negara di dunia dengan harga yang ditentukan oleh kementerian kesehatan palestina, yang akan menjadi ledakan ekonomi dalam sejarah kedokteran palestina. mesbar memverifikasi berita yang beredar dan menemukan bahwa berita tersebut dibuat dan disebarkan dari waktu ke waktu dalam formula yang sama tetapi dengan perubahan nama negara dan dokter. hal ini terjadi karena prevalensi yang sama menyebar beberapa hari yang lalu dan diklaim bahwa serum itu adalah penemuan orang mesir, palestina, dan lebanon. sebuah penyelidikan meneliti situs web resmi kementerian kesehatan palestina dan tidak menemukan bukti untuk membuktikan klaim tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1872,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.6",
+                    "text_content": "perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia. perusahaan kedua adalah china national biotec group (cnbg) sinopharm yang menggelar uji klinis fase iii di uni emirat arab (uea), peru, maroko, dan argentina. adapun perusahaan ketiga adalah cansino, perusahaan pertama penerima paten teknologi pembuatan vaksin covid-19. sama seperti sinopharm, cansino telah melakukan uji klinis fase iii pada agustus 2020 dan saat ini tengah bernegosiasi dengan negara lain untuk uji coba lebih lanjut, termasuk di indonesia. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa hanya imam besar fpi yang punya penangkal virus corona covid-19 keliru. pertama, tangkapan layar mirip berita yang memuat klaim itu adalah hasil suntingan dari sebuah berita yang disertai foto jokowi saat memimpin rapat terbatas persiapan asian games 2018. kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "31c760b4-7d2d-4cca-b9f4-0d5f00f85878",
+            "b84fc82e-2e77-40ce-a22a-a0096c04a964",
+            "23974594-ff91-482a-a073-17e88f96f8ee",
+            "330c9d5d-2302-4be7-be6c-b8887d506742",
+            "835fd3a8-e3c6-484f-bd02-9ec517085607"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 16 maret 2020, adi syafitrah. berita mengenai vaksin virus corona yang diklaim ditemukan oleh dokter palestina dan negara-negara arab lainnya belum dapat dibuktikan kebenarannya. tidak ada sumber informasi yang mendukung berita tersebut, termasuk tidak adanya sumber resmi dari kementerian kesehatan china yang dikutip dalam pemberitaan itu. artikel berjudul \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\" dimuat di situs asianmuslim.com pada sabtu, 14 maret 2020, pukul 17.37. artikel ini berisi klaim sebagai berikut: china secara resmi mengumumkan keberhasilan serum palestina yang diberikan kepada dr. manar saadi alshenawi melalui kementerian kesehatan china. temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan.",
+            "temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. lebih lanjut, pemerintah china secara terang-terangan mengakui bahwa para ilmuwan medis palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan, dan hak untuk menciptakan serum palestina telah menjadi 100% hak paten yang diekspor ke semua negara di dunia. otoritas harga ditentukan oleh kementerian kesehatan palestina yang diharapkan akan menjadi booming ekonomi dalam sejarah kedokteran palestina dan mungkin dapat digunakan untuk membayar utang palestina serta meningkatkan ekonomi china dalam waktu dekat. berdasarkan hasil penelusuran tim cek fakta liputan6.com, tidak ada artikel yang menjelaskan mengenai klaim \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\". begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona.",
+            "begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona. liputan6.com juga tidak menemukan nama tersebut di mesin pencari google. ternyata ada warganet yang membantah klaim tersebut dalam komentar di artikel itu. akun facebook bernama moh sofwan abbas memberikan tautan artikel yang membantah klaim bahwa china mengakui dokter palestina menemukan vaksin virus corona. berikut isi artikel yang diterjemahkan menggunakan google terjemahan: palestina, mesir, atau lebanon belum berhasil menciptakan perawatan untuk corona. akun-akun di media sosial telah melaporkan sejak 7 maret bahwa china secara resmi mengumumkan keberhasilan vaksin palestina yang diserahkan dr. manar saadi alshenawi kepada kementerian kesehatan china untuk mengobati virus corona. berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan.",
+            "berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. china mengumumkan bahwa dokter palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan dan telah mendapatkan hak untuk menciptakan serum palestina yang diekspor ke semua negara di dunia dengan harga yang ditentukan oleh kementerian kesehatan palestina, yang akan menjadi ledakan ekonomi dalam sejarah kedokteran palestina. mesbar memverifikasi berita yang beredar dan menemukan bahwa berita tersebut dibuat dan disebarkan dari waktu ke waktu dalam formula yang sama tetapi dengan perubahan nama negara dan dokter. hal ini terjadi karena prevalensi yang sama menyebar beberapa hari yang lalu dan diklaim bahwa serum itu adalah penemuan orang mesir, palestina, dan lebanon. sebuah penyelidikan meneliti situs web resmi kementerian kesehatan palestina dan tidak menemukan bukti untuk membuktikan klaim tersebut.",
+            "sebuah penyelidikan meneliti situs web resmi kementerian kesehatan palestina dan tidak menemukan bukti untuk membuktikan klaim tersebut. nama dokter yang beredar tidak tersedia di antara staf kementerian kesehatan palestina. kementerian kesehatan mesir juga membantah berita itu ketika beredar sebagai keberhasilan mesir, dan organisasi kesehatan dunia tidak mengumumkan penemuan vaksin apa pun yang mengobati virus corona hingga penulisan laporan ini."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "1895_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 1895,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan oleh Liputan6.com pada Sabtu, 14 Maret 2020, pukul 5:37 PM. Artikel tersebut berjudul \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\" dan menampilkan foto seorang tenaga medis dalam pakaian pelindung lengkap sedang merawat pasien di rumah sakit. Di bagian atas gambar, terdapat label verifikasi dari Liputan6.com yang menyatakan bahwa media ini adalah anggota International Fact Checking Network (IFCN) @Poynter."
+            },
+            {
+                "picture2_path": [
+                    "1895_picture2.png"
+                ],
+                "original_id": 1895,
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan oleh Liputan6.com pada Sabtu, 14 Maret 2020, pukul 5:37 PM. Artikel tersebut berjudul \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\" dan menampilkan foto seorang tenaga medis dalam pakaian pelindung lengkap sedang merawat pasien di rumah sakit. Di bagian atas gambar, terdapat label verifikasi dari Liputan6.com yang menyatakan bahwa media ini adalah anggota International Fact Checking Network (IFCN) @Poynter."
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1895,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan oleh Liputan6.com pada Sabtu, 14 Maret 2020, pukul 5:37 PM. Artikel tersebut berjudul \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\" dan menampilkan foto seorang tenaga medis dalam pakaian pelindung lengkap sedang merawat pasien di rumah sakit. Di bagian atas gambar, terdapat label verifikasi dari Liputan6.com yang menyatakan bahwa media ini adalah anggota International Fact Checking Network (IFCN) @Poynter.",
+                "picture2_path": [
+                    "1895_picture2.png"
+                ],
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "1895_picture2.png"
+                ],
+                "chunk_id": 4,
+                "original_id": 1895,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan oleh Liputan6.com pada Sabtu, 14 Maret 2020, pukul 5:37 PM. Artikel tersebut berjudul \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\" dan menampilkan foto seorang tenaga medis dalam pakaian pelindung lengkap sedang merawat pasien di rumah sakit. Di bagian atas gambar, terdapat label verifikasi dari Liputan6.com yang menyatakan bahwa media ini adalah anggota International Fact Checking Network (IFCN) @Poynter.",
+                "evidence_id": 1
+            },
+            {
+                "original_id": 1895,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan oleh Liputan6.com pada Sabtu, 14 Maret 2020, pukul 5:37 PM. Artikel tersebut berjudul \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\" dan menampilkan foto seorang tenaga medis dalam pakaian pelindung lengkap sedang merawat pasien di rumah sakit. Di bagian atas gambar, terdapat label verifikasi dari Liputan6.com yang menyatakan bahwa media ini adalah anggota International Fact Checking Network (IFCN) @Poynter.",
+                "chunk_id": 5,
+                "picture2_path": [
+                    "1895_picture2.png"
+                ],
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-03-17\n\n\n<claim>\nKlaim Teks: china mengakui dokter palestina sebagai penemu vaksin corona yang terbukti ampuh 100 persen.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita yang mengklaim bahwa China mengakui seorang dokter Palestina sebagai penemu vaksin Corona yang terbukti ampuh 100 persen. Narasi ini diperkuat oleh teks provokatif \"SCREENSHOT BY\" dan logo \"TUTUP BUKU\" yang menutupi sebagian visual, serta kutipan di bagian bawah yang menyebutkan keberhasilan serum Palestina yang diberikan kepada Dr. Manar Saadi Al-Shenawi. Judul utama artikel tersebut berbunyi: \"China Akui Dokter Palestina Penemu Vaksin Corona yang Terbukti Ampuh 100 Persen\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.2] temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. lebih lanjut, pemerintah china secara terang-terangan mengakui bahwa para ilmuwan medis palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan, dan hak untuk menciptakan serum palestina telah menjadi 100% hak paten yang diekspor ke semua negara di dunia. otoritas harga ditentukan oleh kementerian kesehatan palestina yang diharapkan akan menjadi booming ekonomi dalam sejarah kedokteran palestina dan mungkin dapat digunakan untuk membayar utang palestina serta meningkatkan ekonomi china dalam waktu dekat. berdasarkan hasil penelusuran tim cek fakta liputan6.com, tidak ada artikel yang menjelaskan mengenai klaim \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\". begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona.\n[1.1] passage: 16 maret 2020, adi syafitrah. berita mengenai vaksin virus corona yang diklaim ditemukan oleh dokter palestina dan negara-negara arab lainnya belum dapat dibuktikan kebenarannya. tidak ada sumber informasi yang mendukung berita tersebut, termasuk tidak adanya sumber resmi dari kementerian kesehatan china yang dikutip dalam pemberitaan itu. artikel berjudul \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\" dimuat di situs asianmuslim.com pada sabtu, 14 maret 2020, pukul 17.37. artikel ini berisi klaim sebagai berikut: china secara resmi mengumumkan keberhasilan serum palestina yang diberikan kepada dr. manar saadi alshenawi melalui kementerian kesehatan china. temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan.\n[1.3] begitu pun dengan nama dr. manar saadi alshenawi yang diklaim sebagai dokter yang menemukan vaksin virus corona. liputan6.com juga tidak menemukan nama tersebut di mesin pencari google. ternyata ada warganet yang membantah klaim tersebut dalam komentar di artikel itu. akun facebook bernama moh sofwan abbas memberikan tautan artikel yang membantah klaim bahwa china mengakui dokter palestina menemukan vaksin virus corona. berikut isi artikel yang diterjemahkan menggunakan google terjemahan: palestina, mesir, atau lebanon belum berhasil menciptakan perawatan untuk corona. akun-akun di media sosial telah melaporkan sejak 7 maret bahwa china secara resmi mengumumkan keberhasilan vaksin palestina yang diserahkan dr. manar saadi alshenawi kepada kementerian kesehatan china untuk mengobati virus corona. berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan.\n[1.4] berita itu menunjukkan bahwa perawatan telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan. china mengumumkan bahwa dokter palestina telah membuktikan kepada seluruh dunia bahwa mereka adalah pembuat kehidupan dan telah mendapatkan hak untuk menciptakan serum palestina yang diekspor ke semua negara di dunia dengan harga yang ditentukan oleh kementerian kesehatan palestina, yang akan menjadi ledakan ekonomi dalam sejarah kedokteran palestina. mesbar memverifikasi berita yang beredar dan menemukan bahwa berita tersebut dibuat dan disebarkan dari waktu ke waktu dalam formula yang sama tetapi dengan perubahan nama negara dan dokter. hal ini terjadi karena prevalensi yang sama menyebar beberapa hari yang lalu dan diklaim bahwa serum itu adalah penemuan orang mesir, palestina, dan lebanon. sebuah penyelidikan meneliti situs web resmi kementerian kesehatan palestina dan tidak menemukan bukti untuk membuktikan klaim tersebut.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.6] perusahaan pertama adalah sinovac biotech ltd yang uji klinis fase i-nya dilakukan di indonesia. perusahaan kedua adalah china national biotec group (cnbg) sinopharm yang menggelar uji klinis fase iii di uni emirat arab (uea), peru, maroko, dan argentina. adapun perusahaan ketiga adalah cansino, perusahaan pertama penerima paten teknologi pembuatan vaksin covid-19. sama seperti sinopharm, cansino telah melakukan uji klinis fase iii pada agustus 2020 dan saat ini tengah bernegosiasi dengan negara lain untuk uji coba lebih lanjut, termasuk di indonesia. kesimpulan: berdasarkan pemeriksaan fakta tempo, klaim bahwa hanya imam besar fpi yang punya penangkal virus corona covid-19 keliru. pertama, tangkapan layar mirip berita yang memuat klaim itu adalah hasil suntingan dari sebuah berita yang disertai foto jokowi saat memimpin rapat terbatas persiapan asian games 2018. kedua, untuk menangkal penularan covid-19 hanya bisa dilakukan dengan vaksin.\n</evidence>\n\n"
+}

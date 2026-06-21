@@ -1,0 +1,113 @@
+{
+    "id": 1775,
+    "date": "2020-04-29",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: profesor dr. tasuku honjo mengatakan bahwa virus korona tidak bersifat alami dan bahwa cina telah membuatnya.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita yang membahas pembantahan oleh peraih Nobel Tasuku Honjo terhadap klaim viral yang mengaitkannya dengan virus corona baru. Artikel tersebut menyoroti narasi yang beredar di media sosial yang menyatakan Honjo pernah bekerja di laboratorium Wuhan dan menyebut virus tersebut \"tidak alami\" serta \"dibuat di Tiongkok\". Judul utama pada gambar berbunyi: \"Peraih Nobel Tasuku Honjo membantah kutipan ‘salah’ tentang virus corona baru yang mengatasnamakan dirinya\".\n",
+    "explanation": "Bukti secara jelas menyatakan bahwa klaim tersebut adalah informasi palsu yang dibantah oleh Dr. Tasuku Honjo, yang menegaskan bahwa namanya disalahgunakan dan ia tidak pernah menyatakan virus tersebut dibuat di Tiongkok.",
+    "retrieved_original_ids": [
+        1820,
+        1895,
+        1775
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1775,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 29 april 2020, adi syafitrah mengunggah informasi yang menyesatkan mengenai dr. tasuku honjo. dalam unggahannya, ia mengklaim bahwa dr. honjo mengatakan bahwa virus corona tidak alami dan bahwa virus tersebut dibuat oleh tiongkok. namun, dr. honjo membantah pernyataan tersebut dan menyatakan bahwa namanya telah disalahgunakan untuk menyebarkan tuduhan palsu dan informasi yang salah. biografi dr. honjo di situs web universitas kyoto menunjukkan bahwa ia tidak pernah memegang posisi apapun di laboratorium di tiongkok. dalam pernyataan yang dipublikasikan pada 27 april 2020, dr. honjo menyatakan, \"di tengah kepedihan kerugian ekonomi dan penderitaan global yang belum pernah terjadi sebelumnya akibat pandemi covid-19, saya sangat sedih bahwa nama saya dan universitas kyoto telah digunakan untuk menyebarkan tuduhan palsu dan informasi yang salah."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "pada saat ini, ketika semua energi kita dibutuhkan untuk mengobati yang sakit, mencegah penyebaran lebih lanjut, dan merencanakan awal yang baru, penyebaran klaim yang tidak berdasar mengenai asal usul penyakit ini sangat mengganggu.\" david hajime kornhauser, direktur tim komunikasi global universitas kyoto, juga menegaskan bahwa karier profesional dr. honjo dapat dilihat secara lengkap di situs laboratoriumnya dan ia belum pernah bekerja di tiongkok. universitas tersebut kemudian melaporkan akun palsu di twitter yang mengklaim mewakili pandangan dr. honjo, yang telah menjadi sumber banyak informasi palsu. kornhauser menambahkan bahwa dr. honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr. honjo pernah menyatakan kepada media jepang, nikkei asian review, bahwa ia percaya virus corona baru berasal dari tiongkok, tetapi tidak ada bukti bahwa ia pernah mengatakan bahwa virus tersebut diproduksi di tiongkok."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1895,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 16 maret 2020, adi syafitrah. berita mengenai vaksin virus corona yang diklaim ditemukan oleh dokter palestina dan negara-negara arab lainnya belum dapat dibuktikan kebenarannya. tidak ada sumber informasi yang mendukung berita tersebut, termasuk tidak adanya sumber resmi dari kementerian kesehatan china yang dikutip dalam pemberitaan itu. artikel berjudul \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\" dimuat di situs asianmuslim.com pada sabtu, 14 maret 2020, pukul 17.37. artikel ini berisi klaim sebagai berikut: china secara resmi mengumumkan keberhasilan serum palestina yang diberikan kepada dr. manar saadi alshenawi melalui kementerian kesehatan china. temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1820,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 3 april 2020, syarief ramaputra mengungkapkan bahwa foto yang beredar bukanlah bentuk virus corona, melainkan ilustrasi penyebaran bakteri dan virus saat berjabat tangan. foto tersebut dapat ditemukan di situs freeart.com dalam kategori konten yang menyesatkan. narasi yang menyebutkan bahwa ini adalah bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan india adalah salah. oleh karena itu, penting untuk selalu mencuci tangan atau menggunakan hand sanitizer jika tidak sempat mencuci tangan. sebuah akun facebook bernama ayumuchan mengunggah gambar yang menunjukkan orang berjabat tangan dipenuhi kuman dan hand sanitizer. dalam narasinya, akun tersebut mengklaim bahwa foto itu merupakan bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan asal india. setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "b04cd98e-53df-4938-97b8-444dba6ab2b5",
+            "5e061c87-e6a5-4718-9e61-8c193cf4427d",
+            "12a5f1db-7b96-4e73-89e5-c73720bec15a"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 29 april 2020, adi syafitrah mengunggah informasi yang menyesatkan mengenai dr. tasuku honjo. dalam unggahannya, ia mengklaim bahwa dr. honjo mengatakan bahwa virus corona tidak alami dan bahwa virus tersebut dibuat oleh tiongkok. namun, dr. honjo membantah pernyataan tersebut dan menyatakan bahwa namanya telah disalahgunakan untuk menyebarkan tuduhan palsu dan informasi yang salah. biografi dr. honjo di situs web universitas kyoto menunjukkan bahwa ia tidak pernah memegang posisi apapun di laboratorium di tiongkok. dalam pernyataan yang dipublikasikan pada 27 april 2020, dr. honjo menyatakan, \"di tengah kepedihan kerugian ekonomi dan penderitaan global yang belum pernah terjadi sebelumnya akibat pandemi covid-19, saya sangat sedih bahwa nama saya dan universitas kyoto telah digunakan untuk menyebarkan tuduhan palsu dan informasi yang salah.",
+            "pada saat ini, ketika semua energi kita dibutuhkan untuk mengobati yang sakit, mencegah penyebaran lebih lanjut, dan merencanakan awal yang baru, penyebaran klaim yang tidak berdasar mengenai asal usul penyakit ini sangat mengganggu.\" david hajime kornhauser, direktur tim komunikasi global universitas kyoto, juga menegaskan bahwa karier profesional dr. honjo dapat dilihat secara lengkap di situs laboratoriumnya dan ia belum pernah bekerja di tiongkok. universitas tersebut kemudian melaporkan akun palsu di twitter yang mengklaim mewakili pandangan dr. honjo, yang telah menjadi sumber banyak informasi palsu. kornhauser menambahkan bahwa dr. honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr.",
+            "honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr. honjo pernah menyatakan kepada media jepang, nikkei asian review, bahwa ia percaya virus corona baru berasal dari tiongkok, tetapi tidak ada bukti bahwa ia pernah mengatakan bahwa virus tersebut diproduksi di tiongkok."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1775,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama Karim Zaidan pada tanggal 26 April pukul 20.12. Postingan tersebut berisi klaim panjang yang mengutip \"Profesor Dr Tasuku Honjo\" mengenai virus corona, termasuk pernyataan bahwa virus tersebut \"dibuat\" dan \"sepenuhnya buatan\" serta referensi kepada \"laboratorium Wuhan di Cina\". Di bagian bawah postingan, terdapat tautan ke Wikipedia tentang Tasuku Honjo dan sebuah stiker verifikasi berwarna kuning dari MAFINDO bertuliskan \"TURN BACK HOAX\".",
+                "picture2_path": [
+                    "1775_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "1775_picture2.png"
+                ],
+                "original_id": 1775,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama Karim Zaidan pada tanggal 26 April pukul 20.12. Postingan tersebut berisi klaim panjang yang mengutip \"Profesor Dr Tasuku Honjo\" mengenai virus corona, termasuk pernyataan bahwa virus tersebut \"dibuat\" dan \"sepenuhnya buatan\" serta referensi kepada \"laboratorium Wuhan di Cina\". Di bagian bawah postingan, terdapat tautan ke Wikipedia tentang Tasuku Honjo dan sebuah stiker verifikasi berwarna kuning dari MAFINDO bertuliskan \"TURN BACK HOAX\"."
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 1775,
+                "picture2_path": [
+                    "1775_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang diterbitkan oleh pengguna bernama Karim Zaidan pada tanggal 26 April pukul 20.12. Postingan tersebut berisi klaim panjang yang mengutip \"Profesor Dr Tasuku Honjo\" mengenai virus corona, termasuk pernyataan bahwa virus tersebut \"dibuat\" dan \"sepenuhnya buatan\" serta referensi kepada \"laboratorium Wuhan di Cina\". Di bagian bawah postingan, terdapat tautan ke Wikipedia tentang Tasuku Honjo dan sebuah stiker verifikasi berwarna kuning dari MAFINDO bertuliskan \"TURN BACK HOAX\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2020-04-29\n\n\n<claim>\nKlaim Teks: profesor dr. tasuku honjo mengatakan bahwa virus korona tidak bersifat alami dan bahwa cina telah membuatnya.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan artikel berita yang membahas pembantahan oleh peraih Nobel Tasuku Honjo terhadap klaim viral yang mengaitkannya dengan virus corona baru. Artikel tersebut menyoroti narasi yang beredar di media sosial yang menyatakan Honjo pernah bekerja di laboratorium Wuhan dan menyebut virus tersebut \"tidak alami\" serta \"dibuat di Tiongkok\". Judul utama pada gambar berbunyi: \"Peraih Nobel Tasuku Honjo membantah kutipan ‘salah’ tentang virus corona baru yang mengatasnamakan dirinya\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: pada 29 april 2020, adi syafitrah mengunggah informasi yang menyesatkan mengenai dr. tasuku honjo. dalam unggahannya, ia mengklaim bahwa dr. honjo mengatakan bahwa virus corona tidak alami dan bahwa virus tersebut dibuat oleh tiongkok. namun, dr. honjo membantah pernyataan tersebut dan menyatakan bahwa namanya telah disalahgunakan untuk menyebarkan tuduhan palsu dan informasi yang salah. biografi dr. honjo di situs web universitas kyoto menunjukkan bahwa ia tidak pernah memegang posisi apapun di laboratorium di tiongkok. dalam pernyataan yang dipublikasikan pada 27 april 2020, dr. honjo menyatakan, \"di tengah kepedihan kerugian ekonomi dan penderitaan global yang belum pernah terjadi sebelumnya akibat pandemi covid-19, saya sangat sedih bahwa nama saya dan universitas kyoto telah digunakan untuk menyebarkan tuduhan palsu dan informasi yang salah.\n[1.2] pada saat ini, ketika semua energi kita dibutuhkan untuk mengobati yang sakit, mencegah penyebaran lebih lanjut, dan merencanakan awal yang baru, penyebaran klaim yang tidak berdasar mengenai asal usul penyakit ini sangat mengganggu.\" david hajime kornhauser, direktur tim komunikasi global universitas kyoto, juga menegaskan bahwa karier profesional dr. honjo dapat dilihat secara lengkap di situs laboratoriumnya dan ia belum pernah bekerja di tiongkok. universitas tersebut kemudian melaporkan akun palsu di twitter yang mengklaim mewakili pandangan dr. honjo, yang telah menjadi sumber banyak informasi palsu. kornhauser menambahkan bahwa dr. honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr.\n[1.3] honjo tidak memiliki akun twitter. afp melakukan pencarian kata kunci dalam bahasa inggris dan jepang mengenai wawancara media dengan dr. honjo tentang pandemi virus corona. dr. honjo pernah menyatakan kepada media jepang, nikkei asian review, bahwa ia percaya virus corona baru berasal dari tiongkok, tetapi tidak ada bukti bahwa ia pernah mengatakan bahwa virus tersebut diproduksi di tiongkok.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: 16 maret 2020, adi syafitrah. berita mengenai vaksin virus corona yang diklaim ditemukan oleh dokter palestina dan negara-negara arab lainnya belum dapat dibuktikan kebenarannya. tidak ada sumber informasi yang mendukung berita tersebut, termasuk tidak adanya sumber resmi dari kementerian kesehatan china yang dikutip dalam pemberitaan itu. artikel berjudul \"china akui dokter palestina penemu vaksin corona yang terbukti ampuh 100 persen\" dimuat di situs asianmuslim.com pada sabtu, 14 maret 2020, pukul 17.37. artikel ini berisi klaim sebagai berikut: china secara resmi mengumumkan keberhasilan serum palestina yang diberikan kepada dr. manar saadi alshenawi melalui kementerian kesehatan china. temuan ini didedikasikan sebagai serum untuk mengobati virus corona yang telah terbukti 100% efektif pada lebih dari tujuh kasus yang telah disembuhkan.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] passage: pada 3 april 2020, syarief ramaputra mengungkapkan bahwa foto yang beredar bukanlah bentuk virus corona, melainkan ilustrasi penyebaran bakteri dan virus saat berjabat tangan. foto tersebut dapat ditemukan di situs freeart.com dalam kategori konten yang menyesatkan. narasi yang menyebutkan bahwa ini adalah bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan india adalah salah. oleh karena itu, penting untuk selalu mencuci tangan atau menggunakan hand sanitizer jika tidak sempat mencuci tangan. sebuah akun facebook bernama ayumuchan mengunggah gambar yang menunjukkan orang berjabat tangan dipenuhi kuman dan hand sanitizer. dalam narasinya, akun tersebut mengklaim bahwa foto itu merupakan bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan asal india. setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com.\n</evidence>\n\n"
+}

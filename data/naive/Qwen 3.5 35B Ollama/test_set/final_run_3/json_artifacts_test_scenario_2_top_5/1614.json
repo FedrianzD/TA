@@ -1,0 +1,146 @@
+{
+    "id": 1614,
+    "date": "2020-06-20",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ibu kota pindah, anies akan menjual gedung pemerintah pusat.\nKonten Klaim: berita berjudul \"ibu kota pindah, anies bakal jual gedung pemerintah pusat\" dimuat di situs metro tv pada jumat, 19 juni 2020. berikut kutipan artikelnya: gubernur dki jakarta, anies rasyid baswedan, optimistis pemindahan ibu kota negara ke kalimantan timur tidak akan menghambat pertumbuhan ekonomi jakarta. malah, dia menyebut kota ini akan menjadi pusat bisnis global.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pemerintah yang menjadi fokus utama, dengan narasi yang dikaitkan pada pernyataan provokatif di bagian atas mengenai rencana penjualan aset pemerintah pusat. Teks yang muncul secara mencolok di bawah foto mengutip klaim bahwa \"Ibu Kota Pindah, Anies Bakal Jual Gedung Pemerintah Pusat\".",
+    "explanation": "Klaim bahwa Anies akan menjual gedung pemerintah pusat adalah tidak benar karena bukti menunjukkan Anies menyatakan bahwa lahan perkantoran instansi pusat akan disulap menjadi tempat kegiatan yang bermanfaat bagi perekonomian, bukan dijual.",
+    "retrieved_original_ids": [
+        617,
+        403,
+        1614
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1614,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1614_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "menurut sofyan, pemerintah memerlukan lahan sekitar 3.000 hektare untuk pembangunan tahap pertama, dan total lahan yang dibutuhkan mencapai sekitar 200.000 hingga 300.000 hektare. jokowi memutuskan ibu kota negara pindah ke kalimantan timur, yaitu di kabupaten penajam paser utara dan kabupaten kutai kartanegara. dua daerah ini dipilih dengan berbagai pertimbangan, antara lain minim risiko bencana dan lokasi strategis. kutai kartanegara dan ppu berada di tengah kota yang sedang berkembang, yaitu samarinda dan balikpapan, kata jokowi. gubernur dki jakarta, anies baswedan, menanggapi pemindahan ibu kota negara tersebut. meskipun ibu kota negara dipindah, pembangunan jakarta tetap berjalan, ungkap anies di acara peresmian jakarta art week 2019 di stasiun mrt istora mandiri, senin, 26 agustus 2019. anies juga mengungkapkan bahwa pembangunan di jakarta akan dipercepat sebelum pemindahan ibu kota dilakukan, dengan target selesai pada tahun 2030."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: gubernur dki jakarta, anies baswedan, optimistis perekonomian di jakarta tetap maju meskipun ibu kota negara dipindahkan ke kalimantan timur. anies menyebut pemindahan ibu kota tidak akan menghambat pertumbuhan ekonomi jakarta. bahkan, kota ini akan menjadi pusat bisnis global. \"perekonomian di jakarta akan tetap maju dan menjadi pusat bisnis global,\" kata anies di jakarta, jumat, 30 agustus 2019. anies byarwati menambahkan bahwa deflasi tahunan perlu diwaspadai karena daya beli masih lemah. dia akan menunggu arahan dari pemerintah pusat, terutama untuk area perkantoran instansi pusat. mantan menteri pendidikan dan kebudayaan ini yakin area tersebut akan disulap menjadi tempat yang bermanfaat untuk perekonomian. \"saya percaya bahwa lahan-lahan yang semula digunakan untuk perkantoran itu akan menjadi tempat kegiatan yang berdampak bagi perekonomian dan lingkungan nantinya,\" kata anies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 617,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/617_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.",
+            "chunks": [
+                {
+                    "chunk_id": "2.4",
+                    "text_content": "dalam diskusi di cikini, jakarta pusat, sabtu, 4 mei 2019, robert mengatakan bahwa fasilitas pelayanan publik seperti rumah sakit hingga sekolah selalu terpusat di kota besar seperti ibu kota provinsi maupun kabupaten. padahal, seharusnya penyediaan pelayanan publik harus mengikuti permintaan dan kebutuhan yang paling tinggi di suatu lokasi. \"jadi ini harus diubah, layanan publik tidak harus hierarki,\" ujarnya. wacana pemindahan ibu kota kembali menghangat setelah jokowi menggelar rapat terbatas kabinet guna membicarakan isu tersebut pada senin, 29 april 2019. berdasarkan rapat itu, jokowi memberi arahan untuk mengambil alternatif pemindahan ibu kota ke luar jawa. kami bandingkan hasil tangkapan layar berita yang palsu dan asli sebagai berikut: saat hasil tangkapan layar kedua gambar ini disandingkan, terlihat bahwa tangkapan layar yang sudah dimodifikasi (kiri) memiliki jenis font berbeda dari yang asli (kanan) dan mengandung kesalahan penulisan."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "foto yang dimuat tempo berasal dari antara dengan keterangan \"presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019.\" rapat itu membahas tindak lanjut rencana pemindahan ibu kota. berita itu sendiri berisi tentang pernyataan direktur eksekutif komite pemantauan pelaksanaan otonomi daerah (kppod) robert na endi jaweng yang meminta pemerintahan joko widodo tidak hanya mewacanakan pemindahan ibu kota negara ke luar pulau jawa. lebih dari itu, robert meminta jokowi ikut mengubah strategi pembangunan yang saat ini berjalan. tanpa itu, kata robert, setiap daerah akan saling berebut untuk mengajukan diri menjadi calon ibu kota karena orang berpikir untuk mendapatkan fasilitas yang bagus dengan merebut kesempatan sebagai ibu kota."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 403,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/403_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah artikel berita online yang diterbitkan pada 3 Mei 2019 oleh admin dengan judul \"Gara-gara Tamu Asing Sering ke Kantor Anies daripada ke Istana Presiden, Ibukota pun Dipindah\". Artikel tersebut memuat foto dua pria bersalaman di depan latar belakang G20 Summit Brisbane 2014 dan menyertakan teks yang mengutip pernyataan warganet mengenai kunjungan tamu asing ke kantor Gubernur DKI Jakarta. Terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" di bagian tengah gambar.",
+            "chunks": [
+                {
+                    "chunk_id": "3.8",
+                    "text_content": "presiden jokowi menegaskan bahwa pemerintah kali ini benar-benar serius untuk menggarap pemindahan ibu kota. keseriusan pemerintah tersebut terlihat dari konsep yang telah disiapkan oleh bappenas. bambang menyebutkan bappenas telah menyiapkan beberapa konsep pemindahan ibu kota, antara lain nantinya ibu kota baru hanya akan difokuskan untuk pusat pemerintahan, sementara jakarta sebagai pusat bisnis. bambang memaparkan fungsi ibu kota hanya untuk eksekutif, kementerian, lembaga legislatif, parlemen (mpr, dpr, dpd), juga akan difungsikan untuk yudikatif, kehakiman, kejaksaan, mahkamah konstitusi, tni, polri, dan kedutaan besar serta perwakilan organisasi internasional juga akan ada di ibu kota. kemudian, fungsi jasa keuangan, perdagangan, dan industri tetap di jakarta, misalkan bi, ojk, bkpm tetap di jakarta. \"ini konsep yang coba kita tiru dari beberapa best practice yang sudah dilakukan negara lain,\" terang bambang."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "02e4d290-f805-483d-b111-13a70d56fcd4",
+            "b8469c40-9470-42f8-9ae5-d32b07ac4c42",
+            "2b21b6da-df8a-4b38-a421-9b776a1f5df8",
+            "8702dce1-5568-4b3f-8cc3-79e3d26ed624",
+            "b78e71b8-19df-4d66-b27d-dcb93832dbb0",
+            "3e071b5b-8f08-4805-9bd2-751057bb4e00"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: gubernur dki jakarta, anies baswedan, optimistis perekonomian di jakarta tetap maju meskipun ibu kota negara dipindahkan ke kalimantan timur. anies menyebut pemindahan ibu kota tidak akan menghambat pertumbuhan ekonomi jakarta. bahkan, kota ini akan menjadi pusat bisnis global. \"perekonomian di jakarta akan tetap maju dan menjadi pusat bisnis global,\" kata anies di jakarta, jumat, 30 agustus 2019. anies byarwati menambahkan bahwa deflasi tahunan perlu diwaspadai karena daya beli masih lemah. dia akan menunggu arahan dari pemerintah pusat, terutama untuk area perkantoran instansi pusat. mantan menteri pendidikan dan kebudayaan ini yakin area tersebut akan disulap menjadi tempat yang bermanfaat untuk perekonomian. \"saya percaya bahwa lahan-lahan yang semula digunakan untuk perkantoran itu akan menjadi tempat kegiatan yang berdampak bagi perekonomian dan lingkungan nantinya,\" kata anies.",
+            "\"saya percaya bahwa lahan-lahan yang semula digunakan untuk perkantoran itu akan menjadi tempat kegiatan yang berdampak bagi perekonomian dan lingkungan nantinya,\" kata anies. dia menyebut bisa saja area perkantoran diubah menjadi ruang terbuka hijau (rth) untuk jakarta. \"saya juga mengusulkan sebagian bisa menjadi taman kota, sehingga satu, efek lingkungan hidupnya baik, dan yang kedua untuk komersial, itu akan menggerakkan perekonomian,\" kata dia. gubernur dki jakarta, anies baswedan, menegaskan bahwa pemindahan ibu kota negara ke kalimantan timur tidak akan mengubah status jakarta sebagai pusat perekonomian. \"jakarta akan tetap jadi pusat perekonomian, tidak ada pergeseran,\" kata anies saat ditemui di balai kota dki jakarta, senin, 27 agustus 2019. dia memastikan pembangunan di jakarta akan terus berlanjut dan mendorong jakarta menjadi simpul perekonomian global.",
+            "dia memastikan pembangunan di jakarta akan terus berlanjut dan mendorong jakarta menjadi simpul perekonomian global. anies mengatakan rencana pembangunan yang disebut urban regeneration ini mencakup pembangunan dari sisi transportasi, pemerataan air bersih, hingga kondisi sosial ekonomi dan budaya. rencananya, pembangunan ini akan ditargetkan selesai pada 2030. ibu kota negara resmi pindah ke kalimantan timur, yaitu di kabupaten paser penajam dan kutai kartanegara. pemerintah provinsi jakarta juga tidak cemas dengan nasib daerah ini setelah kehilangan status ibu kota. \"apapun keputusan mengenai ibu kota, kami dorong jakarta menjadi simpul perekonomian global,\" kata anies. presiden joko widodo menyatakan dua lokasi di kalimantan timur, yaitu penajam paser utara dan kutai kartanegara, akan menjadi ibu kota baru indonesia.",
+            "presiden joko widodo menyatakan dua lokasi di kalimantan timur, yaitu penajam paser utara dan kutai kartanegara, akan menjadi ibu kota baru indonesia. \"lokasi ibu kota yang paling ideal adalah di sebagian kabupaten penajam paser utara dan kabupaten kutai kartanegara, provinsi kalimantan timur,\" kata jokowi dalam keterangan pers di jakarta, senin, 26 agustus 2019. jokowi menjelaskan ada lima alasan pemilihan dua kabupaten tersebut, antara lain daerah tersebut relatif minim bencana alam, letak provinsi kaltim berada di tengah indonesia, dan infrastruktur yang lengkap. menteri agraria dan tata ruang/badan pertanahan nasional, sofyan djalil, telah mengkaji beberapa wilayah untuk menjadi ibu kota baru. salah satu provinsi yang hampir pasti menjadi lokasi baru ibu kota indonesia adalah kalimantan timur, tetapi lokasi spesifiknya yang belum ditentukan, kata sofyan di jakarta, dikutip dari merdeka.com, kamis, 22 agustus 2019.",
+            "menurut sofyan, pemerintah memerlukan lahan sekitar 3.000 hektare untuk pembangunan tahap pertama, dan total lahan yang dibutuhkan mencapai sekitar 200.000 hingga 300.000 hektare. jokowi memutuskan ibu kota negara pindah ke kalimantan timur, yaitu di kabupaten penajam paser utara dan kabupaten kutai kartanegara. dua daerah ini dipilih dengan berbagai pertimbangan, antara lain minim risiko bencana dan lokasi strategis. kutai kartanegara dan ppu berada di tengah kota yang sedang berkembang, yaitu samarinda dan balikpapan, kata jokowi. gubernur dki jakarta, anies baswedan, menanggapi pemindahan ibu kota negara tersebut. meskipun ibu kota negara dipindah, pembangunan jakarta tetap berjalan, ungkap anies di acara peresmian jakarta art week 2019 di stasiun mrt istora mandiri, senin, 26 agustus 2019. anies juga mengungkapkan bahwa pembangunan di jakarta akan dipercepat sebelum pemindahan ibu kota dilakukan, dengan target selesai pada tahun 2030.",
+            "anies juga mengungkapkan bahwa pembangunan di jakarta akan dipercepat sebelum pemindahan ibu kota dilakukan, dengan target selesai pada tahun 2030. dia menjelaskan tahap pembangunan jakarta akan dibagi menjadi tiga fase: 2019 hingga 2022, 2022 hingga 2025, dan 2025 hingga 2030."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 1614,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".",
+                "picture2_path": [
+                    "1614_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "1614_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 1614,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".",
+                "evidence_id": 1,
+                "original_id": 1614,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "1614_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".",
+                "chunk_id": 4,
+                "original_id": 1614,
+                "picture2_path": [
+                    "1614_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "1614_picture2.png"
+                ],
+                "chunk_id": 5,
+                "original_id": 1614,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".",
+                "picture2_path": [
+                    "1614_picture2.png"
+                ],
+                "original_id": 1614,
+                "chunk_id": 6,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2020-06-20\n\n<claim>\nKlaim Teks: ibu kota pindah, anies akan menjual gedung pemerintah pusat.\nKonten Klaim: berita berjudul \"ibu kota pindah, anies bakal jual gedung pemerintah pusat\" dimuat di situs metro tv pada jumat, 19 juni 2020. berikut kutipan artikelnya: gubernur dki jakarta, anies rasyid baswedan, optimistis pemindahan ibu kota negara ke kalimantan timur tidak akan menghambat pertumbuhan ekonomi jakarta. malah, dia menyebut kota ini akan menjadi pusat bisnis global.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pejabat pemerintah yang menjadi fokus utama, dengan narasi yang dikaitkan pada pernyataan provokatif di bagian atas mengenai rencana penjualan aset pemerintah pusat. Teks yang muncul secara mencolok di bawah foto mengutip klaim bahwa \"Ibu Kota Pindah, Anies Bakal Jual Gedung Pemerintah Pusat\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari halaman \"Tentang Kami\" pada situs web METROTVNEWS.COM. Konten tersebut menyajikan informasi sejarah dan profil perusahaan, termasuk pernyataan bahwa Metro TV adalah \"televisi berita pertama di Indonesia yang mulai mengudara sejak 25 November 2000\" dan dimiliki oleh \"MEDIA GROUP yang dimiliki oleh Surya Paloh\". Teks juga menyebutkan tagline perusahaan, \"Knowledge to Elevate\", serta program berita yang ditayangkan dalam tiga bahasa: \"Indonesia, Inggris, dan Mandarin\".\nPotongan Teks Bukti 1:\n[1.5] menurut sofyan, pemerintah memerlukan lahan sekitar 3.000 hektare untuk pembangunan tahap pertama, dan total lahan yang dibutuhkan mencapai sekitar 200.000 hingga 300.000 hektare. jokowi memutuskan ibu kota negara pindah ke kalimantan timur, yaitu di kabupaten penajam paser utara dan kabupaten kutai kartanegara. dua daerah ini dipilih dengan berbagai pertimbangan, antara lain minim risiko bencana dan lokasi strategis. kutai kartanegara dan ppu berada di tengah kota yang sedang berkembang, yaitu samarinda dan balikpapan, kata jokowi. gubernur dki jakarta, anies baswedan, menanggapi pemindahan ibu kota negara tersebut. meskipun ibu kota negara dipindah, pembangunan jakarta tetap berjalan, ungkap anies di acara peresmian jakarta art week 2019 di stasiun mrt istora mandiri, senin, 26 agustus 2019. anies juga mengungkapkan bahwa pembangunan di jakarta akan dipercepat sebelum pemindahan ibu kota dilakukan, dengan target selesai pada tahun 2030.\n[1.1] passage: gubernur dki jakarta, anies baswedan, optimistis perekonomian di jakarta tetap maju meskipun ibu kota negara dipindahkan ke kalimantan timur. anies menyebut pemindahan ibu kota tidak akan menghambat pertumbuhan ekonomi jakarta. bahkan, kota ini akan menjadi pusat bisnis global. \"perekonomian di jakarta akan tetap maju dan menjadi pusat bisnis global,\" kata anies di jakarta, jumat, 30 agustus 2019. anies byarwati menambahkan bahwa deflasi tahunan perlu diwaspadai karena daya beli masih lemah. dia akan menunggu arahan dari pemerintah pusat, terutama untuk area perkantoran instansi pusat. mantan menteri pendidikan dan kebudayaan ini yakin area tersebut akan disulap menjadi tempat yang bermanfaat untuk perekonomian. \"saya percaya bahwa lahan-lahan yang semula digunakan untuk perkantoran itu akan menjadi tempat kegiatan yang berdampak bagi perekonomian dan lingkungan nantinya,\" kata anies.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini menampilkan dua tangkapan layar artikel berita dari situs web TEMPO.CO yang diterbitkan pada 4 Mei 2019 pukul 17:52 WIB. Kedua artikel tersebut ditulis oleh reporter Fajar Pebrianto dan diedit oleh Rahma Tri, namun memiliki judul yang berbeda: \"Jokowi : Korban Meninggal itu sudah Takdir Jangan di Perpanjang lagi\" dan \"Jokowi Diminta Tak Hanya Pindahkan Ibu Kota, Tapi...\". Di bawah judul dan informasi penulis, terdapat gambar foto yang sama menampilkan Presiden Jokowi sedang berbicara di sebuah meja rapat.\nPotongan Teks Bukti 2:\n[2.4] dalam diskusi di cikini, jakarta pusat, sabtu, 4 mei 2019, robert mengatakan bahwa fasilitas pelayanan publik seperti rumah sakit hingga sekolah selalu terpusat di kota besar seperti ibu kota provinsi maupun kabupaten. padahal, seharusnya penyediaan pelayanan publik harus mengikuti permintaan dan kebutuhan yang paling tinggi di suatu lokasi. \"jadi ini harus diubah, layanan publik tidak harus hierarki,\" ujarnya. wacana pemindahan ibu kota kembali menghangat setelah jokowi menggelar rapat terbatas kabinet guna membicarakan isu tersebut pada senin, 29 april 2019. berdasarkan rapat itu, jokowi memberi arahan untuk mengambil alternatif pemindahan ibu kota ke luar jawa. kami bandingkan hasil tangkapan layar berita yang palsu dan asli sebagai berikut: saat hasil tangkapan layar kedua gambar ini disandingkan, terlihat bahwa tangkapan layar yang sudah dimodifikasi (kiri) memiliki jenis font berbeda dari yang asli (kanan) dan mengandung kesalahan penulisan.\n[2.3] foto yang dimuat tempo berasal dari antara dengan keterangan \"presiden joko widodo (kiri) berbincang dengan wakil presiden jusuf kalla (kanan) sebelum memimpin rapat terbatas di kantor presiden jakarta, senin, 29 april 2019.\" rapat itu membahas tindak lanjut rencana pemindahan ibu kota. berita itu sendiri berisi tentang pernyataan direktur eksekutif komite pemantauan pelaksanaan otonomi daerah (kppod) robert na endi jaweng yang meminta pemerintahan joko widodo tidak hanya mewacanakan pemindahan ibu kota negara ke luar pulau jawa. lebih dari itu, robert meminta jokowi ikut mengubah strategi pembangunan yang saat ini berjalan. tanpa itu, kata robert, setiap daerah akan saling berebut untuk mengajukan diri menjadi calon ibu kota karena orang berpikir untuk mendapatkan fasilitas yang bagus dengan merebut kesempatan sebagai ibu kota.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) dari sebuah artikel berita online yang diterbitkan pada 3 Mei 2019 oleh admin dengan judul \"Gara-gara Tamu Asing Sering ke Kantor Anies daripada ke Istana Presiden, Ibukota pun Dipindah\". Artikel tersebut memuat foto dua pria bersalaman di depan latar belakang G20 Summit Brisbane 2014 dan menyertakan teks yang mengutip pernyataan warganet mengenai kunjungan tamu asing ke kantor Gubernur DKI Jakarta. Terdapat watermark \"SCREENSHOT BY TURN BACK HOAX\" di bagian tengah gambar.\nPotongan Teks Bukti 3:\n[3.8] presiden jokowi menegaskan bahwa pemerintah kali ini benar-benar serius untuk menggarap pemindahan ibu kota. keseriusan pemerintah tersebut terlihat dari konsep yang telah disiapkan oleh bappenas. bambang menyebutkan bappenas telah menyiapkan beberapa konsep pemindahan ibu kota, antara lain nantinya ibu kota baru hanya akan difokuskan untuk pusat pemerintahan, sementara jakarta sebagai pusat bisnis. bambang memaparkan fungsi ibu kota hanya untuk eksekutif, kementerian, lembaga legislatif, parlemen (mpr, dpr, dpd), juga akan difungsikan untuk yudikatif, kehakiman, kejaksaan, mahkamah konstitusi, tni, polri, dan kedutaan besar serta perwakilan organisasi internasional juga akan ada di ibu kota. kemudian, fungsi jasa keuangan, perdagangan, dan industri tetap di jakarta, misalkan bi, ojk, bkpm tetap di jakarta. \"ini konsep yang coba kita tiru dari beberapa best practice yang sudah dilakukan negara lain,\" terang bambang.\n</evidence>"
+}

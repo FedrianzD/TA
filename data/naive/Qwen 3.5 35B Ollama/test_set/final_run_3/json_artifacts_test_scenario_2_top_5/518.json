@@ -1,0 +1,331 @@
+{
+    "id": 518,
+    "date": "2019-08-26",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: batu-batu karya seni gabion ternyata terbuat dari terumbu karang yang dilindungi oleh undang-undang.\nKonten Klaim: instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia, jakarta pusat, belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut, yang dilarang oleh undang-undang. salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya. tumpukan karang keras yang sudah mati, seperti karang otak dan berbagai jenis batuan karang lainnya, amat mudah dikenali. kami menjadi bingung memandang satu sama lain dalam kebisuan. bukankah terumbu karang dilindungi penuh? bukankah sudah ada berbagai peraturan yang mengatur konservasi terumbu karang? tulis riyanni djangkaru di akun @rdjangkaru.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari akun \"r_djangkaru\" yang memuat foto instalasi buatan di Bundaran Hotel Indonesia pada malam hari. Narasi dalam unggahan tersebut menyoroti penggunaan material batu karang mati untuk konstruksi taman, disertai pertanyaan retoris mengenai kepatuhan terhadap peraturan konservasi terumbu karang. Teks yang ditekankan dalam kotak merah berbunyi: \"berdetak lebih kencang. Tumpukan karang- karang keras yang sudah mati. Ada karang otak dan berbagai jenis batuan karang lain yang amat mudah dikenali. Kami menjadi bingung, memandang satu sama lain dalam kebisingan, bukannya terumbu karang dilindungi penuh? Bukankah sudah ada berbagai peraturan yg mengatur konservasi terumbu karang?\"",
+    "explanation": "Klaim bahwa batu-batu tersebut terbuat dari terumbu karang yang dilindungi undang-undang telah dibantah secara resmi oleh Pemerintah Provinsi DKI Jakarta dan pakar geologi Universitas Indonesia yang menyatakan bahwa material yang digunakan adalah batu gamping (batu karang mati yang telah mengalami mineralisasi jutaan tahun lalu), bukan terumbu karang yang dilindungi.",
+    "retrieved_original_ids": [
+        518
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 518,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/518_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya. tumpukan karang keras yang sudah mati, seperti karang otak dan berbagai jenis batuan karang lainnya, amat mudah dikenali. riyanni mempertanyakan, bukankah terumbu karang dilindungi penuh? bukankah sudah ada berbagai peraturan yang mengatur konservasi terumbu karang? penjelasan pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. suzi marsita menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun."
+                },
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 26 agustus 2019, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. dosen geologi fmipa universitas indonesia, asri oktavioni, menjelaskan bahwa batu gamping merupakan terumbu karang yang jutaan tahun lalu ada di laut, tetapi kemudian mati dan mengalami proses geologi yang disebut mineralisasi dan kristalisasi sehingga menjadi batu. posisi batu tersebut sekarang bukan di pantai, tetapi di gunung. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia (hi) jakarta pusat belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 518,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/518_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: menurut akademisi, batu yang digunakan pada instalasi gabion di bundaran hi adalah batu gamping. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia, jakarta pusat, belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. namun, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. suzi kemudian mengundang pengajar jurusan geologi fmipa universitas indonesia, asri oktavioni, untuk menjelaskan bahwa yang digunakan sebagai instalasi bukanlah batu karang. asri menjelaskan bahwa kemarin sempat ramai isu terumbu karang. \"kita mikirnya diambil di laut, terus hewan-hewan pada mati. sebenarnya setelah saya lihat, ternyata itu batu gamping terumbu,\" ujarnya."
+                },
+                {
+                    "chunk_id": "2.4",
+                    "text_content": "beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri. sebelumnya, pemerhati isu lingkungan, riyanni djangkaru, mengatakan bahwa bebatuan yang disusun menjadi instalasi gabion di kawasan bundaran hi adalah batu karang. riyanni mengetahui bebatuan karang itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi pada sabtu, 24 agustus 2019. riyanni juga menyampaikan kritikannya itu lewat akun instagramnya, @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi oleh undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 518,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/518_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: minggu, 25 agustus 2019, pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion yang terletak di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. kepala dinas kehutanan provinsi dki jakarta, suzi marsitawati, menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun. menanggapi informasi yang viral mengenai penggunaan terumbu karang di instalasi gabion, suzi menyatakan bahwa itu tidak benar. \"yang kita gunakan adalah batu gamping sesuai dengan konsep yang telah disiapkan dinas kehutanan,\" terang suzi dalam konferensi pers di bundaran hi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "df7e92c7-eab8-4f75-931b-8adcb70bf610",
+            "f9946ced-8ede-4edd-a5da-3dad6e9f7a30",
+            "e9d6fe97-7e81-4a0a-badb-e9e2a1e2442d",
+            "56f309f8-87b1-4513-a35d-c4eeaae975c7",
+            "14aeecdb-30fb-41a6-9efc-306b55e295e5",
+            "9f69223f-8292-44ce-9404-a7d15bf36fac",
+            "fe896769-b5da-4d85-a377-b125084242f7",
+            "ac254c6e-1a84-444e-8060-0e212189c4ea",
+            "a952afc3-1af3-4f14-b06e-cffe61a32410",
+            "84a4a5b4-5700-4759-a65b-8ce7386e6e33",
+            "83279955-b6fa-4a31-af13-92b98222dd49",
+            "8f3686e2-24cc-466c-acec-d02e768dfae9",
+            "3b3cc55a-de36-4a3c-8b91-9953da37fa21",
+            "c0282f25-fadb-426e-8f00-9c8c72c123fe",
+            "bec061f9-6fbd-440f-a10c-429a8f36d8ee",
+            "2e4e1e42-956e-451d-b6e1-8a68eb900edc",
+            "31c870b3-7555-4791-91d3-b3c84529327b",
+            "8d2600b3-91f6-488a-8f8e-49f2b8c92431",
+            "a0d24a6b-6099-4592-a103-fb201407d1d2",
+            "0f9a2c97-b3ca-4125-89b9-dcc5e2174368",
+            "f66cdf8d-08b3-4127-addf-6a0d90368042",
+            "1272e39e-140c-4f38-a126-a94d4407f65d",
+            "f93391a2-2019-4b38-8049-53250fbb1932"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: menurut akademisi, batu yang digunakan pada instalasi gabion di bundaran hi adalah batu gamping. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia, jakarta pusat, belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. namun, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. suzi kemudian mengundang pengajar jurusan geologi fmipa universitas indonesia, asri oktavioni, untuk menjelaskan bahwa yang digunakan sebagai instalasi bukanlah batu karang. asri menjelaskan bahwa kemarin sempat ramai isu terumbu karang. \"kita mikirnya diambil di laut, terus hewan-hewan pada mati. sebenarnya setelah saya lihat, ternyata itu batu gamping terumbu,\" ujarnya.",
+            "\"kita mikirnya diambil di laut, terus hewan-hewan pada mati. sebenarnya setelah saya lihat, ternyata itu batu gamping terumbu,\" ujarnya. ia menerangkan bahwa batu gamping adalah terumbu karang yang jutaan tahun lalu ada di laut, kemudian mati dan mengalami proses geologi yang disebut mineralisasi dan kristalisasi sehingga menjadi batu. posisi batu gamping sekarang bukan di pantai, tetapi di gunung. jika tahu, penambangan di tuban, lamongan, dan gresik pemanfaatannya seperti itu. sehari-hari pun, batu gamping digunakan untuk keramik. jika kalian ke mal atau hotel, dinding-dindingnya adalah batu yang sama dengan batuan ini, cuma mungkin eksposurnya tidak sebesar gabion ini, jadi orang-orang tidak sadar. tapi sebenarnya ini batu komersial.",
+            "tapi sebenarnya ini batu komersial. lanjut asri, menurutnya undang-undang mengenai batu gabion seharusnya lebih diatur oleh kementerian energi dan sumber daya mineral (esdm) sehingga digunakan untuk pertambangan mineral yang berasal dari bahan galian dan sudah diperjualbelikan dengan bebas tanpa melanggar konservasi atau ekosistem. \"ini batu biasa yang sangat umum didapatkan di toko batuan. misalnya, jika membeli batu koral, pasti ada,\" tuturnya. ia juga menilai bahwa pernyataan riyanni djangkaru adalah salah dan masih awam tentang karang. \"saya sudah berkomunikasi dengan mbak riyanni. mungkin karena beliau bidangnya di kelautan, jadi yang beliau tahu adalah terumbu karang hidup. beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri.",
+            "beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri. sebelumnya, pemerhati isu lingkungan, riyanni djangkaru, mengatakan bahwa bebatuan yang disusun menjadi instalasi gabion di kawasan bundaran hi adalah batu karang. riyanni mengetahui bebatuan karang itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi pada sabtu, 24 agustus 2019. riyanni juga menyampaikan kritikannya itu lewat akun instagramnya, @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi oleh undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil.",
+            "\"saya jadi bertanya-tanya, apakah perlu ketika sebuah instalasi dengan tema laut dianggap harus menggunakan bagian dari satwa yang dilindungi? apakah penggunaan karang yang sudah mati ini dapat dianggap seakan menyepelekan usaha konservasi yang sudah, sedang, dan akan dilakukan? dari mana asal karang-karang mati dalam jumlah banyak tersebut? ekspresi seni adalah persoalan selera, tetapi penggunaan bahan yang dilindungi undang-undang sebagai bagian dari sebuah pesan, mohon maaf, menurut saya gegabah,\" tulis riyanni melalui akun instagramnya.",
+            "passage: material instalasi gabion di bundaran hi dari batu gamping tim redaksi jakarta, kompas.com - instalasi gabion atau bronjong yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia (hi), jakarta pusat, menjadi sorotan. material gabion disebut berasal dari batu karang. pihak pemprov dki awalnya terkejut dan mengatakan bahwa mereka tidak tahu bahwa itu merupakan batu karang. telepon riyanni, anak buah anies, menyebut tidak tahu bahwa itu batu karang. namun, kepala dinas kehutanan dki jakarta, suzi marsita, kemudian membantah bahwa bahan instalasi gabion itu berasal dari batu karang. pihaknya menegaskan bahwa material yang digunakan merupakan batu gamping. suzi bahkan mengundang dosen geologi fmipa universitas indonesia, asri oktavioni, untuk menjelaskan bahwa bahan yang digunakan dalam instalasi itu bukan batu karang.",
+            "suzi bahkan mengundang dosen geologi fmipa universitas indonesia, asri oktavioni, untuk menjelaskan bahwa bahan yang digunakan dalam instalasi itu bukan batu karang. asri menjelaskan bahwa batu gamping merupakan terumbu karang yang jutaan tahun lalu ada di laut, tetapi kemudian mati dan mengalami proses geologi yang disebut mineralisasi dan kristalisasi sehingga menjadi batu. posisi batu gamping sekarang bukan di pantai, tetapi di gunung. jika tahu, penambangan di tuban, lamongan, dan gresik, jawa timur, pemanfaatannya seperti itu. sehari-hari pun batu ini digunakan untuk keramik. jika kalian ke mal atau hotel, bisa melihat dinding-dindingnya adalah batu yang sama dengan batuan ini, ujar asri di bundaran hi, jakarta pusat, minggu, 25 agustus 2019 malam. asri menerangkan bahwa batu gamping telah diperjualbelikan secara bebas dan tidak melanggar konservasi atau ekosistem. \"ini batu biasa yang sangat umum didapatkan di toko batuan,\" kata dia.",
+            "asri menerangkan bahwa batu gamping telah diperjualbelikan secara bebas dan tidak melanggar konservasi atau ekosistem. \"ini batu biasa yang sangat umum didapatkan di toko batuan,\" kata dia. ia menilai pernyataan pemerhati lingkungan, riyanni djangkaru, bahwa batu yang dipakai pada instalasi gabion itu batu karang merupakan sesuatu yang keliru. \"saya sudah komunikasi dengan mbak riyanni. mungkin karena beliau bidangnya di kelautan, jadi yang beliau tahu adalah terumbu karang hidup. nah, awam sekali beliau tentang terumbu karang mati menjadi batu. kurang tepat, tapi beliau sudah mau menerima masukan saya dan mau belajar tentang geologi juga,\" kata asri. riyanni djangkaru sebelumnya mengatakan bebatuan yang disusun menjadi instalasi gabion di bundaran hi merupakan batu karang. riyanni menyatakan itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas.",
+            "riyanni menyatakan itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi sabtu lalu. riyanni sebelumnya menyampaikan kritik lewat akun instagram @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil.",
+            "\"saya jadi bertanya-tanya, apakah perlu ketika sebuah instalasi dengan tema laut dianggap harus menggunakan bagian dari satwa dilindungi? apakah penggunaan karang yang sudah mati ini dapat dianggap seakan menyepelekan usaha konservasi yang sudah, sedang, dan akan dilakukan? dari mana asal karang-karang mati dalam jumlah banyak tersebut? ekspresi seni adalah persoalan selera, tetapi penggunaan bahan yang dilindungi undang-undang sebagai bagian dari sebuah pesan, mohon maaf, menurut saya gegabah,\" tulis riyanni di akun instagram.",
+            "passage: pada 26 agustus 2019, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. dosen geologi fmipa universitas indonesia, asri oktavioni, menjelaskan bahwa batu gamping merupakan terumbu karang yang jutaan tahun lalu ada di laut, tetapi kemudian mati dan mengalami proses geologi yang disebut mineralisasi dan kristalisasi sehingga menjadi batu. posisi batu tersebut sekarang bukan di pantai, tetapi di gunung. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia (hi) jakarta pusat belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya.",
+            "salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya. tumpukan karang keras yang sudah mati, seperti karang otak dan berbagai jenis batuan karang lainnya, amat mudah dikenali. riyanni mempertanyakan, bukankah terumbu karang dilindungi penuh? bukankah sudah ada berbagai peraturan yang mengatur konservasi terumbu karang? penjelasan pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. suzi marsita menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun.",
+            "suzi marsita menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun. \"saya nyatakan itu tidak benar bahwa yang kita gunakan adalah terumbu karang, sesuai dengan konsep yang telah disiapkan dinas kehutanan,\" terang suzi dalam konferensi pers di bundaran hi pada minggu, 25 agustus. suzi mengaku bahwa pihaknya telah berkomunikasi dan berkoordinasi dengan para pakar geologi, aktivis lingkungan, dan akademisi untuk mengecek batuan yang digunakan dalam instalasi gabion. hasilnya pun serupa, bahwa tidak ada terumbu karang yang digunakan dalam instalasi tersebut. \"kita sudah berkomunikasi dengan pakar geologi, aktivis lingkungan, dan akademisi. kita periksa dan telah dinyatakan dari ahli geologi universitas indonesia bahwa itu adalah batu gamping yang awalnya dari batu karang dan terproses jutaan tahun menjadi batu gamping.",
+            "kita periksa dan telah dinyatakan dari ahli geologi universitas indonesia bahwa itu adalah batu gamping yang awalnya dari batu karang dan terproses jutaan tahun menjadi batu gamping. jadi, sama sekali tidak benar kalau yang kita gunakan adalah terumbu karang,\" tambahnya. pernyataan dari kepala dinas kehutanan provinsi dki jakarta diperkuat oleh pakar sekaligus dosen geologi universitas indonesia, asri oktavioni indaswari, yang secara langsung meninjau batuan di instalasi gabion. \"setelah saya lihat, ternyata batu gamping ini dulunya adalah terumbu karang, tetapi jutaan tahun lalu kemudian mati dan mengalami proses geologi mineralisasi sehingga berubah menjadi batu yang lebih kita kenal sebagai batu gamping atau batu koral,\" terangnya. asri melanjutkan bahwa posisi batuan ini di alam juga tidak terdapat di laut, melainkan di pegunungan, seperti yang terdapat di beberapa daerah di indonesia, seperti lamongan, gresik, tuban, dan masih banyak lagi.",
+            "posisi batu gamping pun bukan lagi di pantai, tetapi di gunung, seperti penambangan di tuban dan lamongan gresik. hal ini terjadi karena adanya patahan lempeng bumi sehingga daerah yang dulunya laut menjadi daratan dan batuan ini terendap, tetapi bentuknya tetap mirip dengan batuan karang yang ada di laut. selain itu, menurut asri, penggunaan batuan gamping atau batu koral yang berasal dari terumbu karang yang telah mati tidak melanggar dan sudah sesuai ketentuan. \"penggunaan batuan sehari-harinya, batu itu dipakai untuk keramik dan diaplikasikan di dinding mal atau hotel yang memiliki kesamaan dengan batu gabion. untuk undang-undangnya, regulasi penambangan diatur oleh kementerian esdm, jadi untuk pertambangan mineral dan bahan galian c, dia diperjualbelikan bebas dan tidak melanggar konservasi atau merusak ekosistem,\" jelas asri.",
+            "mengenai rencana ke depan, dinas kehutanan provinsi dki jakarta akan menambahkan narasi dan informasi di sekitar ornamen atau instalasi yang dipasang di tempat-tempat publik sehingga dapat menjadi sarana edukasi bagi warga. \"kami sekarang bergandengan tangan bersama aktivis lingkungan dan akademisi untuk membuat narasi yang akan kita susun dan dipasang di seputaran instalasi ini sehingga masyarakat tahu bagaimana proses batu gamping dan kepedulian masyarakat terhadap terumbu karang,\" tandas suzi. suzi juga menambahkan bahwa telah berkomunikasi baik dengan riyanni djangkaru. menurutnya, apa yang disampaikan riyanni adalah masukan, dan dirinya serta jajaran dinas kehutanan terbuka terhadap semua masukan yang positif. suzi menyatakan, ke depan mereka sepakat untuk berkolaborasi dalam memberikan edukasi kepada masyarakat terkait isu-isu lingkungan.",
+            "suzi menyatakan, ke depan mereka sepakat untuk berkolaborasi dalam memberikan edukasi kepada masyarakat terkait isu-isu lingkungan. riyanni djangkaru sendiri melalui akun instagramnya menyatakan klarifikasi sebagai berikut: \"hak saya sebagai warga negara untuk memberi masukan, saran, dan pertanyaan telah diapresiasi dinas kehutanan dki jakarta. pula, menggunakan hak jawabnya dengan membangun komunikasi yang sehat dan melakukan pendalaman mengenai material yang digunakan untuk instalasi gabion. dalam proses evaluasi, pihak dinas kehutanan dki juga memilih dan mengajak geolog untuk mevalidasi pendalaman material. pemilihan geolog itu pun sepenuhnya hak dinas kehutanan dki jakarta. saya menghormati pilihan tersebut. saya merasa lega jika material yang digunakan bukan material yang melanggar hukum.",
+            "pemilihan geolog itu pun sepenuhnya hak dinas kehutanan dki jakarta. saya menghormati pilihan tersebut. saya merasa lega jika material yang digunakan bukan material yang melanggar hukum. sesuai pernyataan dalam konferensi pers yang digelar pada 25 agustus 2019 malam, ruang diskusi ini telah memberikan banyak ilmu dan pembahasan menarik dari berbagai sisi agar isu ini tidak berkembang ke hal yang tidak perlu, apalagi diarahkan ke isu politik. fokus pada peningkatan pengetahuan tentang terumbu karang, konservasi biota laut, dan dengan ilmu tambahan tentang batuan, maka dengan penuh sadar saya akan menghapus komentar-komentar yang berbau keberpihakan politik. terima kasih banyak untuk teman-teman yang sudah berbagi referensi.\"",
+            "passage: minggu, 25 agustus 2019, pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion yang terletak di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. kepala dinas kehutanan provinsi dki jakarta, suzi marsitawati, menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun. menanggapi informasi yang viral mengenai penggunaan terumbu karang di instalasi gabion, suzi menyatakan bahwa itu tidak benar. \"yang kita gunakan adalah batu gamping sesuai dengan konsep yang telah disiapkan dinas kehutanan,\" terang suzi dalam konferensi pers di bundaran hi.",
+            "\"yang kita gunakan adalah batu gamping sesuai dengan konsep yang telah disiapkan dinas kehutanan,\" terang suzi dalam konferensi pers di bundaran hi. suzi mengaku bahwa pihaknya telah berkomunikasi dan berkoordinasi dengan para pakar geologi, aktivis lingkungan, dan akademisi untuk mengecek batuan yang digunakan dalam instalasi gabion. hasilnya pun serupa, bahwa tidak ada terumbu karang yang digunakan dalam instalasi tersebut. \"kita sudah berkomunikasi dengan pakar geologi, aktivis lingkungan, dan akademisi. kita periksa dan telah dinyatakan oleh ahli geologi universitas indonesia bahwa itu adalah batu gamping yang awalnya dari batu karang dan terproses jutaan tahun menjadi batu gamping. jadi, sama sekali tidak benar kalau yang kita gunakan adalah terumbu karang,\" tambahnya.",
+            "jadi, sama sekali tidak benar kalau yang kita gunakan adalah terumbu karang,\" tambahnya. sementara itu, pernyataan dari kadis kehutanan provinsi dki jakarta diperkuat oleh pakar sekaligus dosen geologi universitas indonesia, asri oktavioni indaswari, yang secara langsung meninjau batuan di instalasi gabion. \"setelah saya lihat, ternyata batu gamping ini dulunya adalah terumbu karang, tetapi jutaan tahun lalu kemudian mati dan mengalami proses geologi mineralisasi sehingga berubah menjadi batu yang lebih kita kenal sebagai batu gamping atau batu koral,\" terangnya. asri melanjutkan bahwa posisi batuan ini di alam juga tidak terdapat di laut, melainkan di pegunungan, seperti yang terdapat di beberapa daerah di indonesia, seperti lamongan, gresik, tuban, dan masih banyak lagi. posisi batu gamping pun bukan lagi di pantai, tetapi di gunung, seperti penambangan di tuban dan lamongan, gresik.",
+            "posisi batu gamping pun bukan lagi di pantai, tetapi di gunung, seperti penambangan di tuban dan lamongan, gresik. ini terjadi karena adanya patahan lempeng bumi sehingga daerah yang dulunya laut menjadi daratan, dan batuan ini terendap. bentuknya tetap mirip dengan batuan karang yang ada di laut. selain itu, menurut asri, penggunaan batuan gamping atau batu koral yang berasal dari terumbu karang yang telah mati tidak melanggar dan sudah sesuai ketentuan penggunaan batu tersebut. sehari-harinya, batu ini dipakai untuk keramik dan diaplikasikan di dinding mal atau hotel yang memiliki kesamaan dengan batu gabion. \"untuk regulasinya, penambangan diatur oleh kementerian esdm, jadi untuk pertambangan mineral dan bahan galian c, dia diperjualbelikan bebas dan tidak melanggar konservasi atau merusak ekosistem,\" jelas asri.",
+            "mengenai rencana ke depan, dinas kehutanan provinsi dki jakarta akan menambahkan narasi dan informasi di sekitar ornamen atau instalasi yang dipasang di tempat-tempat publik sehingga dapat menjadi sarana edukasi bagi warga. \"kami sekarang bergandengan tangan bersama aktivis lingkungan dan akademisi untuk membuat narasi yang akan kita susun dan dipasang di seputaran sekitar instalasi ini, sehingga masyarakat tahu bagaimana proses batu gamping dan kepedulian masyarakat terhadap terumbu karang,\" tandas suzi. suzi juga menambahkan bahwa mereka telah berkomunikasi baik dengan riyanni djangkaru. menurutnya, apa yang disampaikan riyanni adalah masukan, dan dirinya serta jajaran dinas kehutanan terbuka terhadap semua masukan yang positif. suzi menyatakan, ke depan mereka sepakat untuk berkolaborasi dalam memberikan edukasi kepada masyarakat terkait isu-isu lingkungan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 518,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\"."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "chunk_id": 4,
+                "original_id": 518,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518
+            },
+            {
+                "original_id": 518,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 2,
+                "chunk_id": 2,
+                "original_id": 518,
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 2,
+                "original_id": 518,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\"."
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "chunk_id": 5
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "original_id": 518
+            },
+            {
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 3,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518
+            },
+            {
+                "original_id": 518,
+                "evidence_id": 3,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "original_id": 518,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 3,
+                "chunk_id": 5
+            },
+            {
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "chunk_id": 6,
+                "evidence_id": 3,
+                "original_id": 518
+            },
+            {
+                "chunk_id": 7,
+                "original_id": 518,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 8,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\"."
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 4,
+                "original_id": 518,
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\"."
+            },
+            {
+                "evidence_id": 4,
+                "chunk_id": 3,
+                "original_id": 518,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "picture2_path": [
+                    "518_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".",
+                "evidence_id": 4,
+                "original_id": 518
+            },
+            {
+                "picture2_path": [
+                    "518_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 518,
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-08-26\n\n<claim>\nKlaim Teks: batu-batu karya seni gabion ternyata terbuat dari terumbu karang yang dilindungi oleh undang-undang.\nKonten Klaim: instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia, jakarta pusat, belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut, yang dilarang oleh undang-undang. salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya. tumpukan karang keras yang sudah mati, seperti karang otak dan berbagai jenis batuan karang lainnya, amat mudah dikenali. kami menjadi bingung memandang satu sama lain dalam kebisuan. bukankah terumbu karang dilindungi penuh? bukankah sudah ada berbagai peraturan yang mengatur konservasi terumbu karang? tulis riyanni djangkaru di akun @rdjangkaru.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan media sosial dari akun \"r_djangkaru\" yang memuat foto instalasi buatan di Bundaran Hotel Indonesia pada malam hari. Narasi dalam unggahan tersebut menyoroti penggunaan material batu karang mati untuk konstruksi taman, disertai pertanyaan retoris mengenai kepatuhan terhadap peraturan konservasi terumbu karang. Teks yang ditekankan dalam kotak merah berbunyi: \"berdetak lebih kencang. Tumpukan karang- karang keras yang sudah mati. Ada karang otak dan berbagai jenis batuan karang lain yang amat mudah dikenali. Kami menjadi bingung, memandang satu sama lain dalam kebisingan, bukannya terumbu karang dilindungi penuh? Bukankah sudah ada berbagai peraturan yg mengatur konservasi terumbu karang?\"\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".\nPotongan Teks Bukti 1:\n[1.2] salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya. tumpukan karang keras yang sudah mati, seperti karang otak dan berbagai jenis batuan karang lainnya, amat mudah dikenali. riyanni mempertanyakan, bukankah terumbu karang dilindungi penuh? bukankah sudah ada berbagai peraturan yang mengatur konservasi terumbu karang? penjelasan pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. suzi marsita menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun.\n[1.1] passage: pada 26 agustus 2019, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. dosen geologi fmipa universitas indonesia, asri oktavioni, menjelaskan bahwa batu gamping merupakan terumbu karang yang jutaan tahun lalu ada di laut, tetapi kemudian mati dan mengalami proses geologi yang disebut mineralisasi dan kristalisasi sehingga menjadi batu. posisi batu tersebut sekarang bukan di pantai, tetapi di gunung. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia (hi) jakarta pusat belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. salah satu sumber pernyataan tersebut adalah dari pemerhati isu lingkungan, riyanni djangkaru, yang menuliskan klaim tersebut di akun instagramnya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".\nPotongan Teks Bukti 2:\n[2.1] passage: menurut akademisi, batu yang digunakan pada instalasi gabion di bundaran hi adalah batu gamping. instalasi gabion yang dipasang oleh pemerintah provinsi dki jakarta di bundaran hotel indonesia, jakarta pusat, belakangan menjadi perdebatan. pasalnya, batu gabion diduga menggunakan batu atau terumbu karang yang diambil dari laut dan dilarang oleh undang-undang. namun, kepala dinas kehutanan dki jakarta, suzi marsita, membantah bahwa bahan gabion berasal dari batu karang yang dilarang oleh undang-undang. suzi kemudian mengundang pengajar jurusan geologi fmipa universitas indonesia, asri oktavioni, untuk menjelaskan bahwa yang digunakan sebagai instalasi bukanlah batu karang. asri menjelaskan bahwa kemarin sempat ramai isu terumbu karang. \"kita mikirnya diambil di laut, terus hewan-hewan pada mati. sebenarnya setelah saya lihat, ternyata itu batu gamping terumbu,\" ujarnya.\n[2.4] beliau awam sekali tentang terumbu karang mati menjadi batu. kurang tepat sih, tapi beliau sudah mau menerima masukan dan mau belajar tentang geologi,\" tambah asri. sebelumnya, pemerhati isu lingkungan, riyanni djangkaru, mengatakan bahwa bebatuan yang disusun menjadi instalasi gabion di kawasan bundaran hi adalah batu karang. riyanni mengetahui bebatuan karang itu setelah mengeceknya langsung ke bundaran hi. \"pas saya dekati, kelihatan memang sebagian besar pola-pola skeleton karang itu terlihat cukup jelas. kalau dilihat langsung, kita langsung ngeh,\" ujar riyanni saat dihubungi pada sabtu, 24 agustus 2019. riyanni juga menyampaikan kritikannya itu lewat akun instagramnya, @rdjangkaru. ia mempertanyakan penggunaan batu karang tersebut, sebab konservasi terumbu karang dilindungi oleh undang-undang nomor 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, serta undang-undang nomor 27 tahun 2007 tentang pengelolaan wilayah pesisir dan pulau-pulau kecil.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang diterbitkan di bawah kategori \"Sosial Budaya\". Judul artikel yang terlihat jelas adalah \"Akademisi Jelaskan Instalasi Batu Bundaran HI Berbahan Batu Gamping\". Foto utama menampilkan seorang pekerja yang sedang merawat instalasi dinding tanaman di Bundaran HI, dengan latar belakang gedung yang bertuliskan \"INDONESIA\".\nPotongan Teks Bukti 3:\n[3.1] passage: minggu, 25 agustus 2019, pemerintah provinsi dki jakarta melalui dinas kehutanan provinsi dki jakarta menggandeng pakar geologi universitas indonesia untuk menegaskan bahwa instalasi gabion yang terletak di bundaran hi tidak menggunakan terumbu karang. penegasan ini juga sebagai jawaban atas polemik yang berkembang terkait penggunaan batu terumbu karang yang menjadi elemen gabion. kepala dinas kehutanan provinsi dki jakarta, suzi marsitawati, menyampaikan bahwa batuan yang digunakan pada ornamen instalasi gabion merupakan batu gamping, yakni batu karang yang sudah mati dan berusia jutaan tahun. menanggapi informasi yang viral mengenai penggunaan terumbu karang di instalasi gabion, suzi menyatakan bahwa itu tidak benar. \"yang kita gunakan adalah batu gamping sesuai dengan konsep yang telah disiapkan dinas kehutanan,\" terang suzi dalam konferensi pers di bundaran hi.\n</evidence>"
+}

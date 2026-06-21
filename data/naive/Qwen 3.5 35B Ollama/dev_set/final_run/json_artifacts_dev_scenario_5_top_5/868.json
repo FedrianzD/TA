@@ -1,0 +1,157 @@
+{
+    "id": 868,
+    "date": "2019-01-08",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: judul artikel: penyewa va adalah kader pks\n\nKonten Klaim: narasi dalam gambar menunjukkan kualitas kader partai berbasis islam. polisi mengungkap identitas pria berinisial r yang menyewa vanessa angel. ternyata, r adalah salah satu kader pks.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menyajikan klaim yang menyoroti seorang individu yang diidentifikasi sebagai kader PKS, yang dikaitkan dengan skandal prostitusi artis Vanessa Angel. Narasi visual ini menggunakan bingkai emosional dengan teks provokatif di bagian atas dan bawah untuk mempertanyakan integritas kader partai tersebut. Teks utama yang dikutip dari gambar adalah: \"KUALITAS KADER PARTAI BERBASIS ISLAM\", \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\", dan \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".\n",
+    "explanation": "Klaim bahwa pria berinisial R adalah kader PKS telah dibantah oleh bukti faktual yang menyatakan bahwa pria tersebut adalah Rian, seorang pengusaha tambang dari Lumajang, bukan kader PKS.",
+    "retrieved_original_ids": [
+        498,
+        715,
+        868
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 868,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/868_picture2.jpg",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "luki menyatakan bahwa es ini memang langsung berhubungan dengan oknum artis. \"ada 100 nama dari majalah populer, iklan, dan lain-lain,\" kata luki saat rilis di mapolda jatim, senin, 7 januari 2019. polisi sudah mengantongi nama-nama artis dan model tersebut, termasuk semua data terkait prostitusi online, misalnya dari foto para artis dan model hingga tarif tiap orang. \"nama-nama sudah kita pegang semua dan tarifnya juga ada sesuai dengan tingkat kepopuleran,\" pungkasnya. kembali soal vanessa, perempuan berusia 27 tahun itu kini sudah tiba di ibu kota. penyewa jasa vanessa juga sudah terungkap, yaitu rian, seorang pengusaha yang memiliki pertambangan di lumajang. kasubdit v cyber crime ditreskrimsus polda jatim, akbp harissandi, menyebutkan rian merupakan pria berusia 40-50 tahun. dia diketahui memesan jasa prostitusi online artis saat sedang berada di surabaya. \"diciduk di surabaya, ternyata pengusaha tambang di lumajang ini ber ktp dki jakarta,\" kata harissandi."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "komnas perempuan meminta polisi tak ragu mengungkap identitas rian secara gamblang. polisi diminta berani mengungkap nama jelas dan sosok rian karena pengusaha tersebut dianggap juga bagian dari pihak yang terlibat dalam eksploitasi perempuan. \"polisi harus berani karena mereka sesungguhnya pengguna ini juga pelaku eksploitasi. dengan kekuatan materi, mereka menciptakan relasi yang timpang. orang yang punya materi, dia punya kekuatan dalam persepsi koalisi perempuan. mereka bisa dianggap pelaku eksploitasi dari perempuan yang diperdagangkan,\" kata komisioner komnas perempuan, imam nakhaei, saat dihubungi terpisah. imam bahkan menganggap rian sama-sama berperan seperti muncikari yang menyebabkan terjadinya transaksi prostitusi. dia mengatakan definisi tindak pidana perdagangan orang (tppo) perlu diperluas untuk pelaku pengguna jasa yang memang belum diatur secara normatif dalam undang-undang maupun tppo."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 498,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/498_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat teks \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "benarkah polda metro jaya mengeluarkan selebaran dpo terhadap veronica koman? lalu, benarkah narasi yang menyebut veronica adalah orang cina? pemeriksaan fakta unggahan ini muncul setelah polda jawa timur menetapkan veronica koman sebagai tersangka pada rabu, 4 september 2019. polisi menganggap veronica aktif melakukan provokasi terkait insiden di asrama mahasiswa papua di surabaya pada 16 agustus 2019. lewat media sosial, polisi pun menjerat veronica dengan pasal berlapis, antara lain pasal dalam undang-undang informasi dan transaksi elektronik (ite), kitab undang-undang hukum pidana, undang-undang nomor 1 tahun 1946, dan undang-undang nomor 40 tahun 2008. menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol."
+                },
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 715,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/715_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "e6de50f8-b8a3-4e68-9ec6-c09b35a2c318",
+            "1bfd1cf5-406f-4734-ad95-fb807f08ffa8",
+            "64e41d40-7a73-4b41-8b38-c644e708fde4",
+            "857ebace-f839-4294-a747-cc2377ae2947",
+            "75b5b842-4e71-4464-855e-33ab63477cc2",
+            "a9713728-ecbf-4bb4-8599-ad322546aa9d",
+            "fe0e9d09-0fd4-4632-9b6b-4fd807239870"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: artis vanessa angel tidak ditahan di mapolda jatim terkait kasus dugaan prostitusi online. statusnya sebagai saksi, namun ia wajib lapor. vanessa merupakan salah satu dari segelintir artis yang tergabung dalam jaringan prostitusi online yang baru-baru ini diungkap oleh polda jatim. kapolda jatim, irjen pol luki hermawan, menyebutkan ada 45 orang artis yang terlibat dalam prostitusi yang ditawarkan lewat media sosial. bahkan, terdapat juga 100 model yang tergabung dalam jaringan tersebut. seratus model dan puluhan artis yang terlibat dalam prostitusi online ini terungkap dari dua muncikari yang diamankan terkait kasus prostitusi, yaitu vanessa dan avriellia es alias endang (37) serta tn alias tentri (28). luki menyatakan bahwa es ini memang langsung berhubungan dengan oknum artis. \"ada 100 nama dari majalah populer, iklan, dan lain-lain,\" kata luki saat rilis di mapolda jatim, senin, 7 januari 2019.",
+            "luki menyatakan bahwa es ini memang langsung berhubungan dengan oknum artis. \"ada 100 nama dari majalah populer, iklan, dan lain-lain,\" kata luki saat rilis di mapolda jatim, senin, 7 januari 2019. polisi sudah mengantongi nama-nama artis dan model tersebut, termasuk semua data terkait prostitusi online, misalnya dari foto para artis dan model hingga tarif tiap orang. \"nama-nama sudah kita pegang semua dan tarifnya juga ada sesuai dengan tingkat kepopuleran,\" pungkasnya. kembali soal vanessa, perempuan berusia 27 tahun itu kini sudah tiba di ibu kota. penyewa jasa vanessa juga sudah terungkap, yaitu rian, seorang pengusaha yang memiliki pertambangan di lumajang. kasubdit v cyber crime ditreskrimsus polda jatim, akbp harissandi, menyebutkan rian merupakan pria berusia 40-50 tahun. dia diketahui memesan jasa prostitusi online artis saat sedang berada di surabaya. \"diciduk di surabaya, ternyata pengusaha tambang di lumajang ini ber ktp dki jakarta,\" kata harissandi.",
+            "dia diketahui memesan jasa prostitusi online artis saat sedang berada di surabaya. \"diciduk di surabaya, ternyata pengusaha tambang di lumajang ini ber ktp dki jakarta,\" kata harissandi. profesi rian sebagai pengusaha membuatnya harus bolak-balik jakarta-surabaya. polisi juga mengatakan rian belum terikat pernikahan alias masih bujang. \"pokoknya pengusaha, usianya 45 ke atas, masih bujangan,\" imbuhnya. polisi belum mau memberikan foto rian yang disebut sebagai pengusaha tambang di lumajang. alasannya, karena pihak kepolisian tidak mau membeberkan aib seseorang. \"ini bukan untuk membuka aib seseorang karena ada undang-undang yang mengatur kita untuk menutup itu,\" kata kabid humas polda jatim, kombes pol frans barung mangera. barung menambahkan, dalam melakukan penyidikan, tidak hanya menegakkan hukum saja, namun ada undang-undang yang harus dipatuhi, salah satunya dengan menutup akses informasi terkait peran rian di pusaran prostitusi online ini.",
+            "komnas perempuan meminta polisi tak ragu mengungkap identitas rian secara gamblang. polisi diminta berani mengungkap nama jelas dan sosok rian karena pengusaha tersebut dianggap juga bagian dari pihak yang terlibat dalam eksploitasi perempuan. \"polisi harus berani karena mereka sesungguhnya pengguna ini juga pelaku eksploitasi. dengan kekuatan materi, mereka menciptakan relasi yang timpang. orang yang punya materi, dia punya kekuatan dalam persepsi koalisi perempuan. mereka bisa dianggap pelaku eksploitasi dari perempuan yang diperdagangkan,\" kata komisioner komnas perempuan, imam nakhaei, saat dihubungi terpisah. imam bahkan menganggap rian sama-sama berperan seperti muncikari yang menyebabkan terjadinya transaksi prostitusi. dia mengatakan definisi tindak pidana perdagangan orang (tppo) perlu diperluas untuk pelaku pengguna jasa yang memang belum diatur secara normatif dalam undang-undang maupun tppo.",
+            "dia mengatakan definisi tindak pidana perdagangan orang (tppo) perlu diperluas untuk pelaku pengguna jasa yang memang belum diatur secara normatif dalam undang-undang maupun tppo. \"dalam tppo ada klausul yang tidak jelas apakah pengguna jasa perempuan yang dilacurkan itu bisa dipidana atau tidak,\" tutur imam. vanessa dan kuasa hukumnya sempat mengadakan jumpa pers pada senin malam. pengacara vanessa, zakir rasyidin, meminta polisi menuntaskan proses hukum terkait prostitusi online, termasuk kepada pemesan jasa layanan seks. \"kalau misalkan terkait klien kami diperiksa sebagai korban prostitusi online, kita mendorong proses ini berjalan sebaik-baiknya. ungkap saja semua siapa orang-orang itu kalau terlibat di jaringan ini. tapi sampai hari ini klien kami saksi korban dan sampai hari ini belum dapat informasi apa penetapan tersangka muncikari karena klien kami,\" kata zakir dalam jumpa pers di kawasan jakarta selatan. soal hukuman bagi hidung belang, pemerintah sudah buka suara.",
+            "soal hukuman bagi hidung belang, pemerintah sudah buka suara. pemerintah, dalam hal ini kemenkumham, berencana melobi dpr agar segera merampungkan ruu kuhp. draf ruu kuhp yang akan mengatur pria hidung belang dihukum 5 tahun penjara sebetulnya sudah masuk di dpr, namun hingga kini pembahasan ruu tersebut mandek. \"kita belum ya, dari pemerintah kan sudah dari dulu mengajukan, sudah cukup lama di dpr. kita akan coba segerakanlah bicara dengan teman-teman dpr,\" kata menteri hukum dan ham, yasonna laoly, di istana kepresidenan, jalan medan merdeka utara, jakarta pusat. pemerintah sudah menentukan sikap terkait ruu kuhp yang akan mengatur pidana pria hidung belang. sikap itu tertulis dalam nota jawaban yang tertuang dalam putusan mahkamah konstitusi (mk) nomor 132 puu xiii 2015.",
+            "sikap itu tertulis dalam nota jawaban yang tertuang dalam putusan mahkamah konstitusi (mk) nomor 132 puu xiii 2015. langkah itu tertuang pada pasal 483 ayat 1 huruf e yang berbunyi, \"dipidana karena zina dengan pidana penjara paling lama 5 (lima) tahun, laki-laki dan perempuan yang masing-masing tidak terikat dalam perkawinan yang sah melakukan persetubuhan.\""
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+                "original_id": 868,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 868,
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\"."
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "original_id": 868,
+                "evidence_id": 1
+            },
+            {
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+                "chunk_id": 4,
+                "original_id": 868
+            },
+            {
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+                "chunk_id": 5,
+                "original_id": 868
+            },
+            {
+                "original_id": 868,
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".",
+                "evidence_id": 1,
+                "chunk_id": 6
+            },
+            {
+                "picture2_path": [
+                    "868_picture2.jpg"
+                ],
+                "original_id": 868,
+                "chunk_id": 7,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\"."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-01-08\n\n\n<claim>\nKlaim Teks: judul artikel: penyewa va adalah kader pks\n\nKonten Klaim: narasi dalam gambar menunjukkan kualitas kader partai berbasis islam. polisi mengungkap identitas pria berinisial r yang menyewa vanessa angel. ternyata, r adalah salah satu kader pks.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menyajikan klaim yang menyoroti seorang individu yang diidentifikasi sebagai kader PKS, yang dikaitkan dengan skandal prostitusi artis Vanessa Angel. Narasi visual ini menggunakan bingkai emosional dengan teks provokatif di bagian atas dan bawah untuk mempertanyakan integritas kader partai tersebut. Teks utama yang dikutip dari gambar adalah: \"KUALITAS KADER PARTAI BERBASIS ISLAM\", \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\", dan \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar artikel berita online dari Tribunnews yang diterbitkan pada Senin, 7 Januari 2019 pukul 07:17 WIB, dengan judul \"Polisi Ungkap Identitas Pria inisial 'R' Yang Menyewa Vanessa Angel Ternyata Salah Satu Kader PKS\". Artikel tersebut menyertakan foto seorang pria dalam kemeja merah dan seorang wanita bernama Vanessa Angel yang sedang ditahan oleh polisi. Di sisi kiri, terdapat gambar yang sama dengan stempel merah besar bertuliskan \"HOAX\" dan teks tambahan di bagian bawah yang bertanya \"SIAPA 'R' KADER PKS PENYEWA VANESSA?\".\nPotongan Teks Bukti 1:\n[1.2] luki menyatakan bahwa es ini memang langsung berhubungan dengan oknum artis. \"ada 100 nama dari majalah populer, iklan, dan lain-lain,\" kata luki saat rilis di mapolda jatim, senin, 7 januari 2019. polisi sudah mengantongi nama-nama artis dan model tersebut, termasuk semua data terkait prostitusi online, misalnya dari foto para artis dan model hingga tarif tiap orang. \"nama-nama sudah kita pegang semua dan tarifnya juga ada sesuai dengan tingkat kepopuleran,\" pungkasnya. kembali soal vanessa, perempuan berusia 27 tahun itu kini sudah tiba di ibu kota. penyewa jasa vanessa juga sudah terungkap, yaitu rian, seorang pengusaha yang memiliki pertambangan di lumajang. kasubdit v cyber crime ditreskrimsus polda jatim, akbp harissandi, menyebutkan rian merupakan pria berusia 40-50 tahun. dia diketahui memesan jasa prostitusi online artis saat sedang berada di surabaya. \"diciduk di surabaya, ternyata pengusaha tambang di lumajang ini ber ktp dki jakarta,\" kata harissandi.\n[1.4] komnas perempuan meminta polisi tak ragu mengungkap identitas rian secara gamblang. polisi diminta berani mengungkap nama jelas dan sosok rian karena pengusaha tersebut dianggap juga bagian dari pihak yang terlibat dalam eksploitasi perempuan. \"polisi harus berani karena mereka sesungguhnya pengguna ini juga pelaku eksploitasi. dengan kekuatan materi, mereka menciptakan relasi yang timpang. orang yang punya materi, dia punya kekuatan dalam persepsi koalisi perempuan. mereka bisa dianggap pelaku eksploitasi dari perempuan yang diperdagangkan,\" kata komisioner komnas perempuan, imam nakhaei, saat dihubungi terpisah. imam bahkan menganggap rian sama-sama berperan seperti muncikari yang menyebabkan terjadinya transaksi prostitusi. dia mengatakan definisi tindak pidana perdagangan orang (tppo) perlu diperluas untuk pelaku pengguna jasa yang memang belum diatur secara normatif dalam undang-undang maupun tppo.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs Kompas.com pada tanggal 06/09/2019 pukul 12:54 WIB. Judul artikel tersebut berbunyi \"Beredar Poster Foto DPO Veronica Koman, Polisi: Itu Hoaks\". Di dalam gambar terdapat teks \"SCREENSHOT BY\" dan logo \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 2:\n[2.2] benarkah polda metro jaya mengeluarkan selebaran dpo terhadap veronica koman? lalu, benarkah narasi yang menyebut veronica adalah orang cina? pemeriksaan fakta unggahan ini muncul setelah polda jawa timur menetapkan veronica koman sebagai tersangka pada rabu, 4 september 2019. polisi menganggap veronica aktif melakukan provokasi terkait insiden di asrama mahasiswa papua di surabaya pada 16 agustus 2019. lewat media sosial, polisi pun menjerat veronica dengan pasal berlapis, antara lain pasal dalam undang-undang informasi dan transaksi elektronik (ite), kitab undang-undang hukum pidana, undang-undang nomor 1 tahun 1946, dan undang-undang nomor 40 tahun 2008. menurut kepala biro penerangan masyarakat markas besar polri brigadir jenderal dedi prasetyo, saat ini veronica berada di luar negeri. untuk melacak keberadaan veronica, polisi melibatkan interpol.\n[2.1] passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.\nPotongan Teks Bukti 3:\n[3.1] passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini.\n</evidence>\n\n"
+}

@@ -1,0 +1,201 @@
+{
+    "id": 393,
+    "date": "2019-11-29",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: aseng mulai menggunakan nomor seri mobil china.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang menampilkan foto-foto mobil BMW berwarna hijau tua dengan pelat nomor yang menyerupai pelat nomor Tiongkok, serta seorang pria yang memegang pelat nomor tersebut. Postingan ini menyiratkan narasi bahwa mobil-mobil Tiongkok mulai beredar di Bandung dengan menggunakan pelat nomor tiruan. Teks provokatif yang muncul di gambar adalah \"aseng mulai pake no seri mobil china ...\", yang mengindikasikan kekhawatiran atau tuduhan terhadap penggunaan pelat nomor palsu.",
+    "explanation": "Klaim bahwa mobil tersebut menggunakan nomor seri Tiongkok ditolak oleh bukti yang menyatakan bahwa pelat nomor asing yang digunakan oleh pengendara BMW tersebut adalah pelat nomor Jepang, bukan Tiongkok.",
+    "retrieved_original_ids": [
+        393
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 393,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/393_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: kamis, 28 november 2019, 12:52 wib. foto polisi lalu lintas yang tengah menilang pengendara mobil sedan bmw berpelat nomor asing beredar di media sosial oleh beberapa akun facebook yang mengunggah foto tersebut. pelat nomor itu disebut sebagai pelat nomor cina. menurut akun-akun itu, penilangan tersebut terjadi di bandung. salah satu akun facebook yang mengunggah foto itu adalah akun rar ratman, yakni pada selasa, 26 november 2019. terdapat tiga foto yang diunggah oleh akun ini; dua foto memperlihatkan polisi sedang menilang pengendara tersebut dengan sudut pandang yang berbeda, sementara foto lainnya memperlihatkan pengendara bmw itu sedang memegang pelat nomor asing yang telah dilepas dari mobilnya. akun rar ratman pun menambahkan narasi untuk foto-foto yang diunggahnya di grup facebook anak kandung ibu pertiwi. \"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "\"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali. benarkah pengendara bmw yang ditilang polisi itu memakai pelat nomor cina? untuk memeriksa klaim di atas, tim cek fakta tempo menelusuri pemberitaan di media arus utama. dikutip dari situs detik.com, direktur lalu lintas polda jabar menyatakan bahwa salah satu petugas memang menilang kendaraan yang berpelat nomor asing. kendaraan itu dikemudikan oleh seorang mahasiswa berinisial d, warga regol, bandung, dan ditilang karena pelat nomornya tidak sesuai dengan tnkb (tanda nomor kendaraan bermotor). \"enggak tahu negaranya, tapi itu pelat nomor luar negeri,\" kata kepala bidang humas polda jabar, komisaris besar trunoyudo wisnu andiko, pada 24 november 2019. menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30."
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "pelat nomor di jepang memuat berbagai keterangan mulai dari nama wilayah hingga nomor klasifikasi. untuk nama wilayah terletak di kiri atas pelat dan biasanya berhuruf kanji atau hiragana. di sebelah nama wilayah tercantum nomor klasifikasi yang melambangkan spesifikasi kendaraan. di bagian kiri bawah terdapat satu huruf hiragana yang menandakan penggunaan atau tipe kendaraan, seperti kendaraan pribadi, kendaraan rental, kendaraan komersial, kendaraan milik anggota militer, dan sebagainya. di sebelah huruf hiragana itu tercantum nomor pelat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi yang menyebut bahwa seorang pengendara bmw di bandung ditilang karena menggunakan pelat nomor cina merupakan narasi yang menyesatkan. pelat nomor yang digunakan oleh pengemudi bmw itu adalah pelat nomor jepang."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30. menurut keterangan, penggunaan pelat nomor asing itu hanya sebagai gaya-gayaan. \"enggak ada motif lain, cuman mau gaya-gayaan saja,\" ujar trunoyudo. atas tindakannya itu, d dijerat pasal 280 undang-undang nomor 22 tahun 2009 tentang lalu lintas dan angkutan jalan. petugas pun menahan stnk milik d serta pelat nomor asing yang digunakannya. \"kami tilang, stnk ditahan termasuk pelat nomornya supaya tidak digunakan lagi,\" kata trunoyudo. sementara itu, dilansir dari situs liputan6.com, kepala satuan lalu lintas polrestabes bandung, komisaris bayu catur prabowo, menjelaskan bahwa anggotanya menilang pengemudi bmw berinisial d karena memasang pelat nomor jepang di kendaraannya. bayu juga menyebutkan bahwa d memasang pelat nomor jepang sekadar untuk seru-seruan. \"pengendara bilang buat lucu-lucuan, tapi tetap kami tilang,\" ujar bayu."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 393,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/393_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. dilaporkan pada 24 november 2019 pukul 13.48 wib, liputan6.com melaporkan dari jakarta bahwa satlantas polrestabes bandung menilang pengemudi mobil bmw berinisial d karena memasang plat nomor jepang di kendaraannya. kasat lantas polrestabes bandung, kompol bayu catur prabowo, menjelaskan bahwa petugas sedang mengatur lalu lintas di jalan otto iskandar dinata (otista) dan melihat mobil yang menggunakan plat nomor jepang. kejadiannya kemarin sekitar pukul 15.30 wib saat anggota sedang patroli di otista untuk antisipasi kemacetan, ditemukan kendaraan bmw yang menggunakan plat nomor yang tidak seharusnya digunakan di indonesia. menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. kendati demikian, pihak kepolisian tetap menilang dan meminta pengendara menyesuaikan plat nomor dengan yang asli."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "a15ebefc-b94d-47df-9427-1f289266da02",
+            "9e2a0cb5-e47b-4713-a17b-f87f8fe80e01",
+            "bae54a71-2005-46fa-96d1-4619c1dec9be",
+            "3796707a-23a8-4736-a2cd-6185d7752376",
+            "f5633837-43d8-4bf2-b721-4cdad5a6f9dc",
+            "ed648561-4ced-41d3-8c64-a039bc6523e9",
+            "da870ddf-92f0-4f1b-9aa4-9d3ef373effa",
+            "074903ec-bc51-433d-9fd5-47d3cc33436c",
+            "cd179dae-8f93-43f5-94bd-7a3517e81a25",
+            "28e3726c-558b-464b-9be0-a1ddb6fd5bef",
+            "e640db88-1b40-4342-a95c-2af9599c3c62",
+            "157c3962-b6e1-41af-a2ee-961dbb032b3b"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ada tiga jenis plat nomor kendaraan, yaitu hijau, putih, dan kuning. ujar pemandu wisata asal indonesia, rose diana, di tokyo, jepang, pada hari selasa. rose memaparkan bahwa plat nomor warna putih diperuntukkan bagi kendaraan perorangan dengan kapasitas mesin besar yang memiliki awalan nomor kecil atau di bawah angka lima. plat nomor kuning digunakan untuk kendaraan perorangan golongan mobil kecil di bawah 1000 cc dengan awalan nomor besar atau di atas angka lima. selanjutnya, plat nomor hijau diperuntukkan bagi kendaraan angkutan umum atau komersial, seperti taksi, bus, dan lainnya. rose mengatakan bahwa setiap pemilik kendaraan di jepang ingin memiliki kendaraan dengan kapasitas mesin kecil dan plat nomor warna putih. namun, hal itu ditentukan oleh departemen perhubungan di negara sakura tersebut, karena departemen perhubungan jepang memiliki kewenangan untuk mengeluarkan plat nomor golongan kendaraan, ujar wanita yang telah menetap selama 30 tahun di jepang itu.",
+            "rose juga menjelaskan bahwa pengendara di jepang jarang membunyikan klakson karena alat itu hanya dipakai saat darurat, misalnya ketika ada penyeberang jalan yang nyaris tertabrak atau untuk menghindari kecelakaan lalu lintas. selain itu, rose menuturkan bahwa kedudukan yang paling kuat saat terjadi kecelakaan lalu lintas adalah pejalan kaki, sepeda motor, dan mobil atau kendaraan besar.",
+            "passage: direktorat lalu lintas polda jabar menilang sebuah kendaraan yang dikemudikan seorang mahasiswa berinisial d, warga regol, kota bandung. mahasiswa tersebut ditilang karena kendaraan yang dikemudikannya menggunakan pelat nomor negara asing. plat nomor tersebut tidak sesuai dengan tanda nomor kendaraan bermotor (tnkb) dan tidak diketahui dari negara mana pelat nomor itu berasal, tetapi itu adalah pelat nomor luar negeri. kepala bidang humas polda jabar, kombes pol trunoyudo wisnu andiko, saat dihubungi pada minggu, 24 november 2019, mengungkapkan bahwa pengemudi yang diketahui masih berstatus mahasiswa itu ditilang oleh petugas saat melintas di jalan otto iskandar dinata, kota bandung, pada sabtu, 23 november 2019, sekitar pukul 15.30 wib. dia ditilang karena mobil bmw yang dikemudikannya menggunakan pelat nomor negara asing. petugas kemudian melakukan pemeriksaan terhadap yang bersangkutan.",
+            "dia ditilang karena mobil bmw yang dikemudikannya menggunakan pelat nomor negara asing. petugas kemudian melakukan pemeriksaan terhadap yang bersangkutan. berdasarkan keterangan, penggunaan pelat nomor negara asing itu hanya sebagai gaya-gayaan, tanpa ada motif lain. atas tindakannya itu, pelaku dijerat pasal 280 undang-undang no. 22 tahun 2009 tentang pelanggaran lalu lintas. pihaknya menahan stnk pelaku dan pelat nomor yang digunakannya. \"kita tilang stnk dan ditahan termasuk pelat nomornya supaya tidak digunakan lagi,\" katanya. dalam kesempatan itu, dia mengimbau masyarakat agar bisa mengikuti peraturan yang ada saat menggunakan kendaraan, mulai dari kelengkapan surat-surat hingga kelengkapan kendaraan lainnya. selain itu, dia meminta agar masyarakat tidak menggunakan plat nomor yang tidak ditetapkan oleh pihak kepolisian. dalam pasal 280 undang-undang no.",
+            "selain itu, dia meminta agar masyarakat tidak menggunakan plat nomor yang tidak ditetapkan oleh pihak kepolisian. dalam pasal 280 undang-undang no. 22 tahun 2009 tentang pelanggaran lalu lintas disebutkan bahwa setiap orang yang mengemudikan kendaraan bermotor di jalan tanpa dipasangi tnkb yang ditetapkan kepolisian, sebagaimana dimaksud dalam pasal 68 ayat 1, dipidana dengan kurungan paling lama 2 bulan atau denda paling banyak rp500.000.",
+            "passage: menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. dilaporkan pada 24 november 2019 pukul 13.48 wib, liputan6.com melaporkan dari jakarta bahwa satlantas polrestabes bandung menilang pengemudi mobil bmw berinisial d karena memasang plat nomor jepang di kendaraannya. kasat lantas polrestabes bandung, kompol bayu catur prabowo, menjelaskan bahwa petugas sedang mengatur lalu lintas di jalan otto iskandar dinata (otista) dan melihat mobil yang menggunakan plat nomor jepang. kejadiannya kemarin sekitar pukul 15.30 wib saat anggota sedang patroli di otista untuk antisipasi kemacetan, ditemukan kendaraan bmw yang menggunakan plat nomor yang tidak seharusnya digunakan di indonesia. menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. kendati demikian, pihak kepolisian tetap menilang dan meminta pengendara menyesuaikan plat nomor dengan yang asli.",
+            "kendati demikian, pihak kepolisian tetap menilang dan meminta pengendara menyesuaikan plat nomor dengan yang asli. pengendara mengaku hanya bercanda, tetapi tetap kita tilang, ujar bayu, mengutip pasal 280 undang-undang no. 22 tahun 2009 tentang tanda nomor kendaraan bermotor yang menyatakan bahwa setiap kendaraan yang digunakan di jalan harus menggunakan tanda nomor kendaraan sesuai yang dikeluarkan oleh kepolisian ri. sudah ada ketentuan, sedangkan penggunaan plat nomor lain yang tidak sesuai ketentuan akan dikenakan sanksi tilang. sikap tegas berupa tindakan tilang tidak dilakukan petugas bagi para pelanggar, baik pengendara motor, mobil, maupun bajaj. petugas hanya melakukan sosialisasi.",
+            "passage: kamis, 28 november 2019, 12:52 wib. foto polisi lalu lintas yang tengah menilang pengendara mobil sedan bmw berpelat nomor asing beredar di media sosial oleh beberapa akun facebook yang mengunggah foto tersebut. pelat nomor itu disebut sebagai pelat nomor cina. menurut akun-akun itu, penilangan tersebut terjadi di bandung. salah satu akun facebook yang mengunggah foto itu adalah akun rar ratman, yakni pada selasa, 26 november 2019. terdapat tiga foto yang diunggah oleh akun ini; dua foto memperlihatkan polisi sedang menilang pengendara tersebut dengan sudut pandang yang berbeda, sementara foto lainnya memperlihatkan pengendara bmw itu sedang memegang pelat nomor asing yang telah dilepas dari mobilnya. akun rar ratman pun menambahkan narasi untuk foto-foto yang diunggahnya di grup facebook anak kandung ibu pertiwi. \"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali.",
+            "\"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali. benarkah pengendara bmw yang ditilang polisi itu memakai pelat nomor cina? untuk memeriksa klaim di atas, tim cek fakta tempo menelusuri pemberitaan di media arus utama. dikutip dari situs detik.com, direktur lalu lintas polda jabar menyatakan bahwa salah satu petugas memang menilang kendaraan yang berpelat nomor asing. kendaraan itu dikemudikan oleh seorang mahasiswa berinisial d, warga regol, bandung, dan ditilang karena pelat nomornya tidak sesuai dengan tnkb (tanda nomor kendaraan bermotor). \"enggak tahu negaranya, tapi itu pelat nomor luar negeri,\" kata kepala bidang humas polda jabar, komisaris besar trunoyudo wisnu andiko, pada 24 november 2019. menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30.",
+            "menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30. menurut keterangan, penggunaan pelat nomor asing itu hanya sebagai gaya-gayaan. \"enggak ada motif lain, cuman mau gaya-gayaan saja,\" ujar trunoyudo. atas tindakannya itu, d dijerat pasal 280 undang-undang nomor 22 tahun 2009 tentang lalu lintas dan angkutan jalan. petugas pun menahan stnk milik d serta pelat nomor asing yang digunakannya. \"kami tilang, stnk ditahan termasuk pelat nomornya supaya tidak digunakan lagi,\" kata trunoyudo. sementara itu, dilansir dari situs liputan6.com, kepala satuan lalu lintas polrestabes bandung, komisaris bayu catur prabowo, menjelaskan bahwa anggotanya menilang pengemudi bmw berinisial d karena memasang pelat nomor jepang di kendaraannya. bayu juga menyebutkan bahwa d memasang pelat nomor jepang sekadar untuk seru-seruan. \"pengendara bilang buat lucu-lucuan, tapi tetap kami tilang,\" ujar bayu.",
+            "bayu juga menyebutkan bahwa d memasang pelat nomor jepang sekadar untuk seru-seruan. \"pengendara bilang buat lucu-lucuan, tapi tetap kami tilang,\" ujar bayu. tempo pun menelusuri informasi terkait pelat nomor jepang. pelat nomor yang digunakan pengendara bmw di bandung memang merupakan pelat nomor jepang. dikutip dari situs antara news, terdapat tiga warna pelat nomor mobil di jepang, yakni kuning, putih, dan hijau. pelat nomor kuning dengan tulisan hitam dipakai untuk mobil pribadi dengan kapasitas mesin di bawah 1000 cc atau yang kerap disebut kei, sementara pelat nomor putih dengan tulisan hijau dipakai untuk mobil pribadi yang kapasitas mesinnya lebih besar. adapun pelat nomor hijau untuk kendaraan umum seperti taksi, bus, dan sebagainya. pelat nomor di jepang memuat berbagai keterangan mulai dari nama wilayah hingga nomor klasifikasi. untuk nama wilayah terletak di kiri atas pelat dan biasanya berhuruf kanji atau hiragana.",
+            "pelat nomor di jepang memuat berbagai keterangan mulai dari nama wilayah hingga nomor klasifikasi. untuk nama wilayah terletak di kiri atas pelat dan biasanya berhuruf kanji atau hiragana. di sebelah nama wilayah tercantum nomor klasifikasi yang melambangkan spesifikasi kendaraan. di bagian kiri bawah terdapat satu huruf hiragana yang menandakan penggunaan atau tipe kendaraan, seperti kendaraan pribadi, kendaraan rental, kendaraan komersial, kendaraan milik anggota militer, dan sebagainya. di sebelah huruf hiragana itu tercantum nomor pelat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi yang menyebut bahwa seorang pengendara bmw di bandung ditilang karena menggunakan pelat nomor cina merupakan narasi yang menyesatkan. pelat nomor yang digunakan oleh pengemudi bmw itu adalah pelat nomor jepang."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 393,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "original_id": 393
+            },
+            {
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 393,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "original_id": 393,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 393,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "picture2_path": [
+                    "393_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "original_id": 393,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 393,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah."
+            },
+            {
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "original_id": 393,
+                "evidence_id": 4,
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "original_id": 393,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "original_id": 393,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "original_id": 393,
+                "chunk_id": 4,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "393_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.",
+                "original_id": 393,
+                "evidence_id": 4,
+                "picture2_path": [
+                    "393_picture2.png"
+                ],
+                "chunk_id": 5
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-11-29\n\n<claim>\nKlaim Teks: aseng mulai menggunakan nomor seri mobil china.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang menampilkan foto-foto mobil BMW berwarna hijau tua dengan pelat nomor yang menyerupai pelat nomor Tiongkok, serta seorang pria yang memegang pelat nomor tersebut. Postingan ini menyiratkan narasi bahwa mobil-mobil Tiongkok mulai beredar di Bandung dengan menggunakan pelat nomor tiruan. Teks provokatif yang muncul di gambar adalah \"aseng mulai pake no seri mobil china ...\", yang mengindikasikan kekhawatiran atau tuduhan terhadap penggunaan pelat nomor palsu.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.\nPotongan Teks Bukti 1:\n[1.1] passage: kamis, 28 november 2019, 12:52 wib. foto polisi lalu lintas yang tengah menilang pengendara mobil sedan bmw berpelat nomor asing beredar di media sosial oleh beberapa akun facebook yang mengunggah foto tersebut. pelat nomor itu disebut sebagai pelat nomor cina. menurut akun-akun itu, penilangan tersebut terjadi di bandung. salah satu akun facebook yang mengunggah foto itu adalah akun rar ratman, yakni pada selasa, 26 november 2019. terdapat tiga foto yang diunggah oleh akun ini; dua foto memperlihatkan polisi sedang menilang pengendara tersebut dengan sudut pandang yang berbeda, sementara foto lainnya memperlihatkan pengendara bmw itu sedang memegang pelat nomor asing yang telah dilepas dari mobilnya. akun rar ratman pun menambahkan narasi untuk foto-foto yang diunggahnya di grup facebook anak kandung ibu pertiwi. \"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali.\n[1.2] \"itu terjadi di bandung, aseng mulai pakai nomor seri mobil cina hingga kini.\" unggahan akun tersebut telah disukai 83 kali dan dibagikan 69 kali. benarkah pengendara bmw yang ditilang polisi itu memakai pelat nomor cina? untuk memeriksa klaim di atas, tim cek fakta tempo menelusuri pemberitaan di media arus utama. dikutip dari situs detik.com, direktur lalu lintas polda jabar menyatakan bahwa salah satu petugas memang menilang kendaraan yang berpelat nomor asing. kendaraan itu dikemudikan oleh seorang mahasiswa berinisial d, warga regol, bandung, dan ditilang karena pelat nomornya tidak sesuai dengan tnkb (tanda nomor kendaraan bermotor). \"enggak tahu negaranya, tapi itu pelat nomor luar negeri,\" kata kepala bidang humas polda jabar, komisaris besar trunoyudo wisnu andiko, pada 24 november 2019. menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30.\n[1.5] pelat nomor di jepang memuat berbagai keterangan mulai dari nama wilayah hingga nomor klasifikasi. untuk nama wilayah terletak di kiri atas pelat dan biasanya berhuruf kanji atau hiragana. di sebelah nama wilayah tercantum nomor klasifikasi yang melambangkan spesifikasi kendaraan. di bagian kiri bawah terdapat satu huruf hiragana yang menandakan penggunaan atau tipe kendaraan, seperti kendaraan pribadi, kendaraan rental, kendaraan komersial, kendaraan milik anggota militer, dan sebagainya. di sebelah huruf hiragana itu tercantum nomor pelat. kesimpulan: berdasarkan pemeriksaan fakta di atas, narasi yang menyebut bahwa seorang pengendara bmw di bandung ditilang karena menggunakan pelat nomor cina merupakan narasi yang menyesatkan. pelat nomor yang digunakan oleh pengemudi bmw itu adalah pelat nomor jepang.\n[1.3] menurut trunoyudo, d ditilang petugas saat melintasi jalan otto iskandar dinata, bandung, pada 23 november 2019 sekitar pukul 15:30. menurut keterangan, penggunaan pelat nomor asing itu hanya sebagai gaya-gayaan. \"enggak ada motif lain, cuman mau gaya-gayaan saja,\" ujar trunoyudo. atas tindakannya itu, d dijerat pasal 280 undang-undang nomor 22 tahun 2009 tentang lalu lintas dan angkutan jalan. petugas pun menahan stnk milik d serta pelat nomor asing yang digunakannya. \"kami tilang, stnk ditahan termasuk pelat nomornya supaya tidak digunakan lagi,\" kata trunoyudo. sementara itu, dilansir dari situs liputan6.com, kepala satuan lalu lintas polrestabes bandung, komisaris bayu catur prabowo, menjelaskan bahwa anggotanya menilang pengemudi bmw berinisial d karena memasang pelat nomor jepang di kendaraannya. bayu juga menyebutkan bahwa d memasang pelat nomor jepang sekadar untuk seru-seruan. \"pengendara bilang buat lucu-lucuan, tapi tetap kami tilang,\" ujar bayu.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Kamis, 28 November 2019 pukul 12:52 WIB. Artikel tersebut membahas pertanyaan mengenai \"Pengendara Mobil dengan Pelat Nomor Cina yang Ditilang di Bandung?\" dan menyertakan label verifikasi \"SESAT\". Teks penjelasan di bawah label menyatakan bahwa pernyataan tersebut menggunakan fakta dan data yang benar, namun cara penyampaian atau kesimpulannya keliru serta mengarahkan ke tafsir yang salah.\nPotongan Teks Bukti 2:\n[2.1] passage: menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. dilaporkan pada 24 november 2019 pukul 13.48 wib, liputan6.com melaporkan dari jakarta bahwa satlantas polrestabes bandung menilang pengemudi mobil bmw berinisial d karena memasang plat nomor jepang di kendaraannya. kasat lantas polrestabes bandung, kompol bayu catur prabowo, menjelaskan bahwa petugas sedang mengatur lalu lintas di jalan otto iskandar dinata (otista) dan melihat mobil yang menggunakan plat nomor jepang. kejadiannya kemarin sekitar pukul 15.30 wib saat anggota sedang patroli di otista untuk antisipasi kemacetan, ditemukan kendaraan bmw yang menggunakan plat nomor yang tidak seharusnya digunakan di indonesia. menurut keterangan dari pengendara, plat nomor tersebut sengaja dipasang untuk sekadar seru-seruan. kendati demikian, pihak kepolisian tetap menilang dan meminta pengendara menyesuaikan plat nomor dengan yang asli.\n</evidence>"
+}

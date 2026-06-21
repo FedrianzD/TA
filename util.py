@@ -296,30 +296,23 @@ def get_scenario_config(scenario: int) -> dict:
     config = {
         "use_claim_cap": False,
         "retrieval_mode": "text_only",  # 'text_only', 'multimodal', or 'parallel'
-        "ev_cap_context": "off"         # 'off' or 'text_only'
+        "use_evidence_cap": False         # 'off' or 'text_only'
     }
     
     if scenario == 1:
-        # Pure text baseline
-        pass 
-    elif scenario == 2:
-        # Use claim caption and no evidence caption
+        # Use claim caption and evidence caption
         config["use_claim_cap"] = True
-        config["ev_cap_context"] = "off"
-    elif scenario == 3:
-        # Use evidence caption and no claim caption
-        config["use_claim_cap"] = False
-        config["ev_cap_context"] = "text_only"
-    elif scenario == 4:
-        # Multimodal retrieval and ev cap context text only
+        config["use_evidence_cap"] = True
+    elif scenario == 2:
+        # Multimodal retrieval
         config["use_claim_cap"] = True
         config["retrieval_mode"] = "multimodal"
-        config["ev_cap_context"] = "text_only"
-    elif scenario == 5:
-        # Paralel and ev cap context text only
+        config["use_evidence_cap"] = True
+    elif scenario == 3:
+        # Parallel retrieval
         config["use_claim_cap"] = True
         config["retrieval_mode"] = "parallel"
-        config["ev_cap_context"] = "text_only"
+        config["use_evidence_cap"] = True
     else:
         raise ValueError(f"Scenario {scenario} is not defined in the matrix.")
         

@@ -1,0 +1,114 @@
+{
+    "id": 1876,
+    "date": "2020-03-19",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Bella Sikin yang menyebarkan informasi mengenai penyebaran virus corona. Unggahan tersebut memuat pesan yang diteruskan berisi klaim provokatif bahwa virus corona sudah masuk ke TB Telaga Bestari dan Citra Raya, serta menyebutkan seorang pramugari Lion Air yang terinfeksi dan dirawat di RS Annisa. Teks utama dalam pesan tersebut berbunyi: \"Info terbaru...Corona sudah masuk ke TB telaga Bestari , pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\" serta \"Di himbau untuk tdk jln2 ke TB dan juga Citra raya\".",
+    "explanation": "Klaim tersebut telah dibantah secara resmi oleh pihak Lion Air dan RS Annisa Tangerang yang menyatakan tidak ada pramugari yang terinfeksi dan tidak ada pasien positif COVID-19 yang dirawat di rumah sakit tersebut.",
+    "retrieved_original_ids": [
+        1876,
+        1820
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1876,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1876_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "\"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1820,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1820_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 3 april 2020, syarief ramaputra mengungkapkan bahwa foto yang beredar bukanlah bentuk virus corona, melainkan ilustrasi penyebaran bakteri dan virus saat berjabat tangan. foto tersebut dapat ditemukan di situs freeart.com dalam kategori konten yang menyesatkan. narasi yang menyebutkan bahwa ini adalah bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan india adalah salah. oleh karena itu, penting untuk selalu mencuci tangan atau menggunakan hand sanitizer jika tidak sempat mencuci tangan. sebuah akun facebook bernama ayumuchan mengunggah gambar yang menunjukkan orang berjabat tangan dipenuhi kuman dan hand sanitizer. dalam narasinya, akun tersebut mengklaim bahwa foto itu merupakan bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan asal india. setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "78ead092-3ccb-4061-8351-5472f396cbf0",
+            "b39a654c-87d1-4db6-97b2-2bba99179621",
+            "9fd4fbce-ea60-47cc-8958-f0b567536dcf",
+            "2375d80f-de5c-42f5-b3b0-9dd1d50d80a0"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020.",
+            "\"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19.",
+            "berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut.",
+            "pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "original_id": 1876,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\".",
+                "picture2_path": [
+                    "1876_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\".",
+                "evidence_id": 1,
+                "original_id": 1876,
+                "picture2_path": [
+                    "1876_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 1876,
+                "picture2_path": [
+                    "1876_picture2.png"
+                ],
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\"."
+            },
+            {
+                "picture2_path": [
+                    "1876_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\".",
+                "evidence_id": 1,
+                "original_id": 1876,
+                "chunk_id": 4
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2020-03-19\n\n<claim>\nKlaim Teks: corona sudah masuk ke tb telaga bestari. pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari pengguna bernama Bella Sikin yang menyebarkan informasi mengenai penyebaran virus corona. Unggahan tersebut memuat pesan yang diteruskan berisi klaim provokatif bahwa virus corona sudah masuk ke TB Telaga Bestari dan Citra Raya, serta menyebutkan seorang pramugari Lion Air yang terinfeksi dan dirawat di RS Annisa. Teks utama dalam pesan tersebut berbunyi: \"Info terbaru...Corona sudah masuk ke TB telaga Bestari , pramugari lion air sdh terinfeksi dan saat ini di rawat di RS Annisa\" serta \"Di himbau untuk tdk jln2 ke TB dan juga Citra raya\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan Instagram yang berasal dari akun resmi \"rsannisatangerang\" milik RS An-Nisa Tangerang. Postingan tersebut berisi pernyataan resmi manajemen rumah sakit yang diterbitkan pada tanggal 14 Maret 2020, yang menyatakan bahwa \"sampai saat ini kami tidak merawat pasien positif COVID-19\" dan tidak memiliki tenaga kesehatan yang terinfeksi. Dokumen tersebut juga mencantumkan nomor telepon kontak 021 552 5564 dan logo akreditasi \"TERAKREDITASI KARS : 2017 - 2020\".\nPotongan Teks Bukti 1:\n[1.1] passage: viral kabar seorang pramugari lion air terkonfirmasi positif virus corona baru covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang. kabar tersebut beredar lewat pesan berantai di aplikasi whatsapp. berikut isinya: pramugari lion air sudah terinfeksi dan saat ini dirawat di rs annisa. dihimbau untuk tidak jalan-jalan ke tb dan juga citra raya. benarkah seorang pramugari lion air terkonfirmasi positif virus corona baru? liputan6.com menelusuri klaim tersebut dengan menghubungi pihak lion air. corporate communications strategic of lion air, danang mandala prihantoro, menyatakan tidak ada pramugari lion air yang terkonfirmasi positif covid-19. dia pun membantah kabar bahwa seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa. \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020.\n[1.2] \"tidak benar adanya informasi yang menyatakan pramugari terkena virus,\" kata danang saat berbincang dengan liputan6.com, selasa, 17 maret 2020. menurut danang, lion air sudah mengimbau seluruh pegawainya untuk tetap menjaga kesehatan, makan teratur, dan memberikan rekomendasi lainnya. tujuannya agar terhindar dari covid-19 dalam upaya menjaga kesehatan yang bertujuan untuk keselamatan dan keamanan penerbangan. manajemen rumah sakit annisa, tangerang, pun telah membantah kabar bahwa mereka sedang merawat pasien terkonfirmasi positif covid-19. informasi bantahan tersebut disampaikan melalui akun resmi instagram rs annisa tangerang. berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19.\n[1.3] berikut isinya: \"manajemen rs annisa tangerang menghimbau bahwa sampai saat ini kami tidak merawat pasien positif covid-19 dan tidak ada tenaga kesehatan kami yang diduga maupun positif covid-19. saat ini kami juga memiliki tim covid rs annisa yang merupakan tim kesiapsiagaan mencegah penularan covid-19 yang intens melakukan pemeriksaan terhadap setiap pengunjung dan berkomunikasi serta berkoordinasi dengan dinkes tangerang dan rumah sakit rujukan. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku. segala pemberitaan yang bukan berasal dari manajemen rs annisa tangerang adalah di luar tanggung jawab kami.\" kabar seorang pramugari lion air terkonfirmasi positif covid-19 dan sedang menjalani perawatan di rumah sakit annisa, tangerang, tidak benar. pihak lion air dan rs annisa tangerang telah membantah kabar tersebut.\n[1.4] pihak lion air dan rs annisa tangerang telah membantah kabar tersebut. jika ada indikasi pasien dengan gejala mengarah kepada covid-19, maka akan segera dirujuk ke rumah sakit rujukan yang telah ditentukan kementerian kesehatan ri untuk menangani pasien sesuai prosedur yang berlaku.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online di situs Liputan6.com yang diterbitkan pada 02 April 2020 pukul 15:18 WIB oleh penulis Febrianto Eko Wicakaono. Artikel tersebut berjudul \"Cek Fakta: Muncul Lagi, Hoaks Foto Penampakan Bentuk Virus COVID-19\" dan memuat gambar unggahan Facebook dari akun \"Aeriani Sa'dah\" yang berisi klaim bahwa foto tersebut diambil oleh ilmuwan India.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 3 april 2020, syarief ramaputra mengungkapkan bahwa foto yang beredar bukanlah bentuk virus corona, melainkan ilustrasi penyebaran bakteri dan virus saat berjabat tangan. foto tersebut dapat ditemukan di situs freeart.com dalam kategori konten yang menyesatkan. narasi yang menyebutkan bahwa ini adalah bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan india adalah salah. oleh karena itu, penting untuk selalu mencuci tangan atau menggunakan hand sanitizer jika tidak sempat mencuci tangan. sebuah akun facebook bernama ayumuchan mengunggah gambar yang menunjukkan orang berjabat tangan dipenuhi kuman dan hand sanitizer. dalam narasinya, akun tersebut mengklaim bahwa foto itu merupakan bentuk virus corona yang berhasil difoto dan diperbesar oleh ilmuwan asal india. setelah ditelusuri menggunakan mesin pencari, ditemukan foto serupa di situs freeart.com.\n</evidence>"
+}

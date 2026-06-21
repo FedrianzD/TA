@@ -1,0 +1,134 @@
+{
+    "id": 758,
+    "date": "2019-02-26",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi terkait isu kelangkaan gas lpg 3 kg di bangka belitung.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs BeritaSatu yang berfokus pada klaim penyangkalan kelangkaan gas elpiji tiga kilogram oleh Disperindag Bangka Belitung. Narasi visual didukung oleh foto ilustrasi tumpukan tabung gas hijau dan seorang pekerja, yang bertujuan untuk mematahkan isu kekurangan pasokan. Judul utama artikel tersebut berbunyi: \"Disperindag Bangka Belitung Bantah Kelangkaan Gas Elpiji Tiga Kilogram\".",
+    "explanation": "Klaim didukung oleh Bukti 1 dan Bukti 2 yang secara eksplisit mencatat bahwa Dinas Perindustrian dan Perdagangan (Disperindag) Bangka Belitung memberikan klarifikasi pada 26 Februari 2019 untuk membantah isu kelangkaan gas LPG 3 kg di wilayah tersebut.",
+    "retrieved_original_ids": [
+        244,
+        758
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 758,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/758_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 26 februari 2019, muhammad khairil dari dinas perindustrian dan perdagangan (disperindag) bangka belitung memberikan klarifikasi terkait isu kelangkaan gas lpg 3 kg di daerah tersebut. kepala disperindag bangka belitung, sunardi, mengatakan bahwa tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. dalam klarifikasi tersebut, sunardi menjelaskan bahwa tidak ada kendala di lapangan. tim kami yang ada di lapangan setiap hari melakukan pengawasan dan sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram, kata sunardi. mengenai kuota gas lpg 3 kg di bangka belitung, sunardi menyebutkan bahwa pihaknya hanya bertugas mengawasi distribusi gas, sedangkan untuk alokasi kuota bukan kewenangan dinasnya. \"soal kuota itu, esdm yang tahu."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "\"soal kuota itu, esdm yang tahu. kami tidak mengatur, kami hanya mengawasi dari sisi pendistribusian,\" ucapnya. sunardi juga menyatakan bahwa jika ada kelangkaan yang disebabkan oleh spekulan, pihaknya akan memberikan sanksi tegas sesuai aturan yang berlaku. \"kalaupun ada kelangkaan, mungkin karena faktor cuaca. namun, jika ada pelanggaran, kita hanya memberikan teguran kepada mereka yang nakal. untuk proses hukum, itu ranahnya penegak hukum,\" pungkasnya. senada dengan sunardi, sekretaris daerah (sekda) bangka belitung, yan megawandi, mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita juga punya tim dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 758,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/758_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: dinas perindustrian dan perdagangan (disperindag) provinsi bangka belitung membantah adanya kelangkaan gas elpiji tiga kilogram. kepala disperindag bangka belitung, sunardi, mengatakan tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. \"di lapangan tidak ada kendala. itu yang sudah kami lakukan oleh teman-teman yang ada di lapangan yang setiap hari melakukan pengawasan,\" katanya. sunardi juga menyebutkan bahwa sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram pada senin, 25 februari 2019, di bangka belitung. hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita punya tim juga dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan megawandi. diketahui, dalam satu minggu terakhir, bangka belitung baru mendapatkan tambahan pasokan sebesar 30.000 tabung gas melon, sedangkan kuota pasokan selama ini sudah sangat mencukupi kebutuhan masyarakat bangka belitung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 244,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/244_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"Bisnis Indonesia\" di bawah kategori \"Industri\". Artikel tersebut berjudul \"LAPORAN DARI WASHINGTON: Elpiji 3 Kg Tanpa Subsidi, Berapa Harganya?\" yang dipublikasikan pada tanggal 25 Juni 2018 pukul 21:52 WIB oleh Hery Trianto.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 26 juni 2018. muhammad khairil. isu mengenai pencabutan subsidi gas elpiji 3 kilogram (kg) pada bulan juli mendatang tidak benar. fakta sebenarnya adalah pt pertamina meluncurkan produk baru, yakni gas elpiji 3 kg nonsubsidi pada awal juli. dilansir dari bisnis.com, kompas.com, medcom.com, dan metrotvnews.com, plt direktur utama pertamina, nicke widyawati, menjelaskan bahwa penjualan gas elpiji 3 kg nonsubsidi merupakan keputusan bisnis pertamina untuk memenuhi kebutuhan pasar. \"ini merupakan keputusan bisnis pertamina karena permintaan pasar ada, tidak terkait lpg subsidi,\" ujar nicke. perihal isu tersebut, menteri energi dan sumber daya alam (esdm) ignasius jonan angkat bicara. dilansir dari bisnis.com, menteri jonan menegaskan tidak ada rencana pemerintah mencabut subsidi lpg 3 kg. \"ini kategori disinformasi,\" tegasnya."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "0ddcc477-3b36-4131-84bb-8a524a67d8f8",
+            "26b4c2b1-42a7-4279-81af-9e32210c1699",
+            "f42db336-554a-4542-8aa6-1081e9ea6973",
+            "0767bb83-62a8-4c66-87dc-d5b2d55a60b9",
+            "ef360243-c872-40cb-919e-c6bf43ecb01c"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: kepala disperindag bangka belitung, sunardi, menjelaskan bahwa dalam beberapa pekan terakhir, pihaknya belum menerima laporan mengenai kelangkaan gas melon di masyarakat. pihaknya juga rutin menurunkan tim pengawas untuk memantau beberapa komoditas strategis, termasuk gas melon.",
+            "passage: dinas perindustrian dan perdagangan (disperindag) provinsi bangka belitung membantah adanya kelangkaan gas elpiji tiga kilogram. kepala disperindag bangka belitung, sunardi, mengatakan tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. \"di lapangan tidak ada kendala. itu yang sudah kami lakukan oleh teman-teman yang ada di lapangan yang setiap hari melakukan pengawasan,\" katanya. sunardi juga menyebutkan bahwa sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram pada senin, 25 februari 2019, di bangka belitung. hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung.",
+            "hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita punya tim juga dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan megawandi. diketahui, dalam satu minggu terakhir, bangka belitung baru mendapatkan tambahan pasokan sebesar 30.000 tabung gas melon, sedangkan kuota pasokan selama ini sudah sangat mencukupi kebutuhan masyarakat bangka belitung.",
+            "passage: pada 26 februari 2019, muhammad khairil dari dinas perindustrian dan perdagangan (disperindag) bangka belitung memberikan klarifikasi terkait isu kelangkaan gas lpg 3 kg di daerah tersebut. kepala disperindag bangka belitung, sunardi, mengatakan bahwa tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. dalam klarifikasi tersebut, sunardi menjelaskan bahwa tidak ada kendala di lapangan. tim kami yang ada di lapangan setiap hari melakukan pengawasan dan sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram, kata sunardi. mengenai kuota gas lpg 3 kg di bangka belitung, sunardi menyebutkan bahwa pihaknya hanya bertugas mengawasi distribusi gas, sedangkan untuk alokasi kuota bukan kewenangan dinasnya. \"soal kuota itu, esdm yang tahu.",
+            "\"soal kuota itu, esdm yang tahu. kami tidak mengatur, kami hanya mengawasi dari sisi pendistribusian,\" ucapnya. sunardi juga menyatakan bahwa jika ada kelangkaan yang disebabkan oleh spekulan, pihaknya akan memberikan sanksi tegas sesuai aturan yang berlaku. \"kalaupun ada kelangkaan, mungkin karena faktor cuaca. namun, jika ada pelanggaran, kita hanya memberikan teguran kepada mereka yang nakal. untuk proses hukum, itu ranahnya penegak hukum,\" pungkasnya. senada dengan sunardi, sekretaris daerah (sekda) bangka belitung, yan megawandi, mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita juga punya tim dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+                "picture2_path": [
+                    "758_picture2.jpg"
+                ],
+                "original_id": 758,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 758,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+                "picture2_path": [
+                    "758_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 758,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+                "picture2_path": [
+                    "758_picture2.jpg"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+                "original_id": 758,
+                "picture2_path": [
+                    "758_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "758_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.",
+                "evidence_id": 3,
+                "original_id": 758,
+                "chunk_id": 2
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-26\n\n<claim>\nKlaim Teks: klarifikasi terkait isu kelangkaan gas lpg 3 kg di bangka belitung.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs BeritaSatu yang berfokus pada klaim penyangkalan kelangkaan gas elpiji tiga kilogram oleh Disperindag Bangka Belitung. Narasi visual didukung oleh foto ilustrasi tumpukan tabung gas hijau dan seorang pekerja, yang bertujuan untuk mematahkan isu kekurangan pasokan. Judul utama artikel tersebut berbunyi: \"Disperindag Bangka Belitung Bantah Kelangkaan Gas Elpiji Tiga Kilogram\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 26 februari 2019, muhammad khairil dari dinas perindustrian dan perdagangan (disperindag) bangka belitung memberikan klarifikasi terkait isu kelangkaan gas lpg 3 kg di daerah tersebut. kepala disperindag bangka belitung, sunardi, mengatakan bahwa tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. dalam klarifikasi tersebut, sunardi menjelaskan bahwa tidak ada kendala di lapangan. tim kami yang ada di lapangan setiap hari melakukan pengawasan dan sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram, kata sunardi. mengenai kuota gas lpg 3 kg di bangka belitung, sunardi menyebutkan bahwa pihaknya hanya bertugas mengawasi distribusi gas, sedangkan untuk alokasi kuota bukan kewenangan dinasnya. \"soal kuota itu, esdm yang tahu.\n[1.2] \"soal kuota itu, esdm yang tahu. kami tidak mengatur, kami hanya mengawasi dari sisi pendistribusian,\" ucapnya. sunardi juga menyatakan bahwa jika ada kelangkaan yang disebabkan oleh spekulan, pihaknya akan memberikan sanksi tegas sesuai aturan yang berlaku. \"kalaupun ada kelangkaan, mungkin karena faktor cuaca. namun, jika ada pelanggaran, kita hanya memberikan teguran kepada mereka yang nakal. untuk proses hukum, itu ranahnya penegak hukum,\" pungkasnya. senada dengan sunardi, sekretaris daerah (sekda) bangka belitung, yan megawandi, mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita juga punya tim dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BANGKAPOS.com\" pada Senin, 25 Februari 2019 pukul 18:19. Artikel tersebut berjudul \"Kadisperindag Babel Klaim Tak Ada Kelangkaan Gas LPG 3 Kg\" dan menampilkan foto Sunardi, yang diidentifikasi sebagai Kepala Dinas Perindustrian dan Perdagangan Provinsi Kepulauan Bangka Belitung.\nPotongan Teks Bukti 2:\n[2.1] passage: dinas perindustrian dan perdagangan (disperindag) provinsi bangka belitung membantah adanya kelangkaan gas elpiji tiga kilogram. kepala disperindag bangka belitung, sunardi, mengatakan tidak ada laporan dari masyarakat mengenai kelangkaan gas. pihaknya juga memiliki tim pengawas yang terus-menerus melakukan pemantauan terhadap beberapa komoditas strategis yang dibutuhkan masyarakat, termasuk gas elpiji. \"di lapangan tidak ada kendala. itu yang sudah kami lakukan oleh teman-teman yang ada di lapangan yang setiap hari melakukan pengawasan,\" katanya. sunardi juga menyebutkan bahwa sudah ada penambahan kurang lebih 30.000 tabung gas elpiji tiga kilogram pada senin, 25 februari 2019, di bangka belitung. hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung.\n[2.2] hal serupa juga disampaikan oleh sekretaris daerah (sekda) bangka belitung, yan megawandi, yang mengaku belum mendengar soal kelangkaan gas elpiji yang terjadi di bangka belitung. namun, pemerintah provinsi bangka belitung tetap akan menurunkan tim untuk melakukan pemantauan ke lapangan. \"selain pertamina, kita punya tim juga dan belum tahu mekanisme seperti apa yang kemarin menyebabkan ada informasi kelangkaan gas elpiji tiga kilogram tersebut,\" kata yan megawandi. diketahui, dalam satu minggu terakhir, bangka belitung baru mendapatkan tambahan pasokan sebesar 30.000 tabung gas melon, sedangkan kuota pasokan selama ini sudah sangat mencukupi kebutuhan masyarakat bangka belitung.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"Bisnis Indonesia\" di bawah kategori \"Industri\". Artikel tersebut berjudul \"LAPORAN DARI WASHINGTON: Elpiji 3 Kg Tanpa Subsidi, Berapa Harganya?\" yang dipublikasikan pada tanggal 25 Juni 2018 pukul 21:52 WIB oleh Hery Trianto.\nPotongan Teks Bukti 3:\n[3.1] passage: 26 juni 2018. muhammad khairil. isu mengenai pencabutan subsidi gas elpiji 3 kilogram (kg) pada bulan juli mendatang tidak benar. fakta sebenarnya adalah pt pertamina meluncurkan produk baru, yakni gas elpiji 3 kg nonsubsidi pada awal juli. dilansir dari bisnis.com, kompas.com, medcom.com, dan metrotvnews.com, plt direktur utama pertamina, nicke widyawati, menjelaskan bahwa penjualan gas elpiji 3 kg nonsubsidi merupakan keputusan bisnis pertamina untuk memenuhi kebutuhan pasar. \"ini merupakan keputusan bisnis pertamina karena permintaan pasar ada, tidak terkait lpg subsidi,\" ujar nicke. perihal isu tersebut, menteri energi dan sumber daya alam (esdm) ignasius jonan angkat bicara. dilansir dari bisnis.com, menteri jonan menegaskan tidak ada rencana pemerintah mencabut subsidi lpg 3 kg. \"ini kategori disinformasi,\" tegasnya.\n</evidence>"
+}

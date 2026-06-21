@@ -1,0 +1,144 @@
+{
+    "id": 135,
+    "date": "2018-08-13",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: banser garis lurus dukung prabowo\n\nKonten Klaim: banser garis lurus mendukung prabowo dengan jumlah dukungan mencapai 7 juta.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang mengklaim bahwa Partai Kebangkitan Bangsa (PKB) secara resmi mendukung pasangan Prabowo Sandi, didukung oleh foto yang menampilkan logo PKB dan gambar para tokoh. Narasi provokatif disajikan melalui teks \"sebut saja banser garis lurus dukung pa prabowo share tembus 7 jt\" yang menekankan dukungan massal dan viralitas klaim tersebut. Teks utama dalam gambar adalah \"RESMI DUKUNG PRABOWO SANDI\", yang menjadi inti dari klaim politik yang disajikan.\n",
+    "explanation": "Bukti yang disediakan tidak memuat informasi mengenai klaim bahwa Banser Garis Lurus mendukung Prabowo dengan jumlah 7 juta, karena bukti-bukti tersebut hanya membahas foto manipulasi di Papua, dukungan Presiden Chechnya yang palsu, spanduk provokasi NII, dan pernyataan PBB yang membantah keterlibatan mereka, sehingga tidak ada data yang relevan untuk memverifikasi klaim spesifik tersebut.",
+    "retrieved_original_ids": [
+        96,
+        321,
+        101,
+        715,
+        532
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/532_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 21 agustus 2019, muhammad khairil. foto yang diposting merupakan hasil suntingan dari media wartaplus.com yang berkantor pusat di papua. foto aslinya diambil oleh bagian redaksi wartaplus.com bernama albert yang bertugas di manokwari. media wartaplus.com merupakan media yang sudah terdaftar di dewan pers dalam kategori konten yang dimanipulasi. sumber media sosial facebook archive. narasi pada postingan menyatakan, \"alhamdulillah, menjawab semua tuntutan, akhirnya banser telah tiba di papua.\" pesan moral dari gambar ini adalah siap mati dalam keadaan kenyang. narasi dalam gambar tersebut mengungkapkan bahwa banser sudah tiba di tanah papua dan ini membuktikan bahwa banser memang paling nkri. penjelasan beredar foto dalam sebuah postingan yang dikatakan sebagai foto banser (barisan ansor serbaguna nahdlatul ulama) sudah tiba di papua. foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 715,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/715_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 96,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/96_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan dari seorang tokoh yang mengutuk pemasangan spanduk yang bertuliskan \"Negara Islam Indonesia\" dan \"Mendukung #2019GantiPresiden\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 101,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/101_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan dari seorang tokoh yang mengutuk pemasangan spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"Mendukung #2019GantiPresiden\". Foto dalam artikel menunjukkan seorang pria berpeci putih dan spanduk ungu yang dipasang di pinggir jalan di Kota Serang.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 321,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/321_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada tanggal 28 April 2018 pukul 17:43 WIB. Artikel tersebut berjudul \"PBB Membantah Terlibat Peresmian Sekretariat Bersama Gerindra-PKS\" dan ditulis oleh Caesar Akbar. Di bagian kanan halaman, terdapat iklan visual dengan teks \"ATAP TANPA SAMBUNGAN\" dan \"www.utomodeck.com\".",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "di akhir kalimat tertera kata-kata \"hormat kami, gerindra, pks, pbb\" disertai lambang partai masing-masing. menurut sukmo, pbb tengah mempersiapkan diri menghadapi pemilu legislatif dan mengkaji kemungkinan melakukan judicial review ke mahkamah konstitusi terkait undang-undang pemilihan presiden 2019. \"kami akan mengkaji posisi pencapresan di mukernas dan mdp pada tanggal 5 mei, apakah akan memposisikan sebagai oposisi atau mendukung calon,\" ujarnya. sekretariat bersama itu baru atas nama gerindra dan pks. anggota tim pemenangan partai gerindra, muhammad taufik, mengatakan bahwa sekretariat tersebut bertujuan untuk merumuskan langkah pemenangan bersama koalisi partai pendukung prabowo subianto sebagai calon presiden. \"tugas sekretariat bersama ini merumuskan langkah bersama untuk komunikasi politik dengan partai-partai lain. di dalamnya ada diskusi-diskusi sampai nanti pembicaraan cawapres,\" ujar taufik."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "f31db317-9f5e-41b9-af0b-865cc41c8096",
+            "e6a426ab-b88e-4dc8-9a12-f3f3e603b77d",
+            "fa9fac51-cb0c-42c0-a353-e4225e520d35",
+            "a3de8987-db0d-4394-b18e-de42b32803e9"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: barisan ansor serbaguna nahdlatul ulama (banser) jawa timur memberikan gelar anggota kehormatan kepada calon presiden nomor urut satu, prabowo subianto. ketua umum gp ansor, nusron wahid, menegaskan bahwa gelar tersebut adalah gelar kehormatan palsu. \"aneh kalau ada calon presiden mau menerima anggota kehormatan dari sekelompok orang liar,\" kata nusron kepada wartawan pada senin, 24 juni 2014. nusron menegaskan bahwa hak untuk memberikan anggota kehormatan sepenuhnya menjadi wewenang pimpinan pusat, sebagaimana diatur dalam peraturan dasar dan peraturan organisasi gp ansor. kedua pimpinan pusat tidak pernah memberikan anggota kehormatan kepada prabowo; tidak ada usulan apa pun kepada pimpinan pusat, kata nusron. nusron, yang mendukung jokowi, menegaskan bahwa langkah banser jatim itu sebagai tindakan subordinasi dan akan ditindak secara organisasi.",
+            "nusron, yang mendukung jokowi, menegaskan bahwa langkah banser jatim itu sebagai tindakan subordinasi dan akan ditindak secara organisasi. sikap organisasi tetap netral, dan saya sebagai ketua umum tetap menjaga ukhuwah nahdliyyah dengan memberikan solidaritas dan pembelaan terhadap pak jusuf kalla, pungkasnya.",
+            "passage: calon presiden nomor urut 1, prabowo subianto, dikukuhkan sebagai warga kehormatan banser (bantuan serbaguna) nahdlatul ulama (nu) pada selasa, 24 juni. pengukuhan dilakukan oleh ketua satkornas banser jatim, abdul muchid, dalam acara apel di mojokerto, jawa timur. namun, pemberian gelar ini tidak diakui oleh pimpinan organisasi induk banser, gp ansor. ketua umum gp ansor, nusron wahid, menegaskan bahwa tindakan anak buahnya itu melanggar ketentuan organisasi. berdasarkan aturan ansor, hak untuk memberikan gelar kehormatan kepada anggota ada di pimpinan pusat, dan sampai sekarang saya belum pernah memberikan gelar kehormatan kepada siapapun, termasuk pak prabowo subianto, kata nusron kepada wartawan di jakarta tadi malam. nusron menjelaskan bahwa status warga kehormatan diberikan kepada seseorang yang memiliki jasa besar kepada banser atau ansor. selain itu, orang tersebut harus menjadi panutan bagi warga nu alias kaum nahdliyin.",
+            "selain itu, orang tersebut harus menjadi panutan bagi warga nu alias kaum nahdliyin. ia juga mempertanyakan kewenangan abdul muchid dalam mengerahkan banser untuk apel. menurut ketentuan organisasi, kewenangan tersebut berada di tangan panglima. mengerahkan pasukan untuk apel harus dengan perintah panglima, yaitu saya. jika ada kegiatan yang atas nama ansor, itu adalah subordinasi kami, dan kami akan cek. jika ada pelanggaran, kami akan memberikan sanksi sesuai aturan, tegasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 135,
+                "picture2_path": [
+                    "135_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Selasa, 24 Juni 2014, pukul 12:20 WIB. Artikel tersebut berjudul \"Ketum GP Ansor: Gelar Anggota Kehormatan Banser untuk Prabowo Palsu!\" dan memuat foto yang menampilkan dua pria berpakaian seragam militer sedang berjabat tangan di depan kerumunan. Teks dalam gambar menyebutkan bahwa Barisan Ansor Serbaguna Nahdlatul Ulama (Banser) Jawa Timur memberikan gelar anggota kehormatan untuk capres nomor urut satu, Prabowo Subianto, namun Ketua GP Ansor, Nurson Wahid, menegaskan bahwa gelar tersebut adalah palsu.",
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "135_picture2.png"
+                ],
+                "original_id": 135,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Selasa, 24 Juni 2014, pukul 12:20 WIB. Artikel tersebut berjudul \"Ketum GP Ansor: Gelar Anggota Kehormatan Banser untuk Prabowo Palsu!\" dan memuat foto yang menampilkan dua pria berpakaian seragam militer sedang berjabat tangan di depan kerumunan. Teks dalam gambar menyebutkan bahwa Barisan Ansor Serbaguna Nahdlatul Ulama (Banser) Jawa Timur memberikan gelar anggota kehormatan untuk capres nomor urut satu, Prabowo Subianto, namun Ketua GP Ansor, Nurson Wahid, menegaskan bahwa gelar tersebut adalah palsu.",
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Selasa, 24 Juni 2014, pukul 12:20 WIB. Artikel tersebut berjudul \"Ketum GP Ansor: Gelar Anggota Kehormatan Banser untuk Prabowo Palsu!\" dan memuat foto yang menampilkan dua pria berpakaian seragam militer sedang berjabat tangan di depan kerumunan. Teks dalam gambar menyebutkan bahwa Barisan Ansor Serbaguna Nahdlatul Ulama (Banser) Jawa Timur memberikan gelar anggota kehormatan untuk capres nomor urut satu, Prabowo Subianto, namun Ketua GP Ansor, Nurson Wahid, menegaskan bahwa gelar tersebut adalah palsu.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "135_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 135
+            },
+            {
+                "picture2_path": [
+                    "135_picture2.png"
+                ],
+                "chunk_id": 2,
+                "original_id": 135,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Selasa, 24 Juni 2014, pukul 12:20 WIB. Artikel tersebut berjudul \"Ketum GP Ansor: Gelar Anggota Kehormatan Banser untuk Prabowo Palsu!\" dan memuat foto yang menampilkan dua pria berpakaian seragam militer sedang berjabat tangan di depan kerumunan. Teks dalam gambar menyebutkan bahwa Barisan Ansor Serbaguna Nahdlatul Ulama (Banser) Jawa Timur memberikan gelar anggota kehormatan untuk capres nomor urut satu, Prabowo Subianto, namun Ketua GP Ansor, Nurson Wahid, menegaskan bahwa gelar tersebut adalah palsu."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-13\n\n\n<claim>\nKlaim Teks: banser garis lurus dukung prabowo\n\nKonten Klaim: banser garis lurus mendukung prabowo dengan jumlah dukungan mencapai 7 juta.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan unggahan Facebook yang mengklaim bahwa Partai Kebangkitan Bangsa (PKB) secara resmi mendukung pasangan Prabowo Sandi, didukung oleh foto yang menampilkan logo PKB dan gambar para tokoh. Narasi provokatif disajikan melalui teks \"sebut saja banser garis lurus dukung pa prabowo share tembus 7 jt\" yang menekankan dukungan massal dan viralitas klaim tersebut. Teks utama dalam gambar adalah \"RESMI DUKUNG PRABOWO SANDI\", yang menjadi inti dari klaim politik yang disajikan.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dipublikasikan oleh wartaplus.com, yang menampilkan perbandingan antara foto asli dan foto hasil suntingan. Artikel tersebut membahas aksi massa di Manokwari yang melibatkan ribuan orang dan menyebutkan tanggal 17 Agustus 2019 sebagai waktu kejadian. Teks dalam gambar mencakup judul \"Foto Hasil Suntingan\" dan kutipan dari postingan Facebook oleh \"Ackhmad Al Khatiri\" yang menyebutkan \"Banser sudah tiba di tanah papua\".\nPotongan Teks Bukti 1:\n[1.1] passage: 21 agustus 2019, muhammad khairil. foto yang diposting merupakan hasil suntingan dari media wartaplus.com yang berkantor pusat di papua. foto aslinya diambil oleh bagian redaksi wartaplus.com bernama albert yang bertugas di manokwari. media wartaplus.com merupakan media yang sudah terdaftar di dewan pers dalam kategori konten yang dimanipulasi. sumber media sosial facebook archive. narasi pada postingan menyatakan, \"alhamdulillah, menjawab semua tuntutan, akhirnya banser telah tiba di papua.\" pesan moral dari gambar ini adalah siap mati dalam keadaan kenyang. narasi dalam gambar tersebut mengungkapkan bahwa banser sudah tiba di tanah papua dan ini membuktikan bahwa banser memang paling nkri. penjelasan beredar foto dalam sebuah postingan yang dikatakan sebagai foto banser (barisan ansor serbaguna nahdlatul ulama) sudah tiba di papua. foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan dari seorang tokoh yang mengutuk pemasangan spanduk yang bertuliskan \"Negara Islam Indonesia\" dan \"Mendukung #2019GantiPresiden\".\nPotongan Teks Bukti 3:\n[3.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dengan tulisan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa, dan ia meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"FAKTA BANTEN\" pada tanggal 9 Agustus 2018. Artikel tersebut berjudul \"Pembina #2019GantiPresiden Mengutuk Keras Adanya Spanduk Provokasi Di Kota Serang\" dan memuat kutipan dari seorang tokoh yang mengutuk pemasangan spanduk yang bertuliskan \"NEGARA ISLAM INDONESIA\" dan \"Mendukung #2019GantiPresiden\". Foto dalam artikel menunjukkan seorang pria berpeci putih dan spanduk ungu yang dipasang di pinggir jalan di Kota Serang.\nPotongan Teks Bukti 4:\n[4.1] passage: dapatkan notifikasi langsung ke perangkat anda. aktifkan serangan beredarnya spanduk yang terpasang di sejumlah titik di kota serang yang mengatasnamakan nii (negara islam indonesia) dan bertuliskan \"negara islam indonesia mendukung 2019 ganti presiden\" mendapat reaksi keras dari panitia deklarasi 2019 ganti presiden. dewan pembina deklarasi 2019 ganti presiden, kh enting abdul karim, menegaskan bahwa pihaknya mengutuk keras pelaku penyebaran spanduk yang dinilai sebagai sebuah provokasi. \"kami sangat mengutuk keras siapapun yang membuat spanduk itu. kami yakin spanduk tersebut dibuat oleh orang yang tidak bertanggung jawab,\" ucapnya kepada faktabantencoid pada kamis, 9 agustus 2018. deklarasi dukungan capres prabowo oleh pbb digelar di tangsel. jokowi akan hadir, dan sandiaga uno berkomitmen untuk menjadi oposisi tetapi tetap bersahabat. menurutnya, demokrasi merupakan hak anak bangsa dan meminta kepada siapapun untuk tidak saling memprovokasi satu sama lain.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform TEMPO.CO pada tanggal 28 April 2018 pukul 17:43 WIB. Artikel tersebut berjudul \"PBB Membantah Terlibat Peresmian Sekretariat Bersama Gerindra-PKS\" dan ditulis oleh Caesar Akbar. Di bagian kanan halaman, terdapat iklan visual dengan teks \"ATAP TANPA SAMBUNGAN\" dan \"www.utomodeck.com\".\nPotongan Teks Bukti 5:\n[5.2] di akhir kalimat tertera kata-kata \"hormat kami, gerindra, pks, pbb\" disertai lambang partai masing-masing. menurut sukmo, pbb tengah mempersiapkan diri menghadapi pemilu legislatif dan mengkaji kemungkinan melakukan judicial review ke mahkamah konstitusi terkait undang-undang pemilihan presiden 2019. \"kami akan mengkaji posisi pencapresan di mukernas dan mdp pada tanggal 5 mei, apakah akan memposisikan sebagai oposisi atau mendukung calon,\" ujarnya. sekretariat bersama itu baru atas nama gerindra dan pks. anggota tim pemenangan partai gerindra, muhammad taufik, mengatakan bahwa sekretariat tersebut bertujuan untuk merumuskan langkah pemenangan bersama koalisi partai pendukung prabowo subianto sebagai calon presiden. \"tugas sekretariat bersama ini merumuskan langkah bersama untuk komunikasi politik dengan partai-partai lain. di dalamnya ada diskusi-diskusi sampai nanti pembicaraan cawapres,\" ujar taufik.\n</evidence>\n\n"
+}

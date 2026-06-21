@@ -1,0 +1,231 @@
+{
+    "id": 61,
+    "date": "2018-09-12",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: meme jokowi sudah sah bukan presiden indonesia dan harus turun sekarang juga.\n\nKonten Klaim: siowie mulyono dan herbertus bukan lagi presiden; mereka harus mengundurkan diri.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi klaim politik mengenai status kepresidenan Indonesia. Bagian atas gambar menggunakan latar belakang merah dengan teks putih yang provokatif, menyatakan bahwa \"JOKOWI SUDAH SAH BUKAN PRESIDEN INDONESIA DAN HARUS TURUN SEKARANG JUGA!\". Di bawah klaim tersebut, terdapat cuplikan teks hukum dari UU RI No.42 Tahun 2008 yang dikutip untuk mendukung argumen bahwa pejabat negara harus mengundurkan diri.\n",
+    "explanation": "Klaim bahwa Jokowi 'sah bukan presiden' dan 'harus turun' telah dibantah secara hukum oleh Yusril Ihza Mahendra yang menjelaskan bahwa UU No. 42 Tahun 2008 yang menjadi dasar klaim tersebut telah dicabut dan tidak berlaku lagi sejak 16 Agustus 2017, sehingga kewajiban mundur tidak berlaku bagi presiden petahana.",
+    "retrieved_original_ids": [
+        61,
+        1870
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 61,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/61_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden petahana di negara kita, ujar yusril dalam keterangan tertulisnya pada minggu, 9 september 2018. yusril mengatakan hal tersebut sebagai respons atas ramainya meme di media sosial yang beredar mengenai uu nomor 42 tahun 2008 tentang pemilihan presiden dan wakil presiden, khususnya pada pasal 6 yang mengatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" yusril menjelaskan bahwa dalam pasal itu memang diatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, namun ketentuan itu sudah tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. di media sosial kini beredar salinan pasal 6 uu nomor 42 tahun 2008 itu disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang diberlakukan sejak tanggal 16 agustus 2017, tutur ketua umum partai bulan bintang (pbb) itu. menurut yusril, tidak adanya ketentuan bagi presiden dan wakil presiden petahana untuk berhenti atau cuti itu sudah benar dalam perspektif hukum tata negara. sebab, jika aturan tersebut ada, akan menimbulkan kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan indonesia. yusril memberikan contoh, jika presiden petahana berhenti selama satu tahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1870,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1870_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Sekretariat Negara Republik Indonesia pada situs setneg.go.id. Artikel berjudul \"Beri Dukungan dan Hormati Hak Pribadi Pasien Korona\" yang dipublikasikan pada Selasa, 03 Maret 2020. Konten artikel memuat pernyataan Presiden Joko Widodo yang mengajak masyarakat untuk mendoakan dua warga negara Indonesia yang dinyatakan positif terjangkit virus korona dan mengingatkan seluruh pihak mengenai hak privasi pasien tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: pada 20 maret 2020, dedy helsyanto mengklaim bahwa foto yang diunggah oleh akun facebook lukman nur hakim adalah foto presiden jokowi saat memberikan keterangan pers pada selasa, 3 maret 2020. dalam keterangan pers tersebut, presiden jokowi meminta agar semua pihak menjaga identitas pribadi dari dua warga indonesia yang terjangkit virus corona atau covid-19. tidak ada pernyataan dari presiden jokowi seperti yang diklaim oleh akun facebook tersebut, sehingga dapat dikategorikan sebagai konten palsu. sumber media sosial facebook menunjukkan bahwa narasi yang diunggah oleh akun facebook lukman nur hakim menyatakan bahwa corona mudah diatasi jika saya jadi presiden china. dalam foto tersebut, presiden republik indonesia joko widodo atau jokowi mengenakan kemeja putih dengan posisi jari telunjuk tangan kanan yang mengacung."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 61,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/61_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "namun, lanjutnya, ketentuan itu tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. kini beredar di media sosial salinan pasal 6 uu nomor 42 tahun 2008 yang disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, menurut yusril, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu pemilu yang diberlakukan sejak tanggal 16 agustus 2017. tidak adanya ketentuan presiden dan wakil presiden petahana untuk berhenti atau cuti adalah aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini. jelasnya, dia memberi contoh jika presiden petahana berhenti setahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 61,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/61_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "namun, ia mengatakan bahwa ketentuan itu tidak berlaku bagi presiden yang mencalonkan kembali. di media sosial beredar salinan pasal 6 uu nomor 42 tahun 2008 dengan disertai pernyataan bahwa jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga. padahal, menurut mantan sekretaris negara era gus dur, uu nomor 42 tahun 2008 itu sudah dicabut, artinya aturan tersebut dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang berlaku sejak 16 agustus 2017. oleh karena itu, yusril menegaskan bahwa tidak adanya ketentuan bagi presiden dan wakil presiden pejawat untuk berhenti atau cuti merupakan aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "c5a6b57a-a812-44d8-a329-824c2d5f0c6d",
+            "d7f31b13-d2f7-459b-a2dd-861138172875",
+            "b6e6616d-e286-463b-9a5b-8b4330f2854c",
+            "e8f4c34b-3aa1-4d70-8889-37ca6de2df18",
+            "04e7e64d-3f26-466b-96df-5d7dcf7bb1c9",
+            "011e9668-868e-4ceb-9f43-90499b6989bb",
+            "ddca189e-a165-423b-b18b-49b442e66146",
+            "d099581a-1e12-4fda-8fd3-d1edd56e23e1",
+            "67cf3655-9c54-45a1-aa94-fdb4517a8be3",
+            "e75dca81-a07d-4bb4-9045-90691ca2446b",
+            "db35737d-677b-45e5-ab5c-42903fdd13c7",
+            "960937ab-0f9c-4477-8cd2-da77e2b7f43b",
+            "6f448381-3a48-47fd-b454-40066b132108"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: guru besar hukum tata negara, yusril ihza mahendra, menilai bahwa presiden joko widodo yang mencalonkan kembali tidak memiliki kewajiban untuk cuti atau mengundurkan diri. menurutnya, pengaturan tentang keharusan mundur atau cuti itu tidak ada dalam uu nomor 7 tahun 2017 tentang pemilu, khususnya dalam bab yang mengatur pencalonan presiden dan wakil presiden. hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden pejawat di negara kita, kata yusril dalam keterangan tertulisnya pada sabtu, 8 september. ia menjelaskan bahwa pasal 6 uu nomor 42 tahun 2008 tentang pemilihan presiden dan wakil presiden memang mengatur pengunduran diri pejabat negara yang mencalonkan diri sebagai calon presiden. namun, ia mengatakan bahwa ketentuan itu tidak berlaku bagi presiden yang mencalonkan kembali.",
+            "namun, ia mengatakan bahwa ketentuan itu tidak berlaku bagi presiden yang mencalonkan kembali. di media sosial beredar salinan pasal 6 uu nomor 42 tahun 2008 dengan disertai pernyataan bahwa jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga. padahal, menurut mantan sekretaris negara era gus dur, uu nomor 42 tahun 2008 itu sudah dicabut, artinya aturan tersebut dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang berlaku sejak 16 agustus 2017. oleh karena itu, yusril menegaskan bahwa tidak adanya ketentuan bagi presiden dan wakil presiden pejawat untuk berhenti atau cuti merupakan aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini.",
+            "sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini. ia mencontohkan, jika capres pejawat berhenti sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya. untuk itu, perlu sidang istimewa mpr untuk melantik wapres menjadi presiden. bagaimana jika wapres juga menjadi pejawat bersama dengan presiden atau wapres maju sebagai capres? maka keduanya harus berhenti secara bersamaan, kata yusril. jika ini terjadi, maka menhan, mendagri, dan menlu sebagai triumvirat akan membentuk presidium pemerintahan sementara. dalam waktu 30 hari, triumvirat wajib mempersiapkan sidang mpr untuk memilih presiden dan wakil presiden yang baru. jika hal seperti ini terjadi setiap lima tahun, maka bukan mustahil akan terjadi kerawanan politik di negara kita ini, kata dia. kerawanan itu bisa mengancam keutuhan bangsa dan negara.",
+            "jika hal seperti ini terjadi setiap lima tahun, maka bukan mustahil akan terjadi kerawanan politik di negara kita ini, kata dia. kerawanan itu bisa mengancam keutuhan bangsa dan negara. negara tidak boleh vakum kepemimpinan karena bisa menimbulkan keadaan kritis yang sulit diatasi. ia menyebutkan, seumpama jabatan presiden vakum, terjadi keadaan darurat atau keadaan bahaya, siapa yang berwenang menyatakan negara dalam keadaan bahaya? hanya presiden yang bisa melakukan itu, sedangkan wakil presiden, apalagi triumvirat, tidak punya kewenangan melakukannya, kata yusril. oleh karena itu, yusril berpendapat bahwa presiden yang juga menjadi pejawat, baik jokowi atau siapapun, demi kepentingan bangsa dan negara, tidak perlu berhenti atau cuti. ia menambahkan bahwa mengutip sepotong uu nomor 42 tahun 2008 yang sudah tidak berlaku lagi sebagai informasi menyesatkan sangat berbahaya, khususnya dalam menyongsong pemilu serentak tahun 2019 yang akan datang.",
+            "passage: pakar hukum tata negara, yusril ihza mahendra, mengatakan tidak ada kewajiban bagi presiden yang kembali maju pada pilpres untuk cuti atau mengundurkan diri dari jabatannya. undang-undang, katanya, tidak mengatur keharusan bagi presiden petahana untuk cuti atau mundur. bagi presiden yang menjadi petahana, tidak ada kewajiban untuk cuti atau mengundurkan diri. pengaturan tentang keharusan mundur atau cuti itu tidak ada di dalam uu nomor 7 tahun 2017 tentang pemilu, khususnya dalam bab yang mengatur pencalonan presiden dan wakil presiden. hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden petahana di negara kita, ujar yusril dalam keterangan tertulisnya pada minggu, 9 september 2018.",
+            "hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden petahana di negara kita, ujar yusril dalam keterangan tertulisnya pada minggu, 9 september 2018. yusril mengatakan hal tersebut sebagai respons atas ramainya meme di media sosial yang beredar mengenai uu nomor 42 tahun 2008 tentang pemilihan presiden dan wakil presiden, khususnya pada pasal 6 yang mengatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" yusril menjelaskan bahwa dalam pasal itu memang diatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, namun ketentuan itu sudah tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017.",
+            "hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. di media sosial kini beredar salinan pasal 6 uu nomor 42 tahun 2008 itu disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang diberlakukan sejak tanggal 16 agustus 2017, tutur ketua umum partai bulan bintang (pbb) itu. menurut yusril, tidak adanya ketentuan bagi presiden dan wakil presiden petahana untuk berhenti atau cuti itu sudah benar dalam perspektif hukum tata negara. sebab, jika aturan tersebut ada, akan menimbulkan kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan indonesia. yusril memberikan contoh, jika presiden petahana berhenti selama satu tahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya.",
+            "yusril memberikan contoh, jika presiden petahana berhenti selama satu tahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya. hal itu, kata yusril, memerlukan sidang istimewa mpr untuk melantik wakil presiden menjadi presiden. bagaimana jika wakil presiden sama-sama menjadi petahana bersama dengan presiden atau wakil presiden maju sebagai calon presiden? maka keduanya harus berhenti secara bersamaan. jika ini terjadi, maka menhan, mendagri, dan menlu sebagai triumvirat akan membentuk presidium pemerintahan sementara. dalam waktu 30 hari, triumvirat wajib mempersiapkan sidang mpr untuk memilih presiden dan wakil presiden yang baru, kata yusril. apalagi, kata yusril, jika hal seperti di atas terjadi setiap lima tahun, maka bukan mustahil akan terjadi kerawanan politik di indonesia. kerawanan itu bisa mengancam keutuhan bangsa dan negara.",
+            "apalagi, kata yusril, jika hal seperti di atas terjadi setiap lima tahun, maka bukan mustahil akan terjadi kerawanan politik di indonesia. kerawanan itu bisa mengancam keutuhan bangsa dan negara. negara tidak boleh vakum kepemimpinan karena bisa menimbulkan keadaan kritis yang sulit diatasi. andai ketika jabatan presiden vakum terjadi keadaan darurat atau keadaan bahaya, siapa yang berwenang menyatakan negara dalam keadaan bahaya? hanya presiden yang bisa melakukan itu, sedangkan wakil presiden, apalagi triumvirat, tidak punya kewenangan melakukannya, jelasnya. dengan demikian, menurut yusril, demi kepentingan bangsa dan negara, jokowi tidak perlu berhenti atau cuti. berbagai meme yang hanya mengutip sepotong uu nomor 42 tahun 2008, padahal uu tersebut sudah tidak berlaku lagi, adalah meme yang menyesatkan dan berbahaya bagi keselamatan bangsa dan negara, khususnya dalam menyongsong pemilu serentak tahun 2019 yang akan datang.",
+            "passage: jakarta, guru besar hukum tata negara yusril ihza mahendra mengatakan bahwa presiden joko widodo, yang menjadi petahana dalam pilpres 2019, tidak memiliki kewajiban untuk cuti atau mengundurkan diri. menurut yusril, ketentuan ini berlaku bagi semua presiden di indonesia yang menjadi petahana, bukan hanya untuk jokowi. pengaturan tentang keharusan mundur atau cuti itu tidak ada di dalam uu nomor 7 tahun 2017 tentang pemilu, khususnya dalam bab yang mengatur pencalonan presiden dan wakil presiden. hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden petahana di negara kita, kata yusril di jakarta, minggu, 9 september. dalam pasal 6 uu nomor 42 tahun 2008 tentang pemilihan presiden dan wakil presiden diatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya. namun, lanjutnya, ketentuan itu tidak berlaku bagi presiden dan wakil presiden sebagai petahana.",
+            "namun, lanjutnya, ketentuan itu tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. kini beredar di media sosial salinan pasal 6 uu nomor 42 tahun 2008 yang disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, menurut yusril, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu pemilu yang diberlakukan sejak tanggal 16 agustus 2017. tidak adanya ketentuan presiden dan wakil presiden petahana untuk berhenti atau cuti adalah aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini. jelasnya, dia memberi contoh jika presiden petahana berhenti setahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya.",
+            "jelasnya, dia memberi contoh jika presiden petahana berhenti setahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya. untuk itu, diperlukan sidang istimewa mpr untuk melantik wakil presiden menjadi presiden. bagaimana jika wakil presiden juga menjadi petahana bersama dengan presiden atau keduanya maju sebagai capres? maka keduanya harus berhenti secara bersamaan. jika ini terjadi, menhan, mendagri, dan menlu sebagai triumvirat akan membentuk presidium pemerintahan sementara. dalam waktu 30 hari, triumvirat wajib mempersiapkan sidang istimewa mpr untuk memilih presiden dan wakil presiden yang baru, ungkapnya. yusril menilai jika hal tersebut terjadi setiap lima tahun, maka bukan mustahil akan terjadi kerawanan politik di negara. menurutnya, kerawanan itu bisa mengancam keutuhan bangsa dan negara. negara tidak boleh vakum kepemimpinan karena bisa menimbulkan keadaan kritis yang sulit diatasi.",
+            "menurutnya, kerawanan itu bisa mengancam keutuhan bangsa dan negara. negara tidak boleh vakum kepemimpinan karena bisa menimbulkan keadaan kritis yang sulit diatasi. dia mengatakan jika presiden vakum, maka tidak ada lagi yang bisa menyatakan negara dalam keadaan darurat atau keadaan bahaya. pasalnya, yang berwenang menyatakan negara dalam keadaan bahaya hanya presiden dan wakil presiden. apalagi, triumvirat tidak memiliki kewenangan melakukan hal itu. presiden petahana jokowi atau siapa pun, demi kepentingan bangsa dan negara, tidak perlu berhenti atau cuti. berbagai meme yang hanya mengutip sepotong uu nomor 42 tahun 2008, padahal uu tersebut sudah tidak berlaku lagi, adalah meme yang menyesatkan dan berbahaya bagi keselamatan bangsa dan negara, khususnya dalam menyongsong pemilu serentak tahun 2019 yang akan datang, kata dia."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "original_id": 61,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "evidence_id": 1
+            },
+            {
+                "original_id": 61,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "original_id": 61,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 61,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi."
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "original_id": 61,
+                "chunk_id": 1
+            },
+            {
+                "original_id": 61,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "chunk_id": 2
+            },
+            {
+                "chunk_id": 3,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "original_id": 61,
+                "evidence_id": 2
+            },
+            {
+                "original_id": 61,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "chunk_id": 5,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "original_id": 61
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "original_id": 61,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "original_id": 61,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "evidence_id": 3
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "evidence_id": 3,
+                "original_id": 61,
+                "picture2_path": [
+                    "61_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.",
+                "picture2_path": [
+                    "61_picture2.png"
+                ],
+                "original_id": 61
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-12\n\n\n<claim>\nKlaim Teks: meme jokowi sudah sah bukan presiden indonesia dan harus turun sekarang juga.\n\nKonten Klaim: siowie mulyono dan herbertus bukan lagi presiden; mereka harus mengundurkan diri.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook yang berisi klaim politik mengenai status kepresidenan Indonesia. Bagian atas gambar menggunakan latar belakang merah dengan teks putih yang provokatif, menyatakan bahwa \"JOKOWI SUDAH SAH BUKAN PRESIDEN INDONESIA DAN HARUS TURUN SEKARANG JUGA!\". Di bawah klaim tersebut, terdapat cuplikan teks hukum dari UU RI No.42 Tahun 2008 yang dikutip untuk mendukung argumen bahwa pejabat negara harus mengundurkan diri.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.\nPotongan Teks Bukti 1:\n[1.2] hal ini tidak hanya berlaku bagi presiden jokowi, tetapi juga bagi siapa saja yang menjadi presiden petahana di negara kita, ujar yusril dalam keterangan tertulisnya pada minggu, 9 september 2018. yusril mengatakan hal tersebut sebagai respons atas ramainya meme di media sosial yang beredar mengenai uu nomor 42 tahun 2008 tentang pemilihan presiden dan wakil presiden, khususnya pada pasal 6 yang mengatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" yusril menjelaskan bahwa dalam pasal itu memang diatur bahwa pejabat negara yang mencalonkan diri sebagai calon presiden wajib mundur dari jabatannya, namun ketentuan itu sudah tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017.\n[1.3] hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. di media sosial kini beredar salinan pasal 6 uu nomor 42 tahun 2008 itu disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang diberlakukan sejak tanggal 16 agustus 2017, tutur ketua umum partai bulan bintang (pbb) itu. menurut yusril, tidak adanya ketentuan bagi presiden dan wakil presiden petahana untuk berhenti atau cuti itu sudah benar dalam perspektif hukum tata negara. sebab, jika aturan tersebut ada, akan menimbulkan kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan indonesia. yusril memberikan contoh, jika presiden petahana berhenti selama satu tahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Sekretariat Negara Republik Indonesia pada situs setneg.go.id. Artikel berjudul \"Beri Dukungan dan Hormati Hak Pribadi Pasien Korona\" yang dipublikasikan pada Selasa, 03 Maret 2020. Konten artikel memuat pernyataan Presiden Joko Widodo yang mengajak masyarakat untuk mendoakan dua warga negara Indonesia yang dinyatakan positif terjangkit virus korona dan mengingatkan seluruh pihak mengenai hak privasi pasien tersebut.\nPotongan Teks Bukti 2:\n[2.1] passage: pada 20 maret 2020, dedy helsyanto mengklaim bahwa foto yang diunggah oleh akun facebook lukman nur hakim adalah foto presiden jokowi saat memberikan keterangan pers pada selasa, 3 maret 2020. dalam keterangan pers tersebut, presiden jokowi meminta agar semua pihak menjaga identitas pribadi dari dua warga indonesia yang terjangkit virus corona atau covid-19. tidak ada pernyataan dari presiden jokowi seperti yang diklaim oleh akun facebook tersebut, sehingga dapat dikategorikan sebagai konten palsu. sumber media sosial facebook menunjukkan bahwa narasi yang diunggah oleh akun facebook lukman nur hakim menyatakan bahwa corona mudah diatasi jika saya jadi presiden china. dalam foto tersebut, presiden republik indonesia joko widodo atau jokowi mengenakan kemeja putih dengan posisi jari telunjuk tangan kanan yang mengacung.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.\nPotongan Teks Bukti 3:\n[3.2] namun, lanjutnya, ketentuan itu tidak berlaku bagi presiden dan wakil presiden sebagai petahana. hal yang sama diatur juga dalam pasal 170 uu nomor 7 tahun 2017. kini beredar di media sosial salinan pasal 6 uu nomor 42 tahun 2008 yang disertai kata-kata \"jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga.\" padahal, menurut yusril, uu nomor 42 tahun 2008 itu sudah resmi dicabut dan dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu pemilu yang diberlakukan sejak tanggal 16 agustus 2017. tidak adanya ketentuan presiden dan wakil presiden petahana untuk berhenti atau cuti adalah aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini. jelasnya, dia memberi contoh jika presiden petahana berhenti setahun sebelum masa jabatannya berakhir, maka presiden wajib digantikan oleh wakil presiden sampai akhir masa jabatannya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"BERITA SATU\" pada Minggu, 9 September 2018 pukul 14:49 WIB. Artikel tersebut berjudul \"Yusril: Jokowi Tidak Perlu Berhenti atau Cuti Ketika Jadi Petahana\" dan memuat foto Joko Widodo bersama KH Ma'ruf Amin di Posko Pemenangan Cemara, Jakarta, pada 7 September 2018. Teks dalam gambar menyertakan kutipan dari Yustinus Paat / WBP yang menyatakan bahwa jika presiden vakum maka tidak ada lagi yang bisa mengatakan negara dalam keadaan darurat atau keadaan bahaya, serta ketentuan ini berlaku bagi semua presiden Indonesia yang menjadi petahana, bukan hanya untuk Jokowi.\nPotongan Teks Bukti 4:\n[4.2] namun, ia mengatakan bahwa ketentuan itu tidak berlaku bagi presiden yang mencalonkan kembali. di media sosial beredar salinan pasal 6 uu nomor 42 tahun 2008 dengan disertai pernyataan bahwa jokowi sudah sah bukan presiden indonesia dan harus mundur sekarang juga. padahal, menurut mantan sekretaris negara era gus dur, uu nomor 42 tahun 2008 itu sudah dicabut, artinya aturan tersebut dinyatakan tidak berlaku lagi berdasarkan pasal 571 huruf a uu nomor 7 tahun 2017 tentang pemilu yang berlaku sejak 16 agustus 2017. oleh karena itu, yusril menegaskan bahwa tidak adanya ketentuan bagi presiden dan wakil presiden pejawat untuk berhenti atau cuti merupakan aturan yang benar dilihat dari sudut hukum tata negara. sebab, jika diatur demikian, akan terjadi kerumitan yang membawa implikasi kepada stabilitas politik dan pemerintahan di negara ini.\n</evidence>\n\n"
+}

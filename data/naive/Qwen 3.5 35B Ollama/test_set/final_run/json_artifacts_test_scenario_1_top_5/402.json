@@ -1,0 +1,155 @@
+{
+    "id": 402,
+    "date": "2019-11-25",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: foto seorang mahasiswa dari poly university yang menjadi korban dalam demonstrasi kerusuhan di hong kong.",
+    "claim_image_caption": "",
+    "explanation": "Bukti yang disediakan membahas foto-foto palsu atau konteks berbeda seperti kerusuhan di Wuhan, Manokwari, demonstrasi mahasiswa di Indonesia, dan aktivis Veronica Koman, namun tidak ada satupun yang mengonfirmasi keberadaan foto mahasiswa dari Poly University yang menjadi korban di kerusuhan Hong Kong.",
+    "retrieved_original_ids": [
+        480,
+        356,
+        498,
+        532,
+        1973
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1973,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 532,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 480,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: senin, 23 september 2019, 16:11 wib. narasi yang menyebutkan bahwa demonstrasi mahasiswa tidak disiarkan karena televisi indonesia sudah dikuasai oleh cina dan pki viral di facebook. narasi itu diunggah oleh akun aninta rozana pada sabtu, 21 september 2019, dan hingga kini unggahan tersebut telah dibagikan lebih dari 16 ribu kali. dalam unggahan tersebut, akun aninta menulis, \"tahukah kalian kenapa demonstrasi mahasiswa tidak ditayangkan di tv? karena televisi indonesia sudah dikuasai oleh cina komunis dan pki.\" gambar tangkapan layar salah satu unggahan akun aninta rozana di facebook juga memuat kolase delapan foto yang menampilkan berbagai aksi mahasiswa. tidak ada keterangan lebih lanjut terkait aksi yang dilakukan oleh para mahasiswa yang ada dalam foto-foto tersebut. artikel ini akan memeriksa dua hal: pemeriksaan fakta mengenai demonstrasi mahasiswa di televisi dan kolase foto aksi mahasiswa yang diunggah oleh akun aninta."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 356,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "\"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 498,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d38ff88c-3979-4552-8502-11e98d1077d5",
+            "9c8d10a9-34b3-4595-beaa-e01d108575de",
+            "c0a8ded4-8878-4f46-bad0-7960bd7baacd",
+            "e9793b1c-0948-4651-aa3a-fe2eed4ced94",
+            "cb679ab7-1809-4b3b-b74d-fbc93be39203"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: prahara hidup nurlina: tiga anak meninggal karena sakit nurlina, seorang perempuan berusia 40 tahun asal balikpapan, mengalami kisah hidup yang sangat pahit. ia telah menikah dua kali dan dari pernikahan pertamanya dikaruniai empat anak. namun, prahara mulai datang ketika anak pertamanya, muhammad caesar saputra, tumbuh dengan tidak sehat. sejak kecil, caesar mengalami kebocoran jantung dan meninggal dunia ketika berusia enam tahun. cobaan kembali menghampiri nurlina ketika anak keduanya, dini anggraini putri, yang baru berusia empat tahun, meninggal mendadak akibat panas tinggi dan mimisan. bungsu dari pernikahan pertamanya, muhammad ragil saputra, juga divonis mengidap penyakit jantung langka dan meninggal dunia. kini, hanya dicha larasati, putri ketiga yang berusia sembilan tahun dan lahir di balikpapan pada 21 juli 2010, yang tersisa. nurlina kembali menerima kenyataan yang sangat berat ketika dicha divonis menderita penyakit yang amat langka.",
+            "nurlina kembali menerima kenyataan yang sangat berat ketika dicha divonis menderita penyakit yang amat langka. selama dua tahun terakhir, tubuh mungil putrinya tergolek tanpa daya di pembaringan rumah sakit. dicha dirawat di ruang isolasi nomor 7, bangsal melati, rsud abdul wahab sjahranie samarinda. ia mengenakan baju berwarna ungu putih bergaris horizontal dengan selimut biru menutupi pinggang hingga ujung kakinya. nurlina menjelaskan dengan lirih bahwa dokter mengatakan tubuh dicha sangat rapuh. ia harus tetap steril dan tidak boleh dipegang, dicium, atau sekadar dibelai. kotor sedikit pakaiannya harus segera diganti. riwayat penyakit dicha bermula ketika ia berusia empat tahun, sering keluar masuk rumah sakit di balikpapan, samarinda, yogyakarta, malang, hingga surabaya. pada 2015, dicha didiagnosis menderita bernard-soulier syndrome, sebuah kelainan genetik yang sangat langka. bernard-soulier syndrome (bss) adalah kelainan bawaan berupa ketidakmampuan tubuh membekukan darah.",
+            "bernard-soulier syndrome (bss) adalah kelainan bawaan berupa ketidakmampuan tubuh membekukan darah. tanda-tanda paling jelas adalah ukuran trombosit yang sangat besar tetapi jumlahnya rendah. bss membuat penderitanya cenderung berdarah berlebihan dan mudah memar. perkiraan terbaru menunjukkan sindrom ini hanya diderita sekitar satu juta orang dari 7 miliar penduduk dunia. dicha yang terbaring di rumah sakit ternyata merupakan bagian dari 25 persen yang mewarisi kelainan gen dari kedua orangtuanya. ia mulai masuk rumah sakit pada desember 2017 dan mengalami koma selama dua pekan. setelah sadar, dicha didiagnosis menderita amnesia permanen. berbagai pemeriksaan telah dilakukan untuk mengembalikan ingatannya, namun memorinya kembali seperti bayi yang baru lahir. dicha sempat bersekolah sebelum kehilangan ingatan dan tercatat sebagai murid kelas tiga di sd 015 balikpapan. namun, setelah didiagnosis amnesia permanen, ia tidak bisa lagi membaca dan menulis.",
+            "dicha sempat bersekolah sebelum kehilangan ingatan dan tercatat sebagai murid kelas tiga di sd 015 balikpapan. namun, setelah didiagnosis amnesia permanen, ia tidak bisa lagi membaca dan menulis. penyakit bss telah menyerang saraf motoriknya. dicha sering merasa bosan dan ingin keluar dari kamar, tetapi tim medis melarangnya terpapar dunia luar. nurlina, yang menghadapi berbagai cobaan dengan tabah, terpaksa menjadi orangtua tunggal setelah diceraikan suaminya pada 2014, tepat ketika dicha didiagnosis. ia berjuang untuk memenuhi kebutuhan dan merawat dicha dengan membuat jajanan pasar. setelah melewati masa-masa berat, nurlina dipertemukan dengan seorang pendamping dan menikah lagi, dikaruniai seorang putri bernama cantika aura putri yang kini berusia 1 tahun 5 bulan. mereka tinggal di sebuah rumah sewa di jalan gunung rejo rt 12, kelurahan gunung sari ulu, balikpapan tengah.",
+            "mereka tinggal di sebuah rumah sewa di jalan gunung rejo rt 12, kelurahan gunung sari ulu, balikpapan tengah. suami nurlina bekerja di sebuah bengkel dengan pendapatan sekitar rp 100 ribu sehari, yang hanya cukup untuk membayar sewa rumah dan kebutuhan sehari-hari. nurlina bersyukur karena banyak dermawan yang memberikan bantuan. ia berharap iuran bpjs tidak naik sehingga ia masih bisa membayar untuk perawatan dicha. meskipun dalam keadaan sulit, nurlina adalah perempuan yang tak mengenal kata menyerah."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "402_picture2.jpeg"
+                ],
+                "evidence_id": 1,
+                "original_id": 402,
+                "picture2_caption": "Gambar ini adalah sebuah infografis yang diterbitkan oleh platform digital kaltimkece.id dengan judul \"Kisah Tragis Nurlina\". Infografis tersebut menyajikan narasi mengenai Nurlina, seorang perempuan berusia 40 tahun asal Balikpapan, yang kehilangan tiga anaknya karena sakit dan kini memiliki seorang putri bernama Dicha Larasati Putri, 9 tahun, yang menderita penyakit langka. Teks dalam gambar juga menyebutkan bahwa Nurlina bercerai dari suaminya dan saat ini sedang mencari bantuan biaya perawatan untuk putrinya yang didiagnosis mengidap \"Bernards Soulier Syndrome\"."
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah sebuah infografis yang diterbitkan oleh platform digital kaltimkece.id dengan judul \"Kisah Tragis Nurlina\". Infografis tersebut menyajikan narasi mengenai Nurlina, seorang perempuan berusia 40 tahun asal Balikpapan, yang kehilangan tiga anaknya karena sakit dan kini memiliki seorang putri bernama Dicha Larasati Putri, 9 tahun, yang menderita penyakit langka. Teks dalam gambar juga menyebutkan bahwa Nurlina bercerai dari suaminya dan saat ini sedang mencari bantuan biaya perawatan untuk putrinya yang didiagnosis mengidap \"Bernards Soulier Syndrome\".",
+                "picture2_path": [
+                    "402_picture2.jpeg"
+                ],
+                "original_id": 402,
+                "chunk_id": 2
+            },
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "402_picture2.jpeg"
+                ],
+                "picture2_caption": "Gambar ini adalah sebuah infografis yang diterbitkan oleh platform digital kaltimkece.id dengan judul \"Kisah Tragis Nurlina\". Infografis tersebut menyajikan narasi mengenai Nurlina, seorang perempuan berusia 40 tahun asal Balikpapan, yang kehilangan tiga anaknya karena sakit dan kini memiliki seorang putri bernama Dicha Larasati Putri, 9 tahun, yang menderita penyakit langka. Teks dalam gambar juga menyebutkan bahwa Nurlina bercerai dari suaminya dan saat ini sedang mencari bantuan biaya perawatan untuk putrinya yang didiagnosis mengidap \"Bernards Soulier Syndrome\".",
+                "original_id": 402,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "original_id": 402,
+                "picture2_caption": "Gambar ini adalah sebuah infografis yang diterbitkan oleh platform digital kaltimkece.id dengan judul \"Kisah Tragis Nurlina\". Infografis tersebut menyajikan narasi mengenai Nurlina, seorang perempuan berusia 40 tahun asal Balikpapan, yang kehilangan tiga anaknya karena sakit dan kini memiliki seorang putri bernama Dicha Larasati Putri, 9 tahun, yang menderita penyakit langka. Teks dalam gambar juga menyebutkan bahwa Nurlina bercerai dari suaminya dan saat ini sedang mencari bantuan biaya perawatan untuk putrinya yang didiagnosis mengidap \"Bernards Soulier Syndrome\".",
+                "picture2_path": [
+                    "402_picture2.jpeg"
+                ]
+            },
+            {
+                "original_id": 402,
+                "picture2_path": [
+                    "402_picture2.jpeg"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah sebuah infografis yang diterbitkan oleh platform digital kaltimkece.id dengan judul \"Kisah Tragis Nurlina\". Infografis tersebut menyajikan narasi mengenai Nurlina, seorang perempuan berusia 40 tahun asal Balikpapan, yang kehilangan tiga anaknya karena sakit dan kini memiliki seorang putri bernama Dicha Larasati Putri, 9 tahun, yang menderita penyakit langka. Teks dalam gambar juga menyebutkan bahwa Nurlina bercerai dari suaminya dan saat ini sedang mencari bantuan biaya perawatan untuk putrinya yang didiagnosis mengidap \"Bernards Soulier Syndrome\".",
+                "chunk_id": 5
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-11-25\n\n\n<claim>\nKlaim Teks: foto seorang mahasiswa dari poly university yang menjadi korban dalam demonstrasi kerusuhan di hong kong.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: jakarta, antara beberapa waktu lalu, salah satu pengguna media sosial facebook mengunggah foto yang memperlihatkan sebuah jalan penuh dengan tubuh manusia. gambar yang tampak diambil dari atas sudut kota itu menunjukkan tubuh-tubuh yang bergelimpangan di jalan dan diperkirakan berjumlah hingga ratusan jiwa. terlihat pula dalam foto tersebut beberapa orang yang melintas dan melewati tubuh-tubuh terkapar itu. melalui kirimannya, pengguna facebook tersebut turut menambahkan narasi sebagai berikut: \"keterangan foto: mayat-mayat orang china bergelimpangan di jalan kota wuhan, china. foto diambil dari satelit. azab untuk china komunis. china menyiksa dan membunuh suku uyghur. china menindas dan menyiksa umat islam di xinjiang.\" namun, pada minggu, 22 maret, tim antara mencoba menelusuri foto yang diunggah di facebook tersebut menggunakan aplikasi pencarian gambar yandex. diketahui bahwa foto itu sebenarnya merupakan gambar milik kantor berita reuters.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.2] foto tersebut disertai narasi tibanya banser di papua. berdasarkan hasil penelusuran, gambar yang diposting merupakan hasil suntingan. gambar aslinya berasal dari laman media wartaplus.com pada pemberitaan berjudul \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total\" yang terbit pada senin, 19 agustus 2019. dalam artikel tersebut tertulis bahwa artikel dan foto-foto berasal dari salah satu anggota redaksi bernama albert. jumlah foto yang ditayangkan dalam artikel tersebut adalah tiga buah. foto yang digunakan sebagai bahan suntingan postingan adalah foto kedua. jika mencermati artikelnya, isi beritanya fokus pada kerusuhan yang terjadi di manokwari. berikut cuplikan beritanya secara utuh: \"dihina dengan kata monyet, massa lakukan aksi, manokwari ricuh dan lumpuh total. manokwari, kabupaten manokwari, ibu kota provinsi papua barat, ricuh. massa memblokade sejumlah ruas jalan, aktivitas macet total, dan kota lumpuh.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.1] passage: senin, 23 september 2019, 16:11 wib. narasi yang menyebutkan bahwa demonstrasi mahasiswa tidak disiarkan karena televisi indonesia sudah dikuasai oleh cina dan pki viral di facebook. narasi itu diunggah oleh akun aninta rozana pada sabtu, 21 september 2019, dan hingga kini unggahan tersebut telah dibagikan lebih dari 16 ribu kali. dalam unggahan tersebut, akun aninta menulis, \"tahukah kalian kenapa demonstrasi mahasiswa tidak ditayangkan di tv? karena televisi indonesia sudah dikuasai oleh cina komunis dan pki.\" gambar tangkapan layar salah satu unggahan akun aninta rozana di facebook juga memuat kolase delapan foto yang menampilkan berbagai aksi mahasiswa. tidak ada keterangan lebih lanjut terkait aksi yang dilakukan oleh para mahasiswa yang ada dalam foto-foto tersebut. artikel ini akan memeriksa dua hal: pemeriksaan fakta mengenai demonstrasi mahasiswa di televisi dan kolase foto aksi mahasiswa yang diunggah oleh akun aninta.\n\n=== BUKTI 4 ===\nPotongan Teks Bukti 4:\n[4.2] \"itulah bagaimana semuanya berawal dan selesai. perlahan-lahan, sampai hari ini, ketika aku dihukum setrum sampai mati karena perampokan dan pembunuhan. aku masih sangat muda. ibu, aku butuh perlindunganmu saja. dan saat ibu membaca surat ini, aku sudah mati. salam, anakmu tersayang.\" narasi tersebut sudah dibagikan 554 kali saat tangkapan layar diambil. sumber lain sudah dibagikan 232 kali saat tangkapan layar diambil. penjelasan berdasarkan hasil penelusuran yang dilakukan oleh tim cek fakta tempo dengan menggunakan reverse image tools tineye dan google menemukan fakta bahwa pria dalam foto tersebut adalah jeremy meeks, seorang mantan terpidana dari washington, amerika serikat, yang kini menjalani karirnya sebagai seorang model. jeremy dijatuhi hukuman penjara pada 2014 atas kasus pencurian berat dan kepemilikan senjata api. sesuai hasil pencarian di tineye, foto meeks dalam baju tahanan berwarna oranye tersebut telah beredar sejak 1 juli 2014 dalam layanan gambar daring imgur.\n\n=== BUKTI 5 ===\nPotongan Teks Bukti 5:\n[5.1] passage: jumat, 6 september 2019, pukul 20.24 wib, halaman facebook alamindo barakah mengunggah selebaran dpo (daftar pencarian orang) terhadap aktivis hak asasi manusia, veronica koman, pada kamis, 5 september 2019. pamflet tersebut memuat logo dan tulisan yang diklaim berasal dari polda metro jaya. dalam pamflet berwarna abu-abu tua itu tertulis bahwa veronica menjadi provokator aksi kerusuhan di papua. di dalamnya tercantum pula foto dan informasi identitas yang menyebut veronica berusia 21 tahun dan lahir di medan pada 14 juni 1998. gambar tangkapan layar unggahan di facebook yang berisi selebaran dpo terhadap veronica koman oleh halaman facebook tersebut diunggah dengan narasi, \"ayo lambungkan! pengen tahu gimana prosesnya kalau pelaku orang cina?\" unggahan itu pun viral dan telah dibagikan lebih dari 18 ribu kali.\n</evidence>\n\n"
+}

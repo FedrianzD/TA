@@ -1,0 +1,211 @@
+{
+    "id": 412,
+    "date": "2019-11-19",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: terpidana korupsi leo lim, anggota dprd dki jakarta dari psi.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Teguh Wahyudin yang memuat berita dari Gelora News. Unggahan tersebut menyajikan narasi bahwa Leo Lim, seorang anggota DPR DKI dari PSI, telah dijatuhi vonis korupsi dan ditangkap oleh Kajati DKI karena mencoba melarikan diri. Teks provokatif dalam unggahan tersebut mencakup pertanyaan \"Hallo PSI, kok diam???\" dan pernyataan \"Ini Saudaramu Maling lagi...!\" yang disertai kutipan \"(Leo Lim, Anggota DPR DKI dari PSI)\".\n",
+    "explanation": "Klaim bahwa Leo Lim adalah anggota DPR DKI dari PSI adalah tidak benar karena bukti menunjukkan bahwa Leo Lim (Kokos Jian) adalah seorang terpidana korupsi yang ditangkap oleh Kejaksaan Tinggi DKI, bukan anggota dewan, dan tidak ada bukti yang menghubungkannya dengan Partai Solidaritas Indonesia (PSI) dalam konteks keanggotaan dewan.",
+    "retrieved_original_ids": [
+        425,
+        412
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 412,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/412_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan. menurutnya, kokos leo lim telah dibebaskan oleh pengadilan tindak pidana korupsi (tipikor), namun jaksa penuntut umum (jpu) mengajukan kasasi ke mahkamah agung. kemudian, pada tingkat kasasi di mahkamah agung, kokos dinyatakan bersalah dengan ancaman pidana penjara empat tahun dan terbukti melakukan tindak pidana korupsi, kata anang. sebelumnya, kokos leo lim didakwa terkait kasus dugaan tindak pidana korupsi pengadaan batu bara perusahaan listrik negara (pln) di muara enim, sumatra selatan, yang merugikan negara sebesar rp477 miliar. hari ini, jumat, 15 november 2019, uang senilai rp100 miliar dari seluruhnya rp477 miliar yang dieksekusi kejaksaan diperlihatkan kepada wartawan di kejaksaan agung."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "“kami hanya melaksanakan perintah eksekusi dari kasasi yang diajukan saja,” tuturnya. siswanto juga mengatakan pihaknya tidak hanya menangkap dpo kejaksaan tinggi dki jakarta, tetapi juga akan mengeksekusi uang negara yang hilang akibat perbuatan tindak pidana korupsi yang dilakukan terpidana sebesar rp477 miliar. siswanto tidak memberikan penjelasan detail mengenai waktu eksekusi aset milik kokos leo lim sebesar rp477 miliar tersebut, namun menurutnya eksekusi akan dilakukan dalam waktu dekat dan dititipkan langsung ke rekening pemerintah untuk disetorkan ke kas negara. “uang itu sudah dititipkan di rpl, dalam waktu dekat bakal dieksekusi juga dan disetorkan ke kas negara,” katanya. secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 412,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/412_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "awalnya, kokos dihukum bebas oleh pengadilan tipikor jakarta. jaksa tidak terima dan mengajukan kasasi. pada tanggal 17 oktober 2019, mahkamah agung memvonis kokos jiang alias kokos leo lim telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana korupsi. kokos divonis atas kasus korupsi proyek pengadaan batubara yang merugikan negara rp 477 miliar. ia dihukum 4 tahun penjara dan denda rp 200 juta, serta pidana tambahan membayar uang pengganti rp 477 miliar. kokos kemudian ditangkap di rumahnya di jalan tb simatupang 71, ciracas, jakarta timur, pada 11 november 2019. setelah menjalani hukuman badan, ia akan mengembalikan uang yang dikorupsinya siang ini. adapun hukuman badan akan dijalaninya selama 4 tahun ke depan. pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019."
+                },
+                {
+                    "chunk_id": "2.3",
+                    "text_content": "pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019. kasi penkum kejati dki nirwan nawawi mengatakan perkara ini merupakan hasil penindakan yang dilakukan kejati dki. perkara atas nama terpidana kokos jiang alias kokos leo lim diawali proses penyidikannya oleh tim penyidik kejaksaan tinggi dki jakarta dengan surat perintah penyidikan nomor 241/o1/fd.102/2018 tanggal 2 februari 2018, yang selanjutnya perkara dilimpahkan ke pengadilan tindak pidana korupsi dengan surat pelimpahan perkara acara pemeriksaan biasa nomor b03/apb/self/t.101/2019 tanggal 16 januari 2019, jelas nirwan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 425,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/425_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: bisnis.com, jakarta - politisi partai solidaritas indonesia (psi) dki jakarta, william aditya sarana, dilaporkan ke badan kehormatan dprd dki karena mengungkap anggaran rencana pembelian lem aibon sebesar rp 828 miliar. badan kehormatan dprd dki menerima laporan dari warga dki bernama sugiyanto terkait tindakan william dan berencana segera memanggil anggota dewan termuda tersebut. william dianggap melanggar kode etik dan membuat kegaduhan publik. william aditya sarana diduga melanggar kode etik karena mengunggah rencana kua-ppas 2020 ke media sosial. hal itu menimbulkan persepsi negatif dan kehebohan di publik. sampai saat ini, dia menilai dokumen rencana kua-ppas belum boleh diunggah ke ruang publik karena masih dalam pembahasan dengan komisi dan badan anggaran dprd dki terkait pembuatan apbd 2020 untuk pemprov dki jakarta."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "66216447-ba2c-4f23-bae9-a4cb7c75bf65",
+            "44bcea92-579d-40e4-8824-2278e0902022",
+            "e760f1af-d55f-4217-b319-c1fb91942086",
+            "5c3101ea-bb23-477d-b845-05628ee6e893",
+            "5d52b9c2-4cbb-4fe8-bf7d-087639bc0ce6",
+            "a633d0d5-6a59-491d-853c-68dc7fb7d4fa",
+            "c9f641dc-582e-4809-b70a-2ad50449528c",
+            "4a92a85b-324e-4558-91ed-df435467fb4e",
+            "67f1da66-6dd6-453a-acb6-c8b18b5c1f2b",
+            "70e1f565-aae2-49b6-9ddc-df3b42353594",
+            "9b887810-c7e8-467d-8838-717c87f4e72c",
+            "a0d9b4ad-dac3-4a1e-838b-dd97dc008b98"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: setelah dilantik, seluruh anggota dprd psi akan langsung turun ke lapangan. kami sudah membagi wilayah di mana rekan-rekan akan hadir. pengurus di lapangan sudah disiapkan. pada hari pertama bekerja, psi hadir di tengah warga, ucap ketua dpw psi jakarta, michael victor sianipar, di novotel jakarta barat, minggu, 25 agustus.",
+            "passage: terpidana korupsi kokos jiang alias kokos leo lim akan mengembalikan uang yang dikorupsinya sebanyak rp 477 miliar ke kejaksaan agung (kejagung) siang ini. jika ditumpuk, uang tersebut bisa setinggi menara eiffel di paris, bahkan lebih tinggi. siapa kokos? ia adalah direktur utama pt tansri madjid energi (pt tme). ia mengatur sedemikian rupa agar operasi pengusahaan penambangan batubara jatuh kepadanya. kokos melakukan serangkaian perbuatan, yaitu tidak melakukan desk study dan kajian teknis, melakukan pengikatan kerja sama jual beli batubara yang masih berupa cadangan, serta membuat kerja sama yang tidak sesuai spesifikasi batubara yang ditawarkan. atas perbuatannya itu, negara merugi hingga rp 477 miliar. jaksa yang mengendus patgulipat tersebut kemudian menyidik dan mendudukkan kokos di kursi pesakitan. awalnya, kokos dihukum bebas oleh pengadilan tipikor jakarta. jaksa tidak terima dan mengajukan kasasi.",
+            "awalnya, kokos dihukum bebas oleh pengadilan tipikor jakarta. jaksa tidak terima dan mengajukan kasasi. pada tanggal 17 oktober 2019, mahkamah agung memvonis kokos jiang alias kokos leo lim telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana korupsi. kokos divonis atas kasus korupsi proyek pengadaan batubara yang merugikan negara rp 477 miliar. ia dihukum 4 tahun penjara dan denda rp 200 juta, serta pidana tambahan membayar uang pengganti rp 477 miliar. kokos kemudian ditangkap di rumahnya di jalan tb simatupang 71, ciracas, jakarta timur, pada 11 november 2019. setelah menjalani hukuman badan, ia akan mengembalikan uang yang dikorupsinya siang ini. adapun hukuman badan akan dijalaninya selama 4 tahun ke depan. pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019.",
+            "pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019. kasi penkum kejati dki nirwan nawawi mengatakan perkara ini merupakan hasil penindakan yang dilakukan kejati dki. perkara atas nama terpidana kokos jiang alias kokos leo lim diawali proses penyidikannya oleh tim penyidik kejaksaan tinggi dki jakarta dengan surat perintah penyidikan nomor 241/o1/fd.102/2018 tanggal 2 februari 2018, yang selanjutnya perkara dilimpahkan ke pengadilan tindak pidana korupsi dengan surat pelimpahan perkara acara pemeriksaan biasa nomor b03/apb/self/t.101/2019 tanggal 16 januari 2019, jelas nirwan.",
+            "lalu, berapa banyak uang rp 477 miliar yang akan dikembalikan dalam pecahan rp 100 ribu? berikut ini perhitungan uang pecahan rp 100 ribu bila ditumpuk: - rp 10.000.000 = 1 gepok = 1 cm - rp 100.000.000 = 10 gepok = 10 cm - rp 1.000.000.000 = 100 gepok = 100 cm = 1 meter - rp 477.000.000.000 = 477.000 gepok = 477.000 cm = 4.770 meter tinggi menara eiffel hanya 324 meter, maka uang kokos sudah melebihi tinggi menara eiffel. bila dibandingkan dengan menara kembar petronas yang tingginya 451 meter, uang kokos pun masih lebih tinggi.",
+            "passage: jakarta, beritasatu.com - kejaksaan agung telah mengeksekusi uang pengganti kerugian negara sebesar rp 477.359.539.000 dari direktur utama pt tansri madjid energi (tme), kokos jiang alias kokos leo lim. kepala kejaksaan tinggi dki jakarta, warih sadono, mengatakan bahwa kokos terlibat dalam kasus korupsi terkait perjanjian kerja sama antara pt pln batubara dengan pt tme mengenai izin pengadaan batubara untuk keperluan pln. pt tme dianggap tidak berhak memiliki batubara karena belum berproduksi dan membayar iuran produksi. selain itu, status cadangan batubara yang menjadi objek perikatan masih milik negara. dalam prosesnya, banyak hal yang tidak sesuai dengan ketentuan perundang-undangan. seharusnya, kepada pt tme tidak dilakukan pembayaran, namun oleh pt pln batubara tetap dilakukan pembayaran sejumlah rp 477 miliar, kata warih dalam konferensi pers di kantor kejaksaan agung jakarta, jumat, 15 november 2019.",
+            "pt tme pun dianggap belum melakukan perikatan dengan pihak manapun atas pemanfaatan cadangan batubara yang akan diatur dalam perjanjian kerja sama dengan pt pln batubara. pada 17 oktober 2019, mahkamah agung memvonis kokos terbukti bersalah melakukan tindak pidana. kokos dihukum 4 tahun penjara dan denda rp 200 juta, dengan ketentuan apabila denda tidak dibayar akan diganti dengan kurungan 6 bulan. selain itu, pria kelahiran medan 59 tahun silam ini juga harus membayar uang pengganti sebesar rp 477 miliar. terpidana atas nama kokos jiang telah kita eksekusi, dan saat ini proses eksekusi terhadap uang pengganti yang diputus oleh mahkamah agung dirampas untuk negara, ujar warih. pada senin lalu, pihak kejaksaan menangkap kokos di rumahnya di kawasan ciracas, jakarta timur, dan kemudian ditahan di lp cipinang. pada hari ini, kokos mengembalikan uang hasil korupsi kepada negara.",
+            "passage: jakarta, hari ini kejaksaan agung menggelar uang sebesar rp477 miliar yang dikembalikan oleh terpidana direktur utama pt tansri madjid energi (tme) kokos jiang alias kokos leo lim. dari mana uang tunai itu berasal? ini penjelasan dari kejaksaan tinggi dki jakarta. kepala kejaksaan tinggi dki jakarta, warih sadono, mengatakan bahwa tim penyidik telah menelusuri seluruh harta milik terpidana kokos leo lim dan telah didapatkan uang pengganti sebesar rp477 miliar sesuai dengan putusan mahkamah agung nomor 3318 k/pid.sus/2019. namun, warih tidak menjelaskan lebih detail mengenai aset-aset apa saja yang disita kejaksaan dari terpidana kokos. “uangnya berasal dari mana, kita tidak perlu tahu. yang penting yang bersangkutan sudah mengembalikan dan disetorkan ke rekening titipan kejati dki,” tutur warih, jumat, 15 november 2019. menurut warih, seluruh aset milik terpidana kokos itu sudah dirampas untuk pengembalian kerugian negara sebesar rp477 miliar.",
+            "menurut warih, seluruh aset milik terpidana kokos itu sudah dirampas untuk pengembalian kerugian negara sebesar rp477 miliar. “semua sudah dikembalikan dan ini juga sudah diputus oleh ma,” kata warih. sebelumnya, kejaksaan tinggi dki jakarta menangkap buronan ke-146 atas nama kokos leo lim saat melakukan pemeriksaan kesehatan di rumah sakit jantung bina waluya, jakarta timur, pada senin, 11 november 2019. asisten tindak pidana khusus (aspidsus) kejati dki jakarta, siswanto, mengungkapkan bahwa terpidana direktur utama pt tansri madjid energi (tme) itu tidak melakukan perlawanan ketika ditangkap oleh tim intelijen kejaksaan negeri jakarta selatan dan tim intelijen kejaksaan tinggi dki jakarta. “kami hanya melaksanakan perintah eksekusi dari kasasi yang diajukan saja,” tuturnya.",
+            "“kami hanya melaksanakan perintah eksekusi dari kasasi yang diajukan saja,” tuturnya. siswanto juga mengatakan pihaknya tidak hanya menangkap dpo kejaksaan tinggi dki jakarta, tetapi juga akan mengeksekusi uang negara yang hilang akibat perbuatan tindak pidana korupsi yang dilakukan terpidana sebesar rp477 miliar. siswanto tidak memberikan penjelasan detail mengenai waktu eksekusi aset milik kokos leo lim sebesar rp477 miliar tersebut, namun menurutnya eksekusi akan dilakukan dalam waktu dekat dan dititipkan langsung ke rekening pemerintah untuk disetorkan ke kas negara. “uang itu sudah dititipkan di rpl, dalam waktu dekat bakal dieksekusi juga dan disetorkan ke kas negara,” katanya. secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan.",
+            "secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan. menurutnya, kokos leo lim telah dibebaskan oleh pengadilan tindak pidana korupsi (tipikor), namun jaksa penuntut umum (jpu) mengajukan kasasi ke mahkamah agung. kemudian, pada tingkat kasasi di mahkamah agung, kokos dinyatakan bersalah dengan ancaman pidana penjara empat tahun dan terbukti melakukan tindak pidana korupsi, kata anang. sebelumnya, kokos leo lim didakwa terkait kasus dugaan tindak pidana korupsi pengadaan batu bara perusahaan listrik negara (pln) di muara enim, sumatra selatan, yang merugikan negara sebesar rp477 miliar. hari ini, jumat, 15 november 2019, uang senilai rp100 miliar dari seluruhnya rp477 miliar yang dieksekusi kejaksaan diperlihatkan kepada wartawan di kejaksaan agung.",
+            "hari ini, jumat, 15 november 2019, uang senilai rp100 miliar dari seluruhnya rp477 miliar yang dieksekusi kejaksaan diperlihatkan kepada wartawan di kejaksaan agung. karena alasan ruangan tidak mencukupi, tidak semua uang pengganti yang dieksekusi tersebut dihadirkan dalam ruang di kejaksaan agung."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "original_id": 412
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "chunk_id": 1,
+                "original_id": 412
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "evidence_id": 2,
+                "original_id": 412,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 3,
+                "original_id": 412
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "original_id": 412,
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\"."
+            },
+            {
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "original_id": 412,
+                "evidence_id": 3
+            },
+            {
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "evidence_id": 3,
+                "original_id": 412
+            },
+            {
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "original_id": 412,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "412_picture2.png"
+                ]
+            },
+            {
+                "original_id": 412,
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\"."
+            },
+            {
+                "evidence_id": 4,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "original_id": 412
+            },
+            {
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "evidence_id": 4,
+                "original_id": 412,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "chunk_id": 4
+            },
+            {
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".",
+                "picture2_path": [
+                    "412_picture2.png"
+                ],
+                "chunk_id": 5,
+                "original_id": 412
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-11-19\n\n\n<claim>\nKlaim Teks: terpidana korupsi leo lim, anggota dprd dki jakarta dari psi.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Teguh Wahyudin yang memuat berita dari Gelora News. Unggahan tersebut menyajikan narasi bahwa Leo Lim, seorang anggota DPR DKI dari PSI, telah dijatuhi vonis korupsi dan ditangkap oleh Kajati DKI karena mencoba melarikan diri. Teks provokatif dalam unggahan tersebut mencakup pertanyaan \"Hallo PSI, kok diam???\" dan pernyataan \"Ini Saudaramu Maling lagi...!\" yang disertai kutipan \"(Leo Lim, Anggota DPR DKI dari PSI)\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".\nPotongan Teks Bukti 1:\n[1.4] secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan. menurutnya, kokos leo lim telah dibebaskan oleh pengadilan tindak pidana korupsi (tipikor), namun jaksa penuntut umum (jpu) mengajukan kasasi ke mahkamah agung. kemudian, pada tingkat kasasi di mahkamah agung, kokos dinyatakan bersalah dengan ancaman pidana penjara empat tahun dan terbukti melakukan tindak pidana korupsi, kata anang. sebelumnya, kokos leo lim didakwa terkait kasus dugaan tindak pidana korupsi pengadaan batu bara perusahaan listrik negara (pln) di muara enim, sumatra selatan, yang merugikan negara sebesar rp477 miliar. hari ini, jumat, 15 november 2019, uang senilai rp100 miliar dari seluruhnya rp477 miliar yang dieksekusi kejaksaan diperlihatkan kepada wartawan di kejaksaan agung.\n[1.3] “kami hanya melaksanakan perintah eksekusi dari kasasi yang diajukan saja,” tuturnya. siswanto juga mengatakan pihaknya tidak hanya menangkap dpo kejaksaan tinggi dki jakarta, tetapi juga akan mengeksekusi uang negara yang hilang akibat perbuatan tindak pidana korupsi yang dilakukan terpidana sebesar rp477 miliar. siswanto tidak memberikan penjelasan detail mengenai waktu eksekusi aset milik kokos leo lim sebesar rp477 miliar tersebut, namun menurutnya eksekusi akan dilakukan dalam waktu dekat dan dititipkan langsung ke rekening pemerintah untuk disetorkan ke kas negara. “uang itu sudah dititipkan di rpl, dalam waktu dekat bakal dieksekusi juga dan disetorkan ke kas negara,” katanya. secara terpisah, kepala kejaksaan negeri jakarta selatan, anang supriatna, mengatakan terpidana sudah digiring langsung ke tahanan kejaksaan negeri jakarta selatan untuk dimintai keterangan.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 15 November 2019 pukul 07:43 WIB. Judul artikel tersebut berbunyi \"Koruptor Ini Balikin Uang Korupsi Setinggi Menara Eiffel ke Kejagung Siang Ini\". Foto dalam artikel menampilkan seorang pria yang diidentifikasi dalam keterangan gambar sebagai \"Kokos Jian, terpidana korupsi Rp 477 miliar\".\nPotongan Teks Bukti 2:\n[2.2] awalnya, kokos dihukum bebas oleh pengadilan tipikor jakarta. jaksa tidak terima dan mengajukan kasasi. pada tanggal 17 oktober 2019, mahkamah agung memvonis kokos jiang alias kokos leo lim telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana korupsi. kokos divonis atas kasus korupsi proyek pengadaan batubara yang merugikan negara rp 477 miliar. ia dihukum 4 tahun penjara dan denda rp 200 juta, serta pidana tambahan membayar uang pengganti rp 477 miliar. kokos kemudian ditangkap di rumahnya di jalan tb simatupang 71, ciracas, jakarta timur, pada 11 november 2019. setelah menjalani hukuman badan, ia akan mengembalikan uang yang dikorupsinya siang ini. adapun hukuman badan akan dijalaninya selama 4 tahun ke depan. pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019.\n[2.3] pelaksanaan eksekusi siang ini pukul 12.30 wib setelah salat jumat, kata kapuspenkum kejagung dr. mukri kepada detikcom pada jumat, 15 november 2019. kasi penkum kejati dki nirwan nawawi mengatakan perkara ini merupakan hasil penindakan yang dilakukan kejati dki. perkara atas nama terpidana kokos jiang alias kokos leo lim diawali proses penyidikannya oleh tim penyidik kejaksaan tinggi dki jakarta dengan surat perintah penyidikan nomor 241/o1/fd.102/2018 tanggal 2 februari 2018, yang selanjutnya perkara dilimpahkan ke pengadilan tindak pidana korupsi dengan surat pelimpahan perkara acara pemeriksaan biasa nomor b03/apb/self/t.101/2019 tanggal 16 januari 2019, jelas nirwan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"651 SAFA\" pada tanggal 5 November 2019. Video tersebut menampilkan rekaman sebuah konferensi pers dengan judul \"KRITIK ANIESS, WILLIAM PSI DIPECAT DPRD JAKARTA SUKURRIN\" dan memiliki 147.077 tampilan. Di dalam video, terdapat logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan bahwa konten tersebut telah diverifikasi.\nPotongan Teks Bukti 3:\n[3.1] passage: bisnis.com, jakarta - politisi partai solidaritas indonesia (psi) dki jakarta, william aditya sarana, dilaporkan ke badan kehormatan dprd dki karena mengungkap anggaran rencana pembelian lem aibon sebesar rp 828 miliar. badan kehormatan dprd dki menerima laporan dari warga dki bernama sugiyanto terkait tindakan william dan berencana segera memanggil anggota dewan termuda tersebut. william dianggap melanggar kode etik dan membuat kegaduhan publik. william aditya sarana diduga melanggar kode etik karena mengunggah rencana kua-ppas 2020 ke media sosial. hal itu menimbulkan persepsi negatif dan kehebohan di publik. sampai saat ini, dia menilai dokumen rencana kua-ppas belum boleh diunggah ke ruang publik karena masih dalam pembahasan dengan komisi dan badan anggaran dprd dki terkait pembuatan apbd 2020 untuk pemprov dki jakarta.\n</evidence>\n\n"
+}

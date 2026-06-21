@@ -1,0 +1,877 @@
+{
+    "id": 765,
+    "date": "2019-02-24",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.",
+    "total_step_count": 5,
+    "LLM_stop_step": 1,
+    "full_generated_steps": [
+        {
+            "question": "Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?",
+            "answer": "Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.",
+            "original_ids": [
+                765
+            ],
+            "stance": "Supported",
+            "stance_explanation": "Bukti secara langsung mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menegaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+            "stance_confidence": {
+                "Supported": 0.9903694544836674,
+                "Refuted": 0.0016573811083187557,
+                "Neutral": 0.007973164408013884
+            }
+        },
+        {
+            "question": "Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?",
+            "answer": "Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.",
+            "original_ids": [
+                765
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan hanya mengonfirmasi bahwa keputusan pemberhentian didasarkan pada temuan audit dan tidak menyebutkan nama rektor, sehingga tidak dapat memverifikasi keberadaan atau isi dari klarifikasi resmi Kementerian Agama yang disebutkan dalam klaim.",
+            "stance_confidence": {
+                "Supported": 0.21640787855084279,
+                "Refuted": 0.030372224449429004,
+                "Neutral": 0.7532198969997282
+            }
+        },
+        {
+            "question": "Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?",
+            "answer": "Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.",
+            "original_ids": [
+                765
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang disediakan hanya membahas status pengajuan banding oleh Hayati Syafri dan tidak memuat informasi mengenai adanya klarifikasi resmi dari Kementerian Agama terkait kasus tersebut, sehingga tidak dapat memverifikasi klaim keberadaan klarifikasi tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0656971315970991,
+                "Refuted": 0.037645386435613326,
+                "Neutral": 0.8966574819672876
+            }
+        },
+        {
+            "question": "Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?",
+            "answer": "Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.",
+            "original_ids": [
+                765
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan hanya membahas hak banding Hayati Syafri dan tidak memuat informasi mengenai adanya klarifikasi resmi dari Kementerian Agama terkait isu tersebut, sehingga tidak dapat mengonfirmasi atau menyangkal klaim tentang keberadaan klarifikasi tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0068981231250642054,
+                "Refuted": 0.0230610543093562,
+                "Neutral": 0.9700408225655797
+            }
+        },
+        {
+            "question": "Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?",
+            "answer": "Berdasarkan bukti yang tersedia, tidak ada informasi mengenai riwayat kerja Hayati Syafri di lembaga pendidikan lain sebelum ia menjadi dosen di IAIN Bukittinggi. Bukti hanya menyebutkan bahwa ia tercatat sebagai dosen bahasa Inggris di IAIN Bukittinggi dan diberhentikan karena pelanggaran disiplin. Oleh karena itu, tidak dapat disimpulkan apakah ia pernah bekerja di lembaga lain sebelumnya.",
+            "original_ids": [
+                765
+            ],
+            "stance": "Neutral",
+            "stance_explanation": "Bukti yang diberikan hanya membahas riwayat kerja Hayati Syafri dan alasan pemberhentiannya, tanpa menyebutkan atau mengonfirmasi adanya klarifikasi resmi dari Kementerian Agama terkait kasus tersebut, sehingga tidak dapat memverifikasi klaim tentang keberadaan klarifikasi tersebut.",
+            "stance_confidence": {
+                "Supported": 0.0029414228330765036,
+                "Refuted": 0.028273897611735155,
+                "Neutral": 0.9687846795551883
+            }
+        }
+    ],
+    "followUpNeededList": [
+        false,
+        false,
+        false,
+        false,
+        false
+    ],
+    "QA_length_ablation_evals": {
+        "pred_label_step_1": "Supported",
+        "explanation_step_1": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin bukan penggunaan cadar.",
+        "pred_label_step_1_confidence": {
+            "Supported": 0.9990095158409599,
+            "Refuted": 0.00018070790712840937,
+            "Not Enough Information": 0.0008097762519117313
+        },
+        "majority_stance_step_1": "Supported",
+        "pred_label_step_2": "Supported",
+        "explanation_step_2": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi mengenai kasus pemecatan dosen Hayati Syafri, yang menjelaskan bahwa pemberhentian tersebut disebabkan oleh pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+        "pred_label_step_2_confidence": {
+            "Supported": 0.9955285314094449,
+            "Refuted": 0.0013008390896821613,
+            "Not Enough Information": 0.003170629500872908
+        },
+        "majority_stance_step_2": "Supported",
+        "pred_label_step_3": "Supported",
+        "explanation_step_3": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+        "pred_label_step_3_confidence": {
+            "Supported": 0.99540478476168,
+            "Refuted": 0.001024529870932704,
+            "Not Enough Information": 0.003570685367387142
+        },
+        "majority_stance_step_3": "Supported",
+        "pred_label_step_4": "Supported",
+        "explanation_step_4": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+        "pred_label_step_4_confidence": {
+            "Supported": 0.9942699332744033,
+            "Refuted": 0.001465196578570157,
+            "Not Enough Information": 0.004264870147026637
+        },
+        "majority_stance_step_4": "Supported",
+        "pred_label_step_5": "Supported",
+        "explanation_step_5": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+        "pred_label_step_5_confidence": {
+            "Supported": 0.9953821251018217,
+            "Refuted": 0.0011879792954341136,
+            "Not Enough Information": 0.0034298956027443285
+        },
+        "majority_stance_step_5": "Supported"
+    },
+    "retrieved_original_ids": [
+        [
+            765
+        ],
+        [
+            765
+        ],
+        [
+            765
+        ],
+        [
+            765
+        ],
+        [
+            765
+        ]
+    ],
+    "evidences": [
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 765,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: pada 24 februari 2019, muhammad khairil dari inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa terkait isu pemberhentian karena cadar, hal itu tidak benar. pemberhentian hayati semata-mata karena alasan disiplin. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 765,
+                "evidence_id": 6,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: kementerian agama membantah bahwa pemberhentian hayati syafri dari aparatur sipil negara (asn) disebabkan oleh persoalan cadar. pada 24 februari 2019, kementerian agama mengonfirmasi bahwa ada seorang dosen bercadar bernama hayati syafri yang diberhentikan sebagai asn. namun, kementerian agama menegaskan bahwa pemberhentian tersebut tidak terkait dengan penampilannya yang bercadar. hayati syafri diberhentikan sebagai asn dosen bahasa inggris di iain bukittinggi karena melanggar disiplin pegawai. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, menjelaskan kepada wartawan di jakarta pada sabtu, 23 februari 2019, bahwa pemberhentian hayati sebagai asn sesuai dengan data rekam jejak kehadiran secara elektronik melalui data sidik jari di kepegawaian kampus terkait. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 765,
+                "evidence_id": 8,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: hasil cek fakta inspektorat jenderal kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn) di subbag tata usaha dan humas. nurul badruttamam, perwakilan inspektorat jenderal kementerian agama, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena pelanggaran disiplin. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul. kesimpulan rujukan: 24 februari 2019."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 765,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 5,
+                "original_id": 765,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "5.1",
+                        "text": "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 765,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "selain masalah ketidakhadiran di kampus selama 67 hari kerja pada tahun 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. hal ini merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. nurul menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan bahwa dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 765,
+                "evidence_id": 3,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    },
+                    {
+                        "chunk_id": "2.2",
+                        "text": "selain masalah ketidakhadiran di kampus, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, kata nurul. dia menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan, dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 765,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: pada 24 februari 2019, muhammad khairil dari inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa terkait isu pemberhentian karena cadar, hal itu tidak benar. pemberhentian hayati semata-mata karena alasan disiplin. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 765,
+                "evidence_id": 1,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.2",
+                        "text": "keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul badruttamam, dikutip dari situs resmi kemenag. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. nurul menegaskan bahwa tidak benar bahwa hayati diberhentikan karena keputusannya mempertahankan cadar; pertimbangan pemberhentian semata-mata karena alasan disiplin. nurul mengatakan, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    },
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: inspektorat jenderal kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). menteri agama lukman hakim saifuddin mengatakan bahwa hayati diberhentikan bukan karena perkara cadar, melainkan karena sering mangkir. \"yang bersangkutan diberhentikan bukan karena perkara cadar, tetapi karena mangkir,\" kata menag lukman melalui akun twitter resminya, @lukmansaifuddin, seperti dilihat pada sabtu, 23 februari 2019. lukman meluruskan informasi yang beredar bahwa hayati diberhentikan karena mempertahankan cadar. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, dalam keterangannya juga menyampaikan hal yang sama. keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 765,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), ujar nurul."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 765,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.2",
+                        "text": "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun)."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 765,
+                "evidence_id": 9,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.2",
+                        "text": "menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns. selain masalah ketidakhadiran di kampus sebanyak 67 hari kerja selama 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, tuturnya. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun)."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 765,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.3",
+                        "text": "jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). lanjut nurul, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat."
+                    },
+                    {
+                        "chunk_id": "1.2",
+                        "text": "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun)."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 765,
+                "evidence_id": 5,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.3",
+                        "text": "itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), ujar nurul."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 765,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.3",
+                        "text": "jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, kata nurul, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    },
+                    {
+                        "chunk_id": "3.2",
+                        "text": "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul."
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "evidence_index": 1,
+                "original_id": 765,
+                "evidence_id": 7,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "1.1",
+                        "text": "passage: ahad, 24 februari 2019, 05:57 wib - kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 2,
+                "original_id": 765,
+                "evidence_id": 4,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "2.1",
+                        "text": "passage: kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 3,
+                "original_id": 765,
+                "evidence_id": 9,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "3.1",
+                        "text": "passage: ilustrasi wanita mengenakan cadar. jakarta, jurnas.com - inspektorat jenderal (itjen) kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). sebelumnya, hayati tercatat sebagai dosen bahasa inggris di iain bukittinggi. hayati diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, di jakarta, sabtu, 23 februari. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. penegasan nurul ini sekaligus mengklarifikasi rumor bahwa hayati diberhentikan karena cadar. menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin."
+                    }
+                ]
+            },
+            {
+                "evidence_index": 4,
+                "original_id": 765,
+                "evidence_id": 2,
+                "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/765_picture2.jpg",
+                "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunks": [
+                    {
+                        "chunk_id": "4.1",
+                        "text": "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns."
+                    },
+                    {
+                        "chunk_id": "4.2",
+                        "text": "selain masalah ketidakhadiran di kampus selama 67 hari kerja pada tahun 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. hal ini merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. nurul menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan bahwa dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook."
+                    }
+                ]
+            }
+        ]
+    ],
+    "gold_evidence": {
+        "ids": [
+            "aef24622-a9c7-4712-a50e-f07ef707fca6",
+            "5e46ad6c-9b2b-4b36-97a5-6c4139cc092f",
+            "69daf0ab-278a-4e9b-aad5-08f5520238ab",
+            "82d9095a-ae01-458a-b961-ab23c35e30b8",
+            "8a47a3be-9c70-4afc-b889-541fbc054a96",
+            "8bbb235d-7f86-401e-9d62-ed31796e1fd3",
+            "b94c73a2-fd04-4f8d-9398-879a5368854b",
+            "eacf742b-fa69-4ff1-b53b-2509aeabe996",
+            "9ef0054d-f03e-4c28-8945-579771ff394c",
+            "35dca26c-7947-4879-8ed1-1a0cf223c12b",
+            "5ab348e8-b62e-4159-abef-c56f803016ee",
+            "a92db6cc-75da-43ca-a0c6-3877b623213f",
+            "d08761ae-247c-4b50-bfbe-7aecfd9b39b9",
+            "8f4002d2-0a74-4a4a-9014-aba8d1b66f1a",
+            "c363b052-d7da-4aea-aafb-8ccd281e3314",
+            "08a420a7-a536-4a71-8495-61472c4eb6fd",
+            "1cce5ef3-c06d-4703-9e35-837316707100",
+            "61832dae-4472-479e-966e-0080459b8b49",
+            "b415d5b8-6dd8-486c-bc4e-3ee5959674e3",
+            "c6a6dd3c-afda-4e8e-b48d-9baaf2a5fec7",
+            "5e41c207-a47b-4082-8a0c-23ac358eb7b4",
+            "fc7bd850-eec1-4b3b-9e31-066d88310d77",
+            "b3c8f9ee-7bff-4384-94cc-c2c78d1ef5eb",
+            "d765d5f5-dff0-401b-a1d3-2421697d79ff"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: inspektorat jenderal kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). menteri agama lukman hakim saifuddin mengatakan bahwa hayati diberhentikan bukan karena perkara cadar, melainkan karena sering mangkir. \"yang bersangkutan diberhentikan bukan karena perkara cadar, tetapi karena mangkir,\" kata menag lukman melalui akun twitter resminya, @lukmansaifuddin, seperti dilihat pada sabtu, 23 februari 2019. lukman meluruskan informasi yang beredar bahwa hayati diberhentikan karena mempertahankan cadar. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, dalam keterangannya juga menyampaikan hal yang sama. keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai.",
+            "keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul badruttamam, dikutip dari situs resmi kemenag. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. nurul menegaskan bahwa tidak benar bahwa hayati diberhentikan karena keputusannya mempertahankan cadar; pertimbangan pemberhentian semata-mata karena alasan disiplin. nurul mengatakan, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.",
+            "selain masalah ketidakhadiran di kampus sebanyak 67 hari kerja selama 2017, lanjut nurul, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), tegasnya.",
+            "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.",
+            "selain masalah ketidakhadiran di kampus selama 67 hari kerja pada tahun 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. hal ini merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. nurul menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan bahwa dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook.",
+            "dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook. saat dikonfirmasi, hayati membenarkan informasi tersebut dan menyatakan bahwa ia sudah diberhentikan dari kemenag, jika tidak salah per tanggal 18 februari.",
+            "passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.",
+            "selain masalah ketidakhadiran di kampus, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, kata nurul. dia menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan, dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook.",
+            "dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook. saat dikonfirmasi, hayati membenarkan informasi tersebut dan menyatakan bahwa ia sudah diberhentikan dari kemenag, jika tidak salah, per tanggal 18 februari.",
+            "passage: kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.",
+            "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun).",
+            "jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). lanjut nurul, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat.",
+            "passage: pada 24 februari 2019, muhammad khairil dari inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa terkait isu pemberhentian karena cadar, hal itu tidak benar. pemberhentian hayati semata-mata karena alasan disiplin. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.",
+            "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. nurul menjelaskan bahwa berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns. selain masalah ketidakhadiran di kampus sebanyak 67 hari kerja selama 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns.",
+            "itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), ujar nurul.",
+            "passage: kementerian agama membantah bahwa pemberhentian hayati syafri dari aparatur sipil negara (asn) disebabkan oleh persoalan cadar. pada 24 februari 2019, kementerian agama mengonfirmasi bahwa ada seorang dosen bercadar bernama hayati syafri yang diberhentikan sebagai asn. namun, kementerian agama menegaskan bahwa pemberhentian tersebut tidak terkait dengan penampilannya yang bercadar. hayati syafri diberhentikan sebagai asn dosen bahasa inggris di iain bukittinggi karena melanggar disiplin pegawai. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, menjelaskan kepada wartawan di jakarta pada sabtu, 23 februari 2019, bahwa pemberhentian hayati sebagai asn sesuai dengan data rekam jejak kehadiran secara elektronik melalui data sidik jari di kepegawaian kampus terkait. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.",
+            "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. atas dasar itu, nurul membantah bahwa pemberhentian hayati dari asn disebabkan oleh persoalan cadar. pemberhentian itu terjadi karena pertimbangan kedisiplinan. dia mengacu pada peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, yang menyatakan bahwa pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat. hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018, seperti sebagai penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns.",
+            "itu merupakan pelanggaran yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). jumlah perempuan yang berhijab dilengkapi cadar atau niqab semakin banyak. apa yang memotivasi mereka? bagaimana pula keseharian penggunanya?",
+            "passage: ahad, 24 februari 2019, 05:57 wib - kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.",
+            "berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul.",
+            "jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, kata nurul, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.",
+            "passage: hasil cek fakta inspektorat jenderal kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn) di subbag tata usaha dan humas. nurul badruttamam, perwakilan inspektorat jenderal kementerian agama, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena pelanggaran disiplin. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul. kesimpulan rujukan: 24 februari 2019.",
+            "passage: ilustrasi wanita mengenakan cadar. jakarta, jurnas.com - inspektorat jenderal (itjen) kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). sebelumnya, hayati tercatat sebagai dosen bahasa inggris di iain bukittinggi. hayati diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, di jakarta, sabtu, 23 februari. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. penegasan nurul ini sekaligus mengklarifikasi rumor bahwa hayati diberhentikan karena cadar. menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin.",
+            "menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns. selain masalah ketidakhadiran di kampus sebanyak 67 hari kerja selama 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, tuturnya. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun)."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "original_id": 765
+            },
+            {
+                "original_id": 765,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 765,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "original_id": 765
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 765,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar."
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunk_id": 1,
+                "evidence_id": 3
+            },
+            {
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ]
+            },
+            {
+                "original_id": 765,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunk_id": 3
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 4,
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar."
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "original_id": 765,
+                "evidence_id": 4,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunk_id": 3,
+                "original_id": 765,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "evidence_id": 5,
+                "original_id": 765
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "evidence_id": 5,
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "chunk_id": 2
+            },
+            {
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 5
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765,
+                "evidence_id": 6,
+                "chunk_id": 1
+            },
+            {
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 2,
+                "original_id": 765,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "evidence_id": 6
+            },
+            {
+                "evidence_id": 6,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765,
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar."
+            },
+            {
+                "evidence_id": 7,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "original_id": 765,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765,
+                "chunk_id": 2,
+                "evidence_id": 7
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "evidence_id": 7,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "original_id": 765
+            },
+            {
+                "evidence_id": 8,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 765
+            },
+            {
+                "evidence_id": 9,
+                "original_id": 765,
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar."
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.",
+                "picture2_path": [
+                    "765_picture2.jpg"
+                ],
+                "evidence_id": 9,
+                "original_id": 765
+            }
+        ]
+    },
+    "llm_logs": [
+        {
+            "step": 0,
+            "type": "GenerateFirstQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single, pointed question in Indonesian to investigate the core factual assertion.\nInstructions:\n1. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted. \n2. META-CLAIMS & CLARIFICATIONS: \n    - If the claim is framed as a Clarification, Denial, or Statement, your question must search for the existence and content of that official statement.\n    - DO not generate a question asking if the underlying event happened.\n3. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n4. DO not include any dates, months, years, or temporal words in your question.\n5. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n6. Keep the question under 20 words. Write it entirely in Indonesian.\n7. Write only the question. No preamble, explanation, or commentary.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<date_info>\nKlaim dibuat sebelum tanggal: 2019-02-24\n</date_info>\n\nQuestion:",
+            "response": "Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?"
+        },
+        {
+            "step": 1,
+            "type": "VectorQA",
+            "question": "Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 24 februari 2019, muhammad khairil dari inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa terkait isu pemberhentian karena cadar, hal itu tidak benar. pemberhentian hayati semata-mata karena alasan disiplin. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 2:\n[2.1] passage: kementerian agama membantah bahwa pemberhentian hayati syafri dari aparatur sipil negara (asn) disebabkan oleh persoalan cadar. pada 24 februari 2019, kementerian agama mengonfirmasi bahwa ada seorang dosen bercadar bernama hayati syafri yang diberhentikan sebagai asn. namun, kementerian agama menegaskan bahwa pemberhentian tersebut tidak terkait dengan penampilannya yang bercadar. hayati syafri diberhentikan sebagai asn dosen bahasa inggris di iain bukittinggi karena melanggar disiplin pegawai. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, menjelaskan kepada wartawan di jakarta pada sabtu, 23 februari 2019, bahwa pemberhentian hayati sebagai asn sesuai dengan data rekam jejak kehadiran secara elektronik melalui data sidik jari di kepegawaian kampus terkait. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 3:\n[3.1] passage: hasil cek fakta inspektorat jenderal kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn) di subbag tata usaha dan humas. nurul badruttamam, perwakilan inspektorat jenderal kementerian agama, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena pelanggaran disiplin. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul. kesimpulan rujukan: 24 februari 2019.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 4:\n[4.1] passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 5:\n[5.1] passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n\nAnswer:",
+            "response": "Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah."
+        },
+        {
+            "step": 1,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\nInstructions:\n1. Review the unverified claim and its visual context.\n2. Read through the history of questions and answers provided in the <qa_pairs> section.\n3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\nRespond in JSON with a single field matching this exact structure:\n{\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n{\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\n\n</qa_pairs>\n",
+            "response": "False"
+        },
+        {
+            "step": 1,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\nInstructions:\n1. Review the history: Read the <qa_pairs> carefully to see what has already been asked and answered.\n2. STRICTLY FORBIDDEN (NO REPETITION): Do not ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n3. PIVOT: If previous questions failed to find evidence, you must pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n4. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted.\n5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n6. DO not include any dates, months, years, or temporal words in your question.\n7. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n8. Keep the question under 20 words. Write it entirely in Indonesian.\n9. Write only the question. No preamble, explanation, or commentary.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\n\n</qa_pairs>\n\n\nQuestion:",
+            "response": "Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?"
+        },
+        {
+            "step": 2,
+            "type": "VectorQA",
+            "question": "Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 1:\n[1.1] passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n[1.2] selain masalah ketidakhadiran di kampus selama 67 hari kerja pada tahun 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. hal ini merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. nurul menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan bahwa dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 2:\n[2.1] passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n[2.2] selain masalah ketidakhadiran di kampus, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, kata nurul. dia menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan, dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 3:\n[3.1] passage: pada 24 februari 2019, muhammad khairil dari inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa terkait isu pemberhentian karena cadar, hal itu tidak benar. pemberhentian hayati semata-mata karena alasan disiplin. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.\n\nAnswer:",
+            "response": "Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai."
+        },
+        {
+            "step": 2,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\nInstructions:\n1. Review the unverified claim and its visual context.\n2. Read through the history of questions and answers provided in the <qa_pairs> section.\n3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\nRespond in JSON with a single field matching this exact structure:\n{\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n{\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\n\n</qa_pairs>\n",
+            "response": "False"
+        },
+        {
+            "step": 2,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\nInstructions:\n1. Review the history: Read the <qa_pairs> carefully to see what has already been asked and answered.\n2. STRICTLY FORBIDDEN (NO REPETITION): Do not ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n3. PIVOT: If previous questions failed to find evidence, you must pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n4. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted.\n5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n6. DO not include any dates, months, years, or temporal words in your question.\n7. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n8. Keep the question under 20 words. Write it entirely in Indonesian.\n9. Write only the question. No preamble, explanation, or commentary.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\n\n</qa_pairs>\n\n\nQuestion:",
+            "response": "Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?"
+        },
+        {
+            "step": 3,
+            "type": "VectorQA",
+            "question": "Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 1:\n[1.2] keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, ujar nurul badruttamam, dikutip dari situs resmi kemenag. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. nurul menegaskan bahwa tidak benar bahwa hayati diberhentikan karena keputusannya mempertahankan cadar; pertimbangan pemberhentian semata-mata karena alasan disiplin. nurul mengatakan, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n[1.1] passage: inspektorat jenderal kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). menteri agama lukman hakim saifuddin mengatakan bahwa hayati diberhentikan bukan karena perkara cadar, melainkan karena sering mangkir. \"yang bersangkutan diberhentikan bukan karena perkara cadar, tetapi karena mangkir,\" kata menag lukman melalui akun twitter resminya, @lukmansaifuddin, seperti dilihat pada sabtu, 23 februari 2019. lukman meluruskan informasi yang beredar bahwa hayati diberhentikan karena mempertahankan cadar. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, dalam keterangannya juga menyampaikan hal yang sama. keputusan pemberhentian hayati syafri sebagai asn didasarkan pada rekam jejak kehadirannya. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 2:\n[2.3] itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), ujar nurul.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 3:\n[3.2] berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun).\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 4:\n[4.2] menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns. selain masalah ketidakhadiran di kampus sebanyak 67 hari kerja selama 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns, tuturnya. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun).\n\nAnswer:",
+            "response": "Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan."
+        },
+        {
+            "step": 3,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\nInstructions:\n1. Review the unverified claim and its visual context.\n2. Read through the history of questions and answers provided in the <qa_pairs> section.\n3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\nRespond in JSON with a single field matching this exact structure:\n{\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n{\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\n\n</qa_pairs>\n",
+            "response": "False"
+        },
+        {
+            "step": 3,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\nInstructions:\n1. Review the history: Read the <qa_pairs> carefully to see what has already been asked and answered.\n2. STRICTLY FORBIDDEN (NO REPETITION): Do not ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n3. PIVOT: If previous questions failed to find evidence, you must pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n4. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted.\n5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n6. DO not include any dates, months, years, or temporal words in your question.\n7. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n8. Keep the question under 20 words. Write it entirely in Indonesian.\n9. Write only the question. No preamble, explanation, or commentary.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\n\n</qa_pairs>\n\n\nQuestion:",
+            "response": "Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?"
+        },
+        {
+            "step": 4,
+            "type": "VectorQA",
+            "question": "Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 1:\n[1.3] jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun). lanjut nurul, berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat.\n[1.2] berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018. tugas dimaksud, misalnya, menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun).\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 2:\n[2.3] itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), ujar nurul.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 3:\n[3.3] jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, kata nurul, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n[3.2] berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. lebih lanjut, kemenag menjelaskan bahwa selain masalah ketidakhadiran, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. itu merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. jika ada keberatan, hayati syafri masih mempunyai hak untuk banding ke badan pertimbangan kepegawaian (bapek) ataupun ke pengadilan tata usaha negara (ptun), lanjut nurul.\n\nAnswer:",
+            "response": "Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding."
+        },
+        {
+            "step": 4,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\nInstructions:\n1. Review the unverified claim and its visual context.\n2. Read through the history of questions and answers provided in the <qa_pairs> section.\n3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\nRespond in JSON with a single field matching this exact structure:\n{\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n{\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\nQuestion 4: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\nAnswer 4: Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.\n\n\n</qa_pairs>\n",
+            "response": "False"
+        },
+        {
+            "step": 4,
+            "type": "FollowupQuestion",
+            "prompt": "You are an expert fact-checker. Your task is to write a single follow-up question in Indonesian to further investigate the claim below, based on what has already been asked.\nInstructions:\n1. Review the history: Read the <qa_pairs> carefully to see what has already been asked and answered.\n2. STRICTLY FORBIDDEN (NO REPETITION): Do not ask the same question, or a rephrased version of any question, already listed in <qa_pairs>. \n3. PIVOT: If previous questions failed to find evidence, you must pivot to investigate a different entity, location, person, or sub-detail mentioned in the claim or caption.\n4. The <claim> is your primary subject. Use the <visual_context> only for additional context. Identify the core event being asserted.\n5. Do not truncate, translate, or alter proper nouns, names, or compound nouns from the <claim>.\n6. DO not include any dates, months, years, or temporal words in your question.\n7. Ask directly about the specific issue. Do not ask for sources, calculations, methodology, or video evidence.\n8. Keep the question under 20 words. Write it entirely in Indonesian.\n9. Write only the question. No preamble, explanation, or commentary.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\nQuestion 4: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\nAnswer 4: Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.\n\n\n</qa_pairs>\n\n\nQuestion:",
+            "response": "Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?"
+        },
+        {
+            "step": 5,
+            "type": "VectorQA",
+            "question": "Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?",
+            "prompt": "You are an information retrieval system for an automated fact-checking pipeline. Your task is to answer the question factually based solely on the provided evidence.\n\nInstructions:\n1. Answer the question directly using relevant evidence.\n2. Only answer what is asked.\n3. Do NOT include unrelated details, but do NOT omit context that changes interpretation.\n4. Do NOT include any information from irrelevant evidence chunks. If a chunk is not relevant, ignore it completely.\n5. If no relevant evidence exists, state only: 'Tidak cukup bukti untuk menjawab pertanyaan ini.'\n6. If evidence indicates content is edited, misleading, or out of context, explicitly state that.\n7. Answer in Indonesian, concise, maximum 3 sentences.\n\nQuestion: Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?\n\nEvidence:\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 1:\n[1.1] passage: ahad, 24 februari 2019, 05:57 wib - kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 2:\n[2.1] passage: kementerian agama menjelaskan bahwa hayati syafri, seorang dosen bahasa inggris pada iain bukittinggi, sumatera barat, diberhentikan sebagai aparatur sipil negara (asn) karena sering mangkir, bukan karena mengenakan cadar seperti rumor yang ramai beredar. inspektorat jenderal (itjen) kementerian agama dalam keterangan di laman resmi kementerian pada sabtu, 23 februari 2019, menegaskan bahwa hayati diberhentikan karena sering tidak menjalankan tugasnya sebagai dosen. hayati syafri diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 3:\n[3.1] passage: ilustrasi wanita mengenakan cadar. jakarta, jurnas.com - inspektorat jenderal (itjen) kementerian agama membenarkan bahwa hayati syafri diberhentikan sebagai aparatur sipil negara (asn). sebelumnya, hayati tercatat sebagai dosen bahasa inggris di iain bukittinggi. hayati diberhentikan sebagai asn karena melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi, terang kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, di jakarta, sabtu, 23 februari. berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. penegasan nurul ini sekaligus mengklarifikasi rumor bahwa hayati diberhentikan karena cadar. menurut nurul, hal itu tidak benar, karena pertimbangan pemberhentian hayati semata-mata adalah alasan disiplin.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Liputan6.com pada 24 Februari 2019 pukul 01:08 WIB. Artikel tersebut berjudul \"Dosen Bercadar di IAIN Bukittinggi\" dan membahas pemberhentian Hayati Syafri sebagai Aparatur Sipil Negara (ASN) karena penampilannya yang bercadar.\nPotongan Teks Bukti 4:\n[4.1] passage: inspektorat jenderal (itjen) kementerian agama mengklarifikasi pemberhentian dosen bercadar, hayati syafri, sebagai aparatur sipil negara (asn). hayati merupakan dosen bahasa inggris di iain bukittinggi. kasubbag tata usaha dan humas itjen kementerian agama, nurul badruttamam, mengatakan bahwa pemberhentian tersebut dilakukan karena hayati melanggar disiplin pegawai. keputusan ini didasarkan pada rekam jejak kehadirannya secara elektronik melalui data fingerprint di kepegawaian iain bukittinggi. nurul menjelaskan bahwa berdasarkan hasil audit itjen, ditemukan bukti valid bahwa selama tahun 2017, hayati syafri terbukti secara elektronik tidak masuk kerja selama 67 hari kerja. berdasarkan peraturan pemerintah nomor 53 tahun 2010 pasal 3 ayat 11 dan 17, pns yang tidak masuk kerja secara akumulatif minimal 46 hari kerja tanpa keterangan yang sah dalam satu tahun harus diberikan hukuman disiplin berat berupa diberhentikan secara hormat atau tidak hormat sebagai pns.\n[4.2] selain masalah ketidakhadiran di kampus selama 67 hari kerja pada tahun 2017, hayati juga terbukti sering meninggalkan ruang kerja dan tidak melaksanakan tugas lainnya pada tahun 2018, seperti menjadi penasihat akademik dan memberikan bimbingan skripsi kepada mahasiswa. hal ini merupakan pelanggaran disiplin berat yang harus dikenai hukuman disiplin berat, yaitu diberhentikan dengan hormat sebagai pns. nurul menambahkan bahwa jika ada keberatan, hayati syafri masih mempunyai hak untuk mengajukan banding ke badan pertimbangan kepegawaian (bapek) atau ke pengadilan tata usaha negara (ptun). sebelumnya diberitakan bahwa dosen mata kuliah bahasa inggris di institut agama islam negeri (iain) bukittinggi, hayati syafri, yang sudah dinonaktifkan sejak tahun lalu, telah resmi dipecat dari kementerian agama (kemenag). dengan begitu, hayati tidak lagi menyandang status pns. berita pemecatan hayati dari status pegawai negeri sipil di kementerian agama beredar di facebook.\n\nAnswer:",
+            "response": "Berdasarkan bukti yang tersedia, tidak ada informasi mengenai riwayat kerja Hayati Syafri di lembaga pendidikan lain sebelum ia menjadi dosen di IAIN Bukittinggi. Bukti hanya menyebutkan bahwa ia tercatat sebagai dosen bahasa Inggris di IAIN Bukittinggi dan diberhentikan karena pelanggaran disiplin. Oleh karena itu, tidak dapat disimpulkan apakah ia pernah bekerja di lembaga lain sebelumnya."
+        },
+        {
+            "step": 5,
+            "type": "followup_needed",
+            "prompt": "You are an expert fact-checker reviewing whether enough information has been gathered to evaluate a claim.\nInstructions:\n1. Review the unverified claim and its visual context.\n2. Read through the history of questions and answers provided in the <qa_pairs> section.\n3. Determine if the current answers provide sufficient, objective evidence to make a definitive veracity verdict, or if crucial details are still missing.\n\nRespond in JSON with a single field matching this exact structure:\n{\"needs_more_info\": false} if the current QA history provides enough information to make a verdict right now.\n{\"needs_more_info\": true} if you are missing vital details and need to ask more follow-up questions.\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<qa_pairs>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\nQuestion 4: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\nAnswer 4: Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.\n\nQuestion 5: Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?\nAnswer 5: Berdasarkan bukti yang tersedia, tidak ada informasi mengenai riwayat kerja Hayati Syafri di lembaga pendidikan lain sebelum ia menjadi dosen di IAIN Bukittinggi. Bukti hanya menyebutkan bahwa ia tercatat sebagai dosen bahasa Inggris di IAIN Bukittinggi dan diberhentikan karena pelanggaran disiplin. Oleh karena itu, tidak dapat disimpulkan apakah ia pernah bekerja di lembaga lain sebelumnya.\n\n\n</qa_pairs>\n",
+            "response": "False"
+        },
+        {
+            "step": "final_eval_at_depth_1",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-24\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n</evidence>",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin bukan penggunaan cadar.",
+                "confidence": {
+                    "Supported": 0.9990095158409599,
+                    "Refuted": 0.00018070790712840937,
+                    "Not Enough Information": 0.0008097762519117313
+                }
+            }
+        },
+        {
+            "step": "final_eval_at_depth_2",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-24\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n</evidence>",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi mengenai kasus pemecatan dosen Hayati Syafri, yang menjelaskan bahwa pemberhentian tersebut disebabkan oleh pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+                "confidence": {
+                    "Supported": 0.9955285314094449,
+                    "Refuted": 0.0013008390896821613,
+                    "Not Enough Information": 0.003170629500872908
+                }
+            }
+        },
+        {
+            "step": "final_eval_at_depth_3",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-24\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n</evidence>",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+                "confidence": {
+                    "Supported": 0.99540478476168,
+                    "Refuted": 0.001024529870932704,
+                    "Not Enough Information": 0.003570685367387142
+                }
+            }
+        },
+        {
+            "step": "final_eval_at_depth_4",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-24\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\nQuestion 4: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\nAnswer 4: Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.\n</evidence>",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+                "confidence": {
+                    "Supported": 0.9942699332744033,
+                    "Refuted": 0.001465196578570157,
+                    "Not Enough Information": 0.004264870147026637
+                }
+            }
+        },
+        {
+            "step": "final_eval_at_depth_5",
+            "type": "predict_veracity_ablation",
+            "prompt": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2019-02-24\n\n<claim>\nKlaim Teks: klarifikasi kementerian agama terkait kabar pemecatan dosen hayati.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Republika.co.id yang menyajikan klarifikasi resmi terkait isu pemberhentian dosen bercadar. Narasi utama difokuskan pada judul artikel yang berbunyi \"Ini Klarifikasi Kemenag Soal Pemberhentian Dosen Bercadar\", yang mengindikasikan adanya penjelasan dari Kementerian Agama mengenai kasus tersebut. Artikel ini dipublikasikan pada Sabtu, 23 Februari 2019, dan menyertakan foto pendukung yang menampilkan suasana di dalam sebuah masjid dengan jamaah yang sedang beribadah.\n</visual_context>\n\n<evidence>\nQuestion 1: Apa isi klarifikasi resmi Kementerian Agama terkait pemberhentian dosen bercadar?\nAnswer 1: Kementerian Agama melalui Inspektorat Jenderal mengklarifikasi bahwa pemberhentian dosen Hayati Syafri bukan disebabkan oleh penggunaan cadar, melainkan karena pelanggaran disiplin pegawai. Keputusan ini didasarkan pada bukti audit yang menunjukkan Hayati tidak masuk kerja selama 67 hari pada tahun 2017, yang melebihi batas minimal 46 hari tanpa keterangan sah sesuai peraturan pemerintah.\n\nQuestion 2: Siapa nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri?\nAnswer 2: Tidak ada informasi dalam bukti yang menyebutkan nama rektor Universitas Islam Negeri yang menandatangani keputusan pemberhentian Hayati Syafri. Bukti hanya mengonfirmasi bahwa keputusan tersebut didasarkan pada temuan audit Inspektorat Jenderal Kementerian Agama terkait pelanggaran disiplin pegawai.\n\nQuestion 3: Apakah Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut?\nAnswer 3: Berdasarkan bukti yang tersedia, tidak ada informasi yang menyatakan bahwa Hayati Syafri pernah mengajukan banding atas keputusan pemberhentian tersebut. Bukti hanya menyebutkan bahwa ia memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan.\n\nQuestion 4: Apakah Hayati Syafri pernah mengajukan banding ke Badan Pertimbangan Kepegawaian atau Pengadilan Tata Usaha Negara?\nAnswer 4: Berdasarkan bukti yang tersedia, Hayati Syafri memiliki hak untuk mengajukan banding ke Badan Pertimbangan Kepegawaian (Bapek) atau Pengadilan Tata Usaha Negara (PTUN) jika ada keberatan atas keputusannya. Namun, bukti tersebut hanya menyatakan hak tersebut dan tidak mengonfirmasi apakah Hayati Syafri sebenarnya telah mengajukan banding.\n\nQuestion 5: Apakah Hayati Syafri pernah bekerja di lembaga pendidikan lain sebelum menjadi dosen di UIN?\nAnswer 5: Berdasarkan bukti yang tersedia, tidak ada informasi mengenai riwayat kerja Hayati Syafri di lembaga pendidikan lain sebelum ia menjadi dosen di IAIN Bukittinggi. Bukti hanya menyebutkan bahwa ia tercatat sebagai dosen bahasa Inggris di IAIN Bukittinggi dan diberhentikan karena pelanggaran disiplin. Oleh karena itu, tidak dapat disimpulkan apakah ia pernah bekerja di lembaga lain sebelumnya.\n</evidence>",
+            "response": {
+                "label": "Supported",
+                "explanation": "Klaim didukung karena bukti secara eksplisit mengonfirmasi bahwa Kementerian Agama telah mengeluarkan klarifikasi resmi terkait pemberhentian dosen Hayati Syafri, yang menjelaskan bahwa alasan pemecatan adalah pelanggaran disiplin pegawai, bukan penggunaan cadar.",
+                "confidence": {
+                    "Supported": 0.9953821251018217,
+                    "Refuted": 0.0011879792954341136,
+                    "Not Enough Information": 0.0034298956027443285
+                }
+            }
+        }
+    ]
+}

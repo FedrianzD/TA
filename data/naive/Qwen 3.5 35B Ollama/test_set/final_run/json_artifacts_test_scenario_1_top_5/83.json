@@ -1,0 +1,101 @@
+{
+    "id": 83,
+    "date": "2018-09-02",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: temuan stempel berlogo palu arit di pemkab morowali mengimbau warga untuk tetap tenang.\n\nKonten Klaim: kasus stempel palu arit pt wanxiang di morowali, sulawesi tengah, gubernur meminta agar diusut oleh tni, bukan oleh polisi. semoga kasus ini diusut tuntas. negeri ini adalah negeri beragama yang berketuhanan yang maha esa dan pernah mengalami trauma akibat pengkhianatan dan pemberontakan komunis.",
+    "claim_image_caption": "",
+    "explanation": "Klaim menyatakan gubernur meminta kasus stempel palu arit di Morowali diusut oleh TNI, namun bukti yang tersedia hanya mencatat pernyataan Bupati Morowali dan Kapolres yang menyatakan kasus tersebut ditangani oleh aparat kepolisian, tanpa menyebutkan permintaan gubernur untuk melibatkan TNI.",
+    "retrieved_original_ids": [
+        32,
+        83
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 83,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pemerintah kabupaten morowali, sulawesi tengah, mengimbau warga untuk tetap tenang atas temuan stempel berlogo palu arit yang beredar di kawasan pt wanxiang nickel indonesia di desa bahomotefe, kecamatan bungku timur. kepada seluruh lapisan masyarakat kabupaten morowali, kami imbau untuk tetap tenang karena kasus ini sudah ditangani aparat kepolisian, kata penjabat bupati morowali, bartholomeus tandigala, pada minggu, 26 agustus. kapolres morowali, akbp dadan wahyudi, mengatakan bahwa perusahaan pemilik stempel berbentuk logo palu arit yang ditemukan aparat di kawasan pt wanxiang nickel indonesia adalah milik pt china railway construction corporation (crcc), salah satu kontraktor mitra dari pt wanxiang nickel indonesia. adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter)."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter). sementara itu, pt crcc merupakan perusahaan yang bergerak di bidang konstruksi dengan kantor pusat di jakarta dan kantor induknya berada di tiongkok. menurut kapolres, stempel yang ditemukan hanya untuk dokumen internal perusahaan dari kantor pusat ke kantor induk. hasil penyelidikan kami di indonesia menunjukkan bahwa perusahaan ini menggunakan stempel berlogo bintang, sedangkan logo palu arit itu khusus untuk urusan dokumen internal perusahaan saja, kata kapolres dadan. meski demikian, lanjutnya, aparat masih terus melakukan investigasi dan pendalaman sekaligus mengamankan semua barang bukti, termasuk meminta keterangan kepada salah seorang karyawan yang namanya tertera pada kertas yang distempel. kami terus mendalami kasus ini, dan apabila ada perkembangan lanjutan, akan kami sampaikan, ujarnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 32,
+            "evidence_id": 2,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: seorang ibu rumah tangga di kecamatan siak hulu, kabupaten kampar, riau, ditangkap polisi karena menggunakan kaos berlambang palu arit pada minggu, 29 januari. setelah diperiksa selama beberapa jam, wanita tersebut dibebaskan. kapolres kampar, akbp edy sumardi priadinata, mengatakan bahwa wanita tersebut tidak mengetahui maksud logo palu arit yang ada pada kaos yang dipakainya. ia mengaku kaos tersebut diperoleh dari pemberian suaminya yang membelinya di tempat penjualan baju bekas di kampung halamannya di daerah padang sidempuan, provinsi sumatera utara. pihak polsek siak hulu hanya melakukan pembinaan dengan menjelaskan bahwa pemakaian logo palu arit yang identik dengan paham komunis dilarang. petugas menyita kaos berlogo palu arit tersebut dan menggantinya dengan pakaian lain untuk digunakan wanita itu. wanita tersebut dapat memahami dan mengerti penjelasan petugas terkait hal tersebut dan berjanji tidak akan mengulanginya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 32,
+            "evidence_id": 1,
+            "resolved_image_path": null,
+            "image_caption": null,
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "mr saat itu diamankan oleh anggota yang kebetulan baru pulang dari salah satu pasar di siak hulu. ia kemudian dibawa ke rumah rw setempat. setelah itu, bhabinkamtibmas dan babinsa setempat membawa ibu ini ke mapolsek siak hulu untuk dimintai keterangannya dan diberi arahan supaya ke depan tidak memakai lambang seperti ini lagi. terlihat sekilas ada tiga logo palu arit yang terpampang di bagian depan, tepatnya di atas gambar mirip kubah dengan kolaborasi warna merah dan putih, sedangkan di belakang ada banyak tulisan. baju ini pun sudah diamankan aparat. kami mengimbau agar masyarakat bisa tahu dan paham serta bisa menghindari hal-hal seperti ini, sebab banyak di luar sana yang tidak tahu kalau lambang-lambang seperti itu tidak boleh digunakan, ucap akbp edy sumardi. terpisah, kapolsek siak hulu kompol vera taurensa menjelaskan pihaknya sudah menerima laporan ini dan telah memproses irt tersebut. setelah diberi pemahaman, mr pun akhirnya diperkenankan pulang dengan dijemput suaminya."
+                },
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: seorang ibu rumah tangga berinisial mr pada minggu, 29 januari 2017, harus berurusan dengan aparat berwajib karena kedapatan memakai kaos berlambang palu dan arit. dilansir dari potretnews.com, warga kecamatan siak hulu, kabupaten kampar, provinsi riau tersebut dibawa ke mapolsek malam itu juga untuk dimintai keterangannya. usut punya usut, mr tidak tahu menahu soal logo terlarang yang menempel di bajunya. kami sudah memintai keterangannya. dia mengaku bahwa kaos tersebut dibeli oleh suaminya dari sumatera utara setahun lalu. dia tidak tahu bahwa lambang ini tidak boleh dipakai, kata kapolres kampar akbp edy sumardi priadinata yang diwawancarai pada senin, 30 januari 2017, siang. mr saat itu diamankan oleh anggota yang kebetulan baru pulang dari salah satu pasar di siak hulu. ia kemudian dibawa ke rumah rw setempat."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "3285cc9c-ced9-4607-9260-28f4c244cb8b",
+            "54437488-d64e-4eb6-96b2-009b11922be1"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pemerintah kabupaten morowali, sulawesi tengah, mengimbau warga untuk tetap tenang atas temuan stempel berlogo palu arit yang beredar di kawasan pt wanxiang nickel indonesia di desa bahomotefe, kecamatan bungku timur. kepada seluruh lapisan masyarakat kabupaten morowali, kami imbau untuk tetap tenang karena kasus ini sudah ditangani aparat kepolisian, kata penjabat bupati morowali, bartholomeus tandigala, pada minggu, 26 agustus. kapolres morowali, akbp dadan wahyudi, mengatakan bahwa perusahaan pemilik stempel berbentuk logo palu arit yang ditemukan aparat di kawasan pt wanxiang nickel indonesia adalah milik pt china railway construction corporation (crcc), salah satu kontraktor mitra dari pt wanxiang nickel indonesia. adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter).",
+            "adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter). sementara itu, pt crcc merupakan perusahaan yang bergerak di bidang konstruksi dengan kantor pusat di jakarta dan kantor induknya berada di tiongkok. menurut kapolres, stempel yang ditemukan hanya untuk dokumen internal perusahaan dari kantor pusat ke kantor induk. hasil penyelidikan kami di indonesia menunjukkan bahwa perusahaan ini menggunakan stempel berlogo bintang, sedangkan logo palu arit itu khusus untuk urusan dokumen internal perusahaan saja, kata kapolres dadan. meski demikian, lanjutnya, aparat masih terus melakukan investigasi dan pendalaman sekaligus mengamankan semua barang bukti, termasuk meminta keterangan kepada salah seorang karyawan yang namanya tertera pada kertas yang distempel. kami terus mendalami kasus ini, dan apabila ada perkembangan lanjutan, akan kami sampaikan, ujarnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "original_id": 83,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari dua artikel berita online yang diterbitkan oleh platform \"Kaili Post\" pada tanggal 27 Agustus 2018. Artikel pertama berjudul \"Stempel 'Palu Arit' PT Wanxiang Viral\" memuat gambar dokumen bertanggal \"17 Agustus 2018\" di Desa Bahomotefe yang memiliki cap merah bertuliskan \"HRD BUTOMO Industrial Relation\" dengan simbol palu arit. Artikel kedua berjudul \"GUBERNUR MINTA TNI SERIUSI\" menampilkan foto seorang pejabat dan kutipan dari Gubernur Longki Djanggola mengenai reaksi terhadap logo stempel tersebut.",
+                "picture2_path": [
+                    "83_picture2.png"
+                ]
+            },
+            {
+                "original_id": 83,
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "83_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari dua artikel berita online yang diterbitkan oleh platform \"Kaili Post\" pada tanggal 27 Agustus 2018. Artikel pertama berjudul \"Stempel 'Palu Arit' PT Wanxiang Viral\" memuat gambar dokumen bertanggal \"17 Agustus 2018\" di Desa Bahomotefe yang memiliki cap merah bertuliskan \"HRD BUTOMO Industrial Relation\" dengan simbol palu arit. Artikel kedua berjudul \"GUBERNUR MINTA TNI SERIUSI\" menampilkan foto seorang pejabat dan kutipan dari Gubernur Longki Djanggola mengenai reaksi terhadap logo stempel tersebut."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-02\n\n\n<claim>\nKlaim Teks: temuan stempel berlogo palu arit di pemkab morowali mengimbau warga untuk tetap tenang.\n\nKonten Klaim: kasus stempel palu arit pt wanxiang di morowali, sulawesi tengah, gubernur meminta agar diusut oleh tni, bukan oleh polisi. semoga kasus ini diusut tuntas. negeri ini adalah negeri beragama yang berketuhanan yang maha esa dan pernah mengalami trauma akibat pengkhianatan dan pemberontakan komunis.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nPotongan Teks Bukti 1:\n[1.1] passage: pemerintah kabupaten morowali, sulawesi tengah, mengimbau warga untuk tetap tenang atas temuan stempel berlogo palu arit yang beredar di kawasan pt wanxiang nickel indonesia di desa bahomotefe, kecamatan bungku timur. kepada seluruh lapisan masyarakat kabupaten morowali, kami imbau untuk tetap tenang karena kasus ini sudah ditangani aparat kepolisian, kata penjabat bupati morowali, bartholomeus tandigala, pada minggu, 26 agustus. kapolres morowali, akbp dadan wahyudi, mengatakan bahwa perusahaan pemilik stempel berbentuk logo palu arit yang ditemukan aparat di kawasan pt wanxiang nickel indonesia adalah milik pt china railway construction corporation (crcc), salah satu kontraktor mitra dari pt wanxiang nickel indonesia. adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter).\n[1.2] adapun pt wanxiang nickel indonesia merupakan perusahaan di bidang pertambangan dan saat ini masih dalam tahap pembangunan infrastruktur pabrik pengolahan bijih nikel (smelter). sementara itu, pt crcc merupakan perusahaan yang bergerak di bidang konstruksi dengan kantor pusat di jakarta dan kantor induknya berada di tiongkok. menurut kapolres, stempel yang ditemukan hanya untuk dokumen internal perusahaan dari kantor pusat ke kantor induk. hasil penyelidikan kami di indonesia menunjukkan bahwa perusahaan ini menggunakan stempel berlogo bintang, sedangkan logo palu arit itu khusus untuk urusan dokumen internal perusahaan saja, kata kapolres dadan. meski demikian, lanjutnya, aparat masih terus melakukan investigasi dan pendalaman sekaligus mengamankan semua barang bukti, termasuk meminta keterangan kepada salah seorang karyawan yang namanya tertera pada kertas yang distempel. kami terus mendalami kasus ini, dan apabila ada perkembangan lanjutan, akan kami sampaikan, ujarnya.\n\n=== BUKTI 2 ===\nPotongan Teks Bukti 2:\n[2.1] passage: seorang ibu rumah tangga di kecamatan siak hulu, kabupaten kampar, riau, ditangkap polisi karena menggunakan kaos berlambang palu arit pada minggu, 29 januari. setelah diperiksa selama beberapa jam, wanita tersebut dibebaskan. kapolres kampar, akbp edy sumardi priadinata, mengatakan bahwa wanita tersebut tidak mengetahui maksud logo palu arit yang ada pada kaos yang dipakainya. ia mengaku kaos tersebut diperoleh dari pemberian suaminya yang membelinya di tempat penjualan baju bekas di kampung halamannya di daerah padang sidempuan, provinsi sumatera utara. pihak polsek siak hulu hanya melakukan pembinaan dengan menjelaskan bahwa pemakaian logo palu arit yang identik dengan paham komunis dilarang. petugas menyita kaos berlogo palu arit tersebut dan menggantinya dengan pakaian lain untuk digunakan wanita itu. wanita tersebut dapat memahami dan mengerti penjelasan petugas terkait hal tersebut dan berjanji tidak akan mengulanginya.\n\n=== BUKTI 3 ===\nPotongan Teks Bukti 3:\n[3.2] mr saat itu diamankan oleh anggota yang kebetulan baru pulang dari salah satu pasar di siak hulu. ia kemudian dibawa ke rumah rw setempat. setelah itu, bhabinkamtibmas dan babinsa setempat membawa ibu ini ke mapolsek siak hulu untuk dimintai keterangannya dan diberi arahan supaya ke depan tidak memakai lambang seperti ini lagi. terlihat sekilas ada tiga logo palu arit yang terpampang di bagian depan, tepatnya di atas gambar mirip kubah dengan kolaborasi warna merah dan putih, sedangkan di belakang ada banyak tulisan. baju ini pun sudah diamankan aparat. kami mengimbau agar masyarakat bisa tahu dan paham serta bisa menghindari hal-hal seperti ini, sebab banyak di luar sana yang tidak tahu kalau lambang-lambang seperti itu tidak boleh digunakan, ucap akbp edy sumardi. terpisah, kapolsek siak hulu kompol vera taurensa menjelaskan pihaknya sudah menerima laporan ini dan telah memproses irt tersebut. setelah diberi pemahaman, mr pun akhirnya diperkenankan pulang dengan dijemput suaminya.\n[3.1] passage: seorang ibu rumah tangga berinisial mr pada minggu, 29 januari 2017, harus berurusan dengan aparat berwajib karena kedapatan memakai kaos berlambang palu dan arit. dilansir dari potretnews.com, warga kecamatan siak hulu, kabupaten kampar, provinsi riau tersebut dibawa ke mapolsek malam itu juga untuk dimintai keterangannya. usut punya usut, mr tidak tahu menahu soal logo terlarang yang menempel di bajunya. kami sudah memintai keterangannya. dia mengaku bahwa kaos tersebut dibeli oleh suaminya dari sumatera utara setahun lalu. dia tidak tahu bahwa lambang ini tidak boleh dipakai, kata kapolres kampar akbp edy sumardi priadinata yang diwawancarai pada senin, 30 januari 2017, siang. mr saat itu diamankan oleh anggota yang kebetulan baru pulang dari salah satu pasar di siak hulu. ia kemudian dibawa ke rumah rw setempat.\n</evidence>\n\n"
+}

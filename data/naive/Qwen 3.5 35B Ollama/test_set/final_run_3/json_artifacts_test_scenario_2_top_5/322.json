@@ -1,0 +1,145 @@
+{
+    "id": 322,
+    "date": "2018-05-02",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi dinas bina marga dki jakarta terkait anggaran rp56 miliar untuk membangun 3 jpo.\nKonten Klaim: terdapat isu bahwa pemerintah provinsi dki jakarta menganggarkan rp56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). menanggapi hal tersebut, dinas bina marga dki jakarta memberikan klarifikasi. dilansir dari kompas.com, kepala dinas bina marga dki jakarta, yusmada faizal, menjelaskan bahwa anggaran rp56 miliar untuk pembangunan tiga jpo di jalan jenderal sudirman dan mh thamrin belum merupakan angka final. angka tersebut merupakan asumsi untuk pembangunan jpo baru. angka rp56 miliar itu diperuntukkan bagi pembangunan jpo baru yang membentang 68 meter dengan lebar 3 meter dan desain yang menarik, begitu kata yusmada.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Kompas.com yang berfokus pada klarifikasi anggaran oleh Dinas Bina Marga. Narasi yang disajikan mengklaim bahwa dinas tersebut telah memberikan penjelasan mengenai penggunaan dana sebesar Rp 56 Miliar untuk pembangunan tiga Jembatan Pejalan Kaki (JPO). Teks utama pada gambar berbunyi: \"Dinas Bina Marga Klarifikasi Anggaran Rp 56 Miliar untuk Bangun 3 JPO\".",
+    "explanation": "Bukti 1 dan 2 secara langsung mengonfirmasi bahwa Dinas Bina Marga DKI Jakarta melalui Kepala Dinas Yusmada Faizal memberikan klarifikasi bahwa anggaran Rp56 miliar untuk tiga JPO adalah asumsi untuk pembangunan baru, bukan angka final, dan bahwa proyek yang akan dilakukan sebenarnya adalah revitalisasi sehingga biayanya tidak akan mencapai Rp56 miliar.",
+    "retrieved_original_ids": [
+        322,
+        195
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 322,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/322_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 2 mei 2018, sempat beredar isu bahwa pemerintah provinsi dki jakarta menganggarkan rp56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). menanggapi hal tersebut, dinas bina marga dki jakarta memberikan klarifikasi. dilansir dari kompas, kepala dinas bina marga dki jakarta, yusmada faizal, menjelaskan bahwa anggaran rp56 miliar untuk pembangunan tiga jpo di jalan jenderal sudirman dan mh thamrin belum merupakan angka final. angka tersebut merupakan asumsi untuk pembangunan jpo baru. menurut yusmada, anggaran rp56 miliar itu berlaku jika dibangun baru yang membentang 68 meter dengan lebar 3 meter dan desain yang menarik. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yakni aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada menjelaskan bahwa jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, jpo harus dilengkapi dengan cctv, lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan bahwa jpo akan dibuat dengan desain terkini. yusmada menyatakan bahwa dirinya belum tahu berapa banyak anggaran yang dibutuhkan saat ini karena dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 322,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/322_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: dinas bina marga mengklarifikasi anggaran sebesar rp 56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). kepala dinas bina marga dki jakarta, yusmada faizal, mengatakan bahwa anggaran rp 56 miliar tersebut belum merupakan angka final. angka itu merupakan asumsi untuk pembangunan jpo baru. anggaran rp 56 miliar itu diperuntukkan bagi pembangunan jpo baru yang membentang 68 meter dengan lebar 3 meter. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang, kata yusmada di balai kota dki jakarta, jalan medan merdeka selatan, rabu, 25 februari 2018. yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yaitu aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada mengatakan jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, kata yusmada, jpo harus dilengkapi dengan kamera pemantau (cctv), lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan jpo akan dibuat dengan desain terkini. rancangannya masih disiapkan. ia menyebutkan bahwa revitalisasi jpo itu akan dibangun dengan memenuhi aspek-aspek tersebut. ia belum mengetahui berapa banyak anggaran yang dibutuhkan saat ini. dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 195,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/195_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Artikel tersebut berjudul \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\" dan menampilkan foto Menteri Basuki bersama rombongan yang mengenakan helm proyek di lokasi konstruksi jembatan.",
+            "chunks": [
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "\"ini mungkin adalah salah pengertian,\" kata menteri basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 kilometer (km) dengan nilai investasi rp 41,17 triliun. proyek ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer. kepala badan pengatur jalan tol (bpjt) herry trisaputra zuna mengatakan, keenam ruas tol tersebut seluruhnya akan dibangun melayang. elevated tol ini dibangun untuk menampung lalu lintas jakarta di masa mendatang yang diperkirakan terus bertambah."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "31ed2e80-1f2d-43da-9353-0c1a68b0953e",
+            "ecec0709-ce5c-40f9-9a6c-4abcf779dcbf",
+            "f672d602-d661-48dd-9fda-e84402d371df",
+            "e15d5cef-3840-416d-92c2-19fd8af9f215",
+            "1c7f9823-cbf1-4c75-9935-8024413bcb83",
+            "3605059f-9ec6-4650-a5a9-f69cd6130873"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 2 mei 2018, sempat beredar isu bahwa pemerintah provinsi dki jakarta menganggarkan rp56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). menanggapi hal tersebut, dinas bina marga dki jakarta memberikan klarifikasi. dilansir dari kompas, kepala dinas bina marga dki jakarta, yusmada faizal, menjelaskan bahwa anggaran rp56 miliar untuk pembangunan tiga jpo di jalan jenderal sudirman dan mh thamrin belum merupakan angka final. angka tersebut merupakan asumsi untuk pembangunan jpo baru. menurut yusmada, anggaran rp56 miliar itu berlaku jika dibangun baru yang membentang 68 meter dengan lebar 3 meter dan desain yang menarik. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi.",
+            "pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yakni aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada menjelaskan bahwa jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, jpo harus dilengkapi dengan cctv, lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan bahwa jpo akan dibuat dengan desain terkini. yusmada menyatakan bahwa dirinya belum tahu berapa banyak anggaran yang dibutuhkan saat ini karena dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut.",
+            "yusmada menyatakan bahwa dirinya belum tahu berapa banyak anggaran yang dibutuhkan saat ini karena dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut. namun, anggaran pembangunan jpo yang standar tanpa lift dan desain biasa berkisar antara rp7 miliar hingga rp8 miliar per jpo, dan ini bisa lebih dari itu, ujar yusmada.",
+            "passage: dinas bina marga mengklarifikasi anggaran sebesar rp 56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). kepala dinas bina marga dki jakarta, yusmada faizal, mengatakan bahwa anggaran rp 56 miliar tersebut belum merupakan angka final. angka itu merupakan asumsi untuk pembangunan jpo baru. anggaran rp 56 miliar itu diperuntukkan bagi pembangunan jpo baru yang membentang 68 meter dengan lebar 3 meter. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang, kata yusmada di balai kota dki jakarta, jalan medan merdeka selatan, rabu, 25 februari 2018. yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar.",
+            "yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yaitu aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada mengatakan jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, kata yusmada, jpo harus dilengkapi dengan kamera pemantau (cctv), lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan jpo akan dibuat dengan desain terkini. rancangannya masih disiapkan. ia menyebutkan bahwa revitalisasi jpo itu akan dibangun dengan memenuhi aspek-aspek tersebut. ia belum mengetahui berapa banyak anggaran yang dibutuhkan saat ini. dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut.",
+            "ia belum mengetahui berapa banyak anggaran yang dibutuhkan saat ini. dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut. namun, anggaran pembangunan jpo yang standar, tanpa lift dan desain biasa, sekitar rp 7 miliar sampai rp 8 miliar per jpo. anggaran revitalisasi tiga jpo diperkirakan akan lebih dari itu karena menggunakan konsep yang berbeda. \"ini nanti bisa lebih dari itu,\" ujar yusmada."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 322,
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+                "picture2_path": [
+                    "322_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 322,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+                "picture2_path": [
+                    "322_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "original_id": 322,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "322_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018."
+            },
+            {
+                "picture2_path": [
+                    "322_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+                "evidence_id": 2,
+                "original_id": 322
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "322_picture2.png"
+                ],
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+                "original_id": 322
+            },
+            {
+                "picture2_path": [
+                    "322_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.",
+                "chunk_id": 3,
+                "original_id": 322
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-05-02\n\n<claim>\nKlaim Teks: klarifikasi dinas bina marga dki jakarta terkait anggaran rp56 miliar untuk membangun 3 jpo.\nKonten Klaim: terdapat isu bahwa pemerintah provinsi dki jakarta menganggarkan rp56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). menanggapi hal tersebut, dinas bina marga dki jakarta memberikan klarifikasi. dilansir dari kompas.com, kepala dinas bina marga dki jakarta, yusmada faizal, menjelaskan bahwa anggaran rp56 miliar untuk pembangunan tiga jpo di jalan jenderal sudirman dan mh thamrin belum merupakan angka final. angka tersebut merupakan asumsi untuk pembangunan jpo baru. angka rp56 miliar itu diperuntukkan bagi pembangunan jpo baru yang membentang 68 meter dengan lebar 3 meter dan desain yang menarik, begitu kata yusmada.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari situs web Kompas.com yang berfokus pada klarifikasi anggaran oleh Dinas Bina Marga. Narasi yang disajikan mengklaim bahwa dinas tersebut telah memberikan penjelasan mengenai penggunaan dana sebesar Rp 56 Miliar untuk pembangunan tiga Jembatan Pejalan Kaki (JPO). Teks utama pada gambar berbunyi: \"Dinas Bina Marga Klarifikasi Anggaran Rp 56 Miliar untuk Bangun 3 JPO\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 2 mei 2018, sempat beredar isu bahwa pemerintah provinsi dki jakarta menganggarkan rp56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). menanggapi hal tersebut, dinas bina marga dki jakarta memberikan klarifikasi. dilansir dari kompas, kepala dinas bina marga dki jakarta, yusmada faizal, menjelaskan bahwa anggaran rp56 miliar untuk pembangunan tiga jpo di jalan jenderal sudirman dan mh thamrin belum merupakan angka final. angka tersebut merupakan asumsi untuk pembangunan jpo baru. menurut yusmada, anggaran rp56 miliar itu berlaku jika dibangun baru yang membentang 68 meter dengan lebar 3 meter dan desain yang menarik. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi.\n[1.2] pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang. adapun tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yakni aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada menjelaskan bahwa jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, jpo harus dilengkapi dengan cctv, lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan bahwa jpo akan dibuat dengan desain terkini. yusmada menyatakan bahwa dirinya belum tahu berapa banyak anggaran yang dibutuhkan saat ini karena dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh **KOMPAS.com** di Jakarta. Artikel tersebut mengutip Kepala Dinas Bina Marga DKI Jakarta, **Yusmada Faizal**, mengenai anggaran pembangunan tiga jembatan penyeberangan orang (JPO) di Jalan Jenderal Sudirman-MH Thamrin. Teks menyebutkan angka **Rp 56 miliar** sebagai asumsi biaya untuk JPO baru dengan spesifikasi lebar 68 meter dan tinggi 3 meter, serta menargetkan penyelesaian sebelum penyelenggaraan Asian Games pada pertengahan Agustus 2018.\nPotongan Teks Bukti 2:\n[2.1] passage: dinas bina marga mengklarifikasi anggaran sebesar rp 56 miliar untuk pembangunan tiga jembatan penyeberangan orang (jpo). kepala dinas bina marga dki jakarta, yusmada faizal, mengatakan bahwa anggaran rp 56 miliar tersebut belum merupakan angka final. angka itu merupakan asumsi untuk pembangunan jpo baru. anggaran rp 56 miliar itu diperuntukkan bagi pembangunan jpo baru yang membentang 68 meter dengan lebar 3 meter. tiga jpo yang menjadi prioritas di jalan sudirman adalah jpo ratu plaza, jpo gelora bung karno, dan jpo polda metro jaya. pengerjaannya ditargetkan selesai sebelum penyelenggaraan asian games pada pertengahan agustus mendatang, kata yusmada di balai kota dki jakarta, jalan medan merdeka selatan, rabu, 25 februari 2018. yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar.\n[2.2] yusmada menjelaskan bahwa tiga jpo tersebut tidak akan dibangun baru, tetapi hanya direvitalisasi. dengan demikian, anggaran yang dibutuhkan tidak akan mencapai rp 56 miliar. revitalisasi jpo harus memenuhi tiga komponen, yaitu aspek fungsional, estetika, dan keamanan. untuk memenuhi aspek fungsional, yusmada mengatakan jpo harus ramah bagi penyandang disabilitas, lansia, dan ibu hamil. pada aspek keamanan, kata yusmada, jpo harus dilengkapi dengan kamera pemantau (cctv), lampu penerangan, dan lift. sementara itu, untuk memenuhi aspek estetika, yusmada mengatakan jpo akan dibuat dengan desain terkini. rancangannya masih disiapkan. ia menyebutkan bahwa revitalisasi jpo itu akan dibangun dengan memenuhi aspek-aspek tersebut. ia belum mengetahui berapa banyak anggaran yang dibutuhkan saat ini. dinas bina marga sedang menyusun perkiraan anggaran untuk revitalisasi tiga jpo tersebut.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform Merdeka pada Sabtu, 14 Juli 2018 pukul 15:30. Artikel tersebut berjudul \"Menteri Basuki bantah pernyataan Anies 6 ruas tol DKI diambil alih\" dan menampilkan foto Menteri Basuki bersama rombongan yang mengenakan helm proyek di lokasi konstruksi jembatan.\nPotongan Teks Bukti 3:\n[3.3] \"ini mungkin adalah salah pengertian,\" kata menteri basuki. berdasarkan data badan pengatur jalan tol (bpjt), proyek enam ruas tol dalam kota terdiri dari tiga tahap pembangunan dengan total panjang enam ruas tol dalam kota adalah 69,7 kilometer (km) dengan nilai investasi rp 41,17 triliun. proyek ini terdiri atas ruas tol semanan-sunter sepanjang 20,23 kilometer, ruas tol sunter-pulo gebang 9,44 kilometer, dan ruas tol duripulo-gebang-kampung melayu 12,65 kilometer. kemudian, ruas tol kemayoran-kampung melayu 9,6 kilometer, ruas tol ulujami-tanah abang 8,7 kilometer, dan ruas tol pasar minggu-casablanca 9,16 kilometer. kepala badan pengatur jalan tol (bpjt) herry trisaputra zuna mengatakan, keenam ruas tol tersebut seluruhnya akan dibangun melayang. elevated tol ini dibangun untuk menampung lalu lintas jakarta di masa mendatang yang diperkirakan terus bertambah.\n</evidence>"
+}

@@ -1,0 +1,156 @@
+{
+    "id": 815,
+    "date": "2019-02-09",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: pembangunan jembatan gantung sikundo",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh Misdarul Ihsan, Kepala Biro iNews TV Aceh, yang memuat foto-foto liputan lapangan. Unggahan tersebut menyajikan narasi bahwa foto-foto yang diposting sebelumnya telah \"terang benderang\" dan berterima kasih kepada akun @niriansyah. Teks utama dalam unggahan tersebut berbunyi: \"Berikut beberapa foto liputan kawan2 yg liputan dilapangan demikian pak Plt @niriansyah smg semuanya jd terang benderang. Terima kasih. Saya Misdarul Ihsan. Kepala Biro iNews TV Aceh\".\n",
+    "explanation": "Bukti yang disediakan membahas disinformasi terkait jalan tol di Turki, kondisi Kali Sentiong di Jakarta, foto Sandiaga Uno di Aceh, dan foto manipulasi dukungan Presiden Chechnya, namun tidak memuat informasi apa pun mengenai pembangunan Jembatan Gantung Sikundo.",
+    "retrieved_original_ids": [
+        144,
+        697,
+        715,
+        694
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 694,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/694_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh halaman bernama \"Civil Engineering Discoveries\" pada tanggal 2 Oktober 2018. Postingan tersebut menampilkan foto infrastruktur jalan raya di Turki dengan judul \"Mersin Antalya Highways II Turkey\" dan menyertakan kredit kepada akun Instagram \"@civilengineeringdiscoveries\". Di bagian bawah, terdapat komentar dari pengguna seperti Nurettin Gencer, Nghĩa Trần Trung, dan Chaminda Jayatunga Arachchi yang membahas detail teknis mengenai konstruksi jalan tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 25 maret 2019, adi syafitrah. foto yang diunggah oleh akun sumber tersebut sebenarnya adalah jalan raya d400 mersin-antalya di turki. foto yang benar dari klaim tersebut adalah gambar jalan tol yang terdapat jembatan di atasnya. konten ini termasuk dalam kategori disinformasi. akun dengan nama emak emak cyber army (facebook.com/emakemakcyberarmy118836378760749) memposting sebuah foto dengan narasi penampakan tol cisumdawu cileunyi-sumedang-dawuan 60 km yang memangkas dan menerobos bukit. foto tersebut sudah dibagikan 127 kali. sementara itu, akun pakde jokowi (facebook.com/pakdejokowiku) telah membagikan foto yang sama sebanyak 3.102 kali. setelah ditelusuri, ternyata klaim terhadap foto tersebut tidaklah benar. foto jalan tol tersebut bukanlah foto jalan tol di india maupun di indonesia, melainkan jalan raya d400 mersin-antalya di turki."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 144,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/144_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Postingan tersebut berisi teks keluhan mengenai kondisi Sungai Kali Marto di Jakarta yang dipenuhi sampah dan air yang keruh, serta menyertakan serangkaian foto yang menunjukkan tumpukan sampah di sungai dan anak-anak yang berenang di area tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "2.20",
+                    "text_content": "foto-foto rifqi yang telah berusia setahun lebih tersebut kemudian menjadi viral. hingga minggu, 5 agustus 2018, foto tersebut telah dibagikan 5.042 kali. selain mereka yang berkomentar positif, tak sedikit pula yang menuding bahwa foto tersebut hasil manipulasi. tempo mewawancarai rifqi melalui telepon. \"foto kali sentiong di belakang wisma atlet yang diambil dari google street view pada januari 2017. saya mengambil sendiri foto itu dengan handphone xiaomi mi 5. tidak ada objek yang saya tambahkan atau kurangi,\" kata rifqi membantah memanipulasi foto tersebut. untuk menjawabnya, tempo menggunakan google street view untuk membandingkan kondisi sungai dalam beberapa tahun. tempo menelusuri jalan sunter jaya, jakarta utara, yang bersisian dengan kali sentiong di belakang bangunan wisma atlet. tempo kemudian menemukan jembatan bambu kecil seperti dalam foto milik rifqi. bisa dipastikan dari titik itulah rifqi mengambil foto setahun lalu."
+                },
+                {
+                    "chunk_id": "2.21",
+                    "text_content": "tempo kemudian menemukan jembatan bambu kecil seperti dalam foto milik rifqi. bisa dipastikan dari titik itulah rifqi mengambil foto setahun lalu. foto kali sentiong di belakang wisma atlet yang diambil dari google street view pada januari 2017 dan dizoom sehingga terlihat sampah dan warna air. google street view merekam foto kondisi kali sentiong di dekat jembatan kayu itu pada februari 2013, januari 2015, januari 2017, dan februari 2018. pada foto februari 2013, nampak kondisi foto keruh dan banyak sampah. pada tahun tersebut, wisma atlet belum dibangun dan jalan sunter jaya belum dibeton seperti sekarang, sehingga di kanan kiri sungai masih ditumbuhi beberapa pohon. pada mei 2015, pinggiran kali sentiong sudah dipasangi dinding turap atau sheet pile dan jalan sunter jaya telah dibeton. kondisi sungai pun lebih bersih dibandingkan foto sebelumnya tahun 2013."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 697,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/697_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Instagram milik pengguna bernama \"teukuriefky\". Postingan tersebut berisi foto dua pria yang sedang berada di dalam pesawat dan memberikan isyarat tangan, dengan keterangan teks \"Bismillah, menuju Banda Aceh (Sabtu, 2 Feb'19)\". Di bagian bawah gambar, terdapat serangkaian tagar (hashtag) yang menyebutkan nama-nama seperti #pidiejayaa, #acehbesar, dan #teukuriefky.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 30 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan, menggunakan foto yang sebelumnya sudah diedarkan di instagram oleh akun teuku riefky harsya. selengkapnya dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun revy sukma (facebook.com/revysukmarezky) sudah dibagikan 9.393 kali. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. sumber foto: riefky harsya (instagram.com/teukuriefky). bismillah, menuju banda aceh, sabtu, 2 februari 2019. beberapa artikel yang terkait: 1. minggu, 3 februari 2019, 01:54 wib - sapa warga aceh, sandiaga janjikan lapangan kerja untuk milenial. datuk haris molana, detiknews. jakarta - calon wakil presiden nomor urut 2, sandiaga uno, berkunjung ke kota lhokseumawe dan aceh utara."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 715,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/715_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "4774924d-4e6e-4066-b9df-aa6c6e2c2b01",
+            "0c65dbd0-1281-46b8-b452-6657655650b0",
+            "47a7de5c-250e-4f32-b268-c3b86c17c977",
+            "86a017f8-530b-43ee-b952-56f920cefecb",
+            "75799a9f-c379-4a63-8556-9facad5cd35d",
+            "e4ac7849-f8c7-45ba-b199-8737066afdd7"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tidak banyak yang pernah mendengar, apalagi menginjakkan kaki di desa sikundo, kecamatan pante ceremen, kabupaten aceh barat, provinsi aceh. butuh perjuangan hebat untuk mencapai desa yang berada di hutan belantara ini. desa seluas 12 ribu hektare yang dihuni 400 jiwa ini tepatnya berada di kawasan ekosistem ulu masen. sekitar dua pertiga luasan sikundo merupakan kawasan hutan yang sebelumnya dikuasai oleh perusahaan hph (hak pengusahaan hutan). kepala desa sikundo, muhammad jauhari, menyebutkan bahwa awalnya perusahaan yang menguasai kayu di hutan sikundo, kabupaten aceh barat, hingga kabupaten nagan raya adalah pt woyla. pada 1998, perusahaan tersebut diganti oleh pt raja garuda mas (rgm). sebenarnya, izin pt rgm berakhir pada 2014, tetapi karena konflik bersenjata di aceh, perusahaan itu berhenti beroperasi pada 2001. saya dengar, hutan yang mereka kuasai sekitar 90.000 hektare lebih.",
+            "sebenarnya, izin pt rgm berakhir pada 2014, tetapi karena konflik bersenjata di aceh, perusahaan itu berhenti beroperasi pada 2001. saya dengar, hutan yang mereka kuasai sekitar 90.000 hektare lebih. di penghujung februari, jauhari mengatakan bahwa karena desanya berada di pelosok aceh barat, mata pencaharian masyarakat hanya berkebun dan bertani. selepas itu, mereka memancing ikan di sungai atau mencari berbagai jenis batu cincin. ada juga beberapa orang yang menebang kayu, tetapi hanya untuk dijual di kecamatan pante ceremen. tidak ada pekerjaan lain yang bisa dilakukan masyarakat. tidak mudah memang mencapai desa yang kembali dibangun pada 2005 itu, atau setelah konflik bersenjata berakhir di aceh. kita harus berjalan kaki dua jam dari desa jambak, permukiman terdekat yang masih bisa dilalui sepeda motor. sementara jarak dari desa jambak ke kecamatan pante ceremen sekitar satu jam dengan kendaraan bermotor.",
+            "sementara jarak dari desa jambak ke kecamatan pante ceremen sekitar satu jam dengan kendaraan bermotor. dua jam jalan kaki itu pun harus menyeberangi empat arus deras sungai meurebo, plus melewati dua jembatan kabel besi yang melintang di atas sungai. jika musim hujan datang, masyarakat harus ikhlas memutari belantara gunung di kawasan ulu masen. ulu masen sendiri merupakan perpaduan hutan dataran rendah dan dataran tinggi seluas 738.856 hektare yang membentang di lima kabupaten, yaitu aceh barat, aceh jaya, aceh besar, pidie, dan pidie jaya. ulu masen memberikan manfaat ekonomi dan sosial bagi masyarakat yang hidup di sekitar kawasannya, juga sebagai sumber air bersih berkualitas. kami harus ke kecamatan untuk membeli minyak goreng, gula, obat-obatan, dan kebutuhan pokok lainnya. kami juga harus membawa hasil panen dari lahan pertanian dan kebun berjalan kaki. bagi masyarakat sikundo, melewati derasnya arus sungai telah mereka lakukan jauh sebelum indonesia merdeka.",
+            "kami juga harus membawa hasil panen dari lahan pertanian dan kebun berjalan kaki. bagi masyarakat sikundo, melewati derasnya arus sungai telah mereka lakukan jauh sebelum indonesia merdeka. cut nyak dhien dulu membangun desa ini. di sini juga ada kebun dan persawahan yang difungsikan untuk kebutuhan bergerilya, ungkap jauhari. efendi isma, juru bicara koalisi peduli hutan aceh (kpha) yang juga pengurus jaringan komunikasi masyarakat adat (jkma) aceh, menuturkan bahwa masyarakat setempat telah sepakat tidak akan memberi atau mengizinkan pihak luar untuk mengakses hutan di wilayah desa mereka, terlebih untuk kegiatan penebangan liar. mereka meyakini dampaknya tidak baik dan merugikan. hanya saja, pencurian kayu masih terjadi, terang efendi, yang pernah mengikuti kuliah kerja nyata (kkn) di sikundo tahun 1998.",
+            "mereka meyakini dampaknya tidak baik dan merugikan. hanya saja, pencurian kayu masih terjadi, terang efendi, yang pernah mengikuti kuliah kerja nyata (kkn) di sikundo tahun 1998. efendi mengatakan, sebagian besar masyarakat memanfaatkan potensi hutan sebatas pemenuhan kebutuhan hidup, seperti mencari kayu gaharu, damar, madu, rotan, dan hasil hutan non-kayu lainnya. masyarakat semakin sadar akan pentingnya hutan. pembukaan lahan seperti yang dilakukan hph sangat merugikan mereka, itu yang menjadi masalah, sambung efendi. hingga saat ini, mereka belum memiliki hutan adat. selain itu, perangkat adat di desa sikundo belum mampu mengelola sumber daya alam, khususnya sektor kehutanan. ditetapkannya hutan lindung di sekitar wilayah sikundo oleh pemerintah tanpa sosialisasi dan penetapan batas yang jelas menyebabkan masyarakat tidak mengetahui secara pasti hutan yang bisa mereka kelola.",
+            "koordinator gerak aceh barat, edy syahputra, mengatakan desa sikundo memiliki sungai yang sangat bagus untuk dijadikan wisata alam, khususnya arung jeram dan olahraga sungai. hingga saat ini, potensi tersebut belum dimanfaatkan guna mengurangi kegiatan yang merusak hutan. kegiatan pertambangan ilegal skala besar juga tidak ada. hanya kami khawatir jika masyarakat tidak mendapatkan penghasilan dari potensi daerah mereka, mereka akan terbujuk janji manis pengusaha tambang ilegal yang ingin menguasai wilayah mereka, tandas edy."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "815_picture2.png"
+                ],
+                "original_id": 815,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\"."
+            },
+            {
+                "evidence_id": 1,
+                "original_id": 815,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\".",
+                "picture2_path": [
+                    "815_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "815_picture2.png"
+                ],
+                "original_id": 815,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\"."
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\".",
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "picture2_path": [
+                    "815_picture2.png"
+                ],
+                "original_id": 815
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\".",
+                "chunk_id": 5,
+                "picture2_path": [
+                    "815_picture2.png"
+                ],
+                "original_id": 815,
+                "evidence_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar dari platform media sosial, Twitter dan YouTube, yang memuat konten berita dari akun \"iNews\" (@OfficialiNewsTV). Postingan tersebut, yang dipublikasikan pada 6 Februari 2019, melaporkan tentang warga Sikundo, Aceh Barat, yang melintasi sungai sedalam 3 meter menggunakan jembatan tali. Judul video di YouTube adalah \"NGERI!! Uji Nyalinya Warga Sikundo Lewati Jembatan Satu Tali di Atas Sungai Deras - iNews Siang 06/02\".",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "815_picture2.png"
+                ],
+                "chunk_id": 6,
+                "original_id": 815
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-02-09\n\n\n<claim>\nKlaim Teks: pembangunan jembatan gantung sikundo\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah unggahan Twitter oleh Misdarul Ihsan, Kepala Biro iNews TV Aceh, yang memuat foto-foto liputan lapangan. Unggahan tersebut menyajikan narasi bahwa foto-foto yang diposting sebelumnya telah \"terang benderang\" dan berterima kasih kepada akun @niriansyah. Teks utama dalam unggahan tersebut berbunyi: \"Berikut beberapa foto liputan kawan2 yg liputan dilapangan demikian pak Plt @niriansyah smg semuanya jd terang benderang. Terima kasih. Saya Misdarul Ihsan. Kepala Biro iNews TV Aceh\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh halaman bernama \"Civil Engineering Discoveries\" pada tanggal 2 Oktober 2018. Postingan tersebut menampilkan foto infrastruktur jalan raya di Turki dengan judul \"Mersin Antalya Highways II Turkey\" dan menyertakan kredit kepada akun Instagram \"@civilengineeringdiscoveries\". Di bagian bawah, terdapat komentar dari pengguna seperti Nurettin Gencer, Nghĩa Trần Trung, dan Chaminda Jayatunga Arachchi yang membahas detail teknis mengenai konstruksi jalan tersebut.\nPotongan Teks Bukti 1:\n[1.1] passage: 25 maret 2019, adi syafitrah. foto yang diunggah oleh akun sumber tersebut sebenarnya adalah jalan raya d400 mersin-antalya di turki. foto yang benar dari klaim tersebut adalah gambar jalan tol yang terdapat jembatan di atasnya. konten ini termasuk dalam kategori disinformasi. akun dengan nama emak emak cyber army (facebook.com/emakemakcyberarmy118836378760749) memposting sebuah foto dengan narasi penampakan tol cisumdawu cileunyi-sumedang-dawuan 60 km yang memangkas dan menerobos bukit. foto tersebut sudah dibagikan 127 kali. sementara itu, akun pakde jokowi (facebook.com/pakdejokowiku) telah membagikan foto yang sama sebanyak 3.102 kali. setelah ditelusuri, ternyata klaim terhadap foto tersebut tidaklah benar. foto jalan tol tersebut bukanlah foto jalan tol di india maupun di indonesia, melainkan jalan raya d400 mersin-antalya di turki.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dibuat oleh pengguna bernama Rifqi Fathullah pada tanggal 26 Maret 2017 pukul 18.18. Postingan tersebut berisi teks keluhan mengenai kondisi Sungai Kali Marto di Jakarta yang dipenuhi sampah dan air yang keruh, serta menyertakan serangkaian foto yang menunjukkan tumpukan sampah di sungai dan anak-anak yang berenang di area tersebut.\nPotongan Teks Bukti 2:\n[2.20] foto-foto rifqi yang telah berusia setahun lebih tersebut kemudian menjadi viral. hingga minggu, 5 agustus 2018, foto tersebut telah dibagikan 5.042 kali. selain mereka yang berkomentar positif, tak sedikit pula yang menuding bahwa foto tersebut hasil manipulasi. tempo mewawancarai rifqi melalui telepon. \"foto kali sentiong di belakang wisma atlet yang diambil dari google street view pada januari 2017. saya mengambil sendiri foto itu dengan handphone xiaomi mi 5. tidak ada objek yang saya tambahkan atau kurangi,\" kata rifqi membantah memanipulasi foto tersebut. untuk menjawabnya, tempo menggunakan google street view untuk membandingkan kondisi sungai dalam beberapa tahun. tempo menelusuri jalan sunter jaya, jakarta utara, yang bersisian dengan kali sentiong di belakang bangunan wisma atlet. tempo kemudian menemukan jembatan bambu kecil seperti dalam foto milik rifqi. bisa dipastikan dari titik itulah rifqi mengambil foto setahun lalu.\n[2.21] tempo kemudian menemukan jembatan bambu kecil seperti dalam foto milik rifqi. bisa dipastikan dari titik itulah rifqi mengambil foto setahun lalu. foto kali sentiong di belakang wisma atlet yang diambil dari google street view pada januari 2017 dan dizoom sehingga terlihat sampah dan warna air. google street view merekam foto kondisi kali sentiong di dekat jembatan kayu itu pada februari 2013, januari 2015, januari 2017, dan februari 2018. pada foto februari 2013, nampak kondisi foto keruh dan banyak sampah. pada tahun tersebut, wisma atlet belum dibangun dan jalan sunter jaya belum dibeton seperti sekarang, sehingga di kanan kiri sungai masih ditumbuhi beberapa pohon. pada mei 2015, pinggiran kali sentiong sudah dipasangi dinding turap atau sheet pile dan jalan sunter jaya telah dibeton. kondisi sungai pun lebih bersih dibandingkan foto sebelumnya tahun 2013.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan Instagram milik pengguna bernama \"teukuriefky\". Postingan tersebut berisi foto dua pria yang sedang berada di dalam pesawat dan memberikan isyarat tangan, dengan keterangan teks \"Bismillah, menuju Banda Aceh (Sabtu, 2 Feb'19)\". Di bagian bawah gambar, terdapat serangkaian tagar (hashtag) yang menyebutkan nama-nama seperti #pidiejayaa, #acehbesar, dan #teukuriefky.\nPotongan Teks Bukti 3:\n[3.1] passage: 30 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan, menggunakan foto yang sebelumnya sudah diedarkan di instagram oleh akun teuku riefky harsya. selengkapnya dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun revy sukma (facebook.com/revysukmarezky) sudah dibagikan 9.393 kali. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. sumber foto: riefky harsya (instagram.com/teukuriefky). bismillah, menuju banda aceh, sabtu, 2 februari 2019. beberapa artikel yang terkait: 1. minggu, 3 februari 2019, 01:54 wib - sapa warga aceh, sandiaga janjikan lapangan kerja untuk milenial. datuk haris molana, detiknews. jakarta - calon wakil presiden nomor urut 2, sandiaga uno, berkunjung ke kota lhokseumawe dan aceh utara.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan Facebook yang dipublikasikan oleh pengguna bernama \"Dian Alkarna\" pada tanggal 27 Maret pukul 7:36 PM. Postingan tersebut berisi foto dua pria yang memegang poster bergambar dua orang, dengan teks di atas foto yang berbunyi \"Presiden Chechnya Dukung Prabowo Sandi..Kereeeennn..\". Di bagian bawah gambar terdapat logo \"TIU\" dan di bawah postingan terdapat informasi interaksi yang menunjukkan 968 reaksi dan 273 kali dibagikan.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 29 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan konten yang dimanipulasi. foto tersebut berasal dari akun dian alkarna di facebook dan telah dibagikan 273 kali. tangkapan layar tersebut dibuat dengan narasi bahwa presiden chechnya mendukung prabowo. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli diubah untuk menipu. 2. salah satu sumber foto, ramzan kadyrov, mengucapkan selamat kepada mokhmademi akhmadov, kepala dana pensiun republik chechnya, pada hari ulang tahunnya yang jatuh pada 3 juni 2018. kadyrov mengucapkan selamat kepada akhmadov di republik chechnya dan menerbitkan catatan di halamannya di jejaring sosial vkontakte. akhmadov dikenal sebagai manajer yang berbakat dan pekerja keras yang telah menciptakan salah satu sistem pensiun terbaik di federasi rusia. di bawah kepemimpinannya, cabang pfr dari republik ini secara teratur menduduki posisi utama di negeri ini.\n</evidence>\n\n"
+}

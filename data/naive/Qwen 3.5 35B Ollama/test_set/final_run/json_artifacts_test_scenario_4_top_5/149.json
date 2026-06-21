@@ -1,0 +1,112 @@
+{
+    "id": 149,
+    "date": "2018-08-06",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: klarifikasi pondok pesantren almunawwir krapyak terhadap pemberitaan jpnn",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Muhammad Zafri Aziz yang memuat klaim bahwa pernyataan mengenai Mbah Kyai Abdul Muhaim sebagai \"Hoax Kubro\" adalah tidak benar. Unggahan tersebut menyertakan dokumen resmi dari Pondok Pesantren Al-Munawwir Krapyak Yogyakarta yang berisi \"TENTATANG BALAS\" sebagai bantahan terhadap berita yang dianggap tidak akurat. Teks dalam unggahan tersebut menggunakan narasi emosional dengan frasa seperti \"Hoax Kubro\" dan hashtag seperti #ngonyongononingojongono serta #terlalu #belaulama.\n",
+    "explanation": "Bukti 1 secara langsung mengonfirmasi bahwa Pondok Pesantren Al-Munawwir Krapyak menerbitkan surat klarifikasi pada 6 Agustus 2018 untuk membantah pemberitaan JPNN.com yang tidak akurat mengenai ultimatum kepada Jokowi.",
+    "retrieved_original_ids": [
+        1872,
+        716,
+        149,
+        456
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 149,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/149_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh JPNN.com pada 06 Agustus 2018 pukul 11:00 WIB. Artikel berjudul \"Ponpes Krapyak Bantah Pernah Memberikan Ultimatum ke Jokowi\" dan memuat foto Presiden Joko Widodo saat memberikan sambutan di peringatan Hari Lahir PKB ke-20 di Hotel Grand Sahid, Jakarta, pada Minggu (27/7) malam. Foto tersebut diambil oleh Ken Girsang dari jppn.com.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pengasuh pondok pesantren al munawwir krapyak, yogyakarta, membantah pernah memberikan joko widodo alias jokowi deadline terkait kepastian muhaimin iskandar, atau biasa dipanggil cak imin, sebagai calon wakil presiden jokowi. dalam surat tuntutan ralatnya, pihak pondok pesantren menegaskan bahwa berita yang berjudul \"jika 2 hari ini jokowi tak pilih cak imin, pbnu angkat kaki\" yang terbit pada minggu ke-58 kemarin tidaklah benar. kami menjabat sebagai mustasyar atau penasihat pengurus besar nahdlatul ulama (pbnu), bukan sebagai rois syuriah pbnu. pihak pondok pesantren menegaskan bahwa tidak benar kami pernah mengeluarkan pernyataan memberi deadline kepada jokowi dalam dua hari. jika tidak jelas, maka kami akan membentuk poros baru. pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat. kami telah menindaklanjuti dengan menyampaikan klarifikasi kepada pihak-pihak terkait yang berkepentingan dengan kekeliruan isi berita tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 456,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/456_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 716,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/716_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "21be52bd-e204-45c8-872f-43a70f56b328",
+            "54c42b37-a24d-4155-8124-722cf7b58580"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pengasuh pondok pesantren al munawwir krapyak, yogyakarta, membantah pernah memberikan joko widodo alias jokowi deadline terkait kepastian muhaimin iskandar, atau biasa dipanggil cak imin, sebagai calon wakil presiden jokowi. dalam surat tuntutan ralatnya, pihak pondok pesantren menegaskan bahwa berita yang berjudul \"jika 2 hari ini jokowi tak pilih cak imin, pbnu angkat kaki\" yang terbit pada minggu ke-58 kemarin tidaklah benar. kami menjabat sebagai mustasyar atau penasihat pengurus besar nahdlatul ulama (pbnu), bukan sebagai rois syuriah pbnu. pihak pondok pesantren menegaskan bahwa tidak benar kami pernah mengeluarkan pernyataan memberi deadline kepada jokowi dalam dua hari. jika tidak jelas, maka kami akan membentuk poros baru. pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat.",
+            "pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat. kami telah menindaklanjuti dengan menyampaikan klarifikasi kepada pihak-pihak terkait yang berkepentingan dengan kekeliruan isi berita tersebut."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 149,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "149_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh JPNN.com pada 06 Agustus 2018 pukul 11:00 WIB. Artikel berjudul \"Ponpes Krapyak Bantah Pernah Memberikan Ultimatum ke Jokowi\" dan memuat foto Presiden Joko Widodo saat memberikan sambutan di peringatan Hari Lahir PKB ke-20 di Hotel Grand Sahid, Jakarta, pada Minggu (27/7) malam. Foto tersebut diambil oleh Ken Girsang dari jppn.com.",
+                "chunk_id": 1
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "149_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh JPNN.com pada 06 Agustus 2018 pukul 11:00 WIB. Artikel berjudul \"Ponpes Krapyak Bantah Pernah Memberikan Ultimatum ke Jokowi\" dan memuat foto Presiden Joko Widodo saat memberikan sambutan di peringatan Hari Lahir PKB ke-20 di Hotel Grand Sahid, Jakarta, pada Minggu (27/7) malam. Foto tersebut diambil oleh Ken Girsang dari jppn.com.",
+                "evidence_id": 1,
+                "original_id": 149
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-06\n\n\n<claim>\nKlaim Teks: klarifikasi pondok pesantren almunawwir krapyak terhadap pemberitaan jpnn\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Facebook dari Muhammad Zafri Aziz yang memuat klaim bahwa pernyataan mengenai Mbah Kyai Abdul Muhaim sebagai \"Hoax Kubro\" adalah tidak benar. Unggahan tersebut menyertakan dokumen resmi dari Pondok Pesantren Al-Munawwir Krapyak Yogyakarta yang berisi \"TENTATANG BALAS\" sebagai bantahan terhadap berita yang dianggap tidak akurat. Teks dalam unggahan tersebut menggunakan narasi emosional dengan frasa seperti \"Hoax Kubro\" dan hashtag seperti #ngonyongononingojongono serta #terlalu #belaulama.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh JPNN.com pada 06 Agustus 2018 pukul 11:00 WIB. Artikel berjudul \"Ponpes Krapyak Bantah Pernah Memberikan Ultimatum ke Jokowi\" dan memuat foto Presiden Joko Widodo saat memberikan sambutan di peringatan Hari Lahir PKB ke-20 di Hotel Grand Sahid, Jakarta, pada Minggu (27/7) malam. Foto tersebut diambil oleh Ken Girsang dari jppn.com.\nPotongan Teks Bukti 1:\n[1.1] passage: pengasuh pondok pesantren al munawwir krapyak, yogyakarta, membantah pernah memberikan joko widodo alias jokowi deadline terkait kepastian muhaimin iskandar, atau biasa dipanggil cak imin, sebagai calon wakil presiden jokowi. dalam surat tuntutan ralatnya, pihak pondok pesantren menegaskan bahwa berita yang berjudul \"jika 2 hari ini jokowi tak pilih cak imin, pbnu angkat kaki\" yang terbit pada minggu ke-58 kemarin tidaklah benar. kami menjabat sebagai mustasyar atau penasihat pengurus besar nahdlatul ulama (pbnu), bukan sebagai rois syuriah pbnu. pihak pondok pesantren menegaskan bahwa tidak benar kami pernah mengeluarkan pernyataan memberi deadline kepada jokowi dalam dua hari. jika tidak jelas, maka kami akan membentuk poros baru. pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat.\n[1.2] pernyataan ini tertanggal 6 agustus 2018 dan ditandatangani oleh kh. rm najib abdul qodir. pengasuh pondok pesantren al munawwir krapyak, yogyakarta, pun meminta berita tersebut segera diralat. kami telah menindaklanjuti dengan menyampaikan klarifikasi kepada pihak-pihak terkait yang berkepentingan dengan kekeliruan isi berita tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 2:\n[2.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah unggahan video di platform YouTube yang dipublikasikan oleh saluran CNN Indonesia. Video tersebut berjudul \"Momen Jokowi, Mega hingga JK Joget Bareng di HUT PDIP ke-45\" dan telah ditonton sebanyak 168K kali dengan durasi 12 menit. Deskripsi di bawah video menyebutkan acara HUT PDIP ke-45 yang dihadiri oleh Presiden Joko Widodo, Wapres JK, dan Megawati Soekarno Putri.\nPotongan Teks Bukti 3:\n[3.1] passage: 8 oktober 2019 aribowo sasmito mengungkapkan bahwa video yang dibagikan adalah peristiwa tahun 2017 yang diedarkan kembali untuk memancing premis pelintiran. konten ini berasal dari sumber yang salah dan dibagikan ke grup media sosial facebook oleh akun engkong chagak. video tersebut sudah dibagikan sebanyak 27.221 kali. tangkapan layar menunjukkan narasi yang tidak sesuai dengan konteks yang sebenarnya. penjelasan konten yang salah terjadi ketika konten asli dipadankan dengan informasi yang tidak tepat. sumber membagikan video dokumentasi hut pdip ke-45 yang diselenggarakan pada 10 januari 2017. sumber menambahkan narasi yang tidak sesuai sehingga memicu pelintiran, khususnya dalam salah satu aspek 5w1h. salah satu artikel yang terkait, detiknews, menampilkan foto biro pers setpres hut pdip yang dilangsungkan di jcc senayan, jakarta, pada rabu, 10 januari 2017.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari sebuah postingan di Facebook yang berasal dari akun bernama \"Abraham Manulang\" dan diposting pada tanggal 21 Maret pukul 5:32 PM. Postingan tersebut berisi klaim teks yang menyatakan bahwa seseorang sedang melakukan sholat dengan cara yang salah, dengan kutipan: \"Mohon tanggapanya melihat org ini sholat dgn cara yg tdk lazim dan salah .orang ini berarti islamnya....... sholat yg bener seharusnya lengan kiri yg di dekap sama lengan kanan, bukan sebaliknya lengan kanan yg di dekap lengan kiri, saya saja sebagai Muamalaf mengerti masalah ini\". Di bawah teks tersebut terdapat gambar seorang pria berpakaian putih sedang berdiri dengan kedua lengannya dilipat di depan dada, yang dilingkari dengan garis hijau.\nPotongan Teks Bukti 4:\n[4.1] passage: 27 maret 2019, aribowo sasmito mengungkapkan bahwa foto yang dibagikan oleh sumber adalah hasil suntingan dari foto asli yang dipublikasikan pada tahun 2016. hal ini dapat dilihat pada bagian penjelasan dan referensi kategori konten yang dimanipulasi. sumber akun abraham manulang di facebook (facebook.com/abrahammanulang) telah dibagikan 5.379 kali dalam tangkapan layar yang dibuat dengan narasi meminta tanggapan mengenai orang yang salat dengan cara yang tidak lazim dan salah. menurutnya, cara salat yang benar seharusnya adalah lengan kiri yang didekap dengan lengan kanan, bukan sebaliknya. saya, sebagai muallaf, mengerti masalah ini. penjelasan: 1. konten yang dimanipulasi adalah ketika informasi atau gambar yang asli dimanipulasi untuk menipu. 2. salah satu sumber foto asli seputar presiden dapat dilihat di facebook.com/ispresiden. pertama-tama, terima kasih atas doa dan zikir yang telah dipanjatkan untuk keselamatan bangsa dan negara kita.\n</evidence>\n\n"
+}

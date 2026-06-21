@@ -1,0 +1,112 @@
+{
+    "id": 4459,
+    "date": "2023-02-16",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: gisel hamil anak kedua dengan gading marten.\nKonten Klaim: gading marten dan gisel kepergok saling bercumbu saat hamil anak kedua.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan seorang pria dan wanita yang duduk berdampingan dengan teks besar yang mengklaim mereka \"TERCYDUK TIDUR BARENG\". Teks tambahan di bagian bawah menyebutkan tuduhan kehamilan dan perselingkuhan, sementara stiker \"TURN BACK HOAX\" dari MAFINDO terlihat di pojok kanan.",
+    "explanation": "Klaim bahwa Gisel hamil anak kedua dengan Gading Marten dan kepergok bercumbu telah dibuktikan sebagai informasi salah (hoax) oleh pemeriksa fakta karena tidak ada bukti valid yang mendukung tuduhan tersebut, meskipun hanya berupa tuduhan warganet.",
+    "retrieved_original_ids": [
+        2009,
+        1554,
+        4459,
+        1610
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 4459,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4459_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Tribun-Medan.com pada Sabtu, 4 Februari 2023 pukul 04:55 WIB. Judul artikel tersebut berbunyi \"Gisel Dituding Hamil Lagi, Usai Kabar Tidur Sekamar Bareng Gading Marten saat Liburan\" dan dikategorikan sebagai \"Berita Seleb\". Di bagian atas terdapat label \"BREAKING NEWS\" dan stiker \"TURN BACK HOAX\" dari MAFINDO, sementara gambar utama menampilkan foto seorang pria dan wanita yang sedang berpelukan.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: pada 16 februari 2023, pemeriksa fakta junior menemukan bahwa informasi yang diberikan adalah salah. faktanya, isi video tersebut tidak membahas bukti bahwa gisel benar-benar terbukti hamil anak keduanya dengan gading marten. konten ini termasuk kategori menyesatkan. sumber: youtube, narasi \"hamil anak kedua gading marten dan gisel kepergok saling bercumbu\". penjelasan pada 4 februari 2023 muncul sebuah video unggahan akun bernama seleb viral di youtube. video tersebut membawa klaim bahwa gading dan gisel kepergok bercumbu setelah bercerai dan tengah hamil anak kedua. alih-alih memberikan penjelasan yang benar sesuai klaim yang diberikan, video tersebut justru hanya membacakan artikel yang diunggah di tribunnews.com berjudul \"gisel dituding hamil lagi usai kabar tidur sekamar bareng gading marten saat liburan\". pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi. tuduhan tersebut dikaitkan dengan kabar bahwa gading, gisel, dan gempi baru saja liburan bersama. hingga akhir video, tidak ada pembahasan yang memvalidasi judul video yang diunggah tersebut. dapat disimpulkan bahwa berita tersebut adalah informasi yang salah."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 2009,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/2009_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1610,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1610_picture2.png",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar dari postingan Facebook yang berasal dari grup bernama \"Kelompok serigala\" dan diposting oleh Didit Sugeng Widiyatmoko pada tanggal 26 Mei pukul 12:23 PM. Konten tersebut berisi narasi tentang perilaku kawanan serigala di salju yang disertai gambar ilustrasi dengan lingkaran berwarna merah, kuning, dan hijau yang menandai posisi individu tertentu dalam barisan. Di bagian bawah gambar, terdapat label peringatan dari Facebook yang menyatakan \"Konten yang Menyesatkan\" dan \"Konten yang Salah\" terkait penggunaan informasi yang salah.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: seekor beruang kutub jantan mengikuti betina yang menunjukkan bekas luka pertempuran. perbedaan ukuran jelas terlihat; jantan tersebut dua kali lebih berat dibandingkan betina. tim frozen planet merekam seluruh urutan pengawanan selama dua minggu, menangkap momen-momen intim dan lembut yang luar biasa. jantan tersebut harus mempertahankan haknya terhadap betina dengan mengusir setidaknya sepuluh beruang jantan pesaing. di akhir periode tersebut, ia terluka dan limpang pergi menuju matahari terbenam. namun, ia berhasil memastikan bahwa betina tersebut tidak kawin dengan jantan lain. ini menjamin bahwa anak-anak yang akan ia lahirkan dalam sembilan bulan ke depan adalah miliknya. ia kembali ke cara hidup soliter di atas es laut dan tidak akan pernah melihat betinanya lagi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "4d77126a-fa80-463b-b6b4-98e28d4b09ed",
+            "292e4421-6e32-41d5-a883-12d437e952eb"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pada 16 februari 2023, pemeriksa fakta junior menemukan bahwa informasi yang diberikan adalah salah. faktanya, isi video tersebut tidak membahas bukti bahwa gisel benar-benar terbukti hamil anak keduanya dengan gading marten. konten ini termasuk kategori menyesatkan. sumber: youtube, narasi \"hamil anak kedua gading marten dan gisel kepergok saling bercumbu\". penjelasan pada 4 februari 2023 muncul sebuah video unggahan akun bernama seleb viral di youtube. video tersebut membawa klaim bahwa gading dan gisel kepergok bercumbu setelah bercerai dan tengah hamil anak kedua. alih-alih memberikan penjelasan yang benar sesuai klaim yang diberikan, video tersebut justru hanya membacakan artikel yang diunggah di tribunnews.com berjudul \"gisel dituding hamil lagi usai kabar tidur sekamar bareng gading marten saat liburan\". pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi.",
+            "pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi. tuduhan tersebut dikaitkan dengan kabar bahwa gading, gisel, dan gempi baru saja liburan bersama. hingga akhir video, tidak ada pembahasan yang memvalidasi judul video yang diunggah tersebut. dapat disimpulkan bahwa berita tersebut adalah informasi yang salah."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 4459,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Tribun-Medan.com pada Sabtu, 4 Februari 2023 pukul 04:55 WIB. Judul artikel tersebut berbunyi \"Gisel Dituding Hamil Lagi, Usai Kabar Tidur Sekamar Bareng Gading Marten saat Liburan\" dan dikategorikan sebagai \"Berita Seleb\". Di bagian atas terdapat label \"BREAKING NEWS\" dan stiker \"TURN BACK HOAX\" dari MAFINDO, sementara gambar utama menampilkan foto seorang pria dan wanita yang sedang berpelukan.",
+                "chunk_id": 1,
+                "picture2_path": [
+                    "4459_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Tribun-Medan.com pada Sabtu, 4 Februari 2023 pukul 04:55 WIB. Judul artikel tersebut berbunyi \"Gisel Dituding Hamil Lagi, Usai Kabar Tidur Sekamar Bareng Gading Marten saat Liburan\" dan dikategorikan sebagai \"Berita Seleb\". Di bagian atas terdapat label \"BREAKING NEWS\" dan stiker \"TURN BACK HOAX\" dari MAFINDO, sementara gambar utama menampilkan foto seorang pria dan wanita yang sedang berpelukan.",
+                "picture2_path": [
+                    "4459_picture2.png"
+                ],
+                "original_id": 4459,
+                "evidence_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2023-02-16\n\n<claim>\nKlaim Teks: gisel hamil anak kedua dengan gading marten.\nKonten Klaim: gading marten dan gisel kepergok saling bercumbu saat hamil anak kedua.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan seorang pria dan wanita yang duduk berdampingan dengan teks besar yang mengklaim mereka \"TERCYDUK TIDUR BARENG\". Teks tambahan di bagian bawah menyebutkan tuduhan kehamilan dan perselingkuhan, sementara stiker \"TURN BACK HOAX\" dari MAFINDO terlihat di pojok kanan.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Tribun-Medan.com pada Sabtu, 4 Februari 2023 pukul 04:55 WIB. Judul artikel tersebut berbunyi \"Gisel Dituding Hamil Lagi, Usai Kabar Tidur Sekamar Bareng Gading Marten saat Liburan\" dan dikategorikan sebagai \"Berita Seleb\". Di bagian atas terdapat label \"BREAKING NEWS\" dan stiker \"TURN BACK HOAX\" dari MAFINDO, sementara gambar utama menampilkan foto seorang pria dan wanita yang sedang berpelukan.\nPotongan Teks Bukti 1:\n[1.1] passage: pada 16 februari 2023, pemeriksa fakta junior menemukan bahwa informasi yang diberikan adalah salah. faktanya, isi video tersebut tidak membahas bukti bahwa gisel benar-benar terbukti hamil anak keduanya dengan gading marten. konten ini termasuk kategori menyesatkan. sumber: youtube, narasi \"hamil anak kedua gading marten dan gisel kepergok saling bercumbu\". penjelasan pada 4 februari 2023 muncul sebuah video unggahan akun bernama seleb viral di youtube. video tersebut membawa klaim bahwa gading dan gisel kepergok bercumbu setelah bercerai dan tengah hamil anak kedua. alih-alih memberikan penjelasan yang benar sesuai klaim yang diberikan, video tersebut justru hanya membacakan artikel yang diunggah di tribunnews.com berjudul \"gisel dituding hamil lagi usai kabar tidur sekamar bareng gading marten saat liburan\". pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi.\n[1.2] pembahasan dalam artikel yang dibacakan oleh narator tersebut adalah mengenai tuduhan warganet yang mengatakan bahwa gisel hamil lagi. tuduhan tersebut dikaitkan dengan kabar bahwa gading, gisel, dan gempi baru saja liburan bersama. hingga akhir video, tidak ada pembahasan yang memvalidasi judul video yang diunggah tersebut. dapat disimpulkan bahwa berita tersebut adalah informasi yang salah.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar yang membandingkan dua sumber: sebuah artikel berita dari situs web \"TARBAWIA\" di sebelah kiri dan sebuah postingan Facebook di sebelah kanan. Artikel berita berjudul \"Tak Diliput Media, Begini Kondisi Anies Saat Tangani Banjir Jakarta\" yang dipublikasikan pada 21 Januari 2020. Postingan Facebook di sebelah kanan, yang berasal dari akun \"Mas Shidik\", menampilkan gambar yang sama dan diberi tanggal 21 Februari 2017.\nPotongan Teks Bukti 2:\n[2.2] fakta bahwa foto tersebut diambil pada 20 februari 2017 diperkuat dengan perbedaan warna dan model jaket yang dipakai anies baswedan pada saat itu dan pada 1 januari 2020. jaket yang dikenakan anies pada 20 februari 2017 berwarna merah dengan lengan berwarna hitam, sementara jaket yang dikenakan pada 1 januari 2020 berwarna oranye. fakta ini juga diperkuat dengan unggahan pada 21 februari 2017 oleh akun mas shidik di facebook yang menampilkan foto yang sama dengan yang ditampilkan di situs tarbawiadotnet, serta foto lain yang diambil dari sudut yang berbeda yang menampilkan anies dengan jaket merah-hitam tersebut. foto yang sama juga ditemukan di akun instagram terverifikasi milik anies.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 3:\n[3.2] akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan. setelah ditelusuri melalui mesin pencari, diketahui bahwa unggahan akun facebook bayes dika tersebut keliru karena kalimat kutipan yang diklaim tidak ditemukan dalam berita dari media daring dengan judul dan isi serupa. selain itu, foto asli presiden erdogan itu pernah ditayangkan oleh okezone.com pada artikel berjudul \"erdogan: turki tidak akan tunduk pada amerika\" pada minggu, 19 agustus 2018. dalam foto tersebut terdapat keterangan \"presiden turki recep tayyip erdogan, foto: reuters\". dengan demikian, unggahan akun facebook bayes dika dapat dikategorikan sebagai misinformasi dan disinformasi menurut first draft, yang dapat disebut sebagai false context atau konten yang salah, yang berarti ketika konten yang asli dipadankan dengan konteks informasi yang salah.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini menampilkan dua tangkapan layar dari postingan Facebook yang berasal dari grup bernama \"Kelompok serigala\" dan diposting oleh Didit Sugeng Widiyatmoko pada tanggal 26 Mei pukul 12:23 PM. Konten tersebut berisi narasi tentang perilaku kawanan serigala di salju yang disertai gambar ilustrasi dengan lingkaran berwarna merah, kuning, dan hijau yang menandai posisi individu tertentu dalam barisan. Di bagian bawah gambar, terdapat label peringatan dari Facebook yang menyatakan \"Konten yang Menyesatkan\" dan \"Konten yang Salah\" terkait penggunaan informasi yang salah.\nPotongan Teks Bukti 4:\n[4.1] passage: seekor beruang kutub jantan mengikuti betina yang menunjukkan bekas luka pertempuran. perbedaan ukuran jelas terlihat; jantan tersebut dua kali lebih berat dibandingkan betina. tim frozen planet merekam seluruh urutan pengawanan selama dua minggu, menangkap momen-momen intim dan lembut yang luar biasa. jantan tersebut harus mempertahankan haknya terhadap betina dengan mengusir setidaknya sepuluh beruang jantan pesaing. di akhir periode tersebut, ia terluka dan limpang pergi menuju matahari terbenam. namun, ia berhasil memastikan bahwa betina tersebut tidak kawin dengan jantan lain. ini menjamin bahwa anak-anak yang akan ia lahirkan dalam sembilan bulan ke depan adalah miliknya. ia kembali ke cara hidup soliter di atas es laut dan tidak akan pernah melihat betinanya lagi.\n</evidence>"
+}

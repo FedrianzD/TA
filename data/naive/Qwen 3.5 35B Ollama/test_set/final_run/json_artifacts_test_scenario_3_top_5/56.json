@@ -1,0 +1,166 @@
+{
+    "id": 56,
+    "date": "2018-09-15",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: aksi mahasiswa universitas islam bandung (unisba) meminta presiden jokowi untuk mundur.\n\nKonten Klaim: aksi mahasiswa universitas islam bandung (unisba) meminta presiden jokowi untuk mundur hari ini, mengingat kembali perjuangan di kampus.",
+    "claim_image_caption": "",
+    "explanation": "Bukti yang tersedia menunjukkan bahwa aksi mahasiswa Unisba pada 14 September 2018 hanya menuntut pembatalan kebijakan kelas malam oleh rektorat kampus, bukan meminta Presiden Jokowi mundur.",
+    "retrieved_original_ids": [
+        56,
+        148,
+        55
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 55,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/55_picture2.png",
+            "image_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: ratusan mahasiswa dari universitas indonesia, universitas negeri jakarta, dan mahasiswa dari badan eksekutif mahasiswa se-indonesia, regional jabodetabek dan banten, turun ke jalan dari patung kuda menuju istana. tuntutan mereka adalah mengendalikan harga pangan, memberantas mafia pangan, dan melindungi pekerja lokal dari ancaman pemutusan hubungan kerja (phk). aksi mereka dilakukan dengan long march dari patung kuda menuju monas yang menghadap istana jakarta pusat pada kamis, 10 september 2015. dalam aksinya, mereka membawa spanduk bertuliskan \"selamatkan perekonomian indonesia\" dan \"ekonomi lemah, siapa yang kuat\". mereka yang mengenakan baju almamater masing-masing kampus juga membawa bendera bem. latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 56,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/56_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: bandung, kabarkampus - lebih dari 500 mahasiswa universitas islam bandung (unisba) memblokir jalan taman sari di kawasan kampus unisba bandung pada jumat, 14 september 2018. aksi mahasiswa ini dipicu oleh rencana rektorat unisba untuk memberlakukan kelas malam bagi mahasiswa reguler. aksi ini diawali dengan berkumpul di kampus 1 taman sari unisba, kemudian massa langsung memblokir jalan yang berada tepat di depan gedung rektorat unisba. lutfi norman, koordinator lapangan aksi, mengatakan bahwa rencana diberlakukannya kelas malam oleh rektorat unisba adalah keputusan sepihak yang sama sekali tidak melibatkan mahasiswa. padahal, jika kelas malam tersebut diberlakukan, tentu akan membahayakan mahasiswa mengingat situasi kota bandung saat ini sedang rawan begal. dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 148,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.3",
+                    "text_content": "petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024. \"kami menyesalkan tindakan-tindakan menyimpang yang justru terjadi dalam masa pemerintahan presiden joko widodo, yang juga merupakan bagian dari keluarga besar universitas gadjah mada,\" ucap koentjoro, dikutip dari detikjogja, sabtu, 3 februari 2024. petisi \"seruan padjadaran\" disampaikan oleh para civitas akademika unpad di kampus unpad dipatiukur pada sabtu, 3 februari 2024. sama seperti kampus lainnya, petisi ini berisikan kritik atas pemerintahan presiden jokowi. seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 56,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/56_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+            "chunks": [
+                {
+                    "chunk_id": "4.2",
+                    "text_content": "pada aksi kali ini, keluarga besar mahasiswa unisba memberikan petisi dan menuntut pembatalan penyelenggaraan perkuliahan kelas malam. priyo puji laksono, selaku presiden mahasiswa universitas islam bandung, menyatakan bahwa kelamnya kampus biru disebabkan oleh kebijakan yang dikeluarkan pihak rektorat tanpa musyawarah dengan pihak mahasiswa, tanpa sosialisasi, dan tanpa meminta pendapat mahasiswa. kelas malam dianggap rawan kejahatan, waktunya untuk istirahat, dan diperuntukkan bagi mahasiswa lama, bukan untuk mahasiswa baru. jadi, yang ditumbalkan oleh rektorat ini adalah mahasiswa lama, ungkap priyo puji laksono pada 14 september 2018. oleh karena itu, kami menolak keras kelas malam dan kami ingin prof. edi, selaku rektor unisba, membatalkan kelas malam ini, pungkas priyo."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "004bdcda-26d7-4b0f-a4b8-5a1d010b7c36",
+            "4d0fb13b-9606-4dcd-81c1-5424ab5c9db7",
+            "41fdcbfe-ea38-44b1-9d03-ab7bc1864da0",
+            "101c47c4-272e-4c53-9a6a-8bd299e95f1a",
+            "719a659a-6dfd-40be-9bc4-a4393efc6373",
+            "5dc7c353-82b1-4131-bd21-559590063fe8",
+            "73af7e26-d8ae-4c40-bdec-705efd5e0aaf"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: bandung, kabarkampus - lebih dari 500 mahasiswa universitas islam bandung (unisba) memblokir jalan taman sari di kawasan kampus unisba bandung pada jumat, 14 september 2018. aksi mahasiswa ini dipicu oleh rencana rektorat unisba untuk memberlakukan kelas malam bagi mahasiswa reguler. aksi ini diawali dengan berkumpul di kampus 1 taman sari unisba, kemudian massa langsung memblokir jalan yang berada tepat di depan gedung rektorat unisba. lutfi norman, koordinator lapangan aksi, mengatakan bahwa rencana diberlakukannya kelas malam oleh rektorat unisba adalah keputusan sepihak yang sama sekali tidak melibatkan mahasiswa. padahal, jika kelas malam tersebut diberlakukan, tentu akan membahayakan mahasiswa mengingat situasi kota bandung saat ini sedang rawan begal. dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus.",
+            "dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus. oleh karena itu, tegas lutfi, rencana kelas malam ini harus ditolak, apalagi rektorat beralasan bahwa kelas malam diberlakukan karena kelebihan mahasiswa di fakultas ekonomi. unisba sendiri hanya bisa menampung sekitar 500 mahasiswa baru, namun mahasiswa yang diterima di fakultas ekonomi adalah sebanyak 746 orang. artinya, ini melebihi kapasitas yang dimiliki unisba. belum lagi, kata lutfi, mahasiswa dari fakultas lainnya juga mengalami persoalan yang sama karena unisba tahun ini menerima lebih dari 3.400 mahasiswa baru. kelas-kelas di unisba dipastikan membludak karena unisba menerima mahasiswa melebihi kapasitas yang dimiliki, ungkapnya. aksi memblokir jalan ini ditutup dengan membakar ban di tengah jalan sebelum mahasiswa kemudian membubarkan diri.",
+            "passage: kota bandung, para ketua organisasi internal universitas islam bandung yang terhimpun dalam keluarga besar mahasiswa unisba menyatakan penolakan atas diberlakukannya perkuliahan kelas malam yang ditetapkan oleh pihak rektorat. mereka menilai bahwa perkuliahan kelas malam tidak akan efektif bagi mahasiswa, dilihat dari segi psikologis, sosiologis, dan segi keamanan. dengan direncanakannya penyelenggaraan perkuliahan kelas malam ini, yang dalam realitanya sangat jauh dari nilai-nilai kemanusiaan bagi mahasiswa, karena sudah diketahui bersama bahwa daerah tamansari rawan kejahatan pada malam hari. waktu malam seharusnya dipergunakan untuk istirahat dan dapat mengganggu aktivitas organisasi. pada aksi kali ini, keluarga besar mahasiswa unisba memberikan petisi dan menuntut pembatalan penyelenggaraan perkuliahan kelas malam.",
+            "pada aksi kali ini, keluarga besar mahasiswa unisba memberikan petisi dan menuntut pembatalan penyelenggaraan perkuliahan kelas malam. priyo puji laksono, selaku presiden mahasiswa universitas islam bandung, menyatakan bahwa kelamnya kampus biru disebabkan oleh kebijakan yang dikeluarkan pihak rektorat tanpa musyawarah dengan pihak mahasiswa, tanpa sosialisasi, dan tanpa meminta pendapat mahasiswa. kelas malam dianggap rawan kejahatan, waktunya untuk istirahat, dan diperuntukkan bagi mahasiswa lama, bukan untuk mahasiswa baru. jadi, yang ditumbalkan oleh rektorat ini adalah mahasiswa lama, ungkap priyo puji laksono pada 14 september 2018. oleh karena itu, kami menolak keras kelas malam dan kami ingin prof. edi, selaku rektor unisba, membatalkan kelas malam ini, pungkas priyo.",
+            "oleh karena itu, kami menolak keras kelas malam dan kami ingin prof. edi, selaku rektor unisba, membatalkan kelas malam ini, pungkas priyo. sampai dengan terbitnya keputusan pembatalan kelas malam dari rektorat, seluruh keluarga besar mahasiswa unisba melakukan aksi di kampus universitas islam bandung, di depan gedung rektorat, hingga ada pembatalan pemberlakuan kelas malam. seluruh elemen mahasiswa akan memboikot perkuliahan kelas malam yang dilaksanakan dengan membubarkan kelas malam tersebut. masalah penyelenggaraan kelas malam ini sendiri layaknya gunung es yang terlihat kecil di permukaan, namun menyimpan hal yang besar di bawahnya. kelas malam ini adalah salah satu permasalahan yang berdampak buruk terhadap mahasiswa. selain itu, seluruh mahasiswa merasakan beberapa masalah lain yang tidak kalah pentingnya untuk segera diselesaikan oleh pihak rektorat maupun yayasan.",
+            "selain itu, seluruh mahasiswa merasakan beberapa masalah lain yang tidak kalah pentingnya untuk segera diselesaikan oleh pihak rektorat maupun yayasan. maka dari itu, seluruh elemen mahasiswa menuntut adanya sikap adil dan terbuka dari pihak rektorat dan juga yayasan terkait: 1. transparansi dana smart water station, 2. perbaikan sistem peminjaman online, 3. kesesuaian dana ormawa dengan sistem informasi manajemen pemeringkatan kemahasiswaan simkatmawa, 4. transparansi uang perkuliahan dan uang pengembangan universitas, 5. alih fungsi fasilitas lapangan voli menjadi lapangan parkir mobil di kampus utama unisba, 6. pengaktivasian sks nonakademik, 7. keterlambatan keluarnya nilai, 8. perbaikan sistem informasi mahasiswa, dosen, dan karyawan sisekar, 9. pemindahan kembali koperasi karyawan dan dosen kopkardos dari basement gedung rangga gading ke gedung purnawarman.",
+            "perbaikan sistem informasi mahasiswa, dosen, dan karyawan sisekar, 9. pemindahan kembali koperasi karyawan dan dosen kopkardos dari basement gedung rangga gading ke gedung purnawarman. seluruh elemen mahasiswa meyakini bahwa pihak rektorat dan juga yayasan dapat bersikap adil dan terbuka kepada mahasiswanya, tidak menjadikan pendidikan sebagai ladang bisnis dan mencari keuntungan."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "original_id": 56,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "picture2_path": [
+                    "56_picture2.png"
+                ],
+                "chunk_id": 1,
+                "evidence_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "original_id": 56,
+                "picture2_path": [
+                    "56_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "original_id": 56,
+                "picture2_path": [
+                    "56_picture2.png"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 2,
+                "original_id": 56,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "picture2_path": [
+                    "56_picture2.png"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "original_id": 56,
+                "picture2_path": [
+                    "56_picture2.png"
+                ],
+                "chunk_id": 3,
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 56,
+                "picture2_path": [
+                    "56_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 5,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.",
+                "picture2_path": [
+                    "56_picture2.png"
+                ],
+                "original_id": 56
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-15\n\n\n<claim>\nKlaim Teks: aksi mahasiswa universitas islam bandung (unisba) meminta presiden jokowi untuk mundur.\n\nKonten Klaim: aksi mahasiswa universitas islam bandung (unisba) meminta presiden jokowi untuk mundur hari ini, mengingat kembali perjuangan di kampus.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.\nPotongan Teks Bukti 1:\n[1.1] passage: ratusan mahasiswa dari universitas indonesia, universitas negeri jakarta, dan mahasiswa dari badan eksekutif mahasiswa se-indonesia, regional jabodetabek dan banten, turun ke jalan dari patung kuda menuju istana. tuntutan mereka adalah mengendalikan harga pangan, memberantas mafia pangan, dan melindungi pekerja lokal dari ancaman pemutusan hubungan kerja (phk). aksi mereka dilakukan dengan long march dari patung kuda menuju monas yang menghadap istana jakarta pusat pada kamis, 10 september 2015. dalam aksinya, mereka membawa spanduk bertuliskan \"selamatkan perekonomian indonesia\" dan \"ekonomi lemah, siapa yang kuat\". mereka yang mengenakan baju almamater masing-masing kampus juga membawa bendera bem. latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor.\n[1.2] latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.\nPotongan Teks Bukti 2:\n[2.1] passage: bandung, kabarkampus - lebih dari 500 mahasiswa universitas islam bandung (unisba) memblokir jalan taman sari di kawasan kampus unisba bandung pada jumat, 14 september 2018. aksi mahasiswa ini dipicu oleh rencana rektorat unisba untuk memberlakukan kelas malam bagi mahasiswa reguler. aksi ini diawali dengan berkumpul di kampus 1 taman sari unisba, kemudian massa langsung memblokir jalan yang berada tepat di depan gedung rektorat unisba. lutfi norman, koordinator lapangan aksi, mengatakan bahwa rencana diberlakukannya kelas malam oleh rektorat unisba adalah keputusan sepihak yang sama sekali tidak melibatkan mahasiswa. padahal, jika kelas malam tersebut diberlakukan, tentu akan membahayakan mahasiswa mengingat situasi kota bandung saat ini sedang rawan begal. dalam satu bulan terakhir, ada lima begal yang telah ditangkap, kata lutfi norman kepada kabarkampus.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".\nPotongan Teks Bukti 3:\n[3.3] petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024. \"kami menyesalkan tindakan-tindakan menyimpang yang justru terjadi dalam masa pemerintahan presiden joko widodo, yang juga merupakan bagian dari keluarga besar universitas gadjah mada,\" ucap koentjoro, dikutip dari detikjogja, sabtu, 3 februari 2024. petisi \"seruan padjadaran\" disampaikan oleh para civitas akademika unpad di kampus unpad dipatiukur pada sabtu, 3 februari 2024. sama seperti kampus lainnya, petisi ini berisikan kritik atas pemerintahan presiden jokowi. seruan padjadaran pun menyorot dinamika yang terjadi menjelang pemilu 2024. civitas akademika unpad meninjau banyaknya pelanggaran etika dan cedera nilai demokrasi.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"CAMEON\" pada tanggal 14 September 2018. Artikel tersebut berjudul \"Mahasiswa Unisba Menggelar Aksi Gerakan Kelamnya Kampus Biru\" dan ditulis oleh Redaksi. Foto yang disertakan menampilkan sekelompok orang yang sedang melakukan aksi demonstrasi di luar ruangan, dengan beberapa individu memegang spanduk dan bendera. Teks di bawah foto menyebutkan lokasi kejadian sebagai \"KOTA BANDUNG (CM)\" dan mengutip pernyataan dari para ketua organisasi internal Universitas Islam Bandung (Unisba) mengenai penolakan terhadap diberlakukannya perkuliahan kelas malam.\nPotongan Teks Bukti 4:\n[4.2] pada aksi kali ini, keluarga besar mahasiswa unisba memberikan petisi dan menuntut pembatalan penyelenggaraan perkuliahan kelas malam. priyo puji laksono, selaku presiden mahasiswa universitas islam bandung, menyatakan bahwa kelamnya kampus biru disebabkan oleh kebijakan yang dikeluarkan pihak rektorat tanpa musyawarah dengan pihak mahasiswa, tanpa sosialisasi, dan tanpa meminta pendapat mahasiswa. kelas malam dianggap rawan kejahatan, waktunya untuk istirahat, dan diperuntukkan bagi mahasiswa lama, bukan untuk mahasiswa baru. jadi, yang ditumbalkan oleh rektorat ini adalah mahasiswa lama, ungkap priyo puji laksono pada 14 september 2018. oleh karena itu, kami menolak keras kelas malam dan kami ingin prof. edi, selaku rektor unisba, membatalkan kelas malam ini, pungkas priyo.\n</evidence>\n\n"
+}

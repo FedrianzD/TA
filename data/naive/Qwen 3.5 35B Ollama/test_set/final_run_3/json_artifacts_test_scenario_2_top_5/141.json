@@ -1,0 +1,134 @@
+{
+    "id": 141,
+    "date": "2018-08-11",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: ktpel terbitan 20 desember 2013 harus segera diaktivasikan.\nKonten Klaim: mohon perhatian bagi yang sudah memiliki e-ktp terbitan tahun 2012 dan 2013. segera aktifkan dengan cukup datang ke kecamatan. tidak perlu mengisi blanko apapun, hanya menunjukkan ktp dan kk. setelah itu, sidik jari akan diambil. ktp yang diterima tetap ktp yang lama, hanya masa berlakunya dibuka untuk seumur hidup. contoh, ktp si a masa berlakunya habis pada tanggal 21 maret 2017. karena tidak tahu dan hanya menerima informasi bahwa ktp-nya berlaku seumur hidup, si a tidak menghiraukannya. si a baru mengetahui bahwa ktp-nya dalam kondisi terblokir ketika ada keperluan yang berhubungan dengan ktp dan ktp tersebut tidak berfungsi. oleh karena itu, sebaiknya segera aktifkan kembali ke kecamatan dengan cara yang telah disebutkan di atas. semoga bermanfaat dan mohon bisa dibagikan ke grup lain. terima kasih.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini adalah tangkapan layar unggahan Facebook dari pengguna bernama Lukman Sayyid Gade yang berisi klaim mengenai prosedur aktivasi E-KTP lama. Unggahan tersebut menggunakan narasi peringatan dengan judul \"_MOHON PERHATIAN_\" dan memberikan instruksi spesifik bagi pemegang E-KTP terbitan tahun 2012/2013 untuk segera melakukan aktivasi ulang di kecamatan. Teks dalam gambar menyatakan bahwa proses aktivasi hanya memerlukan kunjungan ke kecamatan untuk menunjukkan KTP dan KK serta melakukan sidik jari, tanpa perlu mengisi formulir tambahan.",
+    "explanation": "Klaim yang menyatakan bahwa e-KTP terbitan 2012 dan 2013 harus segera diaktivasi ulang telah dibantah secara resmi oleh Kementerian Dalam Negeri, yang menegaskan bahwa e-KTP tersebut berlaku seumur hidup dan tidak memerlukan aktivasi ulang.",
+    "retrieved_original_ids": [
+        141,
+        751
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 141,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/141_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: berita tentang perlunya aktivasi ulang terhadap ktp elektronik yang memiliki masa berlaku diperbarui pada 12 mei 2017 pukul 13.06 wib diterbitkan oleh liputan6.com. kementerian dalam negeri mengonfirmasi pemberitaan mengenai perlunya aktivasi ulang ktp elektronik (e-ktp) yang memiliki masa berlaku. kebanyakan kasus tersebut didapati pada pemilik e-ktp yang dicetak sebelum 2013. berita itu tidak benar. ditjen dukcapil kemendagri sudah mencermati hal ini dan memastikan bahwa informasi tersebut mengandung kebohongan. demikian isi siaran pers kemendagri yang diterima pada jumat, 12 mei 2017. menurut kemendagri, mengacu pada pasal 101 huruf c undang-undang nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang sudah diterbitkan sebelum adanya undang-undang ini tetap berlaku seumur hidup. karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri. selanjutnya, ditjen dukcapil kemendagri segera menyiapkan edaran untuk mencegah berita bohong ini meluas dan merugikan masyarakat. sebagai informasi, e-ktp memiliki masa berlaku seumur hidup, berbeda dengan jenis ktp sebelumnya yang memiliki jangka waktu dan harus diperbaharui setiap lima tahun sekali."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 141,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/141_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: beredar pemberitahuan di media sosial tentang aktivasi e-ktp yang sudah habis masa berlakunya. kementerian dalam negeri (kemendagri) merasa perlu meluruskan adanya berita tersebut. ditjen dukcapil kemendagri sudah melakukan pencermatan terhadap berita itu dan memastikan bahwa berita tersebut bukan bersumber dari kemendagri dan dukcapil serta mengandung banyak kebohongan, ujar menteri dalam negeri tjahjo kumolo dalam keterangan tertulisnya, kamis, 11 mei 2017. e-ktp yang habis masa berlakunya dan dicetak sebelum tahun 2013 tidak perlu diaktivasi atau diperpanjang lagi. mengacu pada pasal 101 huruf c uu nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang diterbitkan sebelum 2013 pun ditetapkan berlaku seumur hidup. sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo."
+                },
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo. jadi, meskipun e-ktp sudah melewati masa berlaku, tidak perlu lagi dilakukan aktivasi. pengambilan data untuk e-ktp dilakukan sekali ketika membuat e-ktp. pengumuman dan selebaran akan disebar ke seluruh masyarakat. ditjen dukcapil kemendagri akan menyiapkan edaran dan siaran pers untuk disampaikan agar hal ini tidak meluas dan merugikan masyarakat, tutup tjahjo."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 751,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/751_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Senin, 25 Februari 2019, pukul 13:31 WIB. Artikel tersebut berjudul \"Menunggu 41 Tahun, Akhirnya Penghayat Masuk Kolom Agama di KTP\" dan ditulis oleh Andi Saputra. Teks dalam gambar menyebutkan bahwa Kementerian Dalam Negeri (Kemendagri) mencetak e-KTP yang memungkinkan kolom agama diisi dengan 'Penghayat' sesuai perintah Mahkamah Konstitusi (MK), serta mengutip pernyataan Samsul Maarif dari Universitas Gadjah Mada (UGM) mengenai diskriminasi terhadap Penghayat.",
+            "chunks": [
+                {
+                    "chunk_id": "3.12",
+                    "text_content": "menurut bonie, perubahan status keyakinan dalam e-ktp memiliki makna yang mendalam. \"sekarang saya tidak lagi khawatir. saat ini saya bersama warga penghayat lain tidak perlu lagi ngumpet-ngumpet, tidak lagi perlu pinjam agama lain. seratus persen eksistensi saya sebagai warga negara indonesia dengan keyakinan yang saya percaya,\" ujarnya. untuk diketahui, direktorat jenderal kebudayaan kementerian pendidikan dan kebudayaan melalui direktorat kepercayaan terhadap tuhan yang maha esa dan tradisi yang selama ini menjadi induk warga penghayat berkoordinasi dengan dirjen catatan sipil kementerian dalam negeri. hasilnya, terbuatlah sistem aplikasi sistem informasi administrasi kependudukan (siak) versi 7 yang sudah bisa dioperasikan oleh operator kecamatan di seluruh indonesia untuk pengisian kepercayaan di kolom agama dalam ktp. tak hanya itu, kemendikbud telah menerbitkan panduan kurikulum dan buku pegangan bagi guru pelajaran kepercayaan terhadap tuhan yang maha esa."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "724e8c0c-70ea-431c-8b58-7b4e1de70ce9",
+            "4dff6269-022e-4092-b26d-33a8ad76887a",
+            "63ffe6ae-73d9-4231-9963-dae76a93307e",
+            "aec35d53-6c46-44d8-8da1-357a916a2459",
+            "d4db8ba3-1e43-4904-83a4-34b155bdd6e6"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: beredar pemberitahuan di media sosial tentang aktivasi e-ktp yang sudah habis masa berlakunya. kementerian dalam negeri (kemendagri) merasa perlu meluruskan adanya berita tersebut. ditjen dukcapil kemendagri sudah melakukan pencermatan terhadap berita itu dan memastikan bahwa berita tersebut bukan bersumber dari kemendagri dan dukcapil serta mengandung banyak kebohongan, ujar menteri dalam negeri tjahjo kumolo dalam keterangan tertulisnya, kamis, 11 mei 2017. e-ktp yang habis masa berlakunya dan dicetak sebelum tahun 2013 tidak perlu diaktivasi atau diperpanjang lagi. mengacu pada pasal 101 huruf c uu nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang diterbitkan sebelum 2013 pun ditetapkan berlaku seumur hidup. sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo.",
+            "sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo. jadi, meskipun e-ktp sudah melewati masa berlaku, tidak perlu lagi dilakukan aktivasi. pengambilan data untuk e-ktp dilakukan sekali ketika membuat e-ktp. pengumuman dan selebaran akan disebar ke seluruh masyarakat. ditjen dukcapil kemendagri akan menyiapkan edaran dan siaran pers untuk disampaikan agar hal ini tidak meluas dan merugikan masyarakat, tutup tjahjo.",
+            "passage: tjahjo mengatakan bahwa di antara sekian banyak e-ktp yang diterbitkan di daerah, khususnya saat perekaman dan pencetakan massal pada tahun 2011 dan 2012, ada e-ktp yang telah dicetak namun tidak diikuti dengan proses pengkodean atau pengisian data penduduk pada chip karena kelupaan atau terburu-buru.",
+            "passage: berita tentang perlunya aktivasi ulang terhadap ktp elektronik yang memiliki masa berlaku diperbarui pada 12 mei 2017 pukul 13.06 wib diterbitkan oleh liputan6.com. kementerian dalam negeri mengonfirmasi pemberitaan mengenai perlunya aktivasi ulang ktp elektronik (e-ktp) yang memiliki masa berlaku. kebanyakan kasus tersebut didapati pada pemilik e-ktp yang dicetak sebelum 2013. berita itu tidak benar. ditjen dukcapil kemendagri sudah mencermati hal ini dan memastikan bahwa informasi tersebut mengandung kebohongan. demikian isi siaran pers kemendagri yang diterima pada jumat, 12 mei 2017. menurut kemendagri, mengacu pada pasal 101 huruf c undang-undang nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang sudah diterbitkan sebelum adanya undang-undang ini tetap berlaku seumur hidup. karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri.",
+            "karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri. selanjutnya, ditjen dukcapil kemendagri segera menyiapkan edaran untuk mencegah berita bohong ini meluas dan merugikan masyarakat. sebagai informasi, e-ktp memiliki masa berlaku seumur hidup, berbeda dengan jenis ktp sebelumnya yang memiliki jangka waktu dan harus diperbaharui setiap lima tahun sekali."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+                "evidence_id": 1,
+                "original_id": 141,
+                "picture2_path": [
+                    "141_picture2.jpg"
+                ],
+                "chunk_id": 1
+            },
+            {
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+                "chunk_id": 2,
+                "original_id": 141,
+                "picture2_path": [
+                    "141_picture2.jpg"
+                ]
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+                "evidence_id": 2,
+                "picture2_path": [
+                    "141_picture2.jpg"
+                ],
+                "chunk_id": 1,
+                "original_id": 141
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 1,
+                "original_id": 141,
+                "picture2_path": [
+                    "141_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar."
+            },
+            {
+                "original_id": 141,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.",
+                "chunk_id": 2,
+                "picture2_path": [
+                    "141_picture2.jpg"
+                ],
+                "evidence_id": 3
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-08-11\n\n<claim>\nKlaim Teks: ktpel terbitan 20 desember 2013 harus segera diaktivasikan.\nKonten Klaim: mohon perhatian bagi yang sudah memiliki e-ktp terbitan tahun 2012 dan 2013. segera aktifkan dengan cukup datang ke kecamatan. tidak perlu mengisi blanko apapun, hanya menunjukkan ktp dan kk. setelah itu, sidik jari akan diambil. ktp yang diterima tetap ktp yang lama, hanya masa berlakunya dibuka untuk seumur hidup. contoh, ktp si a masa berlakunya habis pada tanggal 21 maret 2017. karena tidak tahu dan hanya menerima informasi bahwa ktp-nya berlaku seumur hidup, si a tidak menghiraukannya. si a baru mengetahui bahwa ktp-nya dalam kondisi terblokir ketika ada keperluan yang berhubungan dengan ktp dan ktp tersebut tidak berfungsi. oleh karena itu, sebaiknya segera aktifkan kembali ke kecamatan dengan cara yang telah disebutkan di atas. semoga bermanfaat dan mohon bisa dibagikan ke grup lain. terima kasih.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini adalah tangkapan layar unggahan Facebook dari pengguna bernama Lukman Sayyid Gade yang berisi klaim mengenai prosedur aktivasi E-KTP lama. Unggahan tersebut menggunakan narasi peringatan dengan judul \"_MOHON PERHATIAN_\" dan memberikan instruksi spesifik bagi pemegang E-KTP terbitan tahun 2012/2013 untuk segera melakukan aktivasi ulang di kecamatan. Teks dalam gambar menyatakan bahwa proses aktivasi hanya memerlukan kunjungan ke kecamatan untuk menunjukkan KTP dan KK serta melakukan sidik jari, tanpa perlu mengisi formulir tambahan.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.\nPotongan Teks Bukti 1:\n[1.1] passage: berita tentang perlunya aktivasi ulang terhadap ktp elektronik yang memiliki masa berlaku diperbarui pada 12 mei 2017 pukul 13.06 wib diterbitkan oleh liputan6.com. kementerian dalam negeri mengonfirmasi pemberitaan mengenai perlunya aktivasi ulang ktp elektronik (e-ktp) yang memiliki masa berlaku. kebanyakan kasus tersebut didapati pada pemilik e-ktp yang dicetak sebelum 2013. berita itu tidak benar. ditjen dukcapil kemendagri sudah mencermati hal ini dan memastikan bahwa informasi tersebut mengandung kebohongan. demikian isi siaran pers kemendagri yang diterima pada jumat, 12 mei 2017. menurut kemendagri, mengacu pada pasal 101 huruf c undang-undang nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang sudah diterbitkan sebelum adanya undang-undang ini tetap berlaku seumur hidup. karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri.\n[1.2] karenanya, e-ktp yang nantinya habis masa berlaku tidak lagi memerlukan aktivasi ulang. demikian keterangan kemendagri. selanjutnya, ditjen dukcapil kemendagri segera menyiapkan edaran untuk mencegah berita bohong ini meluas dan merugikan masyarakat. sebagai informasi, e-ktp memiliki masa berlaku seumur hidup, berbeda dengan jenis ktp sebelumnya yang memiliki jangka waktu dan harus diperbaharui setiap lima tahun sekali.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh detikNews pada Jumat, 12 Mei 2017, pukul 03:39 WIB. Artikel tersebut berjudul \"e-KTP yang Ada 'Habis Masa Berlaku' Tak Perlu Diaktivasi Lagi\" dan ditulis oleh Arief Ikhsanudin. Di bawah judul, terdapat tombol berbagi media sosial dan indikator bahwa artikel tersebut memiliki 194 komentar.\nPotongan Teks Bukti 2:\n[2.1] passage: beredar pemberitahuan di media sosial tentang aktivasi e-ktp yang sudah habis masa berlakunya. kementerian dalam negeri (kemendagri) merasa perlu meluruskan adanya berita tersebut. ditjen dukcapil kemendagri sudah melakukan pencermatan terhadap berita itu dan memastikan bahwa berita tersebut bukan bersumber dari kemendagri dan dukcapil serta mengandung banyak kebohongan, ujar menteri dalam negeri tjahjo kumolo dalam keterangan tertulisnya, kamis, 11 mei 2017. e-ktp yang habis masa berlakunya dan dicetak sebelum tahun 2013 tidak perlu diaktivasi atau diperpanjang lagi. mengacu pada pasal 101 huruf c uu nomor 24 tahun 2013 tentang administrasi kependudukan, e-ktp yang diterbitkan sebelum 2013 pun ditetapkan berlaku seumur hidup. sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo.\n[2.2] sesuai pasal 101 huruf c uu 24/2013 tentang administrasi kependudukan, menegaskan bahwa e-ktp yang sudah diterbitkan sebelum undang-undang ini ditetapkan berlaku seumur hidup, kata tjahjo. jadi, meskipun e-ktp sudah melewati masa berlaku, tidak perlu lagi dilakukan aktivasi. pengambilan data untuk e-ktp dilakukan sekali ketika membuat e-ktp. pengumuman dan selebaran akan disebar ke seluruh masyarakat. ditjen dukcapil kemendagri akan menyiapkan edaran dan siaran pers untuk disampaikan agar hal ini tidak meluas dan merugikan masyarakat, tutup tjahjo.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"detiknews\" pada Senin, 25 Februari 2019, pukul 13:31 WIB. Artikel tersebut berjudul \"Menunggu 41 Tahun, Akhirnya Penghayat Masuk Kolom Agama di KTP\" dan ditulis oleh Andi Saputra. Teks dalam gambar menyebutkan bahwa Kementerian Dalam Negeri (Kemendagri) mencetak e-KTP yang memungkinkan kolom agama diisi dengan 'Penghayat' sesuai perintah Mahkamah Konstitusi (MK), serta mengutip pernyataan Samsul Maarif dari Universitas Gadjah Mada (UGM) mengenai diskriminasi terhadap Penghayat.\nPotongan Teks Bukti 3:\n[3.12] menurut bonie, perubahan status keyakinan dalam e-ktp memiliki makna yang mendalam. \"sekarang saya tidak lagi khawatir. saat ini saya bersama warga penghayat lain tidak perlu lagi ngumpet-ngumpet, tidak lagi perlu pinjam agama lain. seratus persen eksistensi saya sebagai warga negara indonesia dengan keyakinan yang saya percaya,\" ujarnya. untuk diketahui, direktorat jenderal kebudayaan kementerian pendidikan dan kebudayaan melalui direktorat kepercayaan terhadap tuhan yang maha esa dan tradisi yang selama ini menjadi induk warga penghayat berkoordinasi dengan dirjen catatan sipil kementerian dalam negeri. hasilnya, terbuatlah sistem aplikasi sistem informasi administrasi kependudukan (siak) versi 7 yang sudah bisa dioperasikan oleh operator kecamatan di seluruh indonesia untuk pengisian kepercayaan di kolom agama dalam ktp. tak hanya itu, kemendikbud telah menerbitkan panduan kurikulum dan buku pegangan bagi guru pelajaran kepercayaan terhadap tuhan yang maha esa.\n</evidence>"
+}

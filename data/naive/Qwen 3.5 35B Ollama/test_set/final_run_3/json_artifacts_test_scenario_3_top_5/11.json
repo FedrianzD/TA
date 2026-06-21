@@ -1,0 +1,177 @@
+{
+    "id": 11,
+    "date": "2018-11-30",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: luar biasa, erdogan. negara-negara islam harus membantu indonesia keluar dari utang.\nKonten Klaim: presiden erdogan menyerukan negara-negara islam untuk membantu indonesia keluar dari utang. meskipun baru saja diterjang krisis ekonomi, erdogan secara tegas melawan keinginan presiden as, donald trump. ia telah membuat gerakan luar biasa dengan menyerukan agar negara-negara islam yang kaya menolong indonesia melepaskan diri dari jeratan utang.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs \"Asia Satu\" yang berfokus pada Presiden Turki, Recep Tayyip Erdogan, dengan narasi bahwa ia telah membuat gerakan luar biasa untuk membantu Indonesia keluar dari hutang. Teks headline yang provokatif dan emosional berbunyi \"LUAR BIASA! ERDOGAN : NEGARA ISLAM HARUS MEMBANTU INDONESIA KELUAR DARI HUTANG!\". Artikel tersebut mengklaim bahwa Erdogan, meskipun menghadapi krisis ekonomi akibat melawan Presiden AS Donald Trump, menyerukan agar negara-negara Islam kaya membantu Indonesia melepaskan diri dari jeratan hutang.",
+    "explanation": "Bukti yang disediakan tidak memuat informasi mengenai klaim bahwa Presiden Erdogan menyerukan negara-negara Islam untuk membantu Indonesia keluar dari utang, sehingga tidak dapat dikonfirmasi atau disangkal berdasarkan data yang ada.",
+    "retrieved_original_ids": [
+        1554,
+        11,
+        1927
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 11,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/11_picture2.png",
+            "image_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+            "chunks": [
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "karena itu, kita melihat para loyalis erdogan turun ke jalan menukarkan dolar mereka ke tempat penukaran mata uang asing. erdogan meminta agar krisis mata uang lira disertai dengan kesadaran penuh bagi setiap warganya untuk melepas dolar dan euro. lebih ekstrem lagi, sebagian warga turki meluapkan kekesalannya dengan membanting dan merusak iphone yang selama ini identik dengan produk as. mereka menuduh as serius melancarkan perang dagang terhadap turki. sebagai balasan, turki juga menaikkan tarif bahan-bahan impor dari as seperti mobil, alkohol, dan tembakau. turki sedang bekerja keras untuk menjadikan momentum krisis mata uang lira sebagai instrumen memupuk solidaritas untuk melawan perang ekonomi as. warga turki bersatu untuk melawan tindakan as yang tidak masuk akal dan tidak manusiawi."
+                },
+                {
+                    "chunk_id": "1.7",
+                    "text_content": "termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as. memang, fundamental dan kondisi objektif ekonomi dalam negeri kita relatif lebih baik daripada turki karena inflasi kita hanya 3 persen, utang kita terhadap pdb juga 30 persen, dan pertumbuhan ekonomi yang juga lebih baik. namun, semua itu tidak boleh membuat kita terlena dengan apa yang terjadi sekarang. sikap darurat sebagaimana ditunjukkan turki dengan meminta warganya agar mempunyai kesadaran kolektif perihal krisis yang dihadapi saat ini patut dicontoh. langkah pemerintah ri dengan mengimbau warga agar membeli produk lokal buatan dalam negeri, menunda beli handphone dan barang elektronik, menukar dolar ke rupiah, menunda jalan-jalan ke luar negeri, dan mendorong wisata dalam negeri menggunakan transportasi publik, menaikkan ekspor, dan menurunkan impor, semua itu merupakan langkah yang harus didukung bersama sehingga kita bisa selamat dari lubang jarum krisis ini."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1927,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1927_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1927,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1927_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.",
+            "chunks": [
+                {
+                    "chunk_id": "3.5",
+                    "text_content": "ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdoğan kirim 5.000 pasukan ke india. presiden turki, recep tayyip erdoğan, langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdoğan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdoğan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi. ia mengatakan lebih dari 30 muslim telah terbunuh dan lebih dari 250 orang lainnya terluka, kebanyakan karena serangan peluru."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1554,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1554_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 7 juli 2020, dedy helsyanto mengklaim bahwa foto presiden turki recep tayyip erdogan disertai kutipan yang menyatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya. klaim tersebut tidak benar. foto presiden erdogan tersebut berasal dari reuters dan digunakan sebagai sampul pada artikel okezone.com dengan judul \"erdogan: turki tidak akan tunduk pada amerika\". selain itu, tidak ditemukan pemberitaan dari media daring dengan judul dan isi berita yang sesuai dengan klaim kutipan tersebut. kategori konten yang salah ini bersumber dari facebook, di mana narasi yang menyebutkan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya adalah kutipan dan foto dari presiden turki recep tayyip erdogan yang diunggah oleh akun facebook bayes dika pada jumat, 3 juli. akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "48f01191-744a-4cd9-b899-c09bc641873b",
+            "2494ca64-a1bd-457c-8c6c-901d6c0beedc",
+            "9633030d-2ecb-424f-a406-8252e1c7416c",
+            "65107477-f1ef-40f9-bd61-4355934a8e18",
+            "0fad5453-5ed0-4834-a066-2cadd1a81bda",
+            "475f5f20-6b90-4a6c-9e1b-c1a326a7f223",
+            "c9348eb2-7ba4-4b45-95c4-a44f0428b77e",
+            "bc068377-2107-4f37-8256-697608f6fb69"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: **penghargaan hoegeng 2025: usulkan polisi teladan di sekitarmu** turki merupakan salah satu negara di kawasan timur tengah yang selama ini menjadi contoh antara tumbuhnya demokrasi dan pertumbuhan ekonomi yang sangat menakjubkan. erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi, dan sebaliknya. hal tersebut terbukti dengan kepercayaan warga turki terhadap partai akp yang dipimpin erdogan. warga turki mengganjar erdogan dengan dukungan penuh sebagai perdana menteri selama dua periode dan berhasil mengubah konstitusi turki melalui referendum dari sistem parlementer ke sistem presidensial. erdogan pun terpilih sebagai presiden turki. kisah keberhasilan erdogan dalam sektor ekonomi telah mengangkatnya sebagai bapak turki modern yang sejajar, bahkan melebihi mustafa kemal atatürk. namun, apa yang terjadi dalam sebulan terakhir seolah memupus semua itu.",
+            "namun, apa yang terjadi dalam sebulan terakhir seolah memupus semua itu. lira, mata uang turki, terperosok tajam terhadap dolar amerika serikat. satu dolar as setara dengan 724 lira atau terperosok sekitar 3543 persen. akibatnya, inflasi mencapai 156 persen yang disertai dengan naiknya harga bahan pokok dan barang lainnya. sejauh ini, turki diselamatkan oleh sikap qatar yang menggelontorkan 15 miliar dolar as untuk investasi di pasar keuangan dan perbankan, sehingga lira dapat terkoreksi dari 724 menjadi 584 per 1 dolar as. qatar menganggap turki sebagai mitra strategis yang telah setia membantu di saat-saat genting akibat blokade arab saudi, baik bantuan militer maupun suplai bahan pokok. karenanya, qatar hadir dengan mengulurkan tangan di saat turki sedang membutuhkan bantuan. ada dua faktor utama yang menyebabkan krisis mata uang lira terjadi di turki. pertama, kebijakan as yang secara tiba-tiba menaikkan tarif baja dan aluminium bagi turki.",
+            "ada dua faktor utama yang menyebabkan krisis mata uang lira terjadi di turki. pertama, kebijakan as yang secara tiba-tiba menaikkan tarif baja dan aluminium bagi turki. kedua, as melakukan itu sebagai tekanan bagi turki agar membebaskan pendeta andrew brunson yang ditahan oleh aparat keamanan turki karena dianggap terlibat dalam kudeta yang dianggap sebagai bagian dari aksi terorisme. maka dari itu, krisis mata uang lira turki lebih bernuansa politis. amerika serikat menggunakan dolar sebagai senjata untuk menjatuhkan legitimasi politik erdogan yang selama ini keras terhadap as dan sekutunya di timur tengah, khususnya arab saudi dan israel. tidak hanya itu, as berjanji akan memberikan sanksi ekonomi yang lebih mematikan lagi bagi turki. jelas, apa yang terjadi di turki bukan sesuatu yang alami terjadi karena fundamental ekonomi dalam negeri turki, melainkan karena faktor eksternal.",
+            "jelas, apa yang terjadi di turki bukan sesuatu yang alami terjadi karena fundamental ekonomi dalam negeri turki, melainkan karena faktor eksternal. kondisi objektif internal juga menyulut krisis yang semakin dalam karena jumlah utang dan inflasi yang relatif besar dalam beberapa tahun terakhir. pukulan telak as terhadap lira telah menjadi ujian serius bagi turki, khususnya akp yang selama ini menjadikan ekonomi sebagai basis keberhasilan mereka dalam memenangkan pemilu sejak 2003. tidak ada pilihan lain yang harus dilakukan turki selain menaikkan harga roti dan iphone, begitu pula barang-barang impor lainnya yang secara otomatis meroket harganya. di samping itu, erdogan meminta kepada warga turki untuk berbondong-bondong menjual dolar dan euro untuk membantu pemulihan mata uang lira. karena itu, kita melihat para loyalis erdogan turun ke jalan menukarkan dolar mereka ke tempat penukaran mata uang asing.",
+            "karena itu, kita melihat para loyalis erdogan turun ke jalan menukarkan dolar mereka ke tempat penukaran mata uang asing. erdogan meminta agar krisis mata uang lira disertai dengan kesadaran penuh bagi setiap warganya untuk melepas dolar dan euro. lebih ekstrem lagi, sebagian warga turki meluapkan kekesalannya dengan membanting dan merusak iphone yang selama ini identik dengan produk as. mereka menuduh as serius melancarkan perang dagang terhadap turki. sebagai balasan, turki juga menaikkan tarif bahan-bahan impor dari as seperti mobil, alkohol, dan tembakau. turki sedang bekerja keras untuk menjadikan momentum krisis mata uang lira sebagai instrumen memupuk solidaritas untuk melawan perang ekonomi as. warga turki bersatu untuk melawan tindakan as yang tidak masuk akal dan tidak manusiawi.",
+            "warga turki bersatu untuk melawan tindakan as yang tidak masuk akal dan tidak manusiawi. selain itu, turki berusaha untuk menggenjot kembali sektor pariwisata yang sempat lumpuh akibat sejumlah aksi kudeta dan terorisme, begitu halnya dengan sektor ekspor yang akan terus dinaikkan untuk membantu pemulihan mata uang lira terhadap dolar as. meskipun semua itu tidak mudah, membalikkan keadaan seperti membalikkan kedua telapak tangan, tetapi kesadaran untuk menghadapi perang dagang dengan as harus dimulai dari sekarang. turki mulai mengurangi belanja apbn, menekan inflasi agar tidak terus meroket, dan tentunya pertumbuhan ekonomi pada tahun-tahun mendatang akan terus melambat. tidak hanya itu, krisis mata uang lira terhadap dolar telah menyebabkan krisis mata uang di beberapa negara lainnya seperti argentina, india, afrika selatan, brasil, rusia, dan china. termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as.",
+            "termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as. memang, fundamental dan kondisi objektif ekonomi dalam negeri kita relatif lebih baik daripada turki karena inflasi kita hanya 3 persen, utang kita terhadap pdb juga 30 persen, dan pertumbuhan ekonomi yang juga lebih baik. namun, semua itu tidak boleh membuat kita terlena dengan apa yang terjadi sekarang. sikap darurat sebagaimana ditunjukkan turki dengan meminta warganya agar mempunyai kesadaran kolektif perihal krisis yang dihadapi saat ini patut dicontoh. langkah pemerintah ri dengan mengimbau warga agar membeli produk lokal buatan dalam negeri, menunda beli handphone dan barang elektronik, menukar dolar ke rupiah, menunda jalan-jalan ke luar negeri, dan mendorong wisata dalam negeri menggunakan transportasi publik, menaikkan ekspor, dan menurunkan impor, semua itu merupakan langkah yang harus didukung bersama sehingga kita bisa selamat dari lubang jarum krisis ini.",
+            "**intelektual muda nahdlatul ulama, analis pemikiran dan politik timur tengah di the middle east institute, jakarta**"
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "11_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "original_id": 11
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "11_picture2.png"
+                ],
+                "evidence_id": 1,
+                "original_id": 11,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi."
+            },
+            {
+                "original_id": 11,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "picture2_path": [
+                    "11_picture2.png"
+                ],
+                "evidence_id": 1,
+                "chunk_id": 3
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 4,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "original_id": 11,
+                "picture2_path": [
+                    "11_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 5,
+                "picture2_path": [
+                    "11_picture2.png"
+                ],
+                "original_id": 11,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi."
+            },
+            {
+                "picture2_path": [
+                    "11_picture2.png"
+                ],
+                "original_id": 11,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "chunk_id": 6,
+                "evidence_id": 1
+            },
+            {
+                "original_id": 11,
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "chunk_id": 7,
+                "picture2_path": [
+                    "11_picture2.png"
+                ]
+            },
+            {
+                "original_id": 11,
+                "picture2_caption": "Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.",
+                "evidence_id": 1,
+                "chunk_id": 8,
+                "picture2_path": [
+                    "11_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-11-30\n\n<claim>\nKlaim Teks: luar biasa, erdogan. negara-negara islam harus membantu indonesia keluar dari utang.\nKonten Klaim: presiden erdogan menyerukan negara-negara islam untuk membantu indonesia keluar dari utang. meskipun baru saja diterjang krisis ekonomi, erdogan secara tegas melawan keinginan presiden as, donald trump. ia telah membuat gerakan luar biasa dengan menyerukan agar negara-negara islam yang kaya menolong indonesia melepaskan diri dari jeratan utang.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan artikel berita dari situs \"Asia Satu\" yang berfokus pada Presiden Turki, Recep Tayyip Erdogan, dengan narasi bahwa ia telah membuat gerakan luar biasa untuk membantu Indonesia keluar dari hutang. Teks headline yang provokatif dan emosional berbunyi \"LUAR BIASA! ERDOGAN : NEGARA ISLAM HARUS MEMBANTU INDONESIA KELUAR DARI HUTANG!\". Artikel tersebut mengklaim bahwa Erdogan, meskipun menghadapi krisis ekonomi akibat melawan Presiden AS Donald Trump, menyerukan agar negara-negara Islam kaya membantu Indonesia melepaskan diri dari jeratan hutang.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini menampilkan tangkapan layar dari artikel berita online di platform detikNews yang diterbitkan pada Kamis, 06 September 2018, pukul 11:14 WIB. Artikel tersebut berjudul \"Manuver Turki Keluar dari Krisis Lira\" dan ditulis oleh Zuhairi Misrawi. Teks yang terlihat mencakup kutipan mengenai Turki sebagai negara di kawasan Timur-Tengah yang menjadi contoh pertumbuhan demokrasi dan ekonomi, serta pernyataan bahwa Erdogan dipuji sebagai sosok yang mampu menjadikan demokrasi sebagai instrumen penting dalam meningkatkan ekonomi.\nPotongan Teks Bukti 1:\n[1.5] karena itu, kita melihat para loyalis erdogan turun ke jalan menukarkan dolar mereka ke tempat penukaran mata uang asing. erdogan meminta agar krisis mata uang lira disertai dengan kesadaran penuh bagi setiap warganya untuk melepas dolar dan euro. lebih ekstrem lagi, sebagian warga turki meluapkan kekesalannya dengan membanting dan merusak iphone yang selama ini identik dengan produk as. mereka menuduh as serius melancarkan perang dagang terhadap turki. sebagai balasan, turki juga menaikkan tarif bahan-bahan impor dari as seperti mobil, alkohol, dan tembakau. turki sedang bekerja keras untuk menjadikan momentum krisis mata uang lira sebagai instrumen memupuk solidaritas untuk melawan perang ekonomi as. warga turki bersatu untuk melawan tindakan as yang tidak masuk akal dan tidak manusiawi.\n[1.7] termasuk negeri kita yang dalam beberapa hari belakangan mata uang rupiah terus merosot di hadapan dolar as. memang, fundamental dan kondisi objektif ekonomi dalam negeri kita relatif lebih baik daripada turki karena inflasi kita hanya 3 persen, utang kita terhadap pdb juga 30 persen, dan pertumbuhan ekonomi yang juga lebih baik. namun, semua itu tidak boleh membuat kita terlena dengan apa yang terjadi sekarang. sikap darurat sebagaimana ditunjukkan turki dengan meminta warganya agar mempunyai kesadaran kolektif perihal krisis yang dihadapi saat ini patut dicontoh. langkah pemerintah ri dengan mengimbau warga agar membeli produk lokal buatan dalam negeri, menunda beli handphone dan barang elektronik, menukar dolar ke rupiah, menunda jalan-jalan ke luar negeri, dan mendorong wisata dalam negeri menggunakan transportasi publik, menaikkan ekspor, dan menurunkan impor, semua itu merupakan langkah yang harus didukung bersama sehingga kita bisa selamat dari lubang jarum krisis ini.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.\nPotongan Teks Bukti 2:\n[2.2] video ini merupakan kompilasi dari foto erdogan, foto ulama zakir naik, foto menteri agama fachrul razi, serta berbagai cuplikan video parade militer turki. gambar tangkapan layar unggahan kanal youtube daftar fakta yang memuat narasi keliru mengenai pengiriman pasukan oleh presiden turki. adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdogan kirim 5.000 pasukan ke india. presiden turki recep tayyip langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdogan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdogan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel faktual yang diterbitkan pada Jumat, 6 Maret 2020 pukul 12:58 WIB, yang menguji klaim mengenai Presiden Erdogan mengirim pasukan ke India. Artikel tersebut menyertakan logo \"TIRTO\" dan label \"KELIRU\" yang menyatakan bahwa pernyataan tersebut tidak akurat berdasarkan bukti yang ada.\nPotongan Teks Bukti 3:\n[3.5] ia lantas mengutip, \"seorang muslim adalah saudara bagi muslim lainnya. dia tidak boleh menindas dan meninggalkan yang sedang tertindas.\" adapun narasi lengkap yang terdapat dalam video itu adalah sebagai berikut: \"presiden turki erdoğan kirim 5.000 pasukan ke india. presiden turki, recep tayyip erdoğan, langsung meradang saat mengetahui kabar pembantaian berdarah yang dialami warga muslim di india beberapa hari lalu. maklum, erdoğan selama ini dikenal sebagai simbol kebangkitan negara islam. india saat ini menjadi negara di mana pembantaian telah meluas. pembantaian apa? pembantaian muslim oleh siapa? hindu,\" kata erdoğan. tidak hanya itu, dokter zakir naik juga menyerukan kepada para pemimpin muslim dunia untuk tidak diam saja melihat penganiayaan yang dialami oleh muslim india di new delhi. ia mengatakan lebih dari 30 muslim telah terbunuh dan lebih dari 250 orang lainnya terluka, kebanyakan karena serangan peluru.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh platform \"okenews\" pada situs web news.okezone.com. Artikel tersebut berjudul \"Erdogan: Turki Tidak Akan Tunduk pada Amerika\" dan dipublikasikan pada Minggu, 19 Agustus 2018 pukul 08:04 WIB. Foto utama menampilkan Presiden Turki Recep Tayyip Erdogan dengan latar belakang bendera Turki, dan teks di bawahnya menyebutkan lokasi Ankara serta tanggal 18/8/2018.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 7 juli 2020, dedy helsyanto mengklaim bahwa foto presiden turki recep tayyip erdogan disertai kutipan yang menyatakan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya. klaim tersebut tidak benar. foto presiden erdogan tersebut berasal dari reuters dan digunakan sebagai sampul pada artikel okezone.com dengan judul \"erdogan: turki tidak akan tunduk pada amerika\". selain itu, tidak ditemukan pemberitaan dari media daring dengan judul dan isi berita yang sesuai dengan klaim kutipan tersebut. kategori konten yang salah ini bersumber dari facebook, di mana narasi yang menyebutkan bahwa jika joko widodo tidak terjun ke politik, maka para penjahatlah yang akan mengisinya adalah kutipan dan foto dari presiden turki recep tayyip erdogan yang diunggah oleh akun facebook bayes dika pada jumat, 3 juli. akun facebook bayes dika mengunggah foto tersebut dengan tambahan kutipan.\n</evidence>"
+}

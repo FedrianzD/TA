@@ -1,0 +1,110 @@
+{
+    "id": 80,
+    "date": "2018-09-04",
+    "true_label": "False Connection",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: beberapa atlet asing yang menjadi peserta asian games menari dengan iringan lagu \"meraih bintang\" di bandara soekarno-hatta.\n\nKonten Klaim: video sekelompok orang yang menari dalam bentuk flash mob dengan iringan lagu \"meraih bintang\", yang merupakan lagu asian games, viral di media sosial. video berdurasi 1 menit ini merupakan hasil rekaman dari salah satu penonton aksi flash mob tersebut dan mendapat apresiasi dari warganet. namun, video itu disebut dilakukan oleh atlet asing asian games di bandara soekarno-hatta, tangerang, sebelum pulang ke negaranya.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter dari akun Della wb yang berisi klaim mengenai kerumunan orang di Bandara Soekarno-Hatta. Narasi dalam unggahan tersebut menyatakan bahwa \"Atlit Asing Asian Games\" sedang berkerumun untuk pulang ke negara mereka pada Senin, 3 September. Teks utama dalam unggahan tersebut berbunyi: \"Tadi pagi senin 3/9 di Bandara Soekarno-Hatta serunya Atlit Asing Asian Games sblum pulang ke negaranya\".\n",
+    "explanation": "Klaim bahwa flash mob dilakukan oleh atlet asing di Bandara Soekarno-Hatta adalah tidak tepat karena bukti menunjukkan bahwa video tersebut sebenarnya merekam acara flash mob Asian Games yang terjadi di Bandara Husein Sastranegara, bukan Bandara Soekarno-Hatta.",
+    "retrieved_original_ids": [
+        80,
+        496,
+        1940,
+        421
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 80,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/80_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari halaman YouTube yang menampilkan video berjudul \"Flashmob Asian Games Bandara Husein Sasranegara\" yang diunggah oleh saluran DON BRURI pada 2 September 2018. Video tersebut memiliki 8.240 tampilan dan durasi 6:13 menit, dengan adegan orang-orang menari di dalam sebuah bandara.",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: tadi pagi, senin, 39 di bandara soekarno-hatta, para atlet asing asian games melakukan flash mob sebelum pulang ke negara mereka. keren sekali! mereka terlihat sangat gembira. mungkin jika kamu tidak merasakan hal yang sama, itu karena hatimu merasa dengki."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 421,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/421_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs JawaPos.com yang diterbitkan pada Kamis, 14 November 2019. Artikel tersebut berjudul \"Lantunan Salawat di Bosnia Malah Disebut di Rusia\" dan mencantumkan label \"TERNYATA HOAX\" serta tanggal pembaruan 12 November 2019, 20:45:54 WIB. Di dalam artikel, terdapat kutipan dari unggahan Facebook oleh Muhammad Nur yang berbunyi \"Di Rusia jg ada yg bersholawat,,\" yang disertai gambar seorang wanita berhijab sedang bernyanyi di atas panggung.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: sebuah video yang beredar di media sosial facebook menunjukkan sekelompok orang sedang bershalawat. pada unggahan video tersebut terdapat teks yang bertuliskan \"rusia bershalawat,\" yang kemudian dijadikan narasi oleh pemilik akun yang mengunggah video itu. setelah ditelusuri, video yang diklaim sebagai \"rusia bershalawat\" merupakan cuplikan konser sharifah khasif fadzilah syed mohd badiuzzaman al yahya, seorang qariah ternama dari malaysia. melansir dari media online malaysia, utusan online, video tersebut diambil saat sharifah khasif sedang melantunkan qasidah di sarajevo, bosnia-herzegovina, pada tahun 2017. dengan demikian, klaim yang menyebutkan video tersebut merupakan acara \"rusia bershalawat\" adalah tidak tepat."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1940,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1940_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah postingan media sosial yang menampilkan cuplikan video dan tautan berita. Teks utama yang terlihat adalah \"Kasino di Arab Saudi?\" dan label \"SESAT\" dalam kotak oranye. Di bagian atas, terdapat teks \"#BALOOT arena Perjudian di Arab Saudi\" dan tautan ke situs web \"jeddahcasino.com\". Logo AFP terlihat di pojok kanan bawah.",
+            "chunks": [
+                {
+                    "chunk_id": "3.2",
+                    "text_content": "klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh. pencarian gambar terbalik di google, diikuti dengan pencarian kata kunci, menemukan video asli yang diunggah di akun youtube terverifikasi al ekhbariya tv, sebuah stasiun tv dari arab saudi, pada tanggal 15 februari 2020. jurnalis afp yang mengerti bahasa arab menerjemahkan judul video itu sebagai \"perempuan berpartisipasi dalam turnamen permainan baloot.\" turnamen baloot ini dimulai dari tanggal 13 februari hingga 20 februari 2020 dan diadakan di pusat perbelanjaan riyadh front. menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 421,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/421_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online di situs JawaPos.com yang diterbitkan pada Kamis, 14 November 2019. Artikel tersebut berjudul \"Lantunan Salawat di Bosnia Malah Disebut di Rusia\" dan mencantumkan label \"TERNYATA HOAX\" serta tanggal pembaruan 12 November 2019, 20:45:54 WIB. Di dalam artikel, terdapat kutipan dari unggahan Facebook oleh Muhammad Nur yang berbunyi \"Di Rusia jg ada yg bersholawat,,\" yang disertai gambar seorang wanita berhijab sedang bernyanyi di atas panggung.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 14 november 2019, sebuah video beredar melalui media sosial facebook mengenai seorang wanita yang tengah melantunkan sholawat badar, yang diklaim terjadi di rusia. namun, setelah ditelusuri melalui beberapa akun youtube, ternyata lokasi dalam video tersebut bukan di rusia. penjelasan lebih lanjut terdapat dalam kategori konteks yang salah di media sosial facebook. narasi yang menyebutkan bahwa di rusia juga ada yang bersholawat berasal dari sebuah akun facebook bernama muhammad nur, yang membagikan video berdurasi 30 detik pada 11 november 2019. dalam video tersebut, terlihat seorang wanita tengah melantunkan sholawat badar yang diikuti oleh para penonton. muhammad nur mengklaim bahwa lokasi dalam video tersebut adalah di rusia. namun, setelah dilakukan penelusuran lebih lanjut, diketahui bahwa video tersebut sebenarnya terjadi di bosnia-herzegovina. hal ini terungkap melalui tayangan video di situs web berbagi video youtube."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 496,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/496_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar yang menampilkan tiga panel berbeda dari platform digital: YouTube, forum SkyscraperCity, dan tampilan galeri gambar. Panel kiri menampilkan video YouTube berjudul \"Aerial photography of Tivo Union Habibi O Messenger of God\" yang diunggah oleh \"Newspaper Ati Sport\" pada 20 Februari 2015. Panel tengah adalah postingan forum dari SkyscraperCity dengan judul \"JEDDAH - King Abdullah Sports City (60,241)\" yang berisi teks \"Aerial view\" dan informasi pengguna \"osamah\" dengan tanggal 28 Januari 2015. Panel kanan menampilkan gambar stadion yang sama dengan teks \"The video of the Aerial view on youtube ..\" di bawahnya.",
+            "chunks": [
+                {
+                    "chunk_id": "5.2",
+                    "text_content": "beberapa artikel terkait menyebutkan bahwa video suporter sepak bola melantunkan selawat adalah benar, namun tidak sesuai dengan klaim yang ditulis pemilik akun facebook saleh alhadar. suporter yang melantunkan selawat bukan pendukung borussia dortmund, melainkan fans klub arab saudi al ittihad. video yang diunggah saleh alhadar pada kamis, 22 november 2018, juga merupakan video lama dari tahun 2015. aksi simpatik suporter al ittihad tersebut sempat viral kala itu, namun belakangan ini kembali disebarkan di media sosial oleh orang-orang yang tidak bertanggung jawab, dipelintir seolah aksi tersebut dilakukan oleh suporter borussia dortmund. warna kebanggaan suporter al ittihad dan dortmund memang sama-sama kuning menyala. dalam sebuah video yang diunggah di youtube, terlihat puluhan ribu suporter al ittihad meneriakkan pujian kepada nabi muhammad."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "2721d0f6-13fa-404f-8993-4edf911dd3e5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: tadi pagi, senin, 39 di bandara soekarno-hatta, para atlet asing asian games melakukan flash mob sebelum pulang ke negara mereka. keren sekali! mereka terlihat sangat gembira. mungkin jika kamu tidak merasakan hal yang sama, itu karena hatimu merasa dengki."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_path": [
+                    "80_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari halaman YouTube yang menampilkan video berjudul \"Flashmob Asian Games Bandara Husein Sasranegara\" yang diunggah oleh saluran DON BRURI pada 2 September 2018. Video tersebut memiliki 8.240 tampilan dan durasi 6:13 menit, dengan adegan orang-orang menari di dalam sebuah bandara.",
+                "evidence_id": 1,
+                "original_id": 80,
+                "chunk_id": 1
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-04\n\n\n<claim>\nKlaim Teks: beberapa atlet asing yang menjadi peserta asian games menari dengan iringan lagu \"meraih bintang\" di bandara soekarno-hatta.\n\nKonten Klaim: video sekelompok orang yang menari dalam bentuk flash mob dengan iringan lagu \"meraih bintang\", yang merupakan lagu asian games, viral di media sosial. video berdurasi 1 menit ini merupakan hasil rekaman dari salah satu penonton aksi flash mob tersebut dan mendapat apresiasi dari warganet. namun, video itu disebut dilakukan oleh atlet asing asian games di bandara soekarno-hatta, tangerang, sebelum pulang ke negaranya.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar unggahan Twitter dari akun Della wb yang berisi klaim mengenai kerumunan orang di Bandara Soekarno-Hatta. Narasi dalam unggahan tersebut menyatakan bahwa \"Atlit Asing Asian Games\" sedang berkerumun untuk pulang ke negara mereka pada Senin, 3 September. Teks utama dalam unggahan tersebut berbunyi: \"Tadi pagi senin 3/9 di Bandara Soekarno-Hatta serunya Atlit Asing Asian Games sblum pulang ke negaranya\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari halaman YouTube yang menampilkan video berjudul \"Flashmob Asian Games Bandara Husein Sasranegara\" yang diunggah oleh saluran DON BRURI pada 2 September 2018. Video tersebut memiliki 8.240 tampilan dan durasi 6:13 menit, dengan adegan orang-orang menari di dalam sebuah bandara.\nPotongan Teks Bukti 1:\n[1.1] passage: tadi pagi, senin, 39 di bandara soekarno-hatta, para atlet asing asian games melakukan flash mob sebelum pulang ke negara mereka. keren sekali! mereka terlihat sangat gembira. mungkin jika kamu tidak merasakan hal yang sama, itu karena hatimu merasa dengki.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online di situs JawaPos.com yang diterbitkan pada Kamis, 14 November 2019. Artikel tersebut berjudul \"Lantunan Salawat di Bosnia Malah Disebut di Rusia\" dan mencantumkan label \"TERNYATA HOAX\" serta tanggal pembaruan 12 November 2019, 20:45:54 WIB. Di dalam artikel, terdapat kutipan dari unggahan Facebook oleh Muhammad Nur yang berbunyi \"Di Rusia jg ada yg bersholawat,,\" yang disertai gambar seorang wanita berhijab sedang bernyanyi di atas panggung.\nPotongan Teks Bukti 2:\n[2.1] passage: sebuah video yang beredar di media sosial facebook menunjukkan sekelompok orang sedang bershalawat. pada unggahan video tersebut terdapat teks yang bertuliskan \"rusia bershalawat,\" yang kemudian dijadikan narasi oleh pemilik akun yang mengunggah video itu. setelah ditelusuri, video yang diklaim sebagai \"rusia bershalawat\" merupakan cuplikan konser sharifah khasif fadzilah syed mohd badiuzzaman al yahya, seorang qariah ternama dari malaysia. melansir dari media online malaysia, utusan online, video tersebut diambil saat sharifah khasif sedang melantunkan qasidah di sarajevo, bosnia-herzegovina, pada tahun 2017. dengan demikian, klaim yang menyebutkan video tersebut merupakan acara \"rusia bershalawat\" adalah tidak tepat.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah postingan media sosial yang menampilkan cuplikan video dan tautan berita. Teks utama yang terlihat adalah \"Kasino di Arab Saudi?\" dan label \"SESAT\" dalam kotak oranye. Di bagian atas, terdapat teks \"#BALOOT arena Perjudian di Arab Saudi\" dan tautan ke situs web \"jeddahcasino.com\". Logo AFP terlihat di pojok kanan bawah.\nPotongan Teks Bukti 3:\n[3.2] klip itu sebenarnya memperlihatkan turnamen permainan kartu di riyadh. pencarian gambar terbalik di google, diikuti dengan pencarian kata kunci, menemukan video asli yang diunggah di akun youtube terverifikasi al ekhbariya tv, sebuah stasiun tv dari arab saudi, pada tanggal 15 februari 2020. jurnalis afp yang mengerti bahasa arab menerjemahkan judul video itu sebagai \"perempuan berpartisipasi dalam turnamen permainan baloot.\" turnamen baloot ini dimulai dari tanggal 13 februari hingga 20 februari 2020 dan diadakan di pusat perbelanjaan riyadh front. menurut otoritas hiburan umum (gea) arab saudi, harian saudi gazette mempublikasikan laporan tentang turnamen tersebut pada tanggal 17 februari 2020.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online di situs JawaPos.com yang diterbitkan pada Kamis, 14 November 2019. Artikel tersebut berjudul \"Lantunan Salawat di Bosnia Malah Disebut di Rusia\" dan mencantumkan label \"TERNYATA HOAX\" serta tanggal pembaruan 12 November 2019, 20:45:54 WIB. Di dalam artikel, terdapat kutipan dari unggahan Facebook oleh Muhammad Nur yang berbunyi \"Di Rusia jg ada yg bersholawat,,\" yang disertai gambar seorang wanita berhijab sedang bernyanyi di atas panggung.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 14 november 2019, sebuah video beredar melalui media sosial facebook mengenai seorang wanita yang tengah melantunkan sholawat badar, yang diklaim terjadi di rusia. namun, setelah ditelusuri melalui beberapa akun youtube, ternyata lokasi dalam video tersebut bukan di rusia. penjelasan lebih lanjut terdapat dalam kategori konteks yang salah di media sosial facebook. narasi yang menyebutkan bahwa di rusia juga ada yang bersholawat berasal dari sebuah akun facebook bernama muhammad nur, yang membagikan video berdurasi 30 detik pada 11 november 2019. dalam video tersebut, terlihat seorang wanita tengah melantunkan sholawat badar yang diikuti oleh para penonton. muhammad nur mengklaim bahwa lokasi dalam video tersebut adalah di rusia. namun, setelah dilakukan penelusuran lebih lanjut, diketahui bahwa video tersebut sebenarnya terjadi di bosnia-herzegovina. hal ini terungkap melalui tayangan video di situs web berbagi video youtube.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar yang menampilkan tiga panel berbeda dari platform digital: YouTube, forum SkyscraperCity, dan tampilan galeri gambar. Panel kiri menampilkan video YouTube berjudul \"Aerial photography of Tivo Union Habibi O Messenger of God\" yang diunggah oleh \"Newspaper Ati Sport\" pada 20 Februari 2015. Panel tengah adalah postingan forum dari SkyscraperCity dengan judul \"JEDDAH - King Abdullah Sports City (60,241)\" yang berisi teks \"Aerial view\" dan informasi pengguna \"osamah\" dengan tanggal 28 Januari 2015. Panel kanan menampilkan gambar stadion yang sama dengan teks \"The video of the Aerial view on youtube ..\" di bawahnya.\nPotongan Teks Bukti 5:\n[5.2] beberapa artikel terkait menyebutkan bahwa video suporter sepak bola melantunkan selawat adalah benar, namun tidak sesuai dengan klaim yang ditulis pemilik akun facebook saleh alhadar. suporter yang melantunkan selawat bukan pendukung borussia dortmund, melainkan fans klub arab saudi al ittihad. video yang diunggah saleh alhadar pada kamis, 22 november 2018, juga merupakan video lama dari tahun 2015. aksi simpatik suporter al ittihad tersebut sempat viral kala itu, namun belakangan ini kembali disebarkan di media sosial oleh orang-orang yang tidak bertanggung jawab, dipelintir seolah aksi tersebut dilakukan oleh suporter borussia dortmund. warna kebanggaan suporter al ittihad dan dortmund memang sama-sama kuning menyala. dalam sebuah video yang diunggah di youtube, terlihat puluhan ribu suporter al ittihad meneriakkan pujian kepada nabi muhammad.\n</evidence>\n\n"
+}

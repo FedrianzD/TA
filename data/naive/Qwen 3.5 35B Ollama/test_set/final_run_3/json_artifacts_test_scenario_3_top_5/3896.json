@@ -1,0 +1,143 @@
+{
+    "id": 3896,
+    "date": "2023-06-25",
+    "true_label": "Misleading Content",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: rekaman video asusila panji gumilang terhadap para santri.\nKonten Klaim: rekaman video panji gumilang menjadi bukti bahwa hampir semua santri telah mengalami tindakan yang tidak pantas.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah siaran berita yang mengklaim bahwa rekaman video tertentu adalah bukti valid, ditandai dengan teks \"REKAMAN VIDEO MANTAP² JADI BUKTI\" dan \"TERNYATA HAMPIR SEMUA SANTRI WATISUDAH DIANU\". Narasi visual ini diperkuat oleh teks \"BREAKING NEWS\" dan \"LIVE\", serta sebuah tanda silang merah besar yang menimpa bagian kiri atas, yang secara visual menandakan penolakan atau pembatalan terhadap klaim tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan logo \"TUBN HOAX MAFINDO\" yang menunjukkan bahwa gambar ini digunakan sebagai materi untuk memverifikasi atau membantah hoaks.",
+    "explanation": "Bukti yang disediakan tidak membahas klaim spesifik mengenai rekaman video Panji Gumilang atau tindakan terhadap para santri, melainkan hanya berisi informasi tentang kasus pelecehan guru TK di Melaka, hoaks terkait Jokowi, dan kasus persekusi Banser, sehingga tidak ada informasi yang relevan untuk memverifikasi atau membantah klaim tersebut.",
+    "retrieved_original_ids": [
+        4184,
+        349,
+        133,
+        1798
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 133,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/133_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 4184,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/4184_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar perbandingan dua platform media sosial: Facebook Watch dan YouTube. Di sebelah kiri, sebuah unggahan dari akun Facebook \"Pecinta Tuhan\" berjudul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\" dengan tanggal 20 Januari 12:00. Di sebelah kanan, video dari saluran YouTube \"BeritaSatu\" berjudul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 Nov 2016 dengan 4.597 views.",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 349,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/349_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dikategorikan sebagai \"Anti Hoax\" dan diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot dari sebuah postingan Facebook yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\" serta sebuah video yang menampilkan sekelompok orang di dalam ruangan.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: telah beredar sebuah postingan berisi video pelaku persekusi anggota banser yang meminta maaf kepada korban dan pihak terkait. namun, dalam postingan tersebut terdapat narasi bahwa peristiwa ini adalah sandiwara dagelan. terdapat ungkapan \"persekusi sendiri, viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri.\" hal ini seolah-olah menunjukkan bahwa kasus persekusi tersebut adalah sandiwara semata. faktanya, hal tersebut tidak benar dan merupakan tuduhan yang tidak berdasar, karena kepolisian sudah menangkap tersangka pelaku persekusi terhadap anggota banser. pelaku mengaku bahwa motif persekusi tersebut adalah karena korban tidak meminta maaf usai menyenggol kendaraannya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1798,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1798_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bawah judul, terdapat logo verifikasi dengan label \"SEBAGIAN BENAR\" dan teks penjelasannya: \"Berdasarkan semua sumber yang secara publik bisa diakses, sebagian pernyataan ini benar.\"",
+            "chunks": [
+                {
+                    "chunk_id": "4.3",
+                    "text_content": "tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto. foto-foto itu kemudian ditelusuri dengan alat pencarian gambar terbalik. dengan cara ini, tempo memperoleh video dalam versi lengkap yang berdurasi 5 menit 15 detik. video itu adalah milik akun facebook sherif khorsheid yang dipublikasikan oleh youm7.com, sebuah situs berita berbahasa arab yang berbasis di mesir pada 7 april 2020. video tersebut diunggah dengan keterangan tentang jumlah mayat muslim yang menjadi korban corona sebelum pemakaman mereka di new york. lewat video itu, tempo memperoleh petunjuk pada menit awal ketika dua pria yang bercakap-cakap dalam bahasa arab hendak masuk ke sebuah kantor. di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google."
+                }
+            ]
+        },
+        {
+            "evidence_index": 5,
+            "original_id": 349,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/349_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dikategorikan sebagai \"Anti Hoax\" dan diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot dari sebuah postingan Facebook yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\" serta sebuah video yang menampilkan sekelompok orang di dalam ruangan.",
+            "chunks": [
+                {
+                    "chunk_id": "5.1",
+                    "text_content": "passage: jakarta, antara - video permintaan maaf seorang pelaku persekusi anggota banser nu (barisan ansor serbaguna nahdlatul ulama) di polres metro jakarta selatan disebut oleh salah satu pengguna akun di facebook sebagai sandiwara. dalam video berdurasi 27 detik itu, pelaku persekusi yang menggunakan kaus berwarna hitam meminta maaf kepada salah satu anggota banser yang mengenakan seragam banser dan peci merah. pemilik akun yang mengunggah video tersebut pada jumat, 13 desember, menambahkan tulisan \"sandiwara dagelan koplax\" di perskusi. ia juga menulis \"viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri, sakit jiwa kali yang beginian.\" hingga selasa, 17 desember, pukul 18.00 wib, unggahan tersebut telah dibagikan sebanyak 783 kali, disukai 313 akun, dan dikomentari 21 akun. penjelasan unggahan tersebut tidak benar karena penyidik dari polres metro jakarta selatan sudah menangkap tersangka pelaku persekusi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "d9fd51d8-2227-4d27-9a03-897dd510f18a",
+            "f9f964fe-17e6-410f-9ab5-91cc9d5527a1",
+            "08495440-6f67-4be7-bb4a-9b4408bbf14b",
+            "1dfbaf1f-0329-47ad-9fac-312d44d5f427"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: pemerintah provinsi jawa barat (jabar) telah resmi mengeluarkan surat keputusan (sk) tim investigasi penyelidikan dugaan ajaran sesat pondok pesantren (ponpes) al zaytun, kabupaten indramayu. sk ini langsung ditandatangani oleh gubernur jabar, ridwan kamil, pada selasa, 20 juni 2023. dalam surat tersebut, majelis ulama indonesia (mui) jabar dipilih untuk menjadi ketua dan anggota tim yang melibatkan berbagai instansi terkait, termasuk aparat penegak hukum. kepala badan kesatuan bangsa dan politik (kesbangpol) jabar, iip hidajat, mengatakan bahwa tim investigasi ini nantinya akan mengumpulkan bukti otentik terkait adanya dugaan ajaran aliran sesat oleh pengelola al zaytun yang meresahkan masyarakat. \"sk tersebut ditandatangani oleh pak ridwan kamil, dan ketua tim investigasi itu adalah mui jabar,\" ujar iip pada rabu, 21 juni 2023.",
+            "\"sk tersebut ditandatangani oleh pak ridwan kamil, dan ketua tim investigasi itu adalah mui jabar,\" ujar iip pada rabu, 21 juni 2023. selain kiyai dan ulama, iip mengungkapkan bahwa tim investigasi ini turut melibatkan unsur aparat penegak hukum, yakni dari kepolisian, tni, dan kejaksaan tinggi. hasilnya akan disampaikan dalam waktu tujuh hari atau hingga selasa pekan depan. untuk mekanisme kerjanya, tim tersebut memiliki dua kemungkinan: bisa datang ke lokasi atau memanggil pimpinan ponpes, panji gumilang. investigasi itu akan dilakukan selama satu pekan. sebelumnya, gubernur jabar ridwan kamil menegaskan bahwa dirinya akan menentukan nasib al zaytun setelah keluar hasil rekomendasi dari tim investigasi. dia juga meminta agar pengelola ponpes al zaytun kooperatif ketika tim investigasi hendak tabayun dan mengumpulkan data.",
+            "dia juga meminta agar pengelola ponpes al zaytun kooperatif ketika tim investigasi hendak tabayun dan mengumpulkan data. \"kami meminta al zaytun untuk kooperatif karena sudah beberapa kali dalam catatan sejarahnya sering menolak mereka yang mencoba untuk bertabayun atau berdialog,\" kata emil pada senin, 19 juni 2023. untuk diketahui, ponpes al zaytun belakangan ini berpolemik, mulai dari pernyataan pimpinannya, panji gumilang, yang kontroversial, hingga akhirnya forum indramayu menggugat menyampaikan aksi di pondok pesantren al zaytun, indramayu, pada kamis, 15 juni 2023. mereka turut menyampaikan beberapa tuntutan kepada pengurus ponpes al zaytun. berdasarkan informasi yang diperoleh, massa aksi ini menyampaikan lima poin tuntutan. pertama, massa meminta pihak berwajib untuk mengusut tuntas dugaan ajaran sesat al zaytun dengan melibatkan mui dan kementerian agama.",
+            "pertama, massa meminta pihak berwajib untuk mengusut tuntas dugaan ajaran sesat al zaytun dengan melibatkan mui dan kementerian agama. selain itu, massa aksi juga meminta pihak kepolisian dan aparat penegak hukum lainnya untuk mengusut tuntas dugaan tindak pidana pemerkosaan yang terjadi di ponpes al zaytun. untuk poin tuntutan ketiga, forum indramayu menggugat meminta penegakan undang-undang tentang kepemilikan tanah dan tindak pidana penguasaan tanah. massa forum indramayu menggugat juga meminta diberhentikannya pembuatan dermaga khusus al zaytun. untuk poin terakhir, massa aksi menilai al zaytun dianggap tidak bermanfaat bagi masyarakat sekitar."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada 21 Juni 2023 pukul 11:27. Artikel tersebut berjudul \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\" dan menyebutkan bahwa MUI Jabar akan didampingi aparat penegak hukum. Terdapat watermark \"SCREENSHOT BY MAFINDO\" dan logo \"TURN BACK HOAX\" di atas gambar latar belakang sebuah bangunan.",
+                "picture2_path": [
+                    "3896_picture2.png"
+                ],
+                "original_id": 3896,
+                "evidence_id": 1,
+                "chunk_id": 1
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada 21 Juni 2023 pukul 11:27. Artikel tersebut berjudul \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\" dan menyebutkan bahwa MUI Jabar akan didampingi aparat penegak hukum. Terdapat watermark \"SCREENSHOT BY MAFINDO\" dan logo \"TURN BACK HOAX\" di atas gambar latar belakang sebuah bangunan.",
+                "original_id": 3896,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "3896_picture2.png"
+                ],
+                "chunk_id": 2
+            },
+            {
+                "original_id": 3896,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada 21 Juni 2023 pukul 11:27. Artikel tersebut berjudul \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\" dan menyebutkan bahwa MUI Jabar akan didampingi aparat penegak hukum. Terdapat watermark \"SCREENSHOT BY MAFINDO\" dan logo \"TURN BACK HOAX\" di atas gambar latar belakang sebuah bangunan.",
+                "chunk_id": 3,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "3896_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 4,
+                "original_id": 3896,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang dipublikasikan pada 21 Juni 2023 pukul 11:27. Artikel tersebut berjudul \"Tim Investigasi Ponpes Al-Zaytun Dipimpin Langsung MUI Jabar\" dan menyebutkan bahwa MUI Jabar akan didampingi aparat penegak hukum. Terdapat watermark \"SCREENSHOT BY MAFINDO\" dan logo \"TURN BACK HOAX\" di atas gambar latar belakang sebuah bangunan.",
+                "evidence_id": 1,
+                "picture2_path": [
+                    "3896_picture2.png"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2023-06-25\n\n<claim>\nKlaim Teks: rekaman video asusila panji gumilang terhadap para santri.\nKonten Klaim: rekaman video panji gumilang menjadi bukti bahwa hampir semua santri telah mengalami tindakan yang tidak pantas.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah siaran berita yang mengklaim bahwa rekaman video tertentu adalah bukti valid, ditandai dengan teks \"REKAMAN VIDEO MANTAP² JADI BUKTI\" dan \"TERNYATA HAMPIR SEMUA SANTRI WATISUDAH DIANU\". Narasi visual ini diperkuat oleh teks \"BREAKING NEWS\" dan \"LIVE\", serta sebuah tanda silang merah besar yang menimpa bagian kiri atas, yang secara visual menandakan penolakan atau pembatalan terhadap klaim tersebut. Selain itu, terdapat watermark \"SCREENSHOT BY\" dan logo \"TUBN HOAX MAFINDO\" yang menunjukkan bahwa gambar ini digunakan sebagai materi untuk memverifikasi atau membantah hoaks.\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh \"THE STRAITSTIMES\" pada 13 Agustus 2018 pukul 8:44 sore SGT. Artikel tersebut berjudul \"Dua guru taman kanak-kanak Melaka ditahan karena diduga menyalahgunakan anak-anak\" dan memuat foto tangkapan layar dari Facebook yang dikreditkan kepada Ahmad Fawzi. Foto tersebut menampilkan adegan di dalam kelas di mana seorang guru dewasa terlihat berinteraksi dengan anak-anak kecil di sekitar meja belajar.\nPotongan Teks Bukti 1:\n[1.2] dua video viral tersebut, yang berdurasi dua menit dan 10 detik serta 36 detik, diduga menunjukkan kedua guru memukul beberapa anak di pusat tersebut. video berdurasi 36 detik menunjukkan salah satu guru menampar seorang anak hingga jatuh dari kursinya, sementara video lainnya menunjukkan seorang guru mengangkat seorang gadis dan menempatkannya di atas tubuh seorang bocah laki-laki yang terbaring. diketahui bahwa tidak ditemukan tanda-tanda cedera pada anak-anak tersebut.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar perbandingan dua platform media sosial: Facebook Watch dan YouTube. Di sebelah kiri, sebuah unggahan dari akun Facebook \"Pecinta Tuhan\" berjudul \"SINYAL PERONG SUDAH MENYALA, JOKOWI MINTA RAKYAT MEMPERBANYAK DO'A\" dengan tanggal 20 Januari 12:00. Di sebelah kanan, video dari saluran YouTube \"BeritaSatu\" berjudul \"Kunjungi Kostrad, Jokowi: Sekarang Sangat Aman\" yang diunggah pada 16 Nov 2016 dengan 4.597 views.\nPotongan Teks Bukti 2:\n[2.1] passage: 13 mei 2023, aribowo sasmito mengungkapkan bahwa video yang beredar berisi informasi menyesatkan. isi video tersebut tidak berkaitan dengan eropa, melainkan berisi foto pratinjau (thumbnail) hasil suntingan, potongan-potongan video yang tidak relevan, dan pembacaan artikel dengan mengganti aspek tertentu tentang ketegangan antara amerika serikat dan rusia terkait situasi di ukraina. hal ini bertujuan untuk mengesankan bahwa konflik terjadi antara indonesia dan uni eropa. sumber dari facebook menyebutkan bahwa jokowi kembali mengirim ribuan pasukan ke eropa. dalam gambar pratinjau, sinyal peringatan sudah menyala dan jokowi meminta rakyat untuk memperbanyak doa. penjelasan ini berdasarkan tujuh jenis misinformasi dan disinformasi oleh first draft news, termasuk konten yang dimanipulasi ketika informasi atau gambar yang asli diubah untuk menipu. 1. salah satu sumber foto asli yang disunting dan digunakan untuk gambar pratinjau adalah jpnn.com.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dikategorikan sebagai \"Anti Hoax\" dan diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot dari sebuah postingan Facebook yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\" serta sebuah video yang menampilkan sekelompok orang di dalam ruangan.\nPotongan Teks Bukti 3:\n[3.1] passage: telah beredar sebuah postingan berisi video pelaku persekusi anggota banser yang meminta maaf kepada korban dan pihak terkait. namun, dalam postingan tersebut terdapat narasi bahwa peristiwa ini adalah sandiwara dagelan. terdapat ungkapan \"persekusi sendiri, viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri.\" hal ini seolah-olah menunjukkan bahwa kasus persekusi tersebut adalah sandiwara semata. faktanya, hal tersebut tidak benar dan merupakan tuduhan yang tidak berdasar, karena kepolisian sudah menangkap tersangka pelaku persekusi terhadap anggota banser. pelaku mengaku bahwa motif persekusi tersebut adalah karena korban tidak meminta maaf usai menyenggol kendaraannya.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Selasa, 14 April 2020 pukul 15:53 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Ini Video Jenazah Muslim di New York yang Meninggal Karena Corona?\". Di bawah judul, terdapat logo verifikasi dengan label \"SEBAGIAN BENAR\" dan teks penjelasannya: \"Berdasarkan semua sumber yang secara publik bisa diakses, sebagian pernyataan ini benar.\"\nPotongan Teks Bukti 4:\n[4.3] tim cek fakta tempo menggunakan alat invid untuk mengekstraksi video tersebut menjadi sejumlah foto. foto-foto itu kemudian ditelusuri dengan alat pencarian gambar terbalik. dengan cara ini, tempo memperoleh video dalam versi lengkap yang berdurasi 5 menit 15 detik. video itu adalah milik akun facebook sherif khorsheid yang dipublikasikan oleh youm7.com, sebuah situs berita berbahasa arab yang berbasis di mesir pada 7 april 2020. video tersebut diunggah dengan keterangan tentang jumlah mayat muslim yang menjadi korban corona sebelum pemakaman mereka di new york. lewat video itu, tempo memperoleh petunjuk pada menit awal ketika dua pria yang bercakap-cakap dalam bahasa arab hendak masuk ke sebuah kantor. di kaca jendela kantor tersebut tertera dua nomor telepon. tempo kemudian mengecek nomor telepon tersebut, yakni 347-262-2744 dan 718-435-6700, ke mesin pencarian google.\n\n=== BUKTI 5 ===\nDeskripsi Visual Gambar Bukti 5: Gambar ini adalah tangkapan layar dari sebuah artikel berita online yang dikategorikan sebagai \"Anti Hoax\" dan diterbitkan pada Selasa, 17 Desember 2019 pukul 19:03 WIB. Artikel tersebut menampilkan screenshot dari sebuah postingan Facebook yang berisi teks \"Sandiwara Dagelan koplox, di perskusi sendiri, di viralkan sendiri, di laporkan sendiri, minta maaf dan memaafkan sendiri ? Sakit jiwa kali yang beginian ya\" serta sebuah video yang menampilkan sekelompok orang di dalam ruangan.\nPotongan Teks Bukti 5:\n[5.1] passage: jakarta, antara - video permintaan maaf seorang pelaku persekusi anggota banser nu (barisan ansor serbaguna nahdlatul ulama) di polres metro jakarta selatan disebut oleh salah satu pengguna akun di facebook sebagai sandiwara. dalam video berdurasi 27 detik itu, pelaku persekusi yang menggunakan kaus berwarna hitam meminta maaf kepada salah satu anggota banser yang mengenakan seragam banser dan peci merah. pemilik akun yang mengunggah video tersebut pada jumat, 13 desember, menambahkan tulisan \"sandiwara dagelan koplax\" di perskusi. ia juga menulis \"viralkan sendiri, laporkan sendiri, minta maaf, dan memaafkan sendiri, sakit jiwa kali yang beginian.\" hingga selasa, 17 desember, pukul 18.00 wib, unggahan tersebut telah dibagikan sebanyak 783 kali, disukai 313 akun, dan dikomentari 21 akun. penjelasan unggahan tersebut tidak benar karena penyidik dari polres metro jakarta selatan sudah menangkap tersangka pelaku persekusi.\n</evidence>"
+}

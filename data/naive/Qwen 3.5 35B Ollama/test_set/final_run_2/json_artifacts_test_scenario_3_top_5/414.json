@@ -1,0 +1,245 @@
+{
+    "id": 414,
+    "date": "2019-11-19",
+    "true_label": "Manipulated Content",
+    "binary_label": "Refuted",
+    "pred_label": "Refuted",
+    "text_claim": "Klaim Teks: menteri pertahanan menyatakan bahwa wajib militer efektif dalam menangkal kebangkitan pki.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari TribunIndo yang memuat pernyataan Menhan Prabowo Subianto mengenai wacana wajib militer. Narasi utama yang disajikan adalah klaim bahwa wajib militer dinilai mampu menangkal bangkitnya PKI dan meningkatkan kecintaan tanah air. Terdapat teks watermark \"SCREENSHOT BY\" yang menutupi sebagian foto, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan artikel tersebut telah diverifikasi.\n",
+    "explanation": "Klaim tersebut ditolak karena bukti faktual menunjukkan bahwa pernyataan mengenai wajib militer untuk menangkal PKI adalah hasil manipulasi judul dan teks oleh blog TribunIndo, di mana pernyataan asli sebenarnya disampaikan oleh seorang pengamat intelijen mengenai penangkalan radikalisme, bukan oleh Menteri Pertahanan Prabowo Subianto.",
+    "retrieved_original_ids": [
+        414
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 414,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/414_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: jumat, 15 november 2019, 13:16 wib. informasi yang mengklaim bahwa menteri pertahanan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya partai komunis indonesia (pki) beredar di media sosial. informasi itu berasal dari blog tribun ind, dalam artikel yang berjudul \"menhan: wajib militer ampuh menangkal bangkitnya pki\". artikel tersebut menyebut laman detikcom sebagai sumbernya. berikut ini isi lengkap artikel tersebut: wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air, ujar menhan prabowo subianto. wajib militer dalam konteks bela negara ini untuk membangun daya tangkal warga negara atas ancaman negara, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air, kata menhan prabowo subianto kepada detikcom di jakarta, kamis, 14 november 2019. menurut menhan, saat ini pemerintah kesulitan menghalau radikalisme."
+                },
+                {
+                    "chunk_id": "1.8",
+                    "text_content": "padahal itu adalah sebuah sistem perang. itu adalah bagian dari apa yang disiapkan oleh sistem itu,\" ujar khairul. lebih jauh, khairul menjelaskan bahwa bela negara di indonesia bersifat sukarela dan belum ada payung hukum yang mengatur wajib militer. \"uu psdn tidak mengatur soal itu. wajib militer uu psdn mengatur soal bagaimana menyiapkan peran serta dan pelibatan masyarakat dalam sejumlah komponen pertahanan,\" kata khairul. kesimpulan: berdasarkan pemeriksaan fakta di atas, klaim bahwa menhan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya pki merupakan klaim yang keliru. artikel di blog tribun ind yang memuat klaim itu berasal dari berita di medcom id, namun judul dan paragraf berita itu telah diubah oleh blog tribun ind. narasumber berita medcom id pun bukan prabowo, melainkan pengamat intelijen stanislaus angelina anjar sawitri."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google. melalui cara itu, ditemukan berita dengan judul \"wajib militer ampuh menangkal radikalisme\" yang dimuat pada 14 november 2019 pukul 10:59 oleh situs medcom id. berdasarkan pemeriksaan html, artikel di blog tribun ind itu dimuat setelah berita di medcom id, yakni pada 14 november 2019 pukul 14:21. namun, paragraf pertama berita di medcom id telah diubah oleh blog tribun ind. dalam paragraf pertama berita medcom id tertulis, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan tanah air,\" sementara paragraf pertama artikel di blog tribun ind berbunyi, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air,\" ujar menhan prabowo subianto."
+                },
+                {
+                    "chunk_id": "1.3",
+                    "text_content": "secara teknis, bisa dilakukan melalui ekstrakurikuler pramuka yang wajib, seperti yang sudah dilakukan di jenjang sma. untuk mahasiswa juga bisa diatur. yang paling penting justru disiapkan peraturan perundang-undangannya sehingga dasar pelaksanaannya jelas. hingga kini, artikel itu sudah dibagikan lebih dari 6.700 kali di facebook. pemeriksaan fakta untuk memeriksa klaim bahwa menhan prabowo menyebut wajib militer ampuh untuk menangkal bangkitnya pki, tim cek fakta tempo menelusuri pemberitaan di media arus utama dengan mesin pencarian google. hasilnya, tidak ditemukan berita yang berisi pernyataan prabowo terkait hal tersebut. kemudian, tempo menelusuri pemberitaan di laman detikcom yang disebut oleh blog tribun ind sebagai sumber artikelnya, namun tidak ditemukan pula berita dengan judul atau pun isi seperti yang tertulis dalam artikel di blog tribun ind. tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 414,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/414_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+            "chunks": [
+                {
+                    "chunk_id": "2.1",
+                    "text_content": "passage: wajib militer ampuh menangkal radikalisme candra yuri nuralam 14 november 2019, 10:59 jakarta wacana wajib militer untuk mahasiswa dan pelajar dinilai dapat menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan terhadap tanah air dalam konteks bela negara. ini bertujuan untuk membangun daya tangkal warga negara terhadap ancaman, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air. kata pengamat intelijen, stanislaus, kepada medcom.id di jakarta, kamis, 14 november 2019. menurut dia, pemerintah kesulitan menghalau radikalisme dan belum menemukan cara yang efektif. dia berharap program wajib militer menjadi jawaban pemerintah dalam melawan radikalisme. ini memang penting dilakukan agar nasionalisme dan daya tangkal terhadap ancaman negara menjadi kuat pada generasi muda, ujarnya. di sisi lain, stan menilai indonesia sedikit terlambat menjalankan program bela negara."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "333825f7-8553-4141-bbe1-64ff6eba1b0f",
+            "c8f0d893-2d53-44bc-95f3-3ba33b37697b",
+            "40ab98ff-2548-414d-a249-2ddedbef905d",
+            "6424015e-5b00-403f-897d-bf00337c2466",
+            "4a90b6a7-b068-4e93-87f9-ae520735f42a",
+            "ce706cf8-6cee-400a-8c85-82d9753b8b7b",
+            "61dedb50-e7b2-4080-9a00-13959b30e5c1",
+            "863725b5-3e08-4d5d-9a60-90ddff541495",
+            "65f3d44b-abcb-4335-8713-5d43b1a57499",
+            "39e62517-ce61-46b2-be3b-3e96589eddb3",
+            "2ae2389c-a5dc-465c-81db-a0e592bf34ce",
+            "8ce3d70a-6afa-42ff-8e1c-6712e88daf07",
+            "c75b177f-6e0e-4551-a7da-630f04673e66",
+            "c505671a-5711-40c9-b3c1-81129028d640",
+            "cc71a0d5-a543-4cf4-b2ba-1f74e7883a14",
+            "980a854b-b81e-4b8e-b0e9-c7b4664a4e01"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: prabowo akan menerapkan konsep komponen cadangan pertahanan indonesia diperbarui 12 november 2019, 05:44 wib diterbitkan 12 november 2019, 05:44 wib liputan6.com, jakarta - menteri pertahanan prabowo subianto menjelaskan konsep komponen cadangan militer dari kalangan rakyat yang ia sampaikan saat rapat bersama komisi i dpr. menurutnya, konsep tersebut bukan berarti menerapkan wajib militer di indonesia. \"saya kira dalam undang-undang kita tidak sampai di situ, tapi lebih bersifat komponen cadangan. nanti pada saatnya akan kita tampilkan,\" kata prabowo usai paparan di komisi i dpr ri, senin, 11 november 2019. prabowo mengatakan, konsep pertahanan rakyat semesta telah menjadi doktrin pertahanan yang dianut oleh bangsa indonesia sejak kemerdekaan. saat ini, ia akan memodernisasi konsep tersebut. \"ini sudah lama, kan? konsep kita dari dulu memang demikian. dari tahun 1945-1950-an sudah teruji sejarah kita.",
+            "saat ini, ia akan memodernisasi konsep tersebut. \"ini sudah lama, kan? konsep kita dari dulu memang demikian. dari tahun 1945-1950-an sudah teruji sejarah kita. tinggal kita mutakhirkan dan modernisasikan sesuai kondisi bangsa,\" ucapnya. sebelumnya, prabowo mengaku akan menggandeng kementerian pendidikan dan kebudayaan untuk menghasilkan perwira dari kalangan mahasiswa hingga lulusan s3 dalam menerapkan konsep komponen cadangan pertahanan indonesia, terutama dari golongan terdidik s3, s2, s1, dan golongan mahasiswa. menteri pertahanan prabowo subianto memberikan penjelasan terkait apa yang akan dilakukan untuk menguatkan tni dan keberpihakan menhan terkait industri pertahanan nasional. prabowo menyebut komponen cadangan itu memang berasal dari kalangan rakyat sipil, khususnya kalangan berpendidikan. \"iya, tentunya harus kita ikut sertakan, karena dalam komponen cadangan itu juga menyangkut pembentukan kekuatan cadangan kita yang akan mengandalkan kekuatan rakyat,\" ucapnya.",
+            "passage: mendikbud nadiem makarim mengaku belum berbicara dengan prabowo soal komponen cadangan pertahanan. namun, dia memastikan akan berkoordinasi dengan prabowo. \"belum sempat bicara sama bapak, tapi saya akan bicara dengan pak menhan mengenai ini,\" ujar nadiem di kompleks istana kepresidenan jakarta pusat, selasa, 12 november 2019. sejauh ini, nadiem belum berbicara dengan prabowo terkait pendapat ketua umum gerindra tersebut, sebab nadiem sedang mengikuti rapat terbatas (ratas) dengan presiden jokowi. \"dalam dua hari ini saya belum sempat berbicara. saya kan seharian ratas kemarin. satu dua itu topiknya saya, jadi saya dua hari ini full ratas sama pak presiden,\" katanya. sebagai informasi, komponen cadangan tertuang dalam undang-undang tentang pengelolaan sumber daya nasional (psdn) untuk pertahanan negara. uu tersebut memerintahkan pembentukan komponen cadangan.",
+            "sebagai informasi, komponen cadangan tertuang dalam undang-undang tentang pengelolaan sumber daya nasional (psdn) untuk pertahanan negara. uu tersebut memerintahkan pembentukan komponen cadangan. merujuk uu tersebut, komponen cadangan adalah sumber daya nasional yang telah disiapkan untuk dikerahkan melalui mobilisasi guna memperbesar dan memperkuat kekuatan serta kemampuan komponen utama. menteri pertahanan prabowo subianto dan menteri pendidikan dan kebudayaan nadiem makarim siap membahas komponen cadangan pertahanan negara. nadiem dilibatkan karena komponen cadangan pertahanan meliputi para mahasiswa. prabowo membahas komponen soal pertahanan saat rapat kerja dengan komisi i dpr di kompleks parlemen senayan, jakarta, senin, 11 november 2019. prabowo menjelaskan, komponen pertahanan militer itu ada tiga, yakni komponen utama, cadangan, dan pendukung. komponen utama tentunya adalah tni yang harus siap menghadapi ancaman militer terbuka.",
+            "prabowo menjelaskan, komponen pertahanan militer itu ada tiga, yakni komponen utama, cadangan, dan pendukung. komponen utama tentunya adalah tni yang harus siap menghadapi ancaman militer terbuka. kemudian, pertahanan nonmiliter melibatkan unsur-unsur lain. \"dalam raker ini tentunya akan banyak peran dari kementerian dan lembaga di luar pertahanan. sebagai contoh, kita harus kerja sama dengan kemendikbud untuk menyusun komponen cadangan,\" imbuhnya. eks danjen kopassus itu menjelaskan, komponen cadangan di indonesia bisa seperti yang diterapkan di amerika serikat, di mana 80% kekuatan personel as merupakan masyarakat sipil dari kalangan mahasiswa. \"sebagai contoh, kalau kita lihat di negara amerika, sumber perwira itu mereka dapatkan dari akademi militer. mungkin 20% adalah perwira cadangan dari universitas-universitas,\" jelasnya. ditemui usai raker, prabowo mengatakan mendikbud harus dilibatkan sebab komponen cadangan itu mengandalkan kekuatan rakyat, terutama golongan mahasiswa.",
+            "ditemui usai raker, prabowo mengatakan mendikbud harus dilibatkan sebab komponen cadangan itu mengandalkan kekuatan rakyat, terutama golongan mahasiswa. \"tentunya harus kita ikut sertakan mendikbud karena dalam komponen cadangan itu juga menyangkut pembentukan kekuatan cadangan kita yang akan mengandalkan kekuatan rakyat, terutama para golongan terdidik s3, s2, dan s1, lalu golongan mahasiswa,\" kata prabowo. seusai raker, prabowo memastikan pelatihan komponen cadangan bukanlah wajib militer. dia berjanji akan menampilkan komponen cadangan dimaksud. \"saya kira dalam uu kita tidak sampai di situ wajib militer, tapi lebih bersifat komponen cadangan. nanti pada saatnya akan kita tampilkan,\" jelasnya.",
+            "passage: wajib militer ampuh menangkal radikalisme candra yuri nuralam 14 november 2019, 10:59 jakarta wacana wajib militer untuk mahasiswa dan pelajar dinilai dapat menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan terhadap tanah air dalam konteks bela negara. ini bertujuan untuk membangun daya tangkal warga negara terhadap ancaman, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air. kata pengamat intelijen, stanislaus, kepada medcom.id di jakarta, kamis, 14 november 2019. menurut dia, pemerintah kesulitan menghalau radikalisme dan belum menemukan cara yang efektif. dia berharap program wajib militer menjadi jawaban pemerintah dalam melawan radikalisme. ini memang penting dilakukan agar nasionalisme dan daya tangkal terhadap ancaman negara menjadi kuat pada generasi muda, ujarnya. di sisi lain, stan menilai indonesia sedikit terlambat menjalankan program bela negara.",
+            "di sisi lain, stan menilai indonesia sedikit terlambat menjalankan program bela negara. negara-negara lain, kata dia, telah menerapkan program tersebut sejak lama dengan sangat ketat. soal positif atau negatif tergantung dari bentuk bela negaranya, ujarnya. stan menyarankan pemerintah membangun pola yang baik dengan menyisipkan wajib militer kepada mahasiswa atau pelajar. jangan sampai wajib militer memperpanjang masa pendidikan. secara teknis, ini bisa dilakukan melalui ekstrakurikuler pramuka yang wajib, seperti yang sudah dilakukan di jenjang sma. untuk mahasiswa juga bisa diatur. yang paling penting adalah menyiapkan peraturan perundang-undangan sehingga dasar pelaksanaannya jelas dan ditaati warga negara, kata dia.",
+            "passage: jumat, 15 november 2019, 13:16 wib. informasi yang mengklaim bahwa menteri pertahanan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya partai komunis indonesia (pki) beredar di media sosial. informasi itu berasal dari blog tribun ind, dalam artikel yang berjudul \"menhan: wajib militer ampuh menangkal bangkitnya pki\". artikel tersebut menyebut laman detikcom sebagai sumbernya. berikut ini isi lengkap artikel tersebut: wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air, ujar menhan prabowo subianto. wajib militer dalam konteks bela negara ini untuk membangun daya tangkal warga negara atas ancaman negara, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air, kata menhan prabowo subianto kepada detikcom di jakarta, kamis, 14 november 2019. menurut menhan, saat ini pemerintah kesulitan menghalau radikalisme.",
+            "menurut menhan, saat ini pemerintah kesulitan menghalau radikalisme. pemerintah belum mengantongi cara ampuh. menhan berharap program wajib militer jadi jawaban pemerintah melawan radikalisme. ini memang penting dilakukan agar nasionalisme dan daya tangkal atas ancaman negara menjadi kuat pada generasi muda, ujar menhan prabowo subianto. di sisi lain, prabowo menilai indonesia sedikit terlambat menjalankan program bela negara. negara-negara lain, kata prabowo, menerapkan program tersebut sejak lama dengan sangat ketat. soal positif atau negatif tergantung dari bentuk bela negaranya, ujar prabowo. prabowo menyarankan dpr membangun pola yang baik dengan menyisipkan wajib militer kepada mahasiswa atau pelajar. jangan sampai wajib militer memperpanjang masa pendidikan. secara teknis, bisa dilakukan melalui ekstrakurikuler pramuka yang wajib, seperti yang sudah dilakukan di jenjang sma. untuk mahasiswa juga bisa diatur.",
+            "secara teknis, bisa dilakukan melalui ekstrakurikuler pramuka yang wajib, seperti yang sudah dilakukan di jenjang sma. untuk mahasiswa juga bisa diatur. yang paling penting justru disiapkan peraturan perundang-undangannya sehingga dasar pelaksanaannya jelas. hingga kini, artikel itu sudah dibagikan lebih dari 6.700 kali di facebook. pemeriksaan fakta untuk memeriksa klaim bahwa menhan prabowo menyebut wajib militer ampuh untuk menangkal bangkitnya pki, tim cek fakta tempo menelusuri pemberitaan di media arus utama dengan mesin pencarian google. hasilnya, tidak ditemukan berita yang berisi pernyataan prabowo terkait hal tersebut. kemudian, tempo menelusuri pemberitaan di laman detikcom yang disebut oleh blog tribun ind sebagai sumber artikelnya, namun tidak ditemukan pula berita dengan judul atau pun isi seperti yang tertulis dalam artikel di blog tribun ind. tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google.",
+            "tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google. melalui cara itu, ditemukan berita dengan judul \"wajib militer ampuh menangkal radikalisme\" yang dimuat pada 14 november 2019 pukul 10:59 oleh situs medcom id. berdasarkan pemeriksaan html, artikel di blog tribun ind itu dimuat setelah berita di medcom id, yakni pada 14 november 2019 pukul 14:21. namun, paragraf pertama berita di medcom id telah diubah oleh blog tribun ind. dalam paragraf pertama berita medcom id tertulis, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan tanah air,\" sementara paragraf pertama artikel di blog tribun ind berbunyi, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air,\" ujar menhan prabowo subianto.",
+            "wajib militer meningkatkan kecintaan tanah air,\" ujar menhan prabowo subianto. selain itu, narasumber berita medcom id juga diganti oleh blog tribun ind. narasumber berita medcom id adalah pengamat intelijen stanislaus, sementara oleh blog tribun ind, stanislaus diganti dengan prabowo. adapun paragraf lain dalam artikel di blog tribun ind serupa dengan isi berita medcom id, hanya terdapat penggantian beberapa kata dengan kata lain yang merupakan sinonimnya. terkait wajib militer, isu tentang wajib militer mengemuka setelah menhan prabowo subianto mengikuti rapat kerja dengan komisi i dpr pada 11 november 2019 lalu. dalam rapat itu, prabowo menjelaskan konsep komponen cadangan militer dari kalangan sipil. namun, yang dimaksud komponen cadangan oleh prabowo bukanlah wajib militer. \"saya kira dalam undang-undang kita tidak sampai di situ wajib militer, tapi lebih bersifat komponen cadangan.",
+            "namun, yang dimaksud komponen cadangan oleh prabowo bukanlah wajib militer. \"saya kira dalam undang-undang kita tidak sampai di situ wajib militer, tapi lebih bersifat komponen cadangan. nanti pada saatnya akan kami tampilkan,\" kata prabowo pada 11 november 2019, seperti dikutip dari situs liputan6.com. menurut prabowo, seperti dikutip dari laman detikcom, komponen pertahanan militer terdiri dari komponen utama, komponen cadangan, dan komponen pendukung. komponen utama adalah tni, sementara komponen cadangan mengandalkan kekuatan rakyat, termasuk mahasiswa. prabowo mencontohkan komponen pertahanan militer amerika serikat. di sana, 80 persen kekuatan personel as berasal dari kalangan mahasiswa. sumber perwira itu mereka dapatkan dari akademi militer. mungkin 20 persen yang 90 persen adalah perwira cadangan dari universitas-universitas, tuturnya.",
+            "sumber perwira itu mereka dapatkan dari akademi militer. mungkin 20 persen yang 90 persen adalah perwira cadangan dari universitas-universitas, tuturnya. adapun terkait konsep pertahanan rakyat semesta yang juga disebut oleh prabowo, menurut pengamat militer khairul fahmi, konsep itu muncul dari amanat konstitusi soal hak dan kewajiban warga negara dalam usaha membela negara, yakni dalam undang-undang nomor 3 tahun 2002 tentang pertahanan negara dan undang-undang nomor 23 tahun 2019 tentang pengelolaan sumber daya nasional (psdn) untuk pertahanan negara. khairul mencontohkan, di masa orde baru, sistem itu dinamai sishankamrata atau sistem pertahanan keamanan rakyat semesta. \"sebenarnya itu yang disampaikan prabowo, tapi karena yang disebutkan itu perang rakyat semesta, ya menjadi heboh. padahal itu adalah sebuah sistem perang. itu adalah bagian dari apa yang disiapkan oleh sistem itu,\" ujar khairul.",
+            "padahal itu adalah sebuah sistem perang. itu adalah bagian dari apa yang disiapkan oleh sistem itu,\" ujar khairul. lebih jauh, khairul menjelaskan bahwa bela negara di indonesia bersifat sukarela dan belum ada payung hukum yang mengatur wajib militer. \"uu psdn tidak mengatur soal itu. wajib militer uu psdn mengatur soal bagaimana menyiapkan peran serta dan pelibatan masyarakat dalam sejumlah komponen pertahanan,\" kata khairul. kesimpulan: berdasarkan pemeriksaan fakta di atas, klaim bahwa menhan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya pki merupakan klaim yang keliru. artikel di blog tribun ind yang memuat klaim itu berasal dari berita di medcom id, namun judul dan paragraf berita itu telah diubah oleh blog tribun ind. narasumber berita medcom id pun bukan prabowo, melainkan pengamat intelijen stanislaus angelina anjar sawitri."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "chunk_id": 1,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "evidence_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 414
+            },
+            {
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "original_id": 414,
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "original_id": 414,
+                "evidence_id": 2,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "original_id": 414,
+                "chunk_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunk_id": 3,
+                "original_id": 414,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 2,
+                "original_id": 414,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "chunk_id": 4
+            },
+            {
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 3,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "original_id": 414
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "evidence_id": 3,
+                "original_id": 414,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\""
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "original_id": 414,
+                "chunk_id": 1,
+                "evidence_id": 4
+            },
+            {
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 4,
+                "chunk_id": 2,
+                "original_id": 414
+            },
+            {
+                "chunk_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 4,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "original_id": 414
+            },
+            {
+                "original_id": 414,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "chunk_id": 4,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 414,
+                "chunk_id": 5,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "evidence_id": 4
+            },
+            {
+                "original_id": 414,
+                "chunk_id": 6,
+                "evidence_id": 4,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "picture2_path": [
+                    "414_picture2.png"
+                ]
+            },
+            {
+                "chunk_id": 7,
+                "original_id": 414,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "evidence_id": 4,
+                "picture2_path": [
+                    "414_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 4,
+                "chunk_id": 8,
+                "picture2_path": [
+                    "414_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"",
+                "original_id": 414
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2019-11-19\n\n\n<claim>\nKlaim Teks: menteri pertahanan menyatakan bahwa wajib militer efektif dalam menangkal kebangkitan pki.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar artikel berita dari TribunIndo yang memuat pernyataan Menhan Prabowo Subianto mengenai wacana wajib militer. Narasi utama yang disajikan adalah klaim bahwa wajib militer dinilai mampu menangkal bangkitnya PKI dan meningkatkan kecintaan tanah air. Terdapat teks watermark \"SCREENSHOT BY\" yang menutupi sebagian foto, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO yang menandakan artikel tersebut telah diverifikasi.\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 1:\n[1.1] passage: jumat, 15 november 2019, 13:16 wib. informasi yang mengklaim bahwa menteri pertahanan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya partai komunis indonesia (pki) beredar di media sosial. informasi itu berasal dari blog tribun ind, dalam artikel yang berjudul \"menhan: wajib militer ampuh menangkal bangkitnya pki\". artikel tersebut menyebut laman detikcom sebagai sumbernya. berikut ini isi lengkap artikel tersebut: wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air, ujar menhan prabowo subianto. wajib militer dalam konteks bela negara ini untuk membangun daya tangkal warga negara atas ancaman negara, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air, kata menhan prabowo subianto kepada detikcom di jakarta, kamis, 14 november 2019. menurut menhan, saat ini pemerintah kesulitan menghalau radikalisme.\n[1.8] padahal itu adalah sebuah sistem perang. itu adalah bagian dari apa yang disiapkan oleh sistem itu,\" ujar khairul. lebih jauh, khairul menjelaskan bahwa bela negara di indonesia bersifat sukarela dan belum ada payung hukum yang mengatur wajib militer. \"uu psdn tidak mengatur soal itu. wajib militer uu psdn mengatur soal bagaimana menyiapkan peran serta dan pelibatan masyarakat dalam sejumlah komponen pertahanan,\" kata khairul. kesimpulan: berdasarkan pemeriksaan fakta di atas, klaim bahwa menhan prabowo subianto menyebut wajib militer ampuh untuk menangkal bangkitnya pki merupakan klaim yang keliru. artikel di blog tribun ind yang memuat klaim itu berasal dari berita di medcom id, namun judul dan paragraf berita itu telah diubah oleh blog tribun ind. narasumber berita medcom id pun bukan prabowo, melainkan pengamat intelijen stanislaus angelina anjar sawitri.\n[1.4] tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google. melalui cara itu, ditemukan berita dengan judul \"wajib militer ampuh menangkal radikalisme\" yang dimuat pada 14 november 2019 pukul 10:59 oleh situs medcom id. berdasarkan pemeriksaan html, artikel di blog tribun ind itu dimuat setelah berita di medcom id, yakni pada 14 november 2019 pukul 14:21. namun, paragraf pertama berita di medcom id telah diubah oleh blog tribun ind. dalam paragraf pertama berita medcom id tertulis, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan tanah air,\" sementara paragraf pertama artikel di blog tribun ind berbunyi, \"wacana wajib militer untuk mahasiswa dan pelajar dinilai bisa menangkal bangkitnya pki di tanah air. wajib militer meningkatkan kecintaan tanah air,\" ujar menhan prabowo subianto.\n[1.3] secara teknis, bisa dilakukan melalui ekstrakurikuler pramuka yang wajib, seperti yang sudah dilakukan di jenjang sma. untuk mahasiswa juga bisa diatur. yang paling penting justru disiapkan peraturan perundang-undangannya sehingga dasar pelaksanaannya jelas. hingga kini, artikel itu sudah dibagikan lebih dari 6.700 kali di facebook. pemeriksaan fakta untuk memeriksa klaim bahwa menhan prabowo menyebut wajib militer ampuh untuk menangkal bangkitnya pki, tim cek fakta tempo menelusuri pemberitaan di media arus utama dengan mesin pencarian google. hasilnya, tidak ditemukan berita yang berisi pernyataan prabowo terkait hal tersebut. kemudian, tempo menelusuri pemberitaan di laman detikcom yang disebut oleh blog tribun ind sebagai sumber artikelnya, namun tidak ditemukan pula berita dengan judul atau pun isi seperti yang tertulis dalam artikel di blog tribun ind. tempo pun memasukkan kalimat dalam kutipan pada paragraf kedua artikel di blog tribun ind dalam mesin pencarian google.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan pada Jumat, 15 November 2019 pukul 13:16 WIB. Artikel tersebut berjudul \"[Fakta atau Hoaks] Benarkah Menhan Prabowo Sebut Wajib Militer Ampuh Tangkal Bangkitnya PKI?\". Di bagian bawah, terdapat label verifikasi fakta dengan label \"KELIRU\" dan penjelasan \"Berdasarkan semua bukti yang ada, pernyataan ini tidak akurat.\"\nPotongan Teks Bukti 2:\n[2.1] passage: wajib militer ampuh menangkal radikalisme candra yuri nuralam 14 november 2019, 10:59 jakarta wacana wajib militer untuk mahasiswa dan pelajar dinilai dapat menangkal penyebaran paham radikal. wajib militer meningkatkan kecintaan terhadap tanah air dalam konteks bela negara. ini bertujuan untuk membangun daya tangkal warga negara terhadap ancaman, termasuk radikalisme, serta meningkatkan nasionalisme dan cinta tanah air. kata pengamat intelijen, stanislaus, kepada medcom.id di jakarta, kamis, 14 november 2019. menurut dia, pemerintah kesulitan menghalau radikalisme dan belum menemukan cara yang efektif. dia berharap program wajib militer menjadi jawaban pemerintah dalam melawan radikalisme. ini memang penting dilakukan agar nasionalisme dan daya tangkal terhadap ancaman negara menjadi kuat pada generasi muda, ujarnya. di sisi lain, stan menilai indonesia sedikit terlambat menjalankan program bela negara.\n</evidence>\n\n"
+}

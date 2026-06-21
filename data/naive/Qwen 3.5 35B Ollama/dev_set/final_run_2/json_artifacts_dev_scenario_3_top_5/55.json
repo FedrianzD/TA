@@ -1,0 +1,310 @@
+{
+    "id": 55,
+    "date": "2018-09-17",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: mahasiswa mendesak partai politik untuk bersatu dalam melengserkan jokowi.\n\nKonten Klaim: mahasiswa mendesak partai politik untuk bersatu dalam melengserkan jokowi, karena partai politik dianggap tidak tegas.",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diklaim berasal dari akun \"Mahasiswa Desak Parpol Ber...\" dan diposting oleh Vino Affarel. Narasi dalam gambar tersebut menyatakan bahwa mahasiswa tingkat akhir dari Fakultas Ushuludin UIN Syarif Hidayatullah Jakarta menuntut agar partai politik segera menggunakan hak interpelasi dan hak angket untuk melengserkan Presiden Jokowi. Framing emosional dan provokatif digunakan melalui teks yang menuduh pemerintah melakukan \"kezaliman dan kebodohan\" serta menggunakan spanduk dengan tulisan \"PARPOL DAN DPR BANGSA BILA TAKUT MENURUNKAN JOKOWI-JK\".\n",
+    "explanation": "Bukti yang disediakan tidak memuat informasi mengenai klaim spesifik bahwa mahasiswa mendesak partai politik untuk melengserkan Jokowi karena dianggap tidak tegas, melainkan hanya membahas petisi kritik dari sivitas akademika UI, UGM, dan UUI yang berfokus pada isu demokrasi dan korupsi tanpa menyebutkan tuntutan kepada partai politik untuk melengserkan presiden.",
+    "retrieved_original_ids": [
+        1872,
+        148
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 148,
+            "evidence_id": 4,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: sejumlah civitas akademika di beberapa kampus tanah air melayangkan kritik secara terbuka atas kondisi demokrasi indonesia dalam masa pemerintahan presiden joko widodo (jokowi). petisi yang berisikan kritik tegas kepada jokowi disampaikan oleh empat kampus, yaitu universitas indonesia (ui), universitas padjadjaran (unpad), universitas gadjah mada (ugm), dan universitas islam indonesia (uii). apa sebenarnya yang mereka sampaikan kepada jokowi? deklarasi yang diserukan civitas akademika ui bertajuk \"genderang universitas indonesia bertalu kembali\". ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024."
+                },
+                {
+                    "chunk_id": "1.5",
+                    "text_content": "tajuk petisi \"indonesia darurat kenegarawan\" dilayangkan oleh civitas akademika uii. mereka menganggap pemerintahan presiden jokowi telah menyalahgunakan wewenang menjelang pemilu 2024. pembacaan petisi dilakukan oleh rektor uii, prof. fathul wahid, di kampus terpadu uii, jalan kaliurang, daerah istimewa yogyakarta (diy), pada kamis, 1 februari 2024. \"perlu dipahami, pernyataan sikap ini sama sekali tidak partisan. ini betul-betul murni seruan moral anak bangsa yang tersadarkan bahwa bangsa indonesia masih mempunyai daftar pr yang sangat banyak,\" kata fathul, dilansir dari detikjogja, sabtu, 3 februari 2024. berikut adalah isi lengkap petisi dari civitas akademika uii."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024. \"kami warga dan alumni universitas indonesia prihatin atas hancurnya tatanan hukum dan demokrasi, hilangnya etika bernegara dan bermasyarakat, terutama korupsi, kolusi, dan nepotisme yang telah menghancurkan kemanusiaan dan merampas akses keadilan,\" tuturnya, dilansir dari detiknews, sabtu, 3 februari 2024. ui menyorot empat poin sikap sivitasnya. petisi juga disampaikan oleh civitas akademika ugm dengan nama \"petisi bulaksumur\". isinya sama, yakni merupakan kritik terhadap pemerintahan presiden jokowi. petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 148,
+            "evidence_id": 6,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/148_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak. sivitas akademika ui merasa prihatin dengan keruntuhan tatanan hukum dan demokrasi. 2. **universitas gadjah mada (ugm)** kritik dari kampus juga datang dari ugm. sivitas kampus ugm yang terdiri dari sejumlah guru besar, dosen, dan mahasiswa menginisiasi petisi bulaksumur sebagai pengingat kepada kepala negara, joko widodo. kritik tersebut disampaikan karena jokowi dianggap melenceng dari prinsip-prinsip demokrasi. melalui petisi bulaksumur, sivitas akademika ugm meminta dan menuntut jokowi, aparat penegak hukum, semua pejabat negara, dan aktor politik yang mendukung presiden untuk kembali pada prinsip-prinsip demokrasi serta mengedepankan nilai-nilai kerakyatan dan keadilan sosial. 3."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6d8c0132-763f-4ec1-ae4e-6ce40ce1c661",
+            "637e0ffe-922b-47b9-ad38-bd3cf4911b48",
+            "29e146f6-9618-45fd-9b8d-8d16b3cd3626",
+            "529356e2-54e9-476f-b0a7-f6ab45dc5f78",
+            "0b8fd6b1-9316-42a6-b9d4-bc5a724aba5e",
+            "a75e206e-4a53-4bbd-b7c6-c46452a5fd25",
+            "e8a94854-769e-47a1-a6b0-bea450b38c2c",
+            "0f88ad98-4041-4a65-b489-72dd56920b9e",
+            "a4373bb9-a43f-4429-bb84-a2f87b2f49a6",
+            "e628fe1a-bc51-40a3-8026-68b8aad9e9ba",
+            "549eba8e-222a-44ab-bbc0-fc15ba54e65a",
+            "f0a46a1c-8cee-45e9-8dd0-a246b432d33a",
+            "50b756ae-0604-43eb-8186-26c5e2e0c892",
+            "c26129b0-f6f3-475d-8fbf-b16291a88248",
+            "4cba4d09-2098-4fa2-b808-761a7076d5e6",
+            "98d5bbfa-4519-413f-9e6e-2a7c2c494fe7",
+            "c122e261-ea22-459b-ac95-20c7199de118",
+            "29abf35e-d8e3-4071-a908-ce7989dc29ac",
+            "08c51e7a-5576-4381-9c5e-526abea4fa73",
+            "49615a0b-43a2-45f5-9dc2-00590d0badf8",
+            "6194335e-edbc-451d-a1d5-8c63459aa274"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: ratusan mahasiswa dari universitas indonesia, universitas negeri jakarta, dan mahasiswa dari badan eksekutif mahasiswa se-indonesia, regional jabodetabek dan banten, turun ke jalan dari patung kuda menuju istana. tuntutan mereka adalah mengendalikan harga pangan, memberantas mafia pangan, dan melindungi pekerja lokal dari ancaman pemutusan hubungan kerja (phk). aksi mereka dilakukan dengan long march dari patung kuda menuju monas yang menghadap istana jakarta pusat pada kamis, 10 september 2015. dalam aksinya, mereka membawa spanduk bertuliskan \"selamatkan perekonomian indonesia\" dan \"ekonomi lemah, siapa yang kuat\". mereka yang mengenakan baju almamater masing-masing kampus juga membawa bendera bem. latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor.",
+            "latar belakang aksi ini adalah semakin menguatnya dolar yang membuat rupiah terpuruk, sehingga berdampak pada bahan pangan yang bergantung pada impor. hal ini menyebabkan harga bahan pangan tersebut naik, dan akibatnya perusahaan harus mengurangi biaya produksi dengan melakukan phk besar-besaran. selain itu, pertumbuhan ekonomi indonesia kian melambat. berdasarkan laporan bps, pertumbuhan ekonomi indonesia di kuartal ii 2015 tercatat sebesar 4,67 persen, melambat dari realisasi kuartal sebelumnya yang tumbuh 4,72 persen. ketua bem unj, roni setiawan, meminta mahasiswa untuk bertemu dengan presiden jokowi. jika mereka tidak diperkenankan bertemu, maka mereka akan bermalam di istana. \"kalau jokowi tidak keluar, kita akan masuk ke istana dan bermalam di sana, sehingga berlanjut sampai besok,\" kata roni yang mengaku bahwa gerakan bem ini murni gerakan rakyat dan tidak dibayar. aksi ini tidak membuat lalu lintas macet karena puluhan polisi berjaga-jaga di sekitar lokasi.",
+            "passage: penulis mardhan cakrawala, mahasiswa indonesia dari federasi mahasiswa kerakyatan, menyatakan bahwa di muka bumi ini tidak ada satu pun yang menimpa orang-orang yang tak berdosa. sekolah-sekolah adalah penjara, tetapi dalam beberapa hal, sekolah lebih kejam ketimbang penjara. di penjara, misalnya, anda tidak dipaksa membeli dan membaca buku-buku karangan para sipir atau kepala penjara. banyaknya persoalan yang menyangkut masalah pendidikan bukanlah temuan baru dalam narasi pendidikan indonesia. bahkan setelah melewati 17 tahun perjalanan reformasi, problematika dalam dunia pendidikan dan sistem pendidikan pun tak kunjung menemukan jalan keluarnya. sebaliknya, boleh dikata sistem pendidikan indonesia semakin lama malah semakin parah.",
+            "sebaliknya, boleh dikata sistem pendidikan indonesia semakin lama malah semakin parah. demikianlah faktanya, mulai dari masalah privatisasi dan komersialisasi pendidikan yang menyebabkan banyak orang putus sekolah karena tak dapat menjangkau biaya pendidikan, hingga korupsi anggaran pendidikan yang dilakukan oleh birokrasi kampus maupun pejabat pemerintahan. kurikulum nonilmiah yang tidak ada kaitannya dengan tantangan yang sedang dihadapi rakyat luas, seperti kemiskinan, perampasan tanah, penggusuran, dan upah murah, menjadi masalah lain. alih-alih membahas persoalan riil yang tengah dikeluhkan banyak orang, isi kurikulum pendidikan kita justru lebih banyak dipenuhi dengan kepentingan kaum pemodal atau kapitalis. makanya, pendidikan dijadikan barang dagangan.",
+            "makanya, pendidikan dijadikan barang dagangan. karena itu, pola pikir peserta didik secara umum hanya mempunyai satu tujuan pokok, yaitu bersaing untuk menjadi sukses, sukses dalam arti yang sedang tren, sebagaimana yang dikonstruksi berdasarkan kehendak kaum pemilik modal atau elit. satu-satunya parameter kesuksesan seseorang, khususnya yang pernah menjalani pendidikan tinggi, adalah mendapatkan pekerjaan layak dengan penghasilan besar atau mendapatkan posisi strategis dalam lingkaran kekuasaan. metode pembelajarannya pun sangat kaku dan monoton, tidak kreatif, edukatif, apalagi inspiratif. itulah mengapa banyak orang yang sekolah tidak serius belajar. itu juga penyebab banyak mahasiswa bolos atau mengantuk di ruangan kelas, malas membaca buku, dan tak punya gairah belajar sama sekali. tak hanya sampai di situ, kebobrokan pendidikan kita juga tercermin di beberapa kampus ternama yang mahasiswanya dilarang berorganisasi, dilarang membangun bem.",
+            "tak hanya sampai di situ, kebobrokan pendidikan kita juga tercermin di beberapa kampus ternama yang mahasiswanya dilarang berorganisasi, dilarang membangun bem. misalnya, kasus di uty, diancam skorsing karena memprotes kebijakan absurd birokrasi kampus. kerja sama kampus dan perusahaan pemerintah untuk menyudutkan rakyat, misalnya saja kasus dosen ugm yang memojokkan masyarakat rembang dalam kasus sengketa lahan dengan pengakuan palsu di ptun semarang pada 2015, hingga didropout mahasiswa karena menuntut hak lewat cara demonstrasi yang sebenarnya telah dijamin oleh konstitusi. salah satu topik utama perihal masalah pendidikan yang paling banyak menyita perhatian publik, khususnya oleh organisasi mahasiswa, adalah mengenai uang kuliah tunggal (ukt). sejak dikeluarkannya permendikbud no. 55 tahun 2013 tentang biaya kuliah tunggal (bkt) dan uang kuliah tunggal (ukt) untuk perguruan tinggi negeri, pemerintah sesungguhnya telah memancing pertanyaan serta amarah publik.",
+            "55 tahun 2013 tentang biaya kuliah tunggal (bkt) dan uang kuliah tunggal (ukt) untuk perguruan tinggi negeri, pemerintah sesungguhnya telah memancing pertanyaan serta amarah publik. hadirnya ukt dan penerapannya di kampus, khususnya yang berstatus perguruan tinggi negeri (ptn), telah melahirkan masalah baru sekaligus menambah rentetan panjang persoalan di lingkungan akademik, dari persoalan transparansi anggaran dan biaya pendidikan, otonomi kampus, hingga korupsi dan pungutan liar oleh birokrasi kampus. konsekuensinya, kebijakan ini melahirkan protes dan polemik dari berbagai kalangan, terutama mahasiswa sebagai subjek langsung alias kambing hitam atas penerapan ukt. sebelum membahas ini lebih jauh, izinkan saya memperkenalkan logika umum dari ukt sehingga kita dapat menganalisis pengaruhnya bagi sistem pendidikan di perguruan tinggi negeri (ptn) secara umum dan apa dampaknya bagi mahasiswa.",
+            "dengan demikian, kita dapat dengan mudah menelaah apa yang hendak saya sampaikan lewat tulisan ini. mengenal logika uang kuliah tunggal (ukt) berdasarkan permendikbud no. 55 tahun 2013 yang telah disempurnakan lewat permendikbud no. 73 tahun 2014 tentang biaya kuliah tunggal dan uang kuliah tunggal pada perguruan tinggi negeri di lingkungan kementerian pendidikan dan kebudayaan, biaya kuliah tunggal (bkt) adalah keseluruhan biaya operasional mahasiswa per semester yang disesuaikan dengan program studi masing-masing, baik biaya langsung maupun biaya tidak langsung. berdasarkan permendikbud no. 93 tahun 2014 tentang satuan standar operasional biaya pendidikan tinggi negeri (ssboptn), berikut rumusan mengenai ssboptn dan bkt: ssboptn = bl + btl x indeks kemahalan wilayah x indeks kualitas ptn bkt = c x k1 x k2 x k3 keterangan: - ssboptn: satuan standar biaya operasional ptn yang terdiri dari biaya langsung (bl) dan biaya tidak langsung (btl).",
+            "- bkt: biaya kuliah tunggal yang dihitung dari data yang ada di ptn tertentu. - k1: indeks jenis mutu program studi (prodi). - k2: indeks kualitas perguruan tinggi. - k3: indeks kemahalan wilayah. dengan demikian, bkt turut menentukan besaran tarif pembayaran ukt, karena dalam penerapan ukt tidak ada lagi biaya tambahan yang harus dibebankan kepada mahasiswa, seperti uang pangkal, pembangunan, dan lain-lain. sebab, uang kuliah tunggal (ukt) pada dasarnya adalah tarif yang ditentukan berdasarkan biaya kuliah tunggal (bkt) yang dikurangi dengan bantuan operasional perguruan tinggi negeri (boptn) sebagaimana yang telah diatur dalam permendikbud no. 73 tahun 2013. penerapan ukt sebagai mode pembayaran atas tarif studi mahasiswa pada dasarnya adalah realisasi dan pengembangan lebih lanjut dari uu nomor 12 tahun 2012 tentang pendidikan tinggi.",
+            "73 tahun 2013. penerapan ukt sebagai mode pembayaran atas tarif studi mahasiswa pada dasarnya adalah realisasi dan pengembangan lebih lanjut dari uu nomor 12 tahun 2012 tentang pendidikan tinggi. pijakan idenya bersumber dari prinsip pembayaran biaya pendidikan sesuai kemampuan ekonomi mahasiswa atau orang tua mahasiswa, sebagaimana telah dijelaskan dalam permendikbud 74 tahun 2014, khususnya pada pasal 45 permendikbud nomor 73 tahun 2014, diterapkan paling sedikit 5% dari jumlah mahasiswa yang diterima di setiap perguruan tinggi negeri. sekilas terlihat bahwa pemerintah berkomitmen atas penyelenggaraan pendidikan merata yang dapat diakses oleh semua kalangan, terutama bagi masyarakat ekonomi lemah. maka tak heran jika sebagian kalangan berpandangan adanya ukt juga membawa angin positif yang dapat mereduksi kesenjangan akses terhadap pendidikan tinggi yang telah lama berlangsung, sekaligus memberi kesempatan bagi masyarakat berpenghasilan kecil.",
+            "kendati demikian, jika ditelusuri dan kita telaah lebih mendalam, maka ceritanya akan lain. praktek neoliberalisme di tataran ptn, krisis terhadap tesis ukt dari konsep hingga pelaksanaannya. neoliberalisme dewasa ini telah menjadi kosa kata populer yang paling sering memenuhi ruang-ruang perkuliahan, terutama ekonomi dan ilmu politik, diskusi lintas organisasi politis, atau tulisan-tulisan buku menyangkut ekonomi politik dan kegiatan sejenisnya. dari banyaknya paradigma yang muncul dan mencoba mendudukkan teori tentang neoliberalisme, dapat kita tarik beberapa kesimpulan umum mengenai isi dari doktrin neoliberalisme, baik secara politik maupun ekonomi. dalam bukunya \"brief history of neoliberalism\", david harvey (2005) mengatakan bahwa neoliberalisme adalah paham yang menekankan jaminan terhadap kemerdekaan dan kebebasan individu melalui pasar bebas, perdagangan bebas, swastanisasi, dan penghormatan terhadap sistem kepemilikan pribadi.",
+            "salah satu aspek penting yang membedakan neoliberalisme dengan spesies sebelumnya, liberalisme klasik adam smith, adalah swastanisasi atas badan usaha milik negara, pemotongan subsidi sosial, dan keharusan negara untuk berkontribusi terhadap kelangsungan pasar sesuai kehendak dan kebutuhan kapitalis pemilik modal. pokok penerapan ukt pada dasarnya berangkat dari tiga argumen: pertama, ukt ditujukan untuk mereduksi kesenjangan dalam dunia pendidikan sekaligus sarana pemerataan akses terhadap pendidikan tinggi; kedua, ukt sebagai langkah afirmasi untuk memberikan kesempatan bagi si miskin untuk bisa berpendidikan tinggi; ketiga, ukt untuk meringankan biaya kuliah di perguruan tinggi yang berstatus negeri. lantas, di mana letak masalahnya? untuk mempersingkat apa yang hendak saya bongkar lewat tulisan ini, maka saya akan langsung menunjukkan masalah dalam ukt, baik sebagai konsep maupun pada tataran pelaksanaannya.",
+            "berikut poin-poinnya: perlu kiranya diketahui bahwa dalam pelaksanaan ukt digunakan metode subsidi silang, di mana mahasiswa yang masuk dalam kelompok iii sampai viii akan mensubsidi kelompok i dan ii, atau mahasiswa dengan orang tua berpendapatan tinggi akan mensubsidi mahasiswa lainnya yang berpendapatan rendah. dengan demikian, kita dapat meletakkan beberapa analisa atas ukt. pertama, ukt hanyalah taktik yang dipakai untuk secara perlahan melepas tanggung jawab negara terhadap dunia pendidikan tinggi. kedua, pelaksanaan ukt adalah gambaran riil dari politik neolib, swastanisasi, dan penghentian subsidi sosial yang tertuang dari mode subsidi silang, atau rakyat subsidi rakyat lainnya. ketiga, dalih bahwa ukt akan meringankan beban mahasiswa adalah omong kosong dari sejumlah absurditas yang seringkali menjadi dalih pemerintah.",
+            "ketiga, dalih bahwa ukt akan meringankan beban mahasiswa adalah omong kosong dari sejumlah absurditas yang seringkali menjadi dalih pemerintah. terakhir, ukt adalah konsep cacat yang kontradiktif, baik antar konsep dan pelaksanaan maupun pelaksanaan dan harapan publik tentang adanya pendidikan ideal yang dapat diakses bagi semua kalangan. lantas, apa yang harus dilakukan dalam menyikapi problematika sosial yang terus menerus terjadi? sangat penting bagi fmk sebagai sebuah federasi mahasiswa untuk dapat menempatkan problem pendidikan, khususnya ukt, sebagai isu strategis dalam gerak kita ke depan. karena itu, maka perlu terlebih dahulu kita menempatkan strategi dan taktik dari hasil analisa kita atas situasi dan masalah pendidikan, khususnya di perguruan tinggi.",
+            "karena itu, maka perlu terlebih dahulu kita menempatkan strategi dan taktik dari hasil analisa kita atas situasi dan masalah pendidikan, khususnya di perguruan tinggi. pertanyaannya, dari mana kita hendak memulainya dan apa yang harus kita lakukan? untuk mempersingkat dan mempermudah rumusan gagasan yang hendak saya sodorkan, maka saya akan membuatnya dalam bentuk tahap demi tahap beserta poin-poinnya. sebelum melakukan kritik lebih jauh, kecuali berbentuk tuntutan demokrasi transparansi, perlu terlebih dahulu kita melakukan pengecekan situasi kampus. proses pengecekan tersebut haruslah dilihat dari perspektif kritis, misalnya fasilitas yang tidak memadai, jumlah anggaran boptn, korupsi, adanya kabar tentang tarif tambahan, pengadaan fasilitas baru, hingga total pembiayaan kampus. kemudian, agar gerak kita tidak sekadar didasarkan atas suudzon atau spekulasi, perlu bagi kita untuk melakukan penelitian lebih lanjut atas objek yang kita asumsikan bermasalah.",
+            "kemudian, agar gerak kita tidak sekadar didasarkan atas suudzon atau spekulasi, perlu bagi kita untuk melakukan penelitian lebih lanjut atas objek yang kita asumsikan bermasalah. tentu saja proses ini harus kita lewati dengan cara serius, tidak bolong-bolong. bentuknya bisa macam-macam, misalnya lewat wawancara, riset, survei, atau menyajikan data pembanding. dalam tahap ini, sangat penting bagi kita untuk membuka ruang kerja sama dengan berbagai pihak yang punya kepentingan sejalan dengan apa yang hendak kita capai, seperti dosen, mahasiswa, organisasi mahasiswa, satpam, atau petugas kebersihan kampus, hingga lembaga-lembaga di luar kampus. tahap ini adalah tahap selanjutnya yang sama beratnya dengan tahap sebelumnya. kampanye dan propaganda dapat kita lakukan sebelum atau sesudah melakukan survei, namun tentu saja akan lebih efektif dan lebih hidup jika kampanye dan propaganda kita berbasiskan data.",
+            "kampanye dan propaganda dapat kita lakukan sebelum atau sesudah melakukan survei, namun tentu saja akan lebih efektif dan lebih hidup jika kampanye dan propaganda kita berbasiskan data. poin penting dalam tahap ini adalah bagaimana memercikan api untuk membakar amarah massa. lewat kampanye dan propaganda, kita dapat menghidupkan isu dan memancing sorotan mahasiswa akan apa yang kita lemparkan, sehingga dengan demikian akan lebih mudah bagi kita untuk melibatkan banyak elemen dalam proses perjuangan di kampus. metodenya juga tidak tunggal, bisa lewat booming, selebaran, poster, media sosial, corat-coret, pembukaan stand, penggalangan relawan, diskusi terbuka soal isu yang berkembang, seruan ajakan umum, hingga metode-metode kreatif lainnya. dalam perjuangan revolusioner, baik di luar maupun dalam lingkungan akademik, sangat dibutuhkan persatuan untuk menopang kekuatan kita.",
+            "dalam perjuangan revolusioner, baik di luar maupun dalam lingkungan akademik, sangat dibutuhkan persatuan untuk menopang kekuatan kita. dalam hal ini, kita berkepentingan untuk memfasilitasi dan menginisiasi penggalangan kekuatan di setiap elemen yang ada, baik yang ada di kampus maupun sekutu-sekutu potensial yang ada di kampus lain atau di luar kampus. kendati demikian, kita harus tetap berhati-hati dalam memilih sekutu dalam aliansi, terutama kelompok kanan, reaksioner, antidemokrasi, hingga mata-mata. pada level ini, langkah yang harus kita lakukan adalah memastikan sekaligus mendorong komite-komite yang sudah terbangun, terutama kontak-kontak individu, kelompok nonafiliasi, hasil dari penyaringan stand-stand, relawan, diskusi terbuka, atau alat tangkap lainnya yang kita bangun. sehingga tidak hanya capaian politik semata yang kita dapatkan dalam perjuangan, tetapi juga bermanfaat bagi organisasi dan penstrukturan.",
+            "sehingga tidak hanya capaian politik semata yang kita dapatkan dalam perjuangan, tetapi juga bermanfaat bagi organisasi dan penstrukturan. meski demikian, penting menjadi catatan kita untuk tidak menepuk dada sembari mengisolasi diri terhadap kelompok atau organisasi afiliasi lainnya yang juga ikut terlibat dalam mendukung perjuangan kita. sebab, semakin jauh kita bergerak untuk menggolkan tuntutan-tuntutan kita, semakin radikal gerak yang kita lakukan, maka semakin besar pula tantangan yang bakal kita hadapi. untuk menangani itu, menjadi keharusan bagi kita untuk menjaga atmosfer yang telah terbangun sambil memperluas kekuatan sebesar-besarnya, serta mengusahakan terbangunnya gerakan serupa di kampus lainnya. untuk menjaga progresitas dari gerakan yang kita bangun agar tidak terjatuh pada kepuasan naif atau gerakan ekonomis, maka kewajiban kita pada level ini adalah memajukan tuntutan.",
+            "untuk menjaga progresitas dari gerakan yang kita bangun agar tidak terjatuh pada kepuasan naif atau gerakan ekonomis, maka kewajiban kita pada level ini adalah memajukan tuntutan. misalnya, dari tuntutan transparansi anggaran pendidikan ke tuntutan yang lebih tinggi, seperti turunkan tarif kuliah, penghapusan ukt, demokratisasi kampus, hingga wujudkan pendidikan gratis tanpa syarat. singkatnya, dari tuntutan reformasi ke revolusi.",
+            "passage: jakarta, teropong senayan - puluhan massa melakukan aksi demonstrasi di depan gedung dpr/mpr ri jakarta pada kamis, 10 september 2015. para demonstran mendesak agar dpr/mpr ri menggunakan hak interpelasi dan hak angket terhadap jokowi, serta mendesak seluruh partai politik untuk membubarkan diri jika tidak berani menurunkan pemerintahan jokowi. homebase ts, jalan laut banda kav. a no. 23, duren sawit, jakarta timur, daerah khusus ibukota jakarta, indonesia 13440. telepon: 622122168918. email: redaksiteropongsenayan.com."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "original_id": 55,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "chunk_id": 1,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "original_id": 55,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "chunk_id": 1,
+                "original_id": 55,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "chunk_id": 2,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "chunk_id": 3,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "evidence_id": 2,
+                "chunk_id": 4,
+                "original_id": 55
+            },
+            {
+                "chunk_id": 5,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55,
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "chunk_id": 6,
+                "evidence_id": 2,
+                "original_id": 55
+            },
+            {
+                "evidence_id": 2,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55,
+                "chunk_id": 7,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "original_id": 55,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "chunk_id": 8
+            },
+            {
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "chunk_id": 9,
+                "evidence_id": 2,
+                "original_id": 55
+            },
+            {
+                "original_id": 55,
+                "chunk_id": 10,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "original_id": 55,
+                "chunk_id": 11,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "chunk_id": 12,
+                "original_id": 55,
+                "evidence_id": 2,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 13,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55
+            },
+            {
+                "chunk_id": 14,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "original_id": 55,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "chunk_id": 15,
+                "evidence_id": 2,
+                "original_id": 55,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "original_id": 55,
+                "chunk_id": 16,
+                "evidence_id": 2,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 17,
+                "original_id": 55,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            },
+            {
+                "evidence_id": 2,
+                "chunk_id": 18,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana.",
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "original_id": 55
+            },
+            {
+                "original_id": 55,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "55_picture2.png"
+                ],
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini menampilkan dua tangkapan layar yang menampilkan berita mengenai demonstrasi mahasiswa. Sisi kiri adalah postingan media sosial dari Facebook dengan judul \"Mahasiswa Desak Parpol Ber...\" yang menunjukkan 192 like dan 15 shares. Sisi kanan adalah artikel berita dari situs web \"detiknews\" yang dipublikasikan pada \"Kamis 10 September 2015, 15:28 WIB\" dengan judul \"Mahasiswa BEM Jabodetabek Demo Istana, Lalin Lancar\". Artikel tersebut menyebutkan bahwa ratusan mahasiswa dari UI, UNJ, dan BEM se-Indonesia regional Jabodetabek Banten turun ke jalan dari Patung Kuda menuju Istana."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-09-17\n\n\n<claim>\nKlaim Teks: mahasiswa mendesak partai politik untuk bersatu dalam melengserkan jokowi.\n\nKonten Klaim: mahasiswa mendesak partai politik untuk bersatu dalam melengserkan jokowi, karena partai politik dianggap tidak tegas.\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar dari sebuah postingan Facebook yang diklaim berasal dari akun \"Mahasiswa Desak Parpol Ber...\" dan diposting oleh Vino Affarel. Narasi dalam gambar tersebut menyatakan bahwa mahasiswa tingkat akhir dari Fakultas Ushuludin UIN Syarif Hidayatullah Jakarta menuntut agar partai politik segera menggunakan hak interpelasi dan hak angket untuk melengserkan Presiden Jokowi. Framing emosional dan provokatif digunakan melalui teks yang menuduh pemerintah melakukan \"kezaliman dan kebodohan\" serta menggunakan spanduk dengan tulisan \"PARPOL DAN DPR BANGSA BILA TAKUT MENURUNKAN JOKOWI-JK\".\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".\nPotongan Teks Bukti 1:\n[1.1] passage: sejumlah civitas akademika di beberapa kampus tanah air melayangkan kritik secara terbuka atas kondisi demokrasi indonesia dalam masa pemerintahan presiden joko widodo (jokowi). petisi yang berisikan kritik tegas kepada jokowi disampaikan oleh empat kampus, yaitu universitas indonesia (ui), universitas padjadjaran (unpad), universitas gadjah mada (ugm), dan universitas islam indonesia (uii). apa sebenarnya yang mereka sampaikan kepada jokowi? deklarasi yang diserukan civitas akademika ui bertajuk \"genderang universitas indonesia bertalu kembali\". ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024.\n[1.5] tajuk petisi \"indonesia darurat kenegarawan\" dilayangkan oleh civitas akademika uii. mereka menganggap pemerintahan presiden jokowi telah menyalahgunakan wewenang menjelang pemilu 2024. pembacaan petisi dilakukan oleh rektor uii, prof. fathul wahid, di kampus terpadu uii, jalan kaliurang, daerah istimewa yogyakarta (diy), pada kamis, 1 februari 2024. \"perlu dipahami, pernyataan sikap ini sama sekali tidak partisan. ini betul-betul murni seruan moral anak bangsa yang tersadarkan bahwa bangsa indonesia masih mempunyai daftar pr yang sangat banyak,\" kata fathul, dilansir dari detikjogja, sabtu, 3 februari 2024. berikut adalah isi lengkap petisi dari civitas akademika uii.\n[1.2] ketua dewan guru besar ui, harkristuti harkrisnowo, mengatakan bahwa deklarasi tersebut dibacakan dalam upaya mengawal pelaksanaan pemilu 2024. \"kami warga dan alumni universitas indonesia prihatin atas hancurnya tatanan hukum dan demokrasi, hilangnya etika bernegara dan bermasyarakat, terutama korupsi, kolusi, dan nepotisme yang telah menghancurkan kemanusiaan dan merampas akses keadilan,\" tuturnya, dilansir dari detiknews, sabtu, 3 februari 2024. ui menyorot empat poin sikap sivitasnya. petisi juga disampaikan oleh civitas akademika ugm dengan nama \"petisi bulaksumur\". isinya sama, yakni merupakan kritik terhadap pemerintahan presiden jokowi. petisi bulaksumur ugm dibacakan oleh prof. koentjoro di balairung ugm. aksi pembacaan petisi turut dihadiri oleh guru besar, dosen, hingga mahasiswa pada rabu, 31 januari 2024.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Merdeka.com pada Senin, 6 Agustus 2018 pukul 18:04. Artikel tersebut berjudul \"Bantah klaim Ngabalin, UI tegaskan bebas dari politik praktis\" dan ditulis oleh Nur Fauziah. Foto utama menampilkan sekelompok mahasiswa Universitas Indonesia (UI) yang sedang melakukan demonstrasi di Salemba, di mana mereka mengenakan atribut berwarna kuning dan topi bertuliskan \"KORUPSI\".\nPotongan Teks Bukti 2:\n[2.2] prof. tuti, sapaan harkristuti harkrisnowo, menyatakan bahwa dalam lima tahun terakhir, terutama menjelang pemilu 2024, pihaknya merasa perlu untuk menyuarakan pemulihan demokrasi yang terkoyak. sivitas akademika ui merasa prihatin dengan keruntuhan tatanan hukum dan demokrasi. 2. **universitas gadjah mada (ugm)** kritik dari kampus juga datang dari ugm. sivitas kampus ugm yang terdiri dari sejumlah guru besar, dosen, dan mahasiswa menginisiasi petisi bulaksumur sebagai pengingat kepada kepala negara, joko widodo. kritik tersebut disampaikan karena jokowi dianggap melenceng dari prinsip-prinsip demokrasi. melalui petisi bulaksumur, sivitas akademika ugm meminta dan menuntut jokowi, aparat penegak hukum, semua pejabat negara, dan aktor politik yang mendukung presiden untuk kembali pada prinsip-prinsip demokrasi serta mengedepankan nilai-nilai kerakyatan dan keadilan sosial. 3.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 3:\n[3.1] passage: 19 maret 2020 oleh muhammad khairil. hasil pemeriksaan fakta oleh dimas arya lasa nugroho, anggota komisariat mafindo universitas pancasila, menunjukkan bahwa gambar pada postingan merupakan hasil suntingan dari gambar asli yang berasal dari instagram sekretaris kabinet (@sekretariskabinet) yang tayang pada tanggal 4 mei 2018. konten yang dimanipulasi ini bersumber dari facebook archive. narasi dalam postingan berbunyi, \"mau ketawa tapi takut kadrun marah, wuhahaaa.\" narasi dalam gambar menanyakan soal virus corona dengan menyebutkan bahwa hanya imam besar mereka yang punya penangkal virus corona karena imam besar mereka adalah cucu nabi. gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan.\n</evidence>\n\n"
+}

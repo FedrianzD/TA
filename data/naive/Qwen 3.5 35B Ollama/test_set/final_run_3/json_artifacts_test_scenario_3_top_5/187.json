@@ -1,0 +1,166 @@
+{
+    "id": 187,
+    "date": "2018-07-19",
+    "true_label": "False Context",
+    "binary_label": "Refuted",
+    "pred_label": "Not Enough Information",
+    "text_claim": "Klaim Teks: pria misterius berkumis.\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden",
+    "claim_image_caption": "Deskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @RajaPurwa yang berfokus pada Presiden Jokowi saat memberikan kuliah umum. Unggahan tersebut menggunakan narasi provokatif dengan teks \"PRIA MISTERI BERKUMIS\" dan pertanyaan \"ada yang paham siapa doi?\" untuk memancing keingintahuan netizen mengenai seseorang di latar belakang. Teks utama dalam gambar tersebut berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".",
+    "explanation": "Bukti yang disediakan tidak membahas atau mengonfirmasi keberadaan pria berkumis misterius dalam kuliah umum Presiden Jokowi pada 15 Juli 2018, melainkan berfokus pada hoaks lain terkait virus Corona, Luhut, dan foto yang diedit, sehingga tidak ada informasi yang relevan untuk memverifikasi klaim tersebut.",
+    "retrieved_original_ids": [
+        1872,
+        668,
+        1870
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 1872,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung."
+                },
+                {
+                    "chunk_id": "1.4",
+                    "text_content": "hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 1872,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1872_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.",
+            "chunks": [
+                {
+                    "chunk_id": "2.2",
+                    "text_content": "gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 668,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/668_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"Suara.com\" yang dimuat dalam situs \"CekFakta\". Artikel tersebut berjudul \"CEK FAKTA: Luhut Diusir Mahasiswa dan Diteriaki Prabowo, Benarkah?\" yang ditulis oleh Bangun Santoso pada Selasa, 16 April 2019 pukul 17:57 WIB. Foto utama menampilkan Menteri Koordinator Bidang Kemaritiman, Luhut Binsar Panjaitan, dengan keterangan \"Saat diteriaki kata-kata Prabowo, Luhut tampak berjalan sembari melambaikan tangan dan mengacungkan jempol\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: jagat media sosial kembali dihebohkan dengan beredarnya sebuah video yang memperlihatkan seseorang mirip menteri koordinator bidang kemaritiman luhut binsar pandjaitan yang disebut-sebut diusir mahasiswa saat berada di medan, sumatera utara. video tersebut mulai ramai beredar di media sosial, baik twitter maupun facebook, sejak jumat, 12 april 2019 malam. salah satunya diunggah oleh akun twitter @gemacan70. dalam video berdurasi 29 detik itu, tampak seseorang berbaju putih lengan pendek mirip luhut binsar pandjaitan berjalan dikerumuni banyak orang. dia berjalan sembari melambaikan tangan serta mengacungkan jempolnya kepada orang-orang di sekelilingnya. latar suara di video tersebut terdengar teriakan massa yang meneriakkan nama prabowo saat luhut melintas. terdapat juga beberapa orang yang mengacungkan dua jari ke atas, mirip lambang yang biasa dipakai oleh kubu pasangan capres dan cawapres prabowo subianto dan sandiaga uno."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 1870,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/1870_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Sekretariat Negara Republik Indonesia pada situs setneg.go.id. Artikel berjudul \"Beri Dukungan dan Hormati Hak Pribadi Pasien Korona\" yang dipublikasikan pada Selasa, 03 Maret 2020. Konten artikel memuat pernyataan Presiden Joko Widodo yang mengajak masyarakat untuk mendoakan dua warga negara Indonesia yang dinyatakan positif terjangkit virus korona dan mengingatkan seluruh pihak mengenai hak privasi pasien tersebut.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: pada 20 maret 2020, dedy helsyanto mengklaim bahwa foto yang diunggah oleh akun facebook lukman nur hakim adalah foto presiden jokowi saat memberikan keterangan pers pada selasa, 3 maret 2020. dalam keterangan pers tersebut, presiden jokowi meminta agar semua pihak menjaga identitas pribadi dari dua warga indonesia yang terjangkit virus corona atau covid-19. tidak ada pernyataan dari presiden jokowi seperti yang diklaim oleh akun facebook tersebut, sehingga dapat dikategorikan sebagai konten palsu. sumber media sosial facebook menunjukkan bahwa narasi yang diunggah oleh akun facebook lukman nur hakim menyatakan bahwa corona mudah diatasi jika saya jadi presiden china. dalam foto tersebut, presiden republik indonesia joko widodo atau jokowi mengenakan kemeja putih dengan posisi jari telunjuk tangan kanan yang mengacung."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "adf6628b-05e7-479c-b616-16b583d0c3aa",
+            "cb4d7eb6-018d-4cdc-bbdd-1913a3282bac",
+            "48e3032e-bd48-4f5a-8d59-f3b2ae7bcf87",
+            "94ca157e-2cc2-4a0b-a0f5-887fad3f5368",
+            "2d707a78-ffa6-40e7-997d-f4e0d7575533",
+            "2a557a28-6190-4d7a-8ada-3252fd13ae86",
+            "8d5776bd-5fc2-4bb5-9e66-4f5a23550aeb"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: putusan mk soal uu ite bebaskan setnov dari kasus papa minta saham putusan mahkamah konstitusi (mk) atas uji materi undang-undang nomor 11 tahun 2008 tentang informasi dan transaksi elektronik (ite) membebaskan ketua umum partai golkar setya novanto (setnov) dari kasus papa minta saham, yang juga dikenal sebagai pemufakatan jahat dalam perpanjangan kontrak pt freeport indonesia. kasus tersebut ditangani oleh kejaksaan agung. menanggapi putusan mk atas uji materi pasal 5 ayat 1 dan 2 serta pasal 44 huruf b uu ite, wakil sekretaris jenderal partai golkar ace hasan syadzily menilai bahwa alat bukti rekaman penyadapan yang bukan untuk penegakan hukum tidak bisa dijadikan alat bukti hukum. konsekuensinya, apa yang terjadi dengan pak novanto dengan segala tuduhannya dalam kasus papa minta saham itu ilegal. dengan demikian, pak novanto bebas dari tuduhan hukum apapun atas dirinya, ujar ace hasan saat dihubungi wartawan pada rabu, 7 september 2016.",
+            "dengan demikian, pak novanto bebas dari tuduhan hukum apapun atas dirinya, ujar ace hasan saat dihubungi wartawan pada rabu, 7 september 2016. walaupun demikian, lanjutnya, sebenarnya kejaksaan agung sudah menghentikan kasus papa minta saham tersebut. hal senada dikatakan oleh anggota komisi iii dpr dari fraksi partai golkar, adies kadir. ia menegaskan bahwa penyadapan tidak boleh dilakukan oleh sembarang orang atau pihak swasta, karena penyadapan merupakan domain penegakan hukum. tutur adies kadir di gedung dpr, maka itu ia menilai wajar mk mengabulkan gugatan setya novanto tersebut. secara otomatis, jika sudah seperti itu, apakah betul ada penyadapan terhadap novanto tentang papa minta saham, otomatis yang dilaporkan ke kejaksaan agung gugur, katanya. sehingga kasus itu tidak bisa diusut oleh kejaksaan agung dan otomatis tidak bisa berlanjut karena alat bukti yang dilaporkan ilegal. otomatis, pak setya novanto clear, pungkasnya.",
+            "passage: kehadiran pengusaha minyak riza chalid di akademi angkatan bela negara nasdem membuat heboh. nasdem menyebut riza chalid hadir sebagai undangan dan bukan sebagai kader. \"sebagai undangan, kami mengundang banyak pihak, banyak teman untuk mengetahui bahwa nasdem memiliki akademi bela negara,\" kata ketua dpp nasdem, irma chaniago, saat dikonfirmasi pada rabu, 18 juli 2018. irma mengatakan riza chalid tidak menjadi kader nasdem. pria yang sempat terseret dalam kasus \"papa minta saham\" itu diundang sebagai teman. \"enggaklah, riza chalid jadi kader nasdem. enggak. beliau biasa saja, kan kita undang banyak pihak. ada pak pramono, semua teman partai koalisi kita undang. itu saja, tidak ada yang lain,\" ujarnya. kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum.",
+            "kehadiran riza chalid di akademi angkatan bela negara nasdem terungkap lewat video yang beredar di media sosial. saat itu, presiden joko widodo sedang memberikan kuliah umum. potongan video yang beredar itu menampilkan sejumlah tamu yang duduk di barisan depan acara kuliah umum yang diisi presiden jokowi. riza terlihat duduk sebaris dengan sejumlah tokoh yang diundang, di antaranya adalah anggota dewan pengarah bpip mahfud md, anggota wantimpres sidharto danusubroto, dan kepala bpn sofyan djalil.",
+            "passage: tenaga ahli utama kantor staf presiden (ksp) ali mochtar ngabalin menanggapi kehadiran pengusaha minyak riza chalid dalam acara kuliah umum akademi bela negara partai nasional demokrat (nasdem) yang dihadiri presiden joko widodo. ia mengatakan bahwa keberadaan riza chalid di tempat tersebut merupakan urusan partai besutan surya paloh, dan pihak istana enggan ikut campur soal kehadirannya. \"acara nasdem, dia hadir ya urusan nasdem dong. kalau nasdem mengundang dia, ya masak kita ganggu,\" ujar ngabalin saat dihubungi cnn indonesia pada rabu, 18 januari. ngabalin mengklaim tidak mengetahui soal kehadiran riza karena dirinya tidak mendampingi jokowi saat acara kuliah umum itu berlangsung. ia mengaku mengetahui kabar tersebut dari media massa karena saat itu ia sedang berada di yogyakarta untuk urusan lain. \"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya.",
+            "\"saya enggak tahu soal itu. saya waktu itu masih ada di yogyakarta. pas acara itu, taunya dari media aja,\" ujarnya. meski begitu, ia memastikan bahwa presiden jokowi juga tidak mengetahui adanya kehadiran riza di acara tersebut. ia mengatakan bahwa jokowi hanya menjalankan tugas sebagai pihak yang diundang oleh nasdem dengan kapasitas sebagai presiden untuk memberikan kuliah umum di depan para kader nasdem. \"tapi yang pasti itu acara nasdem, acara orang yang mengundang presiden. tapi saya pastikan presiden tak tahu dia hadir di situ,\" pungkasnya. nama riza chalid muncul di publik dalam kasus \"papa minta saham\" yang melibatkan mantan ketua umum partai golkar setya novanto pada tahun 2015. bersama novanto, suara riza terekam meminta jatah kepada pt freeport indonesia saat bertemu dengan direktur utama pt freeport indonesia, maroef sjamsuddin. permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua.",
+            "permintaan saham diutarakan jika novanto cs sukses membantu freeport memperpanjang izin kontraknya di tambang emas papua. rekaman suara ini menjadi heboh karena novanto membawakan nama presiden jokowi. rekaman ini dibocorkan menteri esdm kala itu, sudirman said, kepada media. riza, yang dimintai keterangan oleh mahkamah kehormatan dewan (mkd) dpr, tak pernah muncul di dpr. jokowi kala itu terlihat marah besar dan meminta agar kasus pencatutan namanya diusut. pengusutan kasus riza oleh kejaksaan pun tidak terdengar kelanjutannya. namun, beberapa hari lalu, riza chalid justru muncul dan hadir bersama jokowi serta sejumlah jajaran menteri dan tokoh nasional di acara yang digagas nasdem."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto.",
+                "chunk_id": 1,
+                "evidence_id": 1,
+                "original_id": 187,
+                "picture2_path": [
+                    "187_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 1,
+                "chunk_id": 2,
+                "picture2_path": [
+                    "187_picture2.png"
+                ],
+                "original_id": 187,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto.",
+                "original_id": 187,
+                "chunk_id": 1,
+                "picture2_path": [
+                    "187_picture2.png"
+                ],
+                "evidence_id": 2
+            },
+            {
+                "chunk_id": 2,
+                "evidence_id": 2,
+                "original_id": 187,
+                "picture2_path": [
+                    "187_picture2.png"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto."
+            },
+            {
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto.",
+                "original_id": 187,
+                "chunk_id": 1,
+                "evidence_id": 3,
+                "picture2_path": [
+                    "187_picture2.png"
+                ]
+            },
+            {
+                "evidence_id": 3,
+                "chunk_id": 2,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto.",
+                "original_id": 187,
+                "picture2_path": [
+                    "187_picture2.png"
+                ]
+            },
+            {
+                "original_id": 187,
+                "chunk_id": 3,
+                "picture2_path": [
+                    "187_picture2.png"
+                ],
+                "evidence_id": 3,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh MetroTVnews.com di bawah kategori \"POLITIK\". Artikel tersebut, yang ditulis oleh Al Abrar pada 08 September 2016, berjudul \"Putusan MK Membuktikan Rekaman 'Papa Minta Saham' Ilegal\" dan memuat foto seorang pria yang sedang berbicara di mikrofon. Teks di bagian bawah menyebutkan bahwa Mahkamah Konstitusi mengabulkan sebagian uji materi undang-undang Informasi dan Transaksi Teknologi yang diajukan oleh Setya Novanto."
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a Clarification, Denial, or Statement regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\n\nKlaim dibuat sebelum tanggal: 2018-07-19\n\n<claim>\nKlaim Teks: pria misterius berkumis.\nKonten Klaim: pria misterius berkumis yang hadir dalam kuliah umum oleh presiden jokowi pada 15 juli 2018. apakah ada yang tahu siapa dia? #2019gantipresiden\n</claim>\n\n<visual_context>\nDeskripsi Visual Klaim: Gambar ini menampilkan tangkapan layar sebuah unggahan Twitter dari akun @RajaPurwa yang berfokus pada Presiden Jokowi saat memberikan kuliah umum. Unggahan tersebut menggunakan narasi provokatif dengan teks \"PRIA MISTERI BERKUMIS\" dan pertanyaan \"ada yang paham siapa doi?\" untuk memancing keingintahuan netizen mengenai seseorang di latar belakang. Teks utama dalam gambar tersebut berbunyi: \"PRIA MISTERI BERKUMIS Yang ikut hadir dalam kuliah umum ABN Presiden Jokowi 15 Juli 2018\".\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 1:\n[1.2] ada pula sebuah mikrofon yang mengarah ke wajah pria tersebut. di facebook, gambar itu dibagikan oleh akun raden kemulan sarung pada 24 agustus 2020. akun ini pun menulis, \"tebak, kira-kira apa isi otak orang ini? cuma khawatir, jangan-jangan nggak punya otak.\" hingga artikel ini dimuat, unggahan itu telah dibagikan lebih dari 300 kali. artikel ini akan berisi pemeriksaan terhadap dua hal, yakni pemeriksaan fakta berdasarkan penelusuran tim cek fakta tempo. tangkapan layar itu merupakan hasil suntingan dari sebuah berita yang disertai foto presiden joko widodo (jokowi) saat memimpin rapat persiapan asian games 2018. selain itu, hingga saat ini belum ada penangkal virus corona covid-19 karena uji klinis berbagai vaksin covid-19 masih berlangsung.\n[1.4] hasilnya ditemukan bahwa foto tersebut identik dengan foto jokowi saat memimpin rapat terbatas persiapan asian games 2018 di kantor presiden di jakarta pada 4 mei 2018. foto jokowi itu adalah foto dokumentasi sekretariat kabinet yang pernah dimuat oleh situs teropong senayan pada tanggal yang sama dalam beritanya yang berjudul \"pimpin ratas, jokowi kembali pakai jaket asian games\". tempo menemukan enam kesamaan antara foto jokowi yang sedang memimpin rapat terbatas itu dengan foto pria yang diklaim sebagai korlap fpi. benarkah hanya imam besar fpi yang punya penangkal virus corona covid-19? untuk menangkal penularan covid-19, hanya bisa dilakukan apabila sudah tersedia vaksin. namun, hingga artikel ini dimuat, vaksin covid-19 belum tersedia karena masih dalam penelitian dan pengujian. pencegahan penyakit dengan vaksin telah dilakukan pada penyakit-penyakit seperti hepatitis a, flu, polio, dan rabies.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar (screenshot) dari sebuah postingan Facebook yang dipublikasikan oleh akun bernama \"Acho Acho\" 18 jam sebelum tangkapan layar diambil. Postingan tersebut berisi klaim teks yang menyatakan bahwa \"KORLAP FPI\" mengklaim bahwa \"Imam Besar kami\" adalah \"Penangkal virus Corona\" karena merupakan \"cucu Nabi\". Di sebelah kanan, terdapat gambar seorang pria yang diidentifikasi sebagai Presiden Joko Widodo, yang disandingkan dengan gambar pria lain yang diklaim sebagai Korlap FPI, serta logo verifikasi \"TURN BACK HOAX\" dari MAFINDO.\nPotongan Teks Bukti 2:\n[2.2] gambar tersebut beredar melalui facebook pada rabu, 18 maret 2020. melalui hasil penelusuran, diketahui bahwa foto tersebut adalah hasil suntingan. metode pencarian menggunakan google reverse image mengarahkan pada artikel di laman grid.id dengan judul \"presiden jokowi tampil kece saat hadiri rapat promosi penyelenggaraan asian games xviii 2018, jaketnya malah jadi sorotan\" yang tayang pada 13 mei 2018. dalam laman tersebut tercantum bahwa sumbernya berasal dari akun instagram milik sekretaris kabinet (@sekretariskabinet) pada tanggal 4 mei 2018. perihal peristiwa dalam foto tersebut, pemberitaannya didapatkan dari laman setkab.go.id dengan judul \"presiden jokowi kembali tekankan promosi asian games 2018 terus digencarkan\" yang tayang pada tanggal 4 mei 2018. pemberitaan tersebut hanya membahas mengenai promosi asian games.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar dari artikel berita online pada platform \"Suara.com\" yang dimuat dalam situs \"CekFakta\". Artikel tersebut berjudul \"CEK FAKTA: Luhut Diusir Mahasiswa dan Diteriaki Prabowo, Benarkah?\" yang ditulis oleh Bangun Santoso pada Selasa, 16 April 2019 pukul 17:57 WIB. Foto utama menampilkan Menteri Koordinator Bidang Kemaritiman, Luhut Binsar Panjaitan, dengan keterangan \"Saat diteriaki kata-kata Prabowo, Luhut tampak berjalan sembari melambaikan tangan dan mengacungkan jempol\".\nPotongan Teks Bukti 3:\n[3.1] passage: jagat media sosial kembali dihebohkan dengan beredarnya sebuah video yang memperlihatkan seseorang mirip menteri koordinator bidang kemaritiman luhut binsar pandjaitan yang disebut-sebut diusir mahasiswa saat berada di medan, sumatera utara. video tersebut mulai ramai beredar di media sosial, baik twitter maupun facebook, sejak jumat, 12 april 2019 malam. salah satunya diunggah oleh akun twitter @gemacan70. dalam video berdurasi 29 detik itu, tampak seseorang berbaju putih lengan pendek mirip luhut binsar pandjaitan berjalan dikerumuni banyak orang. dia berjalan sembari melambaikan tangan serta mengacungkan jempolnya kepada orang-orang di sekelilingnya. latar suara di video tersebut terdengar teriakan massa yang meneriakkan nama prabowo saat luhut melintas. terdapat juga beberapa orang yang mengacungkan dua jari ke atas, mirip lambang yang biasa dipakai oleh kubu pasangan capres dan cawapres prabowo subianto dan sandiaga uno.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh Sekretariat Negara Republik Indonesia pada situs setneg.go.id. Artikel berjudul \"Beri Dukungan dan Hormati Hak Pribadi Pasien Korona\" yang dipublikasikan pada Selasa, 03 Maret 2020. Konten artikel memuat pernyataan Presiden Joko Widodo yang mengajak masyarakat untuk mendoakan dua warga negara Indonesia yang dinyatakan positif terjangkit virus korona dan mengingatkan seluruh pihak mengenai hak privasi pasien tersebut.\nPotongan Teks Bukti 4:\n[4.1] passage: pada 20 maret 2020, dedy helsyanto mengklaim bahwa foto yang diunggah oleh akun facebook lukman nur hakim adalah foto presiden jokowi saat memberikan keterangan pers pada selasa, 3 maret 2020. dalam keterangan pers tersebut, presiden jokowi meminta agar semua pihak menjaga identitas pribadi dari dua warga indonesia yang terjangkit virus corona atau covid-19. tidak ada pernyataan dari presiden jokowi seperti yang diklaim oleh akun facebook tersebut, sehingga dapat dikategorikan sebagai konten palsu. sumber media sosial facebook menunjukkan bahwa narasi yang diunggah oleh akun facebook lukman nur hakim menyatakan bahwa corona mudah diatasi jika saya jadi presiden china. dalam foto tersebut, presiden republik indonesia joko widodo atau jokowi mengenakan kemeja putih dengan posisi jari telunjuk tangan kanan yang mengacung.\n</evidence>"
+}

@@ -1,0 +1,112 @@
+{
+    "id": 160,
+    "date": "2018-08-03",
+    "true_label": "TRUE",
+    "binary_label": "Supported",
+    "pred_label": "Supported",
+    "text_claim": "Klaim Teks: knpi sumut membantah menerima mobil bekas dari dprd sumut.",
+    "claim_image_caption": "",
+    "explanation": "Bukti 1 secara langsung mengonfirmasi bahwa Ketua KNPI Sumut, Sugianto Santoso, telah memberikan klarifikasi dan membantah menerima mobil bekas dari DPRD Sumut atau pemerintah provinsi, yang sesuai dengan klaim yang diajukan.",
+    "retrieved_original_ids": [
+        160,
+        829,
+        182,
+        71
+    ],
+    "evidences": [
+        {
+            "evidence_index": 1,
+            "original_id": 160,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/160_picture2.jpg",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"SUMUTkota.com\" yang diterbitkan pada Jumat, 3 Agustus 2018. Artikel tersebut berjudul \"KETUA KNPI SUMUT BANTAH TERIMA MOBIL BEKAS DPRD SUMUT, SUGIAT: SAYA TIDAK TERIMA ATAU MINTA\" dan memuat foto mobil-mobil yang dicap \"EKSKLUSIF\".",
+            "chunks": [
+                {
+                    "chunk_id": "1.1",
+                    "text_content": "passage: 3 agustus 2018, muhammad khairil, lainlain. komite nasional pemuda indonesia (knpi) sumatera utara (sumut) memberikan klarifikasi atas isu mengenai penerimaan kendaraan bekas dari dewan perwakilan rakyat daerah (dprd) sumut dari pemerintah provinsi sumut. dilansir dari tribunnews.com dan sumutkota.com, ketua knpi provinsi sumut, sugianto santoso, mengatakan bahwa pihaknya tidak menerima kendaraan dari pemerintah provinsi sumut. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. klarifikasi ini muncul terkait isu bahwa knpi sumatera utara mendapatkan sekitar dua hingga tiga unit mobil dinas bekas dari dprd sumut. menanggapi hal tersebut, pengurus knpi sumut memberikan klarifikasi. sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya."
+                },
+                {
+                    "chunk_id": "1.2",
+                    "text_content": "sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. sugianto juga menyatakan bahwa selama menjabat sebagai ketua knpi sumut, tidak ada pemberian apapun dari pemerintah, terutama terkait isu 95 mobil dinas bekas dprd provinsi sumut. \"saya menjabat sudah tiga tahun, tidak ada mobil apa pun yang saya terima dan diberikan pemerintah kepada knpi sumut,\" pungkasnya."
+                }
+            ]
+        },
+        {
+            "evidence_index": 2,
+            "original_id": 182,
+            "evidence_id": 3,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/182_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"Dumaivision\" pada 19 Juli 2018. Video tersebut berjudul \"RATUSAN PEKERJA PERTAMINA RU II DUMAI DEMO TOLAK AKUISISI PERTAGAS\" dan telah ditonton sebanyak 1.7K kali. Dalam video, terlihat sekelompok orang yang sedang melakukan demonstrasi di luar gedung dengan spanduk bertuliskan \"TOLAK AKUISISI PGN\" dan \"PERTAMINA GATE 2\".",
+            "chunks": [
+                {
+                    "chunk_id": "2.5",
+                    "text_content": "menteri bumn rini soemarno kembali menjadi sorotan setelah rekaman percakapan yang diduga melibatkan dirinya beredar di media sosial. kini, surat yang ditandatangani akhir juni lalu yang merestui pt pertamina persero menjual asetnya ke pihak swasta beredar di media sosial. hal ini telah sampai ke kalangan politisi senayan, khususnya komisi vi dpr ri, yang mempertanyakan maksud dari surat tersebut. wakil ketua komisi vi dpr ri, azam azman natawijaya, menilai surat tersebut melanggar undang-undang karena melepaskan aset tanpa melibatkan dpr ri. azam menyebut bahwa segala bentuk aksi korporasi perusahaan bumn yang terkait aset maupun saham harus melalui pembahasan dan persetujuan di dpr. kemunculan surat tersebut menimbulkan berbagai asumsi, salah satunya anggapan bahwa kementerian bumn telah memberi restu kepada pertamina untuk menjual asetnya kepada swasta."
+                }
+            ]
+        },
+        {
+            "evidence_index": 3,
+            "original_id": 71,
+            "evidence_id": 2,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/71_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar (screenshot) yang menampilkan antarmuka situs berita online dari tiga platform berbeda: detikNews, Kompas.com, dan Republika.co.id. Konten yang ditampilkan mencakup artikel berita dengan tanggal publikasi 7 September 2018, yang memuat judul-judul seperti \"OPM : Banser Bukan Lawan Kami, Mereka Lebih Cocok Jaga Gereja Dan Dangdut\" dan \"Tak Tahan Sering Di Ejek Jaga Gereja Dan Bubarkan Pengajian Oleh Tetangganya, Seorang Anggota Banser Stress Dan Meninggal\". Selain itu, terdapat juga artikel dari Republika.co.id yang memuat nama \"Gus Sholah\" dan \"Prabowo - Sandi pada Pilpres 2019\".",
+            "chunks": [
+                {
+                    "chunk_id": "3.1",
+                    "text_content": "passage: ditolak, dprd provinsi dki jakarta ngotot usulkan uang transport pendamping rw. tim redaksi jakarta kompas.com melaporkan bahwa pemerintah provinsi dki jakarta kembali meminta badan anggaran (banggar) dprd dki jakarta untuk menyetujui usulan perekrutan pendamping rembuk rw dan musyawarah rencana pembangunan (musrenbang) beserta uang transportnya. usulan anggaran tersebut sebelumnya sudah ditolak oleh banggar dprd dki dalam rapat pembahasan kebijakan umum perubahan anggaran (kupa) dan prioritas plafon anggaran sementara (ppas) 2018 pada kamis, 6 september 2018 malam. \"mohon berkenan kiranya pimpinan menyetujui anggaran pendampingan tingkat rw. tahun ini akan diadakan tujuh hari pelatihan dan hasilnya akan dipakai pada 2019 untuk musrenbang,\" kata sekretaris daerah dki jakarta, saefullah, dalam rapat pembahasan kupa ppas di gedung dprd dki jakarta, jumat. saefullah menyampaikan bahwa pelatihan akan diberikan kepada satu orang di tiap rw."
+                }
+            ]
+        },
+        {
+            "evidence_index": 4,
+            "original_id": 829,
+            "evidence_id": 1,
+            "resolved_image_path": "/home/fdharma/TA/data/images/picture-2/829_picture2.png",
+            "image_caption": "Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs iNews.id pada Jumat, 01 Februari 2019 pukul 10:01 WIB. Artikel tersebut berjudul \"Video Penggeledahan di Rumah Dodi Shah Viral, Perekam Akan Diperiksa\" dan memuat foto seorang pejabat polisi yang diidentifikasi sebagai Kabid Humas Polda Sumut, Kombes Pol Tatan Dirsan Atmaja. Teks dalam gambar menyebutkan bahwa video penggeledahan di rumah Direktur PT Anugerah Langkat Makmur (ALAM), Dodi Shah, di Komplek Cemara Asri, Kabupaten Deli Serdang, Sumatera Utara, telah menjadi viral di media sosial.",
+            "chunks": [
+                {
+                    "chunk_id": "4.1",
+                    "text_content": "passage: ubah hutan lindung menjadi kebun sawit. adik wakil gubernur sumatera utara, dody shah, diamankan oleh tim redaksi medan kompas dari direktorat reserse kriminal khusus polda sumut. penggeledahan dilakukan di rumah dody di komplek cemara asri, jalan boulevard raya, medan estate, kecamatan percut seituan, kabupaten deli serdang, sumatera utara, pada rabu, 30 januari 2019. dody merupakan adik kandung wakil gubernur sumatera utara, musa rajekshah. usai menggeledah perumahan mewah tersebut, polisi melakukan hal yang sama di kantor pt anugerah langkat makmur alam yang berada di jalan seideli, kelurahan silalas, kecamatan medan barat, kota medan. kedatangan personel kepolisian bersenjata laras panjang membuat aktivitas perkantoran mendadak berhenti. direktur reskrimsus polda sumut, kombes pol rony samtana, yang dikonfirmasi, membenarkan penggeledahan tersebut, namun belum bersedia memberikan banyak informasi."
+                }
+            ]
+        }
+    ],
+    "gold_evidence": {
+        "ids": [
+            "6ac16942-db41-49e4-b315-4af88d655bb1",
+            "560ab49c-a7ab-4759-bbd4-4d48817dc0f5"
+        ],
+        "embeddings": null,
+        "documents": [
+            "passage: 3 agustus 2018, muhammad khairil, lainlain. komite nasional pemuda indonesia (knpi) sumatera utara (sumut) memberikan klarifikasi atas isu mengenai penerimaan kendaraan bekas dari dewan perwakilan rakyat daerah (dprd) sumut dari pemerintah provinsi sumut. dilansir dari tribunnews.com dan sumutkota.com, ketua knpi provinsi sumut, sugianto santoso, mengatakan bahwa pihaknya tidak menerima kendaraan dari pemerintah provinsi sumut. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. klarifikasi ini muncul terkait isu bahwa knpi sumatera utara mendapatkan sekitar dua hingga tiga unit mobil dinas bekas dari dprd sumut. menanggapi hal tersebut, pengurus knpi sumut memberikan klarifikasi. sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya.",
+            "sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. sugianto juga menyatakan bahwa selama menjabat sebagai ketua knpi sumut, tidak ada pemberian apapun dari pemerintah, terutama terkait isu 95 mobil dinas bekas dprd provinsi sumut. \"saya menjabat sudah tiga tahun, tidak ada mobil apa pun yang saya terima dan diberikan pemerintah kepada knpi sumut,\" pungkasnya."
+        ],
+        "uris": null,
+        "included": [
+            "metadatas",
+            "documents"
+        ],
+        "data": null,
+        "metadatas": [
+            {
+                "evidence_id": 1,
+                "picture2_path": [
+                    "160_picture2.jpg"
+                ],
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"SUMUTkota.com\" yang diterbitkan pada Jumat, 3 Agustus 2018. Artikel tersebut berjudul \"KETUA KNPI SUMUT BANTAH TERIMA MOBIL BEKAS DPRD SUMUT, SUGIAT: SAYA TIDAK TERIMA ATAU MINTA\" dan memuat foto mobil-mobil yang dicap \"EKSKLUSIF\".",
+                "chunk_id": 1,
+                "original_id": 160
+            },
+            {
+                "original_id": 160,
+                "picture2_caption": "Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"SUMUTkota.com\" yang diterbitkan pada Jumat, 3 Agustus 2018. Artikel tersebut berjudul \"KETUA KNPI SUMUT BANTAH TERIMA MOBIL BEKAS DPRD SUMUT, SUGIAT: SAYA TIDAK TERIMA ATAU MINTA\" dan memuat foto mobil-mobil yang dicap \"EKSKLUSIF\".",
+                "chunk_id": 2,
+                "evidence_id": 1,
+                "picture2_path": [
+                    "160_picture2.jpg"
+                ]
+            }
+        ]
+    },
+    "prompt_used": "You are a professional fact-checker tasked with verifying a claim against provided evidence.\n\n--- INSTRUCTIONS ---\nThink step by step using strict logical evaluation:\n1. RELEVANCE ASSESSMENT:\nBefore evaluating truth, you must check if the provided evidence actually discusses the specific event, people, or image mentioned in the claim. \n- If the evidence is completely unrelated, off-topic, or simply fails to mention the core entities of the claim, you MUST immediately output 'Not Enough Information'.\n- Do NOT assume a claim is false just because the provided evidence fails to mention it. Absence of evidence is not evidence of falsehood.\n\n2. IDENTIFY THE CORE FACTUAL ASSERTION:\nThe <claim> is your primary subject. Use the <visual_context> ONLY to better understand the context.2. ISOLATE THE OBJECTIVE PREMISE:\nSeparate the testable, factual actions in the claim from any evaluative labels, ideological framing, or emotional rhetoric. Only evaluate the testable premise. Do not hallucinate claims that are not there.\n\n3. NEGATIVE CLAIMS:\nIf the claim is negative ('X is not Y'), verify whether the negation holds. Evidence that another entity holds the attribute can support the negative claim.\n\n4. CLARIFICATION:\nIf the claim is framed as a 'Clarification' (Klarifikasi), 'Denial' (Bantahan), or 'Statement' regarding a specific topic/event:\n- Your task is ONLY to verify the existence of that clarification.\n   - If the evidence confirms that the clarification/denial/statement was made → Supported\n- DO NOT evaluate whether the underlying event actually happened.5. PROPORTIONALITY & ATTRIBUTION:\nVerify that the magnitude (scale), scope (coverage), and actor (who performed the action) match the claim.\n- If the evidence contradicts the claimed scope, magnitude, or actor → Refuted\n- If the evidence is real but MISAPPLIED (e.g., an isolated incident used to assert or imply a systemic, widespread, or regime-level claim) → Refuted\n- If the evidence is aligned but too limited in scale or scope to justify the claim, without clear misleading inference → Not Enough Information\n\n6. IGNORE PERIPHERALS:\nIgnore virality, engagement metrics, or unverifiable source identity. Focus only on factual alignment.\n\n7. Conclude with a verdict:\n   - 'Supported': Evidence clearly and directly confirms the core claim.\n   - 'Refuted': Evidence contradicts the claim, even partially.\n   - 'Not Enough Information': Evidence is completely absent or unrelated.\n\nOutput a JSON object with exactly two keys:\n- 'label': one of 'Supported', 'Refuted', or 'Not Enough Information'\n- 'explanation': one concise sentence in Indonesian explaining the reasoning, explicitly stating whether the issue is contradiction, context mismatch, or misleading generalization.\nKlaim dibuat sebelum tanggal: 2018-08-03\n\n\n<claim>\nKlaim Teks: knpi sumut membantah menerima mobil bekas dari dprd sumut.\n</claim>\n\n<visual_context>\n\n</visual_context>\n\n<evidence>\n=== BUKTI 1 ===\nDeskripsi Visual Gambar Bukti 1: Gambar ini adalah tangkapan layar dari artikel berita online pada situs web \"SUMUTkota.com\" yang diterbitkan pada Jumat, 3 Agustus 2018. Artikel tersebut berjudul \"KETUA KNPI SUMUT BANTAH TERIMA MOBIL BEKAS DPRD SUMUT, SUGIAT: SAYA TIDAK TERIMA ATAU MINTA\" dan memuat foto mobil-mobil yang dicap \"EKSKLUSIF\".\nPotongan Teks Bukti 1:\n[1.1] passage: 3 agustus 2018, muhammad khairil, lainlain. komite nasional pemuda indonesia (knpi) sumatera utara (sumut) memberikan klarifikasi atas isu mengenai penerimaan kendaraan bekas dari dewan perwakilan rakyat daerah (dprd) sumut dari pemerintah provinsi sumut. dilansir dari tribunnews.com dan sumutkota.com, ketua knpi provinsi sumut, sugianto santoso, mengatakan bahwa pihaknya tidak menerima kendaraan dari pemerintah provinsi sumut. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. klarifikasi ini muncul terkait isu bahwa knpi sumatera utara mendapatkan sekitar dua hingga tiga unit mobil dinas bekas dari dprd sumut. menanggapi hal tersebut, pengurus knpi sumut memberikan klarifikasi. sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya.\n[1.2] sugianto menegaskan bahwa pihaknya tidak mengajukan permohonan mobil kepada pemerintah. \"saya tidak menerima mobil apapun dari pemerintah dan tidak mengajukan apapun,\" tegasnya. sugianto juga menyatakan bahwa selama menjabat sebagai ketua knpi sumut, tidak ada pemberian apapun dari pemerintah, terutama terkait isu 95 mobil dinas bekas dprd provinsi sumut. \"saya menjabat sudah tiga tahun, tidak ada mobil apa pun yang saya terima dan diberikan pemerintah kepada knpi sumut,\" pungkasnya.\n\n=== BUKTI 2 ===\nDeskripsi Visual Gambar Bukti 2: Gambar ini adalah tangkapan layar dari sebuah video YouTube yang diunggah oleh saluran \"Dumaivision\" pada 19 Juli 2018. Video tersebut berjudul \"RATUSAN PEKERJA PERTAMINA RU II DUMAI DEMO TOLAK AKUISISI PERTAGAS\" dan telah ditonton sebanyak 1.7K kali. Dalam video, terlihat sekelompok orang yang sedang melakukan demonstrasi di luar gedung dengan spanduk bertuliskan \"TOLAK AKUISISI PGN\" dan \"PERTAMINA GATE 2\".\nPotongan Teks Bukti 2:\n[2.5] menteri bumn rini soemarno kembali menjadi sorotan setelah rekaman percakapan yang diduga melibatkan dirinya beredar di media sosial. kini, surat yang ditandatangani akhir juni lalu yang merestui pt pertamina persero menjual asetnya ke pihak swasta beredar di media sosial. hal ini telah sampai ke kalangan politisi senayan, khususnya komisi vi dpr ri, yang mempertanyakan maksud dari surat tersebut. wakil ketua komisi vi dpr ri, azam azman natawijaya, menilai surat tersebut melanggar undang-undang karena melepaskan aset tanpa melibatkan dpr ri. azam menyebut bahwa segala bentuk aksi korporasi perusahaan bumn yang terkait aset maupun saham harus melalui pembahasan dan persetujuan di dpr. kemunculan surat tersebut menimbulkan berbagai asumsi, salah satunya anggapan bahwa kementerian bumn telah memberi restu kepada pertamina untuk menjual asetnya kepada swasta.\n\n=== BUKTI 3 ===\nDeskripsi Visual Gambar Bukti 3: Gambar ini adalah tangkapan layar (screenshot) yang menampilkan antarmuka situs berita online dari tiga platform berbeda: detikNews, Kompas.com, dan Republika.co.id. Konten yang ditampilkan mencakup artikel berita dengan tanggal publikasi 7 September 2018, yang memuat judul-judul seperti \"OPM : Banser Bukan Lawan Kami, Mereka Lebih Cocok Jaga Gereja Dan Dangdut\" dan \"Tak Tahan Sering Di Ejek Jaga Gereja Dan Bubarkan Pengajian Oleh Tetangganya, Seorang Anggota Banser Stress Dan Meninggal\". Selain itu, terdapat juga artikel dari Republika.co.id yang memuat nama \"Gus Sholah\" dan \"Prabowo - Sandi pada Pilpres 2019\".\nPotongan Teks Bukti 3:\n[3.1] passage: ditolak, dprd provinsi dki jakarta ngotot usulkan uang transport pendamping rw. tim redaksi jakarta kompas.com melaporkan bahwa pemerintah provinsi dki jakarta kembali meminta badan anggaran (banggar) dprd dki jakarta untuk menyetujui usulan perekrutan pendamping rembuk rw dan musyawarah rencana pembangunan (musrenbang) beserta uang transportnya. usulan anggaran tersebut sebelumnya sudah ditolak oleh banggar dprd dki dalam rapat pembahasan kebijakan umum perubahan anggaran (kupa) dan prioritas plafon anggaran sementara (ppas) 2018 pada kamis, 6 september 2018 malam. \"mohon berkenan kiranya pimpinan menyetujui anggaran pendampingan tingkat rw. tahun ini akan diadakan tujuh hari pelatihan dan hasilnya akan dipakai pada 2019 untuk musrenbang,\" kata sekretaris daerah dki jakarta, saefullah, dalam rapat pembahasan kupa ppas di gedung dprd dki jakarta, jumat. saefullah menyampaikan bahwa pelatihan akan diberikan kepada satu orang di tiap rw.\n\n=== BUKTI 4 ===\nDeskripsi Visual Gambar Bukti 4: Gambar ini adalah tangkapan layar dari artikel berita online yang diterbitkan oleh situs iNews.id pada Jumat, 01 Februari 2019 pukul 10:01 WIB. Artikel tersebut berjudul \"Video Penggeledahan di Rumah Dodi Shah Viral, Perekam Akan Diperiksa\" dan memuat foto seorang pejabat polisi yang diidentifikasi sebagai Kabid Humas Polda Sumut, Kombes Pol Tatan Dirsan Atmaja. Teks dalam gambar menyebutkan bahwa video penggeledahan di rumah Direktur PT Anugerah Langkat Makmur (ALAM), Dodi Shah, di Komplek Cemara Asri, Kabupaten Deli Serdang, Sumatera Utara, telah menjadi viral di media sosial.\nPotongan Teks Bukti 4:\n[4.1] passage: ubah hutan lindung menjadi kebun sawit. adik wakil gubernur sumatera utara, dody shah, diamankan oleh tim redaksi medan kompas dari direktorat reserse kriminal khusus polda sumut. penggeledahan dilakukan di rumah dody di komplek cemara asri, jalan boulevard raya, medan estate, kecamatan percut seituan, kabupaten deli serdang, sumatera utara, pada rabu, 30 januari 2019. dody merupakan adik kandung wakil gubernur sumatera utara, musa rajekshah. usai menggeledah perumahan mewah tersebut, polisi melakukan hal yang sama di kantor pt anugerah langkat makmur alam yang berada di jalan seideli, kelurahan silalas, kecamatan medan barat, kota medan. kedatangan personel kepolisian bersenjata laras panjang membuat aktivitas perkantoran mendadak berhenti. direktur reskrimsus polda sumut, kombes pol rony samtana, yang dikonfirmasi, membenarkan penggeledahan tersebut, namun belum bersedia memberikan banyak informasi.\n</evidence>\n\n"
+}
