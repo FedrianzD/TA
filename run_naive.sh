@@ -2,7 +2,7 @@
 set -e 
 
 MODEL_NAME="Qwen 3.5 35B Ollama"
-RUN_NAME="run-1"
+RUN_NAME="final_run_3"
 
 for DATA_PATH in "data/dev_set.csv" "data/test_set.csv"
 do

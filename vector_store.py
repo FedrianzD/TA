@@ -12,6 +12,22 @@ embeddings = HuggingFaceEmbeddings(
     cache_folder="hf_cache",
 )
 vector_store = Chroma(
-    persist_directory="./vector_store_chroma_1000",
+    persist_directory="./vector_store_chroma_1000_final",
     embedding_function=embeddings,
 )
+
+if __name__ == "__main__":
+    results = vector_store.get(limit=1)
+    
+    # 2. Check if the store actually contains any documents
+    if results['ids']:
+        first_id = results['ids'][0]
+        first_content = results['documents'][0] if results['documents'] else "No content"
+        first_metadata = results['metadatas'][0] if results['metadatas'] else {}
+        
+        print("--- First Document Found ---")
+        print(f"ID: {first_id}")
+        print(f"Metadata: {first_metadata}")
+        print(f"Content:\n{first_content}")
+    else:
+        print("The vector store is empty.")
