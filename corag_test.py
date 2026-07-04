@@ -436,7 +436,7 @@ def load_combined_dataframe():
 async def main():
     parser = argparse.ArgumentParser(description="Run CoRAG pipeline.")
     parser.add_argument(
-        "--run_name", type=str, default="interactive-run", help="Name of the trial run"
+        "--run_name", type=str, default="test", help="Name of the trial run"
     )
     parser.add_argument(
         "--model_name",
