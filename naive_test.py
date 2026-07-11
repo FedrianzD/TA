@@ -263,7 +263,7 @@ async def main():
     parser.add_argument(
         "--is_content",
         type=str,
-        default="False",    
+        default="True",    
         help="Whether to use content in the claim",
     )
     args = parser.parse_args()
@@ -363,10 +363,11 @@ async def main():
                 #     for chunk in ev.get("chunks", []):
                 #         print(f"  [{chunk.get('chunk_id')}] {chunk.get('text_content')}")
                 # print("-" * 40)
+                print("\n--- Result ---")
                 print(f"Predicted Label: {artifact['pred_label']}")
                 print(f"Explanation: {artifact['explanation']}")
                 print(f"True Label: {artifact['binary_label']}")
-                print("=" * 40 + "\n")
+                print("\n--------------")
 
                 # Save a copy to the new execution folder artifact directory
                 new_json_dest_path = os.path.join(ARTIFACTS_DIR, f"{target_id}.json")
@@ -424,10 +425,10 @@ async def main():
                     mock_row, scenario_num, TOP_K, ARTIFACTS_DIR, is_content
                 )
 
-                print("-" * 40)
+                print("\n--- Result ---")
                 print(f"Veracity Label: {result_row.get('pred_label')}")
                 print(f"Explanation:\n{result_row.get('explanation')}")
-                print("-" * 40)
+                print("\n--------------")
 
             except Exception as e:
                 print(
