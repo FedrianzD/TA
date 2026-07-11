@@ -193,7 +193,7 @@ async def corag(
     counter = 0
     followUpNeeded = True
     followUpNeededList = []
-
+    print("\n--- Question Answer Generation ---")
     qa_history_string = ""
     llm_logs = [
         {
@@ -478,7 +478,7 @@ async def main():
     # Terminal-based Mode Selection
     # ----------------------------------------------------
     print("Select Execution Mode:")
-    print(" [1] Look up a claim by ID from combined_df (dev + test sets)")
+    print(" [1] Look up a claim by ID")
     print(" [2] Enter claim details manually")
     print("-" * 60)
 
@@ -499,6 +499,7 @@ async def main():
         except Exception as e:
             print(f"Failed to load datasets: {e}")
             return
+        
 
         while True:
             target_id = input(
@@ -539,7 +540,6 @@ async def main():
                     "text_claim":          cached_data["text_claim"],
                     "claim_image_caption": cached_data["claim_image_caption"],
 
-                    "total_step_count":    cached_data["total_step_count"],
                     "LLM_stop_step":       cached_data["LLM_stop_step"],
 
                     "full_generated_steps": [
@@ -547,7 +547,7 @@ async def main():
                             "question": s["question"], 
                             "answer": s["answer"], 
                             "original_ids": s.get("original_ids", [])
-                        } for s in cached_data.get("full_generated_steps", [])
+                        } for s in cached_data.get("full_generated_steps", [])[:stop_step]
                     ],
                     "followUpNeededList":  cached_data["followUpNeededList"],
                     
@@ -561,22 +561,24 @@ async def main():
                     "gold_evidence":       cached_data.get("gold_evidence", []),
                     "llm_logs":            cached_data.get("llm_logs", []),
                 }
-
+                print("\n--------------------------------\n")
                 print(f"Claim ID: {artifact['id']}")
-                print(f"text_claim: {artifact['text_claim']}")
-                print(f"claim_image_caption: {artifact['claim_image_caption']}")
+                print(f"{artifact['text_claim']}")
+                print(f"{artifact['claim_image_caption']}\n")
 
+
+                print("\n--- Question Answer Generation ---")
                 qa_history_string = ""
                 for i, step in enumerate(artifact["full_generated_steps"]):
                     qa_history_string += f"Question {i + 1}: {step['question']}\nAnswer {i + 1}: {step['answer']}\n\n"
                 
                 print(qa_history_string)
 
-                print("-" * 40)
+                print("\n--- Result ---")
                 print(f"Veracity Label: {artifact['pred_label']}")
                 print(f"Explanation: {artifact['explanation']}")
                 print(f"True Label: {artifact['binary_label']}")
-                print("-" * 40)
+                print("\n--------------")
 
                 new_json_dest_path = os.path.join(ARTIFACTS_DIR, f"{target_id}.json")
                 with open(new_json_dest_path, "w", encoding="utf-8") as out_file:
@@ -637,10 +639,10 @@ async def main():
                     is_content=is_content,
                 )
 
-                print("-" * 40)
-                print(f"Veracity Label:: {result_row['pred_label']}")
+                print("\n--- Result ---")
+                print(f"Veracity Label: {result_row['pred_label']}")
                 print(f"Explanation:\n{result_row['explanation']}")
-                print("-" * 40)
+                print("\n--------------")
 
             except Exception as e:
                 print(
