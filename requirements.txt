@@ -1,0 +1,41 @@
+# Python dependencies for the TA multimodal fact-checking pipeline.
+#
+# Versions are left unpinned because the reference environment (conda env `TA`
+# on the HPC) was not available when this file was generated. For a reproducible
+# thesis artifact, regenerate pinned versions from the actual environment:
+#
+#     pip freeze > requirements.lock.txt
+#
+# Tested with Python 3.12.
+
+# --- LLM / RAG stack ---
+langchain-core
+langchain-ollama          # Ollama backend used by src/llm_factory.py
+langchain-chroma          # Chroma vector store wrapper
+langchain-huggingface     # HuggingFace embeddings wrapper
+chromadb                  # vector store backend
+sentence-transformers     # multilingual-e5-large-instruct embeddings
+transformers
+torch                     # embedding model inference (CUDA if available)
+openai                    # vLLM/OpenAI-compatible backend (deprecated/robust_llm_handler.py)
+
+# --- Data / schemas ---
+pydantic                  # structured-output schemas
+pandas
+numpy
+
+# --- Analysis / statistics / plots ---
+scikit-learn              # f1_score, metrics
+statsmodels               # McNemar's test
+matplotlib
+seaborn
+
+# --- Utilities ---
+tqdm
+Pillow                    # image preprocessing (src/llm_factory.py)
+python-dotenv             # .env loading
+requests                  # Ollama token-count endpoint (analysis/token_count.py)
+
+# --- Notebooks (optional; needed only for the .ipynb files under notebooks/) ---
+# ipykernel
+# jupyter

@@ -7,8 +7,8 @@ RNG_SEED = 42
 N_BOOT = 1000
 LABELS = ["Supported", "Refuted"]
 
-df_corag = pd.read_csv("corag_dynamic_test_predictions.csv")
-df_naive = pd.read_csv("naive_scenario1_test_predictions.csv")
+df_corag = pd.read_csv("results/corag_dynamic_test_predictions.csv")
+df_naive = pd.read_csv("results/naive_scenario1_test_predictions.csv")
 
 merged_df = pd.merge(
     df_corag[["id", "binary_label", "corag_pred_dynamic"]],

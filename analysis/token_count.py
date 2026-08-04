@@ -1,4 +1,9 @@
+import os
+import sys
 import requests
+
+# This script lives in analysis/ but imports pipeline modules from ../src
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from util import resolve_image_path
 from vector_store import vector_store

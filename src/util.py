@@ -268,7 +268,10 @@ async def generate_image_captions_for_claim_async(image_path, optional_context=N
 
 def resolve_image_path(path_val, pic_dir):
     """Parse a stringified list picture path and resolve to the actual file."""
-    BASE_IMAGE_DIR = "/home/fdharma/TA/data/images"
+    # Defaults to the absolute path on the HPC server (so the existing caption
+    # caches, which are keyed by this absolute path, keep hitting). Override with
+    # the TA_IMAGE_DIR env var when running elsewhere.
+    BASE_IMAGE_DIR = os.environ.get("TA_IMAGE_DIR", "/home/fdharma/TA/data/images")
     
     parsed = safe_parse(path_val)
     filenames = parsed if isinstance(parsed, list) else ([str(path_val)] if path_val else [])
@@ -278,7 +281,8 @@ def resolve_image_path(path_val, pic_dir):
         if not fname:
             continue
             
-        # Susun path lengkap: /home/fdharma/TA/data/images/picture-1/filename.jpg
+        # Susun path lengkap: {BASE_IMAGE_DIR}/picture-1/filename.jpg
+        # (default: /home/fdharma/TA/data/images/picture-1/filename.jpg)
         full = os.path.join(BASE_IMAGE_DIR, pic_dir, fname)
         
         if os.path.exists(full):

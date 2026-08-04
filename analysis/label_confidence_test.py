@@ -1,6 +1,12 @@
 import asyncio
 import json
 import math
+import os
+import sys
+
+# This script lives in analysis/ but imports pipeline modules from ../src
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+
 from llm_factory import VeracityLLMHandler
 
 
