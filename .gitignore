@@ -15,3 +15,18 @@ vector_store_chroma_1000
 vector_store_chroma_1000_final
 vector_store_chroma_500
 __pycache__
+
+# --- Generated experiment outputs (regenerable; not source) ---
+# Per-run result artifacts and prediction dumps
+data/corag/
+data/corag_ablation/
+data/naive/
+data/json/
+# LLM / caption caches
+data/*cache*.json
+# Generated figures and HTML result dumps
+*.png
+*.html
+# Root-level prediction CSVs
+/corag_dynamic_test_predictions.csv
+/naive_scenario1_test_predictions.csv
