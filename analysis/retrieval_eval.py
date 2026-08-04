@@ -234,7 +234,7 @@ for idx, row in df.iterrows():
     )
 
 plt.tight_layout()
-plt.savefig("mrr_comparison.png", dpi=300)
+plt.savefig("results/mrr_comparison.png", dpi=300)
 plt.close()
 
 # ---------------------------------------------------------------------------
@@ -267,5 +267,5 @@ for idx, row in df.iterrows():
     )
 
 plt.tight_layout()
-plt.savefig("f1_comparison.png", dpi=300)
+plt.savefig("results/f1_comparison.png", dpi=300)
 plt.close()
