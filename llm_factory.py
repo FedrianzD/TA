@@ -220,7 +220,7 @@ class OllamaFollowUpHandler(BaseStructuredHandler):
 
 class OllamaRobustLLMHandler(BaseTextHandler):
     def __init__(self, model_name=TEXT_MODEL_OLLAMA, temperature=0.0, port=OLLAMA_PORT):
-        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=2048)
+        self.llm = _make_ollama_client(model_name, temperature, port, num_predict=1536)
 
     def invoke(self, prompt: str, row_id: str = "Unknown") -> str:
         while True:
