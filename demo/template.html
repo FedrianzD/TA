@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adapted CoRAG — Reasoning Trace Explorer</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#fff; --ink:#14181f; --muted:#5b6472; --faint:#8a93a1;
+  --line:#e2e6ec; --line2:#eef1f5; --accent:#3b5bdb; --accent-soft:#e8ecfd;
+  --sup:#15803d; --sup-bg:#e7f6ec; --ref:#b91c1c; --ref-bg:#fdeaea;
+  --nei:#a16207; --nei-bg:#fdf4e3; --neu:#52606d; --neu-bg:#eef1f4;
+  --radius:12px; --shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0f1216; --panel:#161a20; --ink:#e6e9ee; --muted:#9aa4b2; --faint:#6b7480;
+    --line:#262c35; --line2:#1e242c; --accent:#7c93f5; --accent-soft:#1d2440;
+    --sup:#5fd28c; --sup-bg:#122b1c; --ref:#f87171; --ref-bg:#301617;
+    --nei:#e2b155; --nei-bg:#2e2413; --neu:#9aa4b2; --neu-bg:#20262e;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px 72px}
+
+/* ---------- header ---------- */
+header{border-bottom:1px solid var(--line);background:var(--panel);margin-bottom:22px}
+.hin{max-width:1100px;margin:0 auto;padding:24px 20px 18px}
+h1{margin:0 0 4px;font-size:21px;font-weight:650;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13.5px;margin:0 0 16px}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:7px 12px;min-width:82px}
+.stat .k{display:block;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.stat .v{display:block;font-size:16px;font-weight:640;margin-top:1px;font-variant-numeric:tabular-nums}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:20;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:13px;margin-bottom:20px;box-shadow:var(--shadow)}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.row+.row{margin-top:10px}
+.seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px}
+.seg button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:13px;
+  padding:5px 13px;border-radius:6px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--accent);color:#fff;font-weight:560}
+select{flex:1;min-width:220px;font:inherit;font-size:14px;padding:9px 11px;border-radius:8px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+select:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--muted);font:inherit;font-size:12.5px;
+  padding:4px 11px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:560}
+.nav{display:flex;gap:6px;margin-left:auto;align-items:center}
+.nav button{width:32px;height:32px;border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  border-radius:8px;cursor:pointer;font-size:15px;line-height:1}
+.nav button:disabled{opacity:.35;cursor:default}
+.pos{font-size:12.5px;color:var(--faint);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
+
+/* ---------- cards ---------- */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin-bottom:16px;box-shadow:var(--shadow)}
+.card>h2{margin:0 0 13px;font-size:11px;font-weight:660;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--faint)}
+.claim-t{font-size:18px;font-weight:640;line-height:1.4;margin:0 0 8px;letter-spacing:-.01em}
+.claim-c{color:var(--muted);font-size:14px;margin:0 0 13px;white-space:pre-wrap}
+.badges{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:580;
+  padding:3px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.b-Supported{background:var(--sup-bg);color:var(--sup)}
+.b-Refuted{background:var(--ref-bg);color:var(--ref)}
+.b-NEI{background:var(--nei-bg);color:var(--nei)}
+.b-Neutral{background:var(--neu-bg);color:var(--neu)}
+.b-meta{background:var(--bg);color:var(--muted);border-color:var(--line)}
+details{margin-top:13px;border-top:1px solid var(--line2);padding-top:11px}
+summary{cursor:pointer;font-size:12.5px;color:var(--accent);font-weight:560;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details[open] summary::before{content:"▾ "}
+details p{margin:9px 0 0;color:var(--muted);font-size:13.5px}
+
+/* ---------- verdict ---------- */
+.verdict{border-left:3px solid var(--line)}
+.verdict.ok{border-left-color:var(--sup)}
+.verdict.no{border-left-color:var(--ref)}
+.vtop{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
+.vmain{flex:1;min-width:220px}
+.vlabel{font-size:25px;font-weight:680;letter-spacing:-.02em;line-height:1.15}
+.vsub{font-size:12.5px;color:var(--faint);margin-top:3px}
+.mark{font-size:12.5px;font-weight:620;padding:5px 12px;border-radius:8px;white-space:nowrap}
+.mark.ok{background:var(--sup-bg);color:var(--sup)}
+.mark.no{background:var(--ref-bg);color:var(--ref)}
+.expl{margin:0;padding:12px 14px;background:var(--bg);border-radius:9px;
+  font-size:14px;color:var(--ink);border:1px solid var(--line2)}
+
+/* ---------- confidence bars ---------- */
+.conf{margin-top:13px}
+.bar{display:flex;height:9px;border-radius:999px;overflow:hidden;background:var(--line2)}
+.bar i{display:block;height:100%}
+.bar i.Supported{background:var(--sup)} .bar i.Refuted{background:var(--ref)}
+.bar i.NEI{background:var(--nei)} .bar i.Neutral{background:var(--neu)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:7px;font-size:11.5px;color:var(--muted);
+  font-variant-numeric:tabular-nums}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:7px;height:7px;border-radius:2px;flex:none}
+.dot.Supported{background:var(--sup)} .dot.Refuted{background:var(--ref)}
+.dot.NEI{background:var(--nei)} .dot.Neutral{background:var(--neu)}
+.na{font-size:12px;color:var(--faint);font-style:italic}
+
+/* ---------- timeline ---------- */
+.turn{position:relative;border:1px solid var(--line);border-radius:10px;padding:14px;
+  margin-bottom:11px;background:var(--panel)}
+.turn.after{opacity:.46}
+.turn.stop{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.thead{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.tnum{font-size:11px;font-weight:660;letter-spacing:.05em;color:var(--faint);
+  background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.stopflag{font-size:11.5px;font-weight:580;color:var(--accent);background:var(--accent-soft);
+  border-radius:999px;padding:2px 10px}
+.skipflag{font-size:11.5px;color:var(--faint)}
+.qa{margin-bottom:9px}
+.qa .lbl{font-size:10.5px;font-weight:660;letter-spacing:.06em;color:var(--faint);
+  text-transform:uppercase;margin-bottom:2px}
+.qa .q{font-size:14.5px;font-weight:570;margin:0}
+.qa .a{font-size:14px;color:var(--muted);margin:0;white-space:pre-wrap}
+.stance{border-top:1px solid var(--line2);margin-top:11px;padding-top:11px}
+.stance .se{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+
+/* ---------- depth explorer ---------- */
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:15px}
+.cell{border:1px solid var(--line);border-radius:9px;padding:9px 7px;text-align:center;
+  cursor:pointer;background:var(--bg);transition:transform .08s}
+.cell:hover{transform:translateY(-1px)}
+.cell .ck{font-size:10px;letter-spacing:.05em;color:var(--faint);text-transform:uppercase}
+.cell .cv{font-size:12.5px;font-weight:640;margin-top:3px;line-height:1.25}
+.cell.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.cell.isstop::after{content:"stop";display:block;font-size:9.5px;color:var(--accent);
+  font-weight:620;letter-spacing:.05em;margin-top:3px}
+.cell.v-Supported .cv{color:var(--sup)} .cell.v-Refuted .cv{color:var(--ref)}
+.cell.v-NEI .cv{color:var(--nei)}
+.slider{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+input[type=range]{flex:1;accent-color:var(--accent);cursor:pointer}
+.srange{font-size:12px;color:var(--faint);white-space:nowrap}
+.empty{color:var(--faint);font-size:13.5px;padding:22px;text-align:center}
+.note{font-size:12px;color:var(--faint);margin-top:10px}
+@media (max-width:640px){
+  .hin,.wrap{padding-left:14px;padding-right:14px}
+  .vlabel{font-size:21px}
+  .strip{grid-template-columns:repeat(5,1fr);gap:4px}
+  .cell{padding:7px 3px}.cell .cv{font-size:10.5px}
+  .nav{margin-left:0;width:100%;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hin">
+    <h1>Adapted CoRAG — Reasoning Trace Explorer</h1>
+    <p class="sub">Cached results from the multimodal fact-checking pipeline. Pick a claim to see how the
+      model interrogated it turn by turn, and how its verdict evolved with each answer.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="row">
+      <div class="seg" id="split" role="group" aria-label="Dataset split"></div>
+      <div class="nav">
+        <button id="prev" title="Previous (←)" aria-label="Previous claim">←</button>
+        <button id="next" title="Next (→)" aria-label="Next claim">→</button>
+        <span class="pos" id="pos"></span>
+      </div>
+    </div>
+    <div class="row"><select id="pick" aria-label="Select a claim"></select></div>
+    <div class="row"><div class="chips" id="filters" role="group" aria-label="Filter claims"></div></div>
+  </div>
+  <div id="view"></div>
+</div>
+
+<script>
+const DATA = /*__DATA__*/;
+
+const NEI = "Not Enough Information";
+const cls = l => l === NEI ? "NEI" : (l || "Neutral");
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = n => (n * 100).toFixed(1) + "%";
+
+let split = "test", filter = "all", idx = 0;
+
+const rows = () => DATA[split].rows;
+const view = () => rows().filter(r =>
+  filter === "all" ? true :
+  filter === "correct" ? r.is_correct :
+  filter === "incorrect" ? !r.is_correct :
+  r.binary_label === filter);
+
+/* ---------- confidence bar ---------- */
+function bar(dist){
+  if (!dist || !Object.keys(dist).length) return '<p class="na">confidence not available</p>';
+  const order = ["Supported","Refuted",NEI,"Neutral"].filter(k => k in dist);
+  const seg = order.map(k => `<i class="${cls(k)}" style="width:${(dist[k]*100).toFixed(2)}%"></i>`).join("");
+  const leg = order.map(k => `<span><i class="dot ${cls(k)}"></i>${esc(k)} ${pct(dist[k])}</span>`).join("");
+  return `<div class="conf"><div class="bar">${seg}</div><div class="legend">${leg}</div></div>`;
+}
+
+/* ---------- header stats ---------- */
+function stats(){
+  const m = DATA[split];
+  document.getElementById("stats").innerHTML = [
+    ["Claims", m.count], ["Dynamic-stop accuracy", m.accuracy_pct.toFixed(1) + "%"],
+    ["Split", split === "test" ? "test_set (held-out)" : "dev_set (tuning)"],
+    ["Model", "Qwen 3.5 35B"], ["Top-k", "5"], ["Max steps", "5"],
+  ].map(([k,v]) => `<div class="stat"><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join("");
+}
+
+/* ---------- controls ---------- */
+function chrome(){
+  document.getElementById("split").innerHTML = ["test","dev"].map(s =>
+    `<button data-s="${s}" aria-pressed="${s===split}">${s==="test"?"Test":"Dev"} (${DATA[s].count})</button>`).join("");
+  document.getElementById("filters").innerHTML =
+    [["all","All"],["correct","Correct"],["incorrect","Incorrect"],["Supported","Supported"],["Refuted","Refuted"]]
+    .map(([k,l]) => {
+      const n = k==="all" ? rows().length
+        : k==="correct" ? rows().filter(r=>r.is_correct).length
+        : k==="incorrect" ? rows().filter(r=>!r.is_correct).length
+        : rows().filter(r=>r.binary_label===k).length;
+      return `<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l} <b>${n}</b></button>`;
+    }).join("");
+}
+
+function options(){
+  const v = view();
+  document.getElementById("pick").innerHTML = v.map((r,i) =>
+    `<option value="${i}"${i===idx?" selected":""}>#${r.id} · ${esc(r.title.slice(0,64))} · ${esc(r.binary_label)} ${r.is_correct?"✓":"✗"}</option>`
+  ).join("") || `<option>No claims match this filter</option>`;
+  document.getElementById("pos").textContent = v.length ? `${idx+1} / ${v.length}` : "0 / 0";
+  document.getElementById("prev").disabled = idx <= 0;
+  document.getElementById("next").disabled = idx >= v.length - 1;
+}
+
+/* ---------- render one claim ---------- */
+function render(){
+  const v = view(), el = document.getElementById("view");
+  if (!v.length){ el.innerHTML = `<div class="card"><p class="empty">No claims match this filter.</p></div>`; return; }
+  const r = v[Math.min(idx, v.length - 1)];
+  const stop = r.stop_step, steps = r.full_generated_steps || [];
+
+  const claim = `<div class="card">
+    <h2>Claim</h2>
+    <p class="claim-t">${esc(r.title)}</p>
+    ${r.content ? `<p class="claim-c">${esc(r.content)}</p>` : ""}
+    <div class="badges">
+      <span class="badge b-meta">#${r.id}</span>
+      ${r.date ? `<span class="badge b-meta">${esc(r.date)}</span>` : ""}
+      <span class="badge b-${cls(r.binary_label)}">Gold: ${esc(r.binary_label)}</span>
+      <span class="badge b-meta">${esc(r.true_label)}</span>
+    </div>
+    ${r.caption ? `<details><summary>Claim image caption</summary><p>${esc(r.caption)}</p></details>` : ""}
+  </div>`;
+
+  const verdict = `<div class="card verdict ${r.is_correct?"ok":"no"}">
+    <h2>Verdict at the model's own stopping point</h2>
+    <div class="vtop">
+      <div class="vmain">
+        <div class="vlabel" style="color:var(--${cls(r.dynamic_pred)==="NEI"?"nei":cls(r.dynamic_pred)==="Supported"?"sup":"ref"})">${esc(r.dynamic_pred)}</div>
+        <div class="vsub">predicted after ${stop} turn${stop>1?"s":""} · gold is ${esc(r.binary_label)}</div>
+      </div>
+      <span class="mark ${r.is_correct?"ok":"no"}">${r.is_correct?"✓ Correct":"✗ Incorrect"}</span>
+    </div>
+    ${bar(r.dynamic_conf)}
+    <p class="expl" style="margin-top:14px">${esc(r.dynamic_expl)}</p>
+  </div>`;
+
+  const timeline = `<div class="card">
+    <h2>QA history — ${steps.length} turns generated</h2>
+    ${steps.map((s,i) => {
+      const n = i + 1, isStop = n === stop, after = n > stop;
+      return `<div class="turn ${isStop?"stop":""} ${after?"after":""}">
+        <div class="thead">
+          <span class="tnum">TURN ${n}</span>
+          ${isStop ? `<span class="stopflag">model had enough info here</span>` : ""}
+          ${after ? `<span class="skipflag">skipped when early stopping is on</span>` : ""}
+        </div>
+        <div class="qa"><div class="lbl">Question</div><p class="q">${esc(s.question)}</p></div>
+        <div class="qa"><div class="lbl">Answer</div><p class="a">${esc(s.answer)}</p></div>
+        <div class="stance">
+          <div class="badges"><span class="badge b-${cls(s.stance)}">Stance: ${esc(s.stance||"n/a")}</span></div>
+          ${bar(s.stance_confidence)}
+          ${s.stance_explanation ? `<p class="se">${esc(s.stance_explanation)}</p>` : ""}
+        </div>
+      </div>`;
+    }).join("")}
+    <p class="note">The ablation run forced all 5 turns so every depth could be scored. With early
+      stopping enabled the pipeline would have stopped at turn ${stop}.</p>
+  </div>`;
+
+  const depth = `<div class="card">
+    <h2>Depth explorer — how the verdict changes with more turns</h2>
+    <div class="strip" id="strip">
+      ${r.by_depth.map(d => `<div class="cell v-${cls(d.pred)} ${d.k===stop?"isstop":""}" data-k="${d.k}">
+        <div class="ck">Step ${d.k}</div><div class="cv">${esc(d.pred===NEI?"NEI":d.pred)}</div></div>`).join("")}
+    </div>
+    <div class="slider">
+      <span class="srange">1</span>
+      <input type="range" id="rng" min="1" max="${r.by_depth.length}" value="${stop}" aria-label="QA depth">
+      <span class="srange">${r.by_depth.length}</span>
+    </div>
+    <div id="depthOut"></div>
+  </div>`;
+
+  el.innerHTML = claim + verdict + timeline + depth;
+
+  const rng = document.getElementById("rng");
+  const paint = k => {
+    const d = r.by_depth.find(x => x.k === +k);
+    document.querySelectorAll("#strip .cell").forEach(c =>
+      c.classList.toggle("sel", +c.dataset.k === +k));
+    document.getElementById("depthOut").innerHTML = `
+      <div class="badges" style="margin-bottom:11px">
+        <span class="badge b-${cls(d.pred)}">Verdict: ${esc(d.pred)}</span>
+        <span class="badge b-${cls(d.majority_stance)}">Majority stance: ${esc(d.majority_stance||"n/a")}</span>
+        ${d.k===stop?`<span class="badge b-meta">model stopped here</span>`:""}
+      </div>
+      ${bar(d.conf)}
+      <p class="expl" style="margin-top:13px">${esc(d.expl)}</p>`;
+  };
+  rng.oninput = e => paint(e.target.value);
+  document.querySelectorAll("#strip .cell").forEach(c =>
+    c.onclick = () => { rng.value = c.dataset.k; paint(c.dataset.k); });
+  paint(stop);
+}
+
+function all(){ stats(); chrome(); options(); render(); }
+
+document.getElementById("split").onclick = e => {
+  const b = e.target.closest("button[data-s]"); if (!b) return;
+  split = b.dataset.s; idx = 0; all();
+};
+document.getElementById("filters").onclick = e => {
+  const b = e.target.closest("button[data-f]"); if (!b) return;
+  filter = b.dataset.f; idx = 0; all();
+};
+document.getElementById("pick").onchange = e => { idx = +e.target.value; options(); render(); };
+document.getElementById("prev").onclick = () => { if (idx > 0){ idx--; options(); render(); } };
+document.getElementById("next").onclick = () => { if (idx < view().length-1){ idx++; options(); render(); } };
+addEventListener("keydown", e => {
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if (e.key === "ArrowLeft" && idx > 0){ idx--; options(); render(); }
+  if (e.key === "ArrowRight" && idx < view().length-1){ idx++; options(); render(); }
+});
+
+all();
+</script>
+</body>
+</html>
