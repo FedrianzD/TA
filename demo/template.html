@@ -67,6 +67,19 @@ select:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid 
   padding:18px;margin-bottom:16px;box-shadow:var(--shadow)}
 .card>h2{margin:0 0 13px;font-size:11px;font-weight:660;letter-spacing:.07em;
   text-transform:uppercase;color:var(--faint)}
+.claim-grid{display:grid;grid-template-columns:1fr 280px;gap:20px;align-items:start}
+.claim-grid.noimg{grid-template-columns:1fr}
+.claim-main{min-width:0}
+figure.shot{margin:0;min-width:0}
+figure.shot a{display:flex;justify-content:center;align-items:flex-start;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  background:var(--bg);line-height:0;padding:6px}
+/* Claim images are screenshots whose text is the evidence: never crop them, and
+   never upscale past their natural size (max-width, not width). */
+figure.shot img{max-width:100%;max-height:420px;width:auto;height:auto;
+  object-fit:contain;display:block;border-radius:4px}
+figure.shot figcaption{font-size:11px;color:var(--faint);margin-top:6px;text-align:center;line-height:1.4}
+figure.shot.gone{display:none}
 .claim-t{font-size:18px;font-weight:640;line-height:1.4;margin:0 0 8px;letter-spacing:-.01em}
 .claim-c{color:var(--muted);font-size:14px;margin:0 0 13px;white-space:pre-wrap}
 .badges{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
@@ -148,6 +161,11 @@ input[type=range]{flex:1;accent-color:var(--accent);cursor:pointer}
 .srange{font-size:12px;color:var(--faint);white-space:nowrap}
 .empty{color:var(--faint);font-size:13.5px;padding:22px;text-align:center}
 .note{font-size:12px;color:var(--faint);margin-top:10px}
+@media (max-width:760px){
+  .claim-grid{grid-template-columns:1fr}
+  figure.shot{order:-1}
+  figure.shot img{max-height:340px}
+}
 @media (max-width:640px){
   .hin,.wrap{padding-left:14px;padding-right:14px}
   .vlabel{font-size:21px}
@@ -251,17 +269,32 @@ function render(){
   const r = v[Math.min(idx, v.length - 1)];
   const stop = r.stop_step, steps = r.full_generated_steps || [];
 
+  const shot = r.img
+    ? `<figure class="shot">
+         <a href="${esc(r.img)}" target="_blank" rel="noopener" title="Open full size">
+           <img src="${esc(r.img)}" alt="Claim image for #${r.id}" loading="lazy"
+                onerror="this.closest('figure').classList.add('gone')">
+         </a>
+         <figcaption>Claim image · click to enlarge</figcaption>
+       </figure>`
+    : "";
+
   const claim = `<div class="card">
     <h2>Claim</h2>
-    <p class="claim-t">${esc(r.title)}</p>
-    ${r.content ? `<p class="claim-c">${esc(r.content)}</p>` : ""}
-    <div class="badges">
-      <span class="badge b-meta">#${r.id}</span>
-      ${r.date ? `<span class="badge b-meta">${esc(r.date)}</span>` : ""}
-      <span class="badge b-${cls(r.binary_label)}">Gold: ${esc(r.binary_label)}</span>
-      <span class="badge b-meta">${esc(r.true_label)}</span>
+    <div class="claim-grid${r.img ? "" : " noimg"}">
+      <div class="claim-main">
+        <p class="claim-t">${esc(r.title)}</p>
+        ${r.content ? `<p class="claim-c">${esc(r.content)}</p>` : ""}
+        <div class="badges">
+          <span class="badge b-meta">#${r.id}</span>
+          ${r.date ? `<span class="badge b-meta">${esc(r.date)}</span>` : ""}
+          <span class="badge b-${cls(r.binary_label)}">Gold: ${esc(r.binary_label)}</span>
+          <span class="badge b-meta">${esc(r.true_label)}</span>
+        </div>
+        ${r.caption ? `<details><summary>Claim image caption (what the model actually read)</summary><p>${esc(r.caption)}</p></details>` : ""}
+      </div>
+      ${shot}
     </div>
-    ${r.caption ? `<details><summary>Claim image caption</summary><p>${esc(r.caption)}</p></details>` : ""}
   </div>`;
 
   const verdict = `<div class="card verdict ${r.is_correct?"ok":"no"}">
