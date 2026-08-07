@@ -23,6 +23,8 @@ data/naive/
 data/json/
 # Curated "both models wrong" error-analysis export (notebooks/test_set.ipynb)
 error_analysis_both_wrong/
+# graphify knowledge-graph output
+graphify-out/
 # LLM / caption caches
 data/*cache*.json
 # Generated figures and HTML result dumps
