@@ -27,9 +27,9 @@ TA/
 │   ├── util.py               # Evidence parsing, image-path resolution, scenario config
 │   ├── vector_store.py       # Chroma vector store (multilingual-e5-large-instruct)
 │   ├── captioning.py         # Pre-compute claim/evidence captions into the cache
-│   ├── naive.py              # Batch Naive RAG   -> data/naive/...
-│   ├── corag.py              # Batch CoRAG       -> data/corag/...
-│   ├── corag_ablation.py     # Batch CoRAG + stance + step-length ablation -> data/corag_ablation/...
+│   ├── naive.py              # Batch Naive RAG
+│   ├── corag.py              # Batch CoRAG
+│   ├── corag_ablation.py     # Batch CoRAG + stance + step-length ablation
 │   ├── naive_interactive.py  # Interactive Naive demo (lookup-by-ID / manual entry)
 │   └── corag_interactive.py  # Interactive CoRAG demo (lookup-by-ID / manual entry)
 ├── analysis/             # Evaluation, statistics, and data-prep scripts
@@ -42,16 +42,12 @@ TA/
 │   └── data_quality_filter.py # LLM filter: drop fact-checker articles from raw data
 ├── notebooks/            # Exploratory / results notebooks (.ipynb)
 ├── scripts/              # Shell runners + HPC (SLURM/Ollama) helpers
-├── results/              # Generated figures, HTML dumps, prediction CSVs (git-ignored)
-├── data/                 # Inputs (dev_set.csv, test_set.csv) + generated run outputs
-├── docs/                 # Notes (catatan.txt)
-└── MTEB/                 # Embedding-model reference tables
+└── results/              # Generated figures, HTML dumps, prediction CSVs (git-ignored)
 ```
 
 > **Run everything from the repository root.** Scripts use paths relative to the
-> current working directory (e.g. `data/dev_set.csv`) and import sibling modules
-> from their own folder, so invoke them as `python src/corag.py ...`, not by
-> `cd`-ing into `src/`.
+> current working directory and import sibling modules from their own folder, so
+> invoke them as `python src/corag.py ...`, not by `cd`-ing into `src/`.
 
 ---
 
@@ -80,13 +76,11 @@ TA/
    `intfloat/multilingual-e5-large-instruct` embedding model. The store and the
    HuggingFace cache (`hf_cache/`) are git-ignored and must be present locally.
 
-4. **Data** — place `dev_set.csv` and `test_set.csv` under `data/`, and the
-   claim/evidence images under `data/images/`. The image root defaults to the
-   absolute server path `/home/fdharma/TA/data/images` (so the existing caption
-   caches, keyed by that path, keep hitting). Override it when running elsewhere:
+4. **Images** — point `TA_IMAGE_DIR` at the folder holding the claim/evidence
+   images:
 
    ```bash
-   export TA_IMAGE_DIR=/path/to/data/images
+   export TA_IMAGE_DIR=/path/to/images
    ```
 
 5. **`.env`** (optional) — created if your backend needs credentials; it is
@@ -98,22 +92,22 @@ TA/
 
 All commands are run from the repo root.
 
-**Batch Naive RAG** (writes to `data/naive/<model>/<dataset>/<run>/`):
+**Batch Naive RAG**:
 
 ```bash
-python src/naive.py --data data/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --is_content True
+python src/naive.py --data path/to/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --is_content True
 ```
 
-**Batch CoRAG** (writes to `data/corag/...`):
+**Batch CoRAG**:
 
 ```bash
-python src/corag.py --data data/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --is_content True --no_of_steps 6
+python src/corag.py --data path/to/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --is_content True --no_of_steps 6
 ```
 
-**CoRAG ablation** (per-turn stance + step-length ablation, writes to `data/corag_ablation/...`):
+**CoRAG ablation** (per-turn stance + step-length ablation):
 
 ```bash
-python src/corag_ablation.py --data data/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --mode ablation --no_of_steps 5
+python src/corag_ablation.py --data path/to/dev_set.csv --model_name "Qwen 3.5 35B Ollama" --run_name run-1 --mode ablation --no_of_steps 5
 ```
 
 **Interactive demos** (look up a claim by ID, or enter one manually):
@@ -163,11 +157,10 @@ python analysis/token_count.py            # context length of a sample prompt
 
 ## Notes
 
-- **Generated data is not tracked.** Per-run outputs (`data/corag`, `data/naive`,
-  `data/corag_ablation`, caption caches), the `error_analysis_both_wrong/`
-  export from `notebooks/test_set.ipynb` (claims both pipelines got wrong),
-  figures (`*.png`, `*.html`), and prediction CSVs are git-ignored; only the
-  input CSVs under `data/` are tracked.
+- **Generated outputs are not tracked.** Per-run outputs, caption caches, the
+  `error_analysis_both_wrong/` export from `notebooks/test_set.ipynb` (claims
+  both pipelines got wrong), figures (`*.png`, `*.html`), and prediction CSVs
+  are git-ignored.
 - Importing `src/util.py` eagerly loads the datasets and constructs a vision
   handler (which connects to Ollama), so importing it requires Ollama to be
   reachable.
